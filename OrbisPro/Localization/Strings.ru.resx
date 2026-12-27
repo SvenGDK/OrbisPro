@@ -1,0 +1,1626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddGames.Found" xml:space="preserve">
+    <value>Найдено игр: {0}</value>
+  </data>
+  <data name="AddGames.Reading" xml:space="preserve">
+    <value>Чтение игры {0} из {1}</value>
+  </data>
+  <data name="AddGames.Result" xml:space="preserve">
+    <value>В библиотеку добавлено игр: {0} из {1}</value>
+  </data>
+  <data name="App.FileBrowser" xml:space="preserve">
+    <value>Проводник</value>
+  </data>
+  <data name="App.Gallery" xml:space="preserve">
+    <value>Галерея</value>
+  </data>
+  <data name="App.Library" xml:space="preserve">
+    <value>Библиотека</value>
+  </data>
+  <data name="App.Settings" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="App.Update" xml:space="preserve">
+    <value>Обновление OrbisPro</value>
+  </data>
+  <data name="App.WebBrowser" xml:space="preserve">
+    <value>Веб-браузер</value>
+  </data>
+  <data name="Bluetooth.ComparePin" xml:space="preserve">
+    <value>На устройстве отображается число {0}?</value>
+  </data>
+  <data name="Bluetooth.ConnectFailed" xml:space="preserve">
+    <value>Не удалось подключить устройство. Включите его или нажмите кнопку PS или Xbox на геймпаде.</value>
+  </data>
+  <data name="Bluetooth.Connected" xml:space="preserve">
+    <value>Подключено</value>
+  </data>
+  <data name="Bluetooth.DisconnectFailed" xml:space="preserve">
+    <value>Не удалось отключить устройство.</value>
+  </data>
+  <data name="Bluetooth.EnterPin" xml:space="preserve">
+    <value>PIN-код для {0}</value>
+  </data>
+  <data name="Bluetooth.New" xml:space="preserve">
+    <value>Новое устройство</value>
+  </data>
+  <data name="Bluetooth.NoAdapter" xml:space="preserve">
+    <value>На этом ПК нет адаптера Bluetooth.</value>
+  </data>
+  <data name="Bluetooth.NoDevices" xml:space="preserve">
+    <value>Устройства не найдены. Включите режим сопряжения на устройстве.</value>
+  </data>
+  <data name="Bluetooth.Off" xml:space="preserve">
+    <value>Bluetooth выключен.</value>
+  </data>
+  <data name="Bluetooth.Pair" xml:space="preserve">
+    <value>Сопряжение</value>
+  </data>
+  <data name="Bluetooth.Paired" xml:space="preserve">
+    <value>Сопряжено</value>
+  </data>
+  <data name="Bluetooth.PairingBusy" xml:space="preserve">
+    <value>Windows ещё занята этим устройством. Выключите и снова включите Bluetooth, затем повторите попытку.</value>
+  </data>
+  <data name="Bluetooth.PairingFailed" xml:space="preserve">
+    <value>Не удалось выполнить сопряжение. Держите устройство рядом с ПК и повторите попытку.</value>
+  </data>
+  <data name="Bluetooth.RadioFailed" xml:space="preserve">
+    <value>Windows не разрешила OrbisPro переключить Bluetooth.</value>
+  </data>
+  <data name="Bluetooth.Remove" xml:space="preserve">
+    <value>Удалить устройство</value>
+  </data>
+  <data name="Bluetooth.RemoveFailed" xml:space="preserve">
+    <value>Не удалось удалить устройство.</value>
+  </data>
+  <data name="Bluetooth.RemoveText" xml:space="preserve">
+    <value>Удалить {0}? Перед следующим использованием потребуется новое сопряжение.</value>
+  </data>
+  <data name="Bluetooth.TypePin" xml:space="preserve">
+    <value>Введите этот PIN-код на устройстве и подтвердите: {0}</value>
+  </data>
+  <data name="Browser.Address" xml:space="preserve">
+    <value>Адрес или поиск</value>
+  </data>
+  <data name="Browser.Click" xml:space="preserve">
+    <value>Нажать</value>
+  </data>
+  <data name="Browser.Close" xml:space="preserve">
+    <value>Закрыть браузер</value>
+  </data>
+  <data name="Browser.DownloadFailed" xml:space="preserve">
+    <value>Ошибка загрузки</value>
+  </data>
+  <data name="Browser.DownloadStarted" xml:space="preserve">
+    <value>Загрузка началась</value>
+  </data>
+  <data name="Browser.Forward" xml:space="preserve">
+    <value>Вперёд</value>
+  </data>
+  <data name="Browser.Reload" xml:space="preserve">
+    <value>Обновить</value>
+  </data>
+  <data name="Browser.RuntimeMissing" xml:space="preserve">
+    <value>Для браузера нужна среда WebView2 Runtime от Microsoft. Её можно скачать здесь:
+{0}</value>
+  </data>
+  <data name="Browser.SetStartPage" xml:space="preserve">
+    <value>Сделать стартовой страницей</value>
+  </data>
+  <data name="Browser.StartPage" xml:space="preserve">
+    <value>Стартовая страница</value>
+  </data>
+  <data name="Browser.Type" xml:space="preserve">
+    <value>Введите текст</value>
+  </data>
+  <data name="Browser.ZoomIn" xml:space="preserve">
+    <value>Крупнее</value>
+  </data>
+  <data name="Browser.ZoomOut" xml:space="preserve">
+    <value>Мельче</value>
+  </data>
+  <data name="Button.Circle" xml:space="preserve">
+    <value>Круг</value>
+  </data>
+  <data name="Button.Cross" xml:space="preserve">
+    <value>Крест</value>
+  </data>
+  <data name="Button.Down" xml:space="preserve">
+    <value>Вниз</value>
+  </data>
+  <data name="Button.Left" xml:space="preserve">
+    <value>Влево</value>
+  </data>
+  <data name="Button.Right" xml:space="preserve">
+    <value>Вправо</value>
+  </data>
+  <data name="Button.Square" xml:space="preserve">
+    <value>Квадрат</value>
+  </data>
+  <data name="Button.TouchPad" xml:space="preserve">
+    <value>Сенсорная панель</value>
+  </data>
+  <data name="Button.Triangle" xml:space="preserve">
+    <value>Треугольник</value>
+  </data>
+  <data name="Button.Up" xml:space="preserve">
+    <value>Вверх</value>
+  </data>
+  <data name="Choice.Auto" xml:space="preserve">
+    <value>Авто</value>
+  </data>
+  <data name="Choice.AutoScaling" xml:space="preserve">
+    <value>Заполнить экран</value>
+  </data>
+  <data name="Choice.BlueBokehDust" xml:space="preserve">
+    <value>Синие огни</value>
+  </data>
+  <data name="Choice.BlueBubbles" xml:space="preserve">
+    <value>Синие пузыри</value>
+  </data>
+  <data name="Choice.Boots" xml:space="preserve">
+    <value>показывает только начальный экран</value>
+  </data>
+  <data name="Choice.Custom" xml:space="preserve">
+    <value>Свой фон</value>
+  </data>
+  <data name="Choice.GoldenDust" xml:space="preserve">
+    <value>Золотая пыль</value>
+  </data>
+  <data name="Choice.Ingame" xml:space="preserve">
+    <value>запускается, но пройти нельзя</value>
+  </data>
+  <data name="Choice.Menus" xml:space="preserve">
+    <value>доходит только до меню</value>
+  </data>
+  <data name="Choice.None" xml:space="preserve">
+    <value>Нет (чёрный)</value>
+  </data>
+  <data name="Choice.Nothing" xml:space="preserve">
+    <value>не запускается</value>
+  </data>
+  <data name="Choice.Off" xml:space="preserve">
+    <value>Выкл.</value>
+  </data>
+  <data name="Choice.OrangeRedGradientWaves" xml:space="preserve">
+    <value>Оранжево-красные волны</value>
+  </data>
+  <data name="Choice.PS2Dots" xml:space="preserve">
+    <value>Точки PS2</value>
+  </data>
+  <data name="Choice.Playable" xml:space="preserve">
+    <value>можно играть</value>
+  </data>
+  <data name="Choice.Reached" xml:space="preserve">
+    <value>доходит до игры</value>
+  </data>
+  <data name="Copy.Entries" xml:space="preserve">
+    <value>Объектов: {0}</value>
+  </data>
+  <data name="Copy.Exists" xml:space="preserve">
+    <value>{0} уже существует</value>
+  </data>
+  <data name="Copy.FromTo" xml:space="preserve">
+    <value>Из: {0}
+В: {1}</value>
+  </data>
+  <data name="Copy.IntoItself" xml:space="preserve">
+    <value>Папку «{0}» нельзя скопировать в саму себя.</value>
+  </data>
+  <data name="Copy.KeepBoth" xml:space="preserve">
+    <value>Сохранить оба</value>
+  </data>
+  <data name="Copy.Replace" xml:space="preserve">
+    <value>Заменить</value>
+  </data>
+  <data name="Copy.Title" xml:space="preserve">
+    <value>Копирование</value>
+  </data>
+  <data name="Customize.Finish" xml:space="preserve">
+    <value>Завершить настройку</value>
+  </data>
+  <data name="Customize.Title" xml:space="preserve">
+    <value>Настройка OrbisPro</value>
+  </data>
+  <data name="Disc.Copy" xml:space="preserve">
+    <value>Скопировать диск</value>
+  </data>
+  <data name="Disc.CopyText" xml:space="preserve">
+    <value>Эмулятор {0} не может читать этот диск из привода. OrbisPro сначала скопирует его на ПК и добавит игру в библиотеку. После этого диск больше не нужен.
+
+Папка: {1}</value>
+  </data>
+  <data name="Disc.CopyTitle" xml:space="preserve">
+    <value>Копирование диска</value>
+  </data>
+  <data name="Disc.Eject" xml:space="preserve">
+    <value>Извлечь диск</value>
+  </data>
+  <data name="Disc.EjectFailed" xml:space="preserve">
+    <value>Диск в приводе {0} используется, его нельзя извлечь.</value>
+  </data>
+  <data name="Disc.Inserted" xml:space="preserve">
+    <value>Диск в приводе {0}</value>
+  </data>
+  <data name="Disc.NotReadable" xml:space="preserve">
+    <value>Не удаётся прочитать диск в приводе {0}.</value>
+  </data>
+  <data name="Disc.NotSupported" xml:space="preserve">
+    <value>Ни один эмулятор не может читать оригинальные диски этой консоли в приводе ПК: {0}
+
+Используйте образ диска.</value>
+  </data>
+  <data name="Disc.Unknown" xml:space="preserve">
+    <value>Поддерживаемая игра не найдена</value>
+  </data>
+  <data name="Downloads.Empty" xml:space="preserve">
+    <value>Загрузок нет.</value>
+  </data>
+  <data name="Downloads.Remove" xml:space="preserve">
+    <value>Отменить и удалить</value>
+  </data>
+  <data name="Downloads.Title" xml:space="preserve">
+    <value>Загрузки</value>
+  </data>
+  <data name="Drive.Ready" xml:space="preserve">
+    <value>Готов к работе</value>
+  </data>
+  <data name="Drive.Removed" xml:space="preserve">
+    <value>Извлечён</value>
+  </data>
+  <data name="Drive.Usb" xml:space="preserve">
+    <value>Диск {0}</value>
+  </data>
+  <data name="Drives.Space" xml:space="preserve">
+    <value>Свободно {0} из {1}</value>
+  </data>
+  <data name="Drives.Text" xml:space="preserve">
+    <value>Выберите диски, на которых OrbisPro будет искать игры.</value>
+  </data>
+  <data name="Drives.Title" xml:space="preserve">
+    <value>Диски</value>
+  </data>
+  <data name="Emulators.GitHubLimit" xml:space="preserve">
+    <value>GitHub отвечает только на 60 запросов в час. Повторите попытку позже.</value>
+  </data>
+  <data name="Emulators.InUse" xml:space="preserve">
+    <value>{0} ещё работает. Закройте его и повторите попытку.</value>
+  </data>
+  <data name="Emulators.InstallNewest" xml:space="preserve">
+    <value>Установить новейшую версию</value>
+  </data>
+  <data name="Emulators.InstallText" xml:space="preserve">
+    <value>OrbisPro скачает новейшую версию из официального источника и установит её. Сайт эмулятора: {0}</value>
+  </data>
+  <data name="Emulators.Installing" xml:space="preserve">
+    <value>Установка эмулятора</value>
+  </data>
+  <data name="Emulators.KeepText" xml:space="preserve">
+    <value>Настройки, сохранения и файлы BIOS останутся.</value>
+  </data>
+  <data name="Emulators.Missing" xml:space="preserve">
+    <value>{0} не установлен.</value>
+  </data>
+  <data name="Emulators.NoBios" xml:space="preserve">
+    <value>Нет BIOS</value>
+  </data>
+  <data name="Emulators.NoDownload" xml:space="preserve">
+    <value>Новейшая версия не найдена. Скачайте эмулятор с его сайта: {0}</value>
+  </data>
+  <data name="Emulators.NoFirmware" xml:space="preserve">
+    <value>Нет системного ПО</value>
+  </data>
+  <data name="Emulators.NoFonts" xml:space="preserve">
+    <value>Нет пакета шрифтов</value>
+  </data>
+  <data name="Emulators.NoUpdates" xml:space="preserve">
+    <value>Все эмуляторы обновлены.</value>
+  </data>
+  <data name="Emulators.NoVisualCpp" xml:space="preserve">
+    <value>Нет Visual C++</value>
+  </data>
+  <data name="Emulators.NoteMednafen" xml:space="preserve">
+    <value>Версия 0.9 сменится версией 1. Настройки Mednafen будут сброшены. OrbisPro будет копировать диски PC Engine на ПК перед запуском.</value>
+  </data>
+  <data name="Emulators.NotePcsx2" xml:space="preserve">
+    <value>Версия 1.6 сменится версией 2. Карты памяти останутся, но настройки PCSX2 будут сброшены, а сохранения состояния версии 1.6 больше не будут работать.</value>
+  </data>
+  <data name="Emulators.NoteXenia" xml:space="preserve">
+    <value>Новейшая версия — Xenia Canary. У неё собственные настройки и сохранения. Данные старой версии останутся в её папке.</value>
+  </data>
+  <data name="Emulators.Ready" xml:space="preserve">
+    <value>Готов</value>
+  </data>
+  <data name="Emulators.ReadyText" xml:space="preserve">
+    <value>{0} готов к работе.
+
+Поддерживаемые файлы: {1}</value>
+  </data>
+  <data name="Emulators.ReadyVersion" xml:space="preserve">
+    <value>Готов, версия {0}</value>
+  </data>
+  <data name="Emulators.Search" xml:space="preserve">
+    <value>Поиск обновлений</value>
+  </data>
+  <data name="Emulators.SearchFailed" xml:space="preserve">
+    <value>Не удалось найти новейшую версию этих эмуляторов:
+
+{0}</value>
+  </data>
+  <data name="Emulators.Searching" xml:space="preserve">
+    <value>Поиск новейшей версии</value>
+  </data>
+  <data name="Emulators.Setup" xml:space="preserve">
+    <value>Настроить</value>
+  </data>
+  <data name="Emulators.Unpacking" xml:space="preserve">
+    <value>Распаковка {0}</value>
+  </data>
+  <data name="Emulators.Update" xml:space="preserve">
+    <value>Обновить</value>
+  </data>
+  <data name="Emulators.UpdateAll" xml:space="preserve">
+    <value>Установить все обновления ({0})</value>
+  </data>
+  <data name="Emulators.UpdateAvailable" xml:space="preserve">
+    <value>Доступно обновление: {0}</value>
+  </data>
+  <data name="Emulators.UpdateTo" xml:space="preserve">
+    <value>Обновить до {0}</value>
+  </data>
+  <data name="Emulators.UpdatesFound" xml:space="preserve">
+    <value>Найдено обновлений: {0}</value>
+  </data>
+  <data name="Emulators.WrongFile" xml:space="preserve">
+    <value>В скачанном файле {0} нет эмулятора.</value>
+  </data>
+  <data name="Error.Fatal" xml:space="preserve">
+    <value>OrbisPro будет закрыт из-за ошибки.
+
+{0}
+
+Подробности: {1}</value>
+  </data>
+  <data name="Error.Text" xml:space="preserve">
+    <value>{0}
+
+OrbisPro продолжит работу. Подробности в файле:
+{1}</value>
+  </data>
+  <data name="Error.Title" xml:space="preserve">
+    <value>Что-то пошло не так</value>
+  </data>
+  <data name="Explorer.AddApp" xml:space="preserve">
+    <value>Добавить в приложения</value>
+  </data>
+  <data name="Explorer.AddFolder" xml:space="preserve">
+    <value>Добавить все игры из папки</value>
+  </data>
+  <data name="Explorer.AddGame" xml:space="preserve">
+    <value>Добавить в библиотеку</value>
+  </data>
+  <data name="Explorer.Added" xml:space="preserve">
+    <value>Добавлено в библиотеку</value>
+  </data>
+  <data name="Explorer.AlreadyAdded" xml:space="preserve">
+    <value>Уже есть в библиотеке</value>
+  </data>
+  <data name="Explorer.ClearClipboard" xml:space="preserve">
+    <value>Очистить список копирования</value>
+  </data>
+  <data name="Explorer.Copy" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="Explorer.DeleteText" xml:space="preserve">
+    <value>Переместить в корзину?
+
+{0}</value>
+  </data>
+  <data name="Explorer.Empty" xml:space="preserve">
+    <value>Папка пуста.</value>
+  </data>
+  <data name="Explorer.Move" xml:space="preserve">
+    <value>Переместить</value>
+  </data>
+  <data name="Explorer.NewFolder" xml:space="preserve">
+    <value>Новая папка</value>
+  </data>
+  <data name="Explorer.NoAccess" xml:space="preserve">
+    <value>Windows не разрешает доступ к этой папке.</value>
+  </data>
+  <data name="Explorer.NoEmulator" xml:space="preserve">
+    <value>Ни один установленный эмулятор не может открыть этот файл.</value>
+  </data>
+  <data name="Explorer.NotReady" xml:space="preserve">
+    <value>Диск не готов.</value>
+  </data>
+  <data name="Explorer.OpenFolder" xml:space="preserve">
+    <value>Открыть папку</value>
+  </data>
+  <data name="Explorer.OpenInWindows" xml:space="preserve">
+    <value>Открыть в Windows</value>
+  </data>
+  <data name="Explorer.Paste" xml:space="preserve">
+    <value>Вставить</value>
+  </data>
+  <data name="Explorer.PickThis" xml:space="preserve">
+    <value>Использовать эту папку</value>
+  </data>
+  <data name="Explorer.Play" xml:space="preserve">
+    <value>Воспроизвести</value>
+  </data>
+  <data name="Explorer.ReadyToCopy" xml:space="preserve">
+    <value>Откройте целевую папку и вставьте. Выбрано: {0}</value>
+  </data>
+  <data name="Explorer.ReadyToMove" xml:space="preserve">
+    <value>Откройте целевую папку и вставьте для перемещения. Выбрано: {0}</value>
+  </data>
+  <data name="Explorer.ShowPicture" xml:space="preserve">
+    <value>Показать изображение</value>
+  </data>
+  <data name="Explorer.StartWith" xml:space="preserve">
+    <value>Запустить в</value>
+  </data>
+  <data name="Explorer.UnknownType" xml:space="preserve">
+    <value>OrbisPro не может открыть файлы этого типа. Файл можно открыть в Windows через меню параметров.</value>
+  </data>
+  <data name="Firmware.Download" xml:space="preserve">
+    <value>Скачать системное ПО</value>
+  </data>
+  <data name="Firmware.DownloadFirst" xml:space="preserve">
+    <value>Сначала скачайте файл.</value>
+  </data>
+  <data name="Firmware.DownloadFonts" xml:space="preserve">
+    <value>Скачать пакет шрифтов</value>
+  </data>
+  <data name="Firmware.DownloadText" xml:space="preserve">
+    <value>Загружает последнюю версию с официального сервера PlayStation.</value>
+  </data>
+  <data name="Firmware.Downloaded" xml:space="preserve">
+    <value>Скачано</value>
+  </data>
+  <data name="Firmware.Failed" xml:space="preserve">
+    <value>Не удалось установить файл. Скачайте его заново.</value>
+  </data>
+  <data name="Firmware.Fonts" xml:space="preserve">
+    <value>Пакет шрифтов PS Vita</value>
+  </data>
+  <data name="Firmware.Games" xml:space="preserve">
+    <value>Выбрать игры</value>
+  </data>
+  <data name="Firmware.GamesText" xml:space="preserve">
+    <value>Скопируйте игры в эту папку и добавьте их в библиотеку: {0}</value>
+  </data>
+  <data name="Firmware.Install" xml:space="preserve">
+    <value>Установить системное ПО</value>
+  </data>
+  <data name="Firmware.InstallFonts" xml:space="preserve">
+    <value>Установить пакет шрифтов</value>
+  </data>
+  <data name="Firmware.InstallInfo" xml:space="preserve">
+    <value>{0} установит скачанный файл.</value>
+  </data>
+  <data name="Firmware.InstallNow" xml:space="preserve">
+    <value>Установить</value>
+  </data>
+  <data name="Firmware.InstallText" xml:space="preserve">
+    <value>{0} откроется и установит файл. Подтвердите запрос мышью или клавиатурой и закройте {0} после завершения установки.</value>
+  </data>
+  <data name="Firmware.Installed" xml:space="preserve">
+    <value>Установлено</value>
+  </data>
+  <data name="Firmware.ListFailed" xml:space="preserve">
+    <value>Сервер PlayStation не отвечает.
+
+{0}</value>
+  </data>
+  <data name="Firmware.NotDownloaded" xml:space="preserve">
+    <value>Не скачано</value>
+  </data>
+  <data name="Firmware.NotInstalled" xml:space="preserve">
+    <value>Не установлено</value>
+  </data>
+  <data name="Firmware.OpensInfo" xml:space="preserve">
+    <value>{0} откроется и установит файл.</value>
+  </data>
+  <data name="Firmware.Requirements" xml:space="preserve">
+    <value>Требования</value>
+  </data>
+  <data name="Firmware.RequirementsPs3" xml:space="preserve">
+    <value>Процессор: 6 ядер и 12 потоков или больше, с AVX2
+Видеокарта: Vulkan 1.2, например NVIDIA GTX 900, AMD Radeon RX 400 или новее
+Память: 8 ГБ в двухканальном режиме, лучше 16 ГБ
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.RequirementsText" xml:space="preserve">
+    <value>Показывает требования к ПК.</value>
+  </data>
+  <data name="Firmware.RequirementsVita" xml:space="preserve">
+    <value>Процессор: 4 ядра или больше, с AVX
+Видеокарта: Vulkan 1.0 или OpenGL 4.4 с shader interlock
+Память: 8 ГБ
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.Title" xml:space="preserve">
+    <value>Настройка {0}</value>
+  </data>
+  <data name="Folder.Add" xml:space="preserve">
+    <value>Добавить в папку</value>
+  </data>
+  <data name="Folder.Added" xml:space="preserve">
+    <value>Добавлено в «{0}»</value>
+  </data>
+  <data name="Folder.Content" xml:space="preserve">
+    <value>Содержимое</value>
+  </data>
+  <data name="Folder.Count" xml:space="preserve">
+    <value>Количество</value>
+  </data>
+  <data name="Folder.Delete" xml:space="preserve">
+    <value>Удалить папку</value>
+  </data>
+  <data name="Folder.DeleteText" xml:space="preserve">
+    <value>Удалить папку «{0}»? Её игры и приложения вернутся на главный экран.</value>
+  </data>
+  <data name="Folder.Edit" xml:space="preserve">
+    <value>Изменить папку</value>
+  </data>
+  <data name="Folder.Empty" xml:space="preserve">
+    <value>Выберите хотя бы одну игру или приложение.</value>
+  </data>
+  <data name="Folder.EnterName" xml:space="preserve">
+    <value>Введите название</value>
+  </data>
+  <data name="Folder.Exists" xml:space="preserve">
+    <value>Папка «{0}» уже существует.</value>
+  </data>
+  <data name="Folder.Name" xml:space="preserve">
+    <value>Название</value>
+  </data>
+  <data name="Folder.New" xml:space="preserve">
+    <value>Новая папка</value>
+  </data>
+  <data name="Folder.Select" xml:space="preserve">
+    <value>Выбрать</value>
+  </data>
+  <data name="Folder.SelectTitle" xml:space="preserve">
+    <value>Выбор игр и приложений</value>
+  </data>
+  <data name="Folder.Selected" xml:space="preserve">
+    <value>Выбрано: {0}</value>
+  </data>
+  <data name="Format.List" xml:space="preserve">
+    <value>{0}, {1}</value>
+  </data>
+  <data name="Format.Pair" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Gallery.NoPictures" xml:space="preserve">
+    <value>В папке изображений ничего нет.</value>
+  </data>
+  <data name="Gallery.NoVideos" xml:space="preserve">
+    <value>В папке видео ничего нет.</value>
+  </data>
+  <data name="Gallery.Pictures" xml:space="preserve">
+    <value>Изображения</value>
+  </data>
+  <data name="Gallery.Videos" xml:space="preserve">
+    <value>Видео</value>
+  </data>
+  <data name="Gamepad.Connected" xml:space="preserve">
+    <value>Геймпад {0} подключён</value>
+  </data>
+  <data name="Gamepad.Disconnected" xml:space="preserve">
+    <value>Геймпад {0} отключён</value>
+  </data>
+  <data name="Gamepad.DriverMissing" xml:space="preserve">
+    <value>В Windows нужен драйвер DsHidMini.</value>
+  </data>
+  <data name="Hint.Back" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Hint.Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="Hint.Check" xml:space="preserve">
+    <value>Выбрать</value>
+  </data>
+  <data name="Hint.CheckAll" xml:space="preserve">
+    <value>Выбрать все</value>
+  </data>
+  <data name="Hint.Close" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="Hint.Confirm" xml:space="preserve">
+    <value>Подтвердить</value>
+  </data>
+  <data name="Hint.Continue" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
+  <data name="Hint.Delete" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="Hint.DeleteCharacter" xml:space="preserve">
+    <value>Стереть</value>
+  </data>
+  <data name="Hint.Done" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="Hint.Information" xml:space="preserve">
+    <value>Информация</value>
+  </data>
+  <data name="Hint.Ok" xml:space="preserve">
+    <value>ОК</value>
+  </data>
+  <data name="Hint.Open" xml:space="preserve">
+    <value>Открыть</value>
+  </data>
+  <data name="Hint.Options" xml:space="preserve">
+    <value>Параметры</value>
+  </data>
+  <data name="Hint.Remove" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="Hint.Select" xml:space="preserve">
+    <value>Выбрать</value>
+  </data>
+  <data name="Hint.Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Hint.ShowPassword" xml:space="preserve">
+    <value>Показать пароль</value>
+  </data>
+  <data name="Hint.Skip" xml:space="preserve">
+    <value>Пропустить</value>
+  </data>
+  <data name="Hint.Space" xml:space="preserve">
+    <value>Пробел</value>
+  </data>
+  <data name="Hint.Start" xml:space="preserve">
+    <value>Запустить</value>
+  </data>
+  <data name="Home.Continue" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
+  <data name="Home.Empty" xml:space="preserve">
+    <value>Главный экран пуст. Нажмите «Вверх» и откройте настройки, чтобы вернуть приложения OrbisPro.</value>
+  </data>
+  <data name="Home.Functions" xml:space="preserve">
+    <value>Функции</value>
+  </data>
+  <data name="Home.OpenApps" xml:space="preserve">
+    <value>Открытые приложения</value>
+  </data>
+  <data name="Home.OpenFolder" xml:space="preserve">
+    <value>Открыть папку</value>
+  </data>
+  <data name="Home.Power" xml:space="preserve">
+    <value>Питание</value>
+  </data>
+  <data name="Info.Application" xml:space="preserve">
+    <value>Приложение</value>
+  </data>
+  <data name="Info.Compatibility" xml:space="preserve">
+    <value>Совместимость</value>
+  </data>
+  <data name="Info.Counting" xml:space="preserve">
+    <value>Вычисляется</value>
+  </data>
+  <data name="Info.Emulator" xml:space="preserve">
+    <value>Эмулятор</value>
+  </data>
+  <data name="Info.Folder" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="Info.FolderSize" xml:space="preserve">
+    <value>{0}, файлов: {1}</value>
+  </data>
+  <data name="Info.Game" xml:space="preserve">
+    <value>Игра</value>
+  </data>
+  <data name="Info.Location" xml:space="preserve">
+    <value>Расположение</value>
+  </data>
+  <data name="Info.Missing" xml:space="preserve">
+    <value>Файл больше не существует</value>
+  </data>
+  <data name="Info.Modified" xml:space="preserve">
+    <value>Изменён</value>
+  </data>
+  <data name="Info.Platform" xml:space="preserve">
+    <value>Платформа</value>
+  </data>
+  <data name="Info.Publisher" xml:space="preserve">
+    <value>Издатель</value>
+  </data>
+  <data name="Info.Size" xml:space="preserve">
+    <value>Размер</value>
+  </data>
+  <data name="Info.Status" xml:space="preserve">
+    <value>Состояние</value>
+  </data>
+  <data name="Info.TitleId" xml:space="preserve">
+    <value>ID игры</value>
+  </data>
+  <data name="Info.Type" xml:space="preserve">
+    <value>Тип</value>
+  </data>
+  <data name="Info.Version" xml:space="preserve">
+    <value>Версия</value>
+  </data>
+  <data name="Item.AddToFolder" xml:space="preserve">
+    <value>Добавить в папку</value>
+  </data>
+  <data name="Item.Close" xml:space="preserve">
+    <value>Закрыть приложение</value>
+  </data>
+  <data name="Item.DeleteFilesText" xml:space="preserve">
+    <value>Переместить файлы игры {0} в корзину?
+
+{1}</value>
+  </data>
+  <data name="Item.Emulator" xml:space="preserve">
+    <value>Выбрать эмулятор</value>
+  </data>
+  <data name="Item.EmulatorAuto" xml:space="preserve">
+    <value>Автоматически ({0})</value>
+  </data>
+  <data name="Item.NoUninstaller" xml:space="preserve">
+    <value>В Windows нет программы удаления для {0}. Чтобы удалить файлы, используйте проводник:
+
+{1}</value>
+  </data>
+  <data name="Item.Remove" xml:space="preserve">
+    <value>Убрать из библиотеки</value>
+  </data>
+  <data name="Item.RemoveFromFolder" xml:space="preserve">
+    <value>Убрать из папки</value>
+  </data>
+  <data name="Item.RemoveText" xml:space="preserve">
+    <value>Убрать {0} из библиотеки? Файлы останутся на ПК.</value>
+  </data>
+  <data name="Item.StillRunning" xml:space="preserve">
+    <value>{0} сейчас запущено. Сначала закройте его.</value>
+  </data>
+  <data name="Item.Uninstall" xml:space="preserve">
+    <value>Удалить с ПК</value>
+  </data>
+  <data name="Item.UninstallText" xml:space="preserve">
+    <value>Запустить программу удаления {0}?</value>
+  </data>
+  <data name="Library.AddFolder" xml:space="preserve">
+    <value>Добавить папку с играми</value>
+  </data>
+  <data name="Library.AllPlatforms" xml:space="preserve">
+    <value>Все платформы</value>
+  </data>
+  <data name="Library.Backups" xml:space="preserve">
+    <value>Копии игр</value>
+  </data>
+  <data name="Library.Count" xml:space="preserve">
+    <value>Всего: {0}</value>
+  </data>
+  <data name="Library.Empty" xml:space="preserve">
+    <value>Библиотека пуста. Откройте параметры, чтобы найти игры на этом ПК.</value>
+  </data>
+  <data name="Library.Filter" xml:space="preserve">
+    <value>Фильтр по платформе</value>
+  </data>
+  <data name="Library.FindApps" xml:space="preserve">
+    <value>Найти приложения</value>
+  </data>
+  <data name="Library.FindGames" xml:space="preserve">
+    <value>Найти игры</value>
+  </data>
+  <data name="Library.Installed" xml:space="preserve">
+    <value>Библиотека</value>
+  </data>
+  <data name="Library.ItemOptions" xml:space="preserve">
+    <value>Параметры этой записи</value>
+  </data>
+  <data name="Library.NoBackups" xml:space="preserve">
+    <value>Игры не найдены. Скопируйте игры в эту папку или добавьте другую папку в параметрах:
+{0}</value>
+  </data>
+  <data name="Library.RemoveFolder" xml:space="preserve">
+    <value>Убрать папку с играми</value>
+  </data>
+  <data name="Library.SearchAgain" xml:space="preserve">
+    <value>Искать снова</value>
+  </data>
+  <data name="Network.Address" xml:space="preserve">
+    <value>IP-адрес</value>
+  </data>
+  <data name="Network.AddressV6" xml:space="preserve">
+    <value>Адрес IPv6</value>
+  </data>
+  <data name="Network.Dns" xml:space="preserve">
+    <value>DNS-сервер</value>
+  </data>
+  <data name="Network.Failed" xml:space="preserve">
+    <value>Ошибка</value>
+  </data>
+  <data name="Network.Gateway" xml:space="preserve">
+    <value>Маршрутизатор</value>
+  </data>
+  <data name="Network.Internet" xml:space="preserve">
+    <value>Подключение к интернету</value>
+  </data>
+  <data name="Network.Mac" xml:space="preserve">
+    <value>MAC-адрес</value>
+  </data>
+  <data name="Network.NoAdapter" xml:space="preserve">
+    <value>Сетевые адаптеры не подключены.</value>
+  </data>
+  <data name="Network.ResponseTime" xml:space="preserve">
+    <value>Время отклика</value>
+  </data>
+  <data name="Network.Speed" xml:space="preserve">
+    <value>Скорость загрузки</value>
+  </data>
+  <data name="Network.Testing" xml:space="preserve">
+    <value>Проверка</value>
+  </data>
+  <data name="Network.Wifi" xml:space="preserve">
+    <value>Беспроводная сеть</value>
+  </data>
+  <data name="Network.Works" xml:space="preserve">
+    <value>Успешно</value>
+  </data>
+  <data name="Notifications.Clear" xml:space="preserve">
+    <value>Очистить список</value>
+  </data>
+  <data name="Notifications.Empty" xml:space="preserve">
+    <value>Уведомлений нет.</value>
+  </data>
+  <data name="Notifications.Title" xml:space="preserve">
+    <value>Уведомления</value>
+  </data>
+  <data name="Pkg.AddOn" xml:space="preserve">
+    <value>Дополнение</value>
+  </data>
+  <data name="Pkg.Compatibility" xml:space="preserve">
+    <value>Совместимость: {0}</value>
+  </data>
+  <data name="Pkg.Damaged" xml:space="preserve">
+    <value>Пакет повреждён.</value>
+  </data>
+  <data name="Pkg.Details" xml:space="preserve">
+    <value>{0}, {1}, версия {2}, {3}</value>
+  </data>
+  <data name="Pkg.Game" xml:space="preserve">
+    <value>Игра</value>
+  </data>
+  <data name="Pkg.GameMissing" xml:space="preserve">
+    <value>Сначала установите саму игру ({0}). Этот пакет содержит только дополнение к ней.</value>
+  </data>
+  <data name="Pkg.InUse" xml:space="preserve">
+    <value>{0} используется. Закройте игру и {1} и повторите попытку.</value>
+  </data>
+  <data name="Pkg.Install" xml:space="preserve">
+    <value>Установить</value>
+  </data>
+  <data name="Pkg.Locked" xml:space="preserve">
+    <value>Этот пакет зашифрован для консоли {0}, его нельзя установить на ПК.</value>
+  </data>
+  <data name="Pkg.NotSupported" xml:space="preserve">
+    <value>Это не пакет с игрой PS4 или PS5. Пакеты других консолей устанавливаются в их эмуляторах.</value>
+  </data>
+  <data name="Pkg.Part" xml:space="preserve">
+    <value>Этот файл — только часть пакета. Сначала объедините все части в один файл.</value>
+  </data>
+  <data name="Pkg.Replace" xml:space="preserve">
+    <value>{0} уже установлено. Заменить?</value>
+  </data>
+  <data name="Pkg.Searching" xml:space="preserve">
+    <value>поиск</value>
+  </data>
+  <data name="Pkg.Title" xml:space="preserve">
+    <value>Установка PKG</value>
+  </data>
+  <data name="Pkg.Unknown" xml:space="preserve">
+    <value>неизвестно</value>
+  </data>
+  <data name="Pkg.Update" xml:space="preserve">
+    <value>Обновление</value>
+  </data>
+  <data name="Player.Aspect" xml:space="preserve">
+    <value>Соотношение сторон</value>
+  </data>
+  <data name="Player.AudioTrack" xml:space="preserve">
+    <value>Звуковая дорожка</value>
+  </data>
+  <data name="Player.Back" xml:space="preserve">
+    <value>-10 секунд</value>
+  </data>
+  <data name="Player.Failed" xml:space="preserve">
+    <value>Не удаётся воспроизвести {0}.</value>
+  </data>
+  <data name="Player.Forward" xml:space="preserve">
+    <value>+10 секунд</value>
+  </data>
+  <data name="Player.NoSubtitles" xml:space="preserve">
+    <value>В этом видео нет субтитров.</value>
+  </data>
+  <data name="Player.NotInstalled" xml:space="preserve">
+    <value>Медиаплеер неполный. Переустановите OrbisPro.</value>
+  </data>
+  <data name="Player.Pause" xml:space="preserve">
+    <value>Пауза</value>
+  </data>
+  <data name="Player.Play" xml:space="preserve">
+    <value>Воспроизвести</value>
+  </data>
+  <data name="Player.Speed" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
+  <data name="Player.Subtitles" xml:space="preserve">
+    <value>Субтитры</value>
+  </data>
+  <data name="Player.Title" xml:space="preserve">
+    <value>Медиаплеер</value>
+  </data>
+  <data name="Player.Volume" xml:space="preserve">
+    <value>Громкость</value>
+  </data>
+  <data name="Player.VolumeValue" xml:space="preserve">
+    <value>Громкость {0}</value>
+  </data>
+  <data name="Power.EndText" xml:space="preserve">
+    <value>OrbisPro и все другие программы будут закрыты.</value>
+  </data>
+  <data name="Power.Exit" xml:space="preserve">
+    <value>Выйти из OrbisPro</value>
+  </data>
+  <data name="Power.Restart" xml:space="preserve">
+    <value>Перезагрузить ПК</value>
+  </data>
+  <data name="Power.ShutDown" xml:space="preserve">
+    <value>Выключить ПК</value>
+  </data>
+  <data name="Power.Sleep" xml:space="preserve">
+    <value>Спящий режим</value>
+  </data>
+  <data name="Power.SleepText" xml:space="preserve">
+    <value>Перевести ПК в спящий режим?</value>
+  </data>
+  <data name="Scan.AppsFound" xml:space="preserve">
+    <value>Найдено приложений: {0}. Выберите, что добавить.</value>
+  </data>
+  <data name="Scan.AppsRunning" xml:space="preserve">
+    <value>Поиск установленных приложений</value>
+  </data>
+  <data name="Scan.AppsTitle" xml:space="preserve">
+    <value>Приложения</value>
+  </data>
+  <data name="Scan.Folder" xml:space="preserve">
+    <value>Поиск: {0}</value>
+  </data>
+  <data name="Scan.GamesFound" xml:space="preserve">
+    <value>Найдено игр: {0}. Выбранные игры будут добавлены в библиотеку.</value>
+  </data>
+  <data name="Scan.GamesRunning" xml:space="preserve">
+    <value>Поиск установленных игр</value>
+  </data>
+  <data name="Scan.GamesTitle" xml:space="preserve">
+    <value>Игры</value>
+  </data>
+  <data name="Scan.NoApps" xml:space="preserve">
+    <value>Новых приложений не найдено.</value>
+  </data>
+  <data name="Scan.NoGames" xml:space="preserve">
+    <value>Новых игр не найдено.</value>
+  </data>
+  <data name="Settings.AppsRestored" xml:space="preserve">
+    <value>Восстановлено приложений: {0}</value>
+  </data>
+  <data name="Settings.Audio" xml:space="preserve">
+    <value>Звук</value>
+  </data>
+  <data name="Settings.AudioLanguage" xml:space="preserve">
+    <value>Язык звуковой дорожки</value>
+  </data>
+  <data name="Settings.Background" xml:space="preserve">
+    <value>Фон</value>
+  </data>
+  <data name="Settings.BackgroundAnimation" xml:space="preserve">
+    <value>Анимированный фон</value>
+  </data>
+  <data name="Settings.BackgroundMusic" xml:space="preserve">
+    <value>Фоновая музыка</value>
+  </data>
+  <data name="Settings.BackgroundPage" xml:space="preserve">
+    <value>Фон</value>
+  </data>
+  <data name="Settings.Bluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="Settings.ButtonLayout" xml:space="preserve">
+    <value>Изображения кнопок</value>
+  </data>
+  <data name="Settings.ButtonLayoutText" xml:space="preserve">
+    <value>«Авто» показывает кнопки используемого геймпада.</value>
+  </data>
+  <data name="Settings.Change" xml:space="preserve">
+    <value>Изменить</value>
+  </data>
+  <data name="Settings.CustomBackground" xml:space="preserve">
+    <value>Свой фон</value>
+  </data>
+  <data name="Settings.CustomBackgroundText" xml:space="preserve">
+    <value>Выберите видео или изображение.</value>
+  </data>
+  <data name="Settings.Display" xml:space="preserve">
+    <value>Экран</value>
+  </data>
+  <data name="Settings.DownloadFolder" xml:space="preserve">
+    <value>Папка загрузок</value>
+  </data>
+  <data name="Settings.DownloadFolderText" xml:space="preserve">
+    <value>Папка для системного ПО и файлов из браузера.</value>
+  </data>
+  <data name="Settings.EmulatorRunning" xml:space="preserve">
+    <value>{0} сейчас запущен. Закройте его, прежде чем менять настройки.</value>
+  </data>
+  <data name="Settings.EmulatorTitle" xml:space="preserve">
+    <value>Эмулятор {0} ({1})</value>
+  </data>
+  <data name="Settings.Emulators" xml:space="preserve">
+    <value>Эмуляторы</value>
+  </data>
+  <data name="Settings.FileDamaged" xml:space="preserve">
+    <value>Файл настроек {0} повреждён. Начать с новыми настройками? Старый файл останется под именем {1}.</value>
+  </data>
+  <data name="Settings.GameBackgrounds" xml:space="preserve">
+    <value>Фоны игр</value>
+  </data>
+  <data name="Settings.GameBackgroundsText" xml:space="preserve">
+    <value>Показывает на главном экране фон выбранной игры.</value>
+  </data>
+  <data name="Settings.GamepadTester" xml:space="preserve">
+    <value>Проверка геймпада</value>
+  </data>
+  <data name="Settings.GamepadTesterText" xml:space="preserve">
+    <value>Показывает все кнопки, стики и триггеры.</value>
+  </data>
+  <data name="Settings.Gamepads" xml:space="preserve">
+    <value>Настройки геймпада</value>
+  </data>
+  <data name="Settings.HardwareDecoding" xml:space="preserve">
+    <value>Декодировать видео видеокартой</value>
+  </data>
+  <data name="Settings.HardwareDecodingText" xml:space="preserve">
+    <value>Отключите, если в видео есть искажения.</value>
+  </data>
+  <data name="Settings.Internet" xml:space="preserve">
+    <value>Сетевое подключение</value>
+  </data>
+  <data name="Settings.InternetFailed" xml:space="preserve">
+    <value>Windows не изменила состояние сетевых адаптеров.</value>
+  </data>
+  <data name="Settings.InternetOff" xml:space="preserve">
+    <value>Отключить все сетевые адаптеры? Загрузки и онлайн-игры прервутся.</value>
+  </data>
+  <data name="Settings.InternetText" xml:space="preserve">
+    <value>Включает или отключает сетевые адаптеры ПК.</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>Язык</value>
+  </data>
+  <data name="Settings.LanguageAuto" xml:space="preserve">
+    <value>Авто (Windows)</value>
+  </data>
+  <data name="Settings.Mute" xml:space="preserve">
+    <value>Без звука</value>
+  </data>
+  <data name="Settings.NavigationSounds" xml:space="preserve">
+    <value>Звуки навигации</value>
+  </data>
+  <data name="Settings.NavigationSoundsText" xml:space="preserve">
+    <value>Звуки интерфейса.</value>
+  </data>
+  <data name="Settings.Network" xml:space="preserve">
+    <value>Сеть</value>
+  </data>
+  <data name="Settings.NetworkStatus" xml:space="preserve">
+    <value>Состояние подключения</value>
+  </data>
+  <data name="Settings.NetworkTest" xml:space="preserve">
+    <value>Проверить подключение к интернету</value>
+  </data>
+  <data name="Settings.NoFile" xml:space="preserve">
+    <value>Настроек пока нет</value>
+  </data>
+  <data name="Settings.NoFileText" xml:space="preserve">
+    <value>Откройте {0} один раз. Эмулятор создаст свои настройки.</value>
+  </data>
+  <data name="Settings.NotInstalled" xml:space="preserve">
+    <value>Не установлен</value>
+  </data>
+  <data name="Settings.NotSaved" xml:space="preserve">
+    <value>Не удалось сохранить настройки.
+
+{0}</value>
+  </data>
+  <data name="Settings.NotificationTime" xml:space="preserve">
+    <value>Длительность уведомлений</value>
+  </data>
+  <data name="Settings.NotificationTimeText" xml:space="preserve">
+    <value>Время до исчезновения уведомления.</value>
+  </data>
+  <data name="Settings.Notifications" xml:space="preserve">
+    <value>Уведомления</value>
+  </data>
+  <data name="Settings.NotificationsOff" xml:space="preserve">
+    <value>Отключить уведомления</value>
+  </data>
+  <data name="Settings.NumberRange" xml:space="preserve">
+    <value>Введите число от {0} до {1}.</value>
+  </data>
+  <data name="Settings.OpenEmulator" xml:space="preserve">
+    <value>Открыть {0}</value>
+  </data>
+  <data name="Settings.OpenEmulatorText" xml:space="preserve">
+    <value>Открывает окно эмулятора, например для настройки контроллеров.</value>
+  </data>
+  <data name="Settings.PlayNext" xml:space="preserve">
+    <value>Воспроизводить следующее видео</value>
+  </data>
+  <data name="Settings.PlayNextText" xml:space="preserve">
+    <value>Продолжает следующим видео из папки.</value>
+  </data>
+  <data name="Settings.PollingInterval" xml:space="preserve">
+    <value>Интервал опроса геймпада {0}</value>
+  </data>
+  <data name="Settings.PollingIntervalText" xml:space="preserve">
+    <value>Время между двумя опросами. Меньшие значения дают более быструю реакцию.</value>
+  </data>
+  <data name="Settings.PreferredEmulators" xml:space="preserve">
+    <value>Предпочитаемые эмуляторы</value>
+  </data>
+  <data name="Settings.PreferredEmulatorsText" xml:space="preserve">
+    <value>Определяет, какой эмулятор запускает игру, если подходят несколько.</value>
+  </data>
+  <data name="Settings.PreferredNone" xml:space="preserve">
+    <value>Для каждой консоли установлен только один эмулятор.</value>
+  </data>
+  <data name="Settings.Resolution" xml:space="preserve">
+    <value>Разрешение OrbisPro</value>
+  </data>
+  <data name="Settings.ResolutionText" xml:space="preserve">
+    <value>При фиксированном разрешении OrbisPro показывается в окне в центре экрана.</value>
+  </data>
+  <data name="Settings.RestoreApps" xml:space="preserve">
+    <value>Восстановить приложения OrbisPro</value>
+  </data>
+  <data name="Settings.RestoreAppsText" xml:space="preserve">
+    <value>Возвращает удалённые с главного экрана приложения, например браузер.</value>
+  </data>
+  <data name="Settings.RetroConsoles" xml:space="preserve">
+    <value>ретроконсолей</value>
+  </data>
+  <data name="Settings.SetupEmulators" xml:space="preserve">
+    <value>Настройка эмуляторов</value>
+  </data>
+  <data name="Settings.SetupEmulatorsText" xml:space="preserve">
+    <value>Устанавливает эмуляторы и их обновления и показывает, каких файлов BIOS и какого системного ПО не хватает.</value>
+  </data>
+  <data name="Settings.SubtitleLanguage" xml:space="preserve">
+    <value>Язык субтитров</value>
+  </data>
+  <data name="Settings.System" xml:space="preserve">
+    <value>Система</value>
+  </data>
+  <data name="Settings.Toggle" xml:space="preserve">
+    <value>Включить или выключить</value>
+  </data>
+  <data name="Settings.Update" xml:space="preserve">
+    <value>Проверить обновления</value>
+  </data>
+  <data name="Settings.User" xml:space="preserve">
+    <value>Пользователь</value>
+  </data>
+  <data name="Settings.Username" xml:space="preserve">
+    <value>Имя пользователя</value>
+  </data>
+  <data name="Settings.UsernameText" xml:space="preserve">
+    <value>Имя на главном экране.</value>
+  </data>
+  <data name="Settings.Version" xml:space="preserve">
+    <value>Установленная версия: {0}</value>
+  </data>
+  <data name="Settings.Video" xml:space="preserve">
+    <value>Видео</value>
+  </data>
+  <data name="Settings.Volume" xml:space="preserve">
+    <value>Громкость системы</value>
+  </data>
+  <data name="Settings.VolumeText" xml:space="preserve">
+    <value>Изменяйте громкость Windows кнопками «Влево» и «Вправо».</value>
+  </data>
+  <data name="Settings.Wifi" xml:space="preserve">
+    <value>Беспроводная сеть</value>
+  </data>
+  <data name="Setup.Begin" xml:space="preserve">
+    <value>Настройка OrbisPro:</value>
+  </data>
+  <data name="Setup.Controls" xml:space="preserve">
+    <value>Клавиатура: стрелки, Enter (выбрать), Esc (назад), F2 (параметры)
+Геймпад: крестовина, крест / A (выбрать), круг / B (назад)
+Мышь: левая кнопка (выбрать), правая кнопка (назад)</value>
+  </data>
+  <data name="Setup.Language" xml:space="preserve">
+    <value>Какой язык использовать?</value>
+  </data>
+  <data name="Setup.StepApps" xml:space="preserve">
+    <value>Добавить установленные приложения</value>
+  </data>
+  <data name="Setup.StepCustomize" xml:space="preserve">
+    <value>Настроить внешний вид OrbisPro</value>
+  </data>
+  <data name="Setup.StepGames" xml:space="preserve">
+    <value>Добавить установленные игры</value>
+  </data>
+  <data name="Setup.StepUpdate" xml:space="preserve">
+    <value>Проверить обновления</value>
+  </data>
+  <data name="Setup.Welcome" xml:space="preserve">
+    <value>Добро пожаловать в OrbisPro</value>
+  </data>
+  <data name="Start.BiosMissing" xml:space="preserve">
+    <value>Для {0} нужен файл BIOS, например {1}. Скопируйте его в эту папку:
+
+{2}</value>
+  </data>
+  <data name="Start.ChoosePlatform" xml:space="preserve">
+    <value>Для какой консоли эта игра?</value>
+  </data>
+  <data name="Start.CloseText" xml:space="preserve">
+    <value>{0} ещё работает. Закрыть и запустить {1}? Несохранённый прогресс будет потерян.</value>
+  </data>
+  <data name="Start.CloseTitle" xml:space="preserve">
+    <value>Закрыть {0}</value>
+  </data>
+  <data name="Start.ClosedQuickly" xml:space="preserve">
+    <value>Закрылось сразу после запуска</value>
+  </data>
+  <data name="Start.EmulatorMissing" xml:space="preserve">
+    <value>{0} не установлен. Скопируйте эмулятор в эту папку:
+
+{1}
+
+Скачать: {2}</value>
+  </data>
+  <data name="Start.EmulatorStopped" xml:space="preserve">
+    <value>{0} завершил работу из-за ошибки.</value>
+  </data>
+  <data name="Start.EmulatorStoppedOther" xml:space="preserve">
+    <value>{0} завершил работу из-за ошибки. В параметрах игры можно выбрать другой эмулятор.</value>
+  </data>
+  <data name="Start.Failed" xml:space="preserve">
+    <value>Windows не удалось запустить программу.
+
+{0}</value>
+  </data>
+  <data name="Start.FileMissing" xml:space="preserve">
+    <value>Файл больше не существует:
+
+{0}
+
+Откройте параметры, чтобы убрать запись из библиотеки.</value>
+  </data>
+  <data name="Start.FilesMissing" xml:space="preserve">
+    <value>Для {0} нужны файлы: {1}
+
+Скопируйте их в эту папку:
+{2}</value>
+  </data>
+  <data name="Start.FirmwareMissing" xml:space="preserve">
+    <value>Для {1} нужно системное ПО {0}. Установите его в настройках: Эмуляторы &gt; Настройка эмуляторов &gt; {1}</value>
+  </data>
+  <data name="Start.FolderLocked" xml:space="preserve">
+    <value>OrbisPro не может записывать в свою папку:
+{0}
+
+{1}</value>
+  </data>
+  <data name="Start.Installing" xml:space="preserve">
+    <value>Игра устанавливается. Это нужно только один раз и может занять несколько минут.</value>
+  </data>
+  <data name="Start.MegaCdBiosMissing" xml:space="preserve">
+    <value>Для {0} нужен BIOS Mega CD. Откройте {0} в настройках эмуляторов и выберите файлы BIOS в Options &gt; Set Config &gt; Sega CD.</value>
+  </data>
+  <data name="Start.MemoryLow" xml:space="preserve">
+    <value>Для {0} нужно {1} свободной памяти, а свободно только {2}. Закройте другие программы или увеличьте файл подкачки Windows.</value>
+  </data>
+  <data name="Start.Ps3DiscKeyMissing" xml:space="preserve">
+    <value>Диски PS3 зашифрованы, и RPCS3 нужен ключ этого диска. Скопируйте файл .dkey или .key в эту папку:
+
+{0}</value>
+  </data>
+  <data name="Start.Ps3KeyMissing" xml:space="preserve">
+    <value>Эта копия диска PS3 зашифрована, и RPCS3 нужен её ключ. Скопируйте файл «{0}.dkey» рядом с образом или в эту папку:
+
+{1}</value>
+  </data>
+  <data name="Start.RenameFile" xml:space="preserve">
+    <value>Эмулятор понимает не все символы в имени файла «{0}». Переименуйте файл.</value>
+  </data>
+  <data name="Start.SaturnVersion" xml:space="preserve">
+    <value>Для игр Saturn нужен Mednafen 1.21 или новее. Замените старую версию в этой папке:
+
+{0}
+
+Скачать: {1}</value>
+  </data>
+  <data name="Start.UnknownPlatform" xml:space="preserve">
+    <value>Нет эмулятора для {0}.</value>
+  </data>
+  <data name="Start.VisualCppMissing" xml:space="preserve">
+    <value>Для {0} нужна среда выполнения Visual C++ от Microsoft. Скачайте этот файл и установите его:
+
+{1}</value>
+  </data>
+  <data name="Switcher.CloseText" xml:space="preserve">
+    <value>Закрыть {0}? Несохранённые данные будут потеряны.</value>
+  </data>
+  <data name="Switcher.Empty" xml:space="preserve">
+    <value>Другие программы не открыты.</value>
+  </data>
+  <data name="Switcher.Protected" xml:space="preserve">
+    <value>Защищено Windows</value>
+  </data>
+  <data name="Switcher.Switch" xml:space="preserve">
+    <value>Переключиться</value>
+  </data>
+  <data name="Switcher.Title" xml:space="preserve">
+    <value>Открытые приложения</value>
+  </data>
+  <data name="Task.CancelText" xml:space="preserve">
+    <value>Отменить «{0}»?</value>
+  </data>
+  <data name="Task.Cancelled" xml:space="preserve">
+    <value>Отменено</value>
+  </data>
+  <data name="Task.Completed" xml:space="preserve">
+    <value>Завершено</value>
+  </data>
+  <data name="Task.Continue" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
+  <data name="Task.DriveFull" xml:space="preserve">
+    <value>На диске {0} недостаточно места: нужно {1}, свободно {2}.</value>
+  </data>
+  <data name="Task.EndAll" xml:space="preserve">
+    <value>Отменить и закрыть</value>
+  </data>
+  <data name="Task.EndAllText" xml:space="preserve">
+    <value>Ещё выполняются копирование, загрузки или установка. Отменить их?</value>
+  </data>
+  <data name="Task.Failed" xml:space="preserve">
+    <value>Ошибка: {0}</value>
+  </data>
+  <data name="Task.Hide" xml:space="preserve">
+    <value>Продолжить в фоне</value>
+  </data>
+  <data name="Task.NoAnswer" xml:space="preserve">
+    <value>Сервер не отвечает.</value>
+  </data>
+  <data name="Task.NoConnection" xml:space="preserve">
+    <value>Связь с сервером прервана. Проверьте подключение к интернету.</value>
+  </data>
+  <data name="Task.Preparing" xml:space="preserve">
+    <value>Подготовка</value>
+  </data>
+  <data name="Task.Progress" xml:space="preserve">
+    <value>{0} из {1}</value>
+  </data>
+  <data name="Task.Reconnecting" xml:space="preserve">
+    <value>Связь потеряна, повторная попытка</value>
+  </data>
+  <data name="Task.Remaining" xml:space="preserve">
+    <value>осталось {0}</value>
+  </data>
+  <data name="Task.ServerError" xml:space="preserve">
+    <value>Сервер сообщает об ошибке {0}.</value>
+  </data>
+  <data name="Task.WrongSize" xml:space="preserve">
+    <value>Файл неполный: {0} вместо {1} байт.</value>
+  </data>
+  <data name="Tester.Battery" xml:space="preserve">
+    <value>Заряд {0}</value>
+  </data>
+  <data name="Tester.Charging" xml:space="preserve">
+    <value>Заряд {0}, заряжается</value>
+  </data>
+  <data name="Tester.Close" xml:space="preserve">
+    <value>Удерживайте круг и квадрат (B и X) одну секунду, чтобы закрыть страницу.</value>
+  </data>
+  <data name="Tester.NoGamepad" xml:space="preserve">
+    <value>Подключите геймпад через USB-кабель или Bluetooth.</value>
+  </data>
+  <data name="Unit.B" xml:space="preserve">
+    <value>{0} Б</value>
+  </data>
+  <data name="Unit.GB" xml:space="preserve">
+    <value>{0} ГБ</value>
+  </data>
+  <data name="Unit.Hz" xml:space="preserve">
+    <value>{0} Гц</value>
+  </data>
+  <data name="Unit.KB" xml:space="preserve">
+    <value>{0} КБ</value>
+  </data>
+  <data name="Unit.MB" xml:space="preserve">
+    <value>{0} МБ</value>
+  </data>
+  <data name="Unit.MHz" xml:space="preserve">
+    <value>{0} МГц</value>
+  </data>
+  <data name="Unit.Mbit" xml:space="preserve">
+    <value>{0} Мбит/с</value>
+  </data>
+  <data name="Unit.PerSecond" xml:space="preserve">
+    <value>{0}/с</value>
+  </data>
+  <data name="Unit.Percent" xml:space="preserve">
+    <value>{0} %</value>
+  </data>
+  <data name="Unit.TB" xml:space="preserve">
+    <value>{0} ТБ</value>
+  </data>
+  <data name="Unit.ms" xml:space="preserve">
+    <value>{0} мс</value>
+  </data>
+  <data name="Unit.px" xml:space="preserve">
+    <value>{0} пикс.</value>
+  </data>
+  <data name="Unit.s" xml:space="preserve">
+    <value>{0} с</value>
+  </data>
+  <data name="Update.Available" xml:space="preserve">
+    <value>Доступна версия OrbisPro {0}</value>
+  </data>
+  <data name="Update.CheckAgain" xml:space="preserve">
+    <value>Проверить снова</value>
+  </data>
+  <data name="Update.Checking" xml:space="preserve">
+    <value>Поиск обновлений</value>
+  </data>
+  <data name="Update.Damaged" xml:space="preserve">
+    <value>Загруженный файл повреждён. Повторите попытку.</value>
+  </data>
+  <data name="Update.Downloading" xml:space="preserve">
+    <value>Установка OrbisPro {0}. После неё OrbisPro перезапустится.</value>
+  </data>
+  <data name="Update.Failed" xml:space="preserve">
+    <value>Не удалось установить обновление.
+
+{0}</value>
+  </data>
+  <data name="Update.InUse" xml:space="preserve">
+    <value>Файлы прошлого обновления ещё используются. Перезапустите OrbisPro и повторите попытку.</value>
+  </data>
+  <data name="Update.Incomplete" xml:space="preserve">
+    <value>Некоторые файлы заблокированы другой программой, и старую версию не удалось полностью восстановить. Закройте OrbisPro и запустите OrbisProUpdate.exe в его папке.</value>
+  </data>
+  <data name="Update.Install" xml:space="preserve">
+    <value>Установить обновление</value>
+  </data>
+  <data name="Update.NotReady" xml:space="preserve">
+    <value>Новая версия как раз публикуется. Повторите попытку через несколько минут.</value>
+  </data>
+  <data name="Update.NotStarted" xml:space="preserve">
+    <value>OrbisPro обновлён, но не удалось его перезапустить. Откройте его сами.</value>
+  </data>
+  <data name="Update.Offline" xml:space="preserve">
+    <value>Сервер обновлений недоступен. Проверьте подключение к интернету.</value>
+  </data>
+  <data name="Update.Runtime" xml:space="preserve">
+    <value>Устанавливается .NET Desktop Runtime {0} от Microsoft. После этого OrbisPro перезапустится.</value>
+  </data>
+  <data name="Update.RuntimeFailed" xml:space="preserve">
+    <value>Не удалось установить .NET Desktop Runtime (ошибка {0}).</value>
+  </data>
+  <data name="Update.UpToDate" xml:space="preserve">
+    <value>У вас последняя версия OrbisPro: {0}.</value>
+  </data>
+  <data name="Update.UpdaterRunning" xml:space="preserve">
+    <value>OrbisProUpdate.exe сейчас работает. Подождите, пока он закончит.</value>
+  </data>
+  <data name="Viewer.Failed" xml:space="preserve">
+    <value>Windows не может показать это изображение.</value>
+  </data>
+  <data name="Viewer.HideBars" xml:space="preserve">
+    <value>Скрыть панели</value>
+  </data>
+  <data name="Viewer.Rotate" xml:space="preserve">
+    <value>Повернуть</value>
+  </data>
+  <data name="Viewer.ZoomIn" xml:space="preserve">
+    <value>Крупнее</value>
+  </data>
+  <data name="Viewer.ZoomOut" xml:space="preserve">
+    <value>Мельче</value>
+  </data>
+  <data name="Wifi.Blocked" xml:space="preserve">
+    <value>Windows показывает беспроводные сети только программам с доступом к местоположению. Включите в параметрах Windows «Службы определения местоположения» и доступ для классических приложений, затем повторите поиск.</value>
+  </data>
+  <data name="Wifi.Connect" xml:space="preserve">
+    <value>Подключить</value>
+  </data>
+  <data name="Wifi.Connected" xml:space="preserve">
+    <value>Подключено</value>
+  </data>
+  <data name="Wifi.Disconnect" xml:space="preserve">
+    <value>Отключить</value>
+  </data>
+  <data name="Wifi.DisconnectText" xml:space="preserve">
+    <value>Отключиться от {0}?</value>
+  </data>
+  <data name="Wifi.Failed" xml:space="preserve">
+    <value>Не удалось подключиться.</value>
+  </data>
+  <data name="Wifi.Forget" xml:space="preserve">
+    <value>Забыть сеть</value>
+  </data>
+  <data name="Wifi.ForgetText" xml:space="preserve">
+    <value>Удалить сохранённый пароль сети {0}?</value>
+  </data>
+  <data name="Wifi.NoAdapter" xml:space="preserve">
+    <value>На этом ПК нет адаптера Wi-Fi.</value>
+  </data>
+  <data name="Wifi.NoNetworks" xml:space="preserve">
+    <value>Сети не найдены.</value>
+  </data>
+  <data name="Wifi.NotSupported" xml:space="preserve">
+    <value>Для этой сети недостаточно пароля. Подключитесь к ней один раз через параметры Windows.</value>
+  </data>
+  <data name="Wifi.Off" xml:space="preserve">
+    <value>Wi-Fi выключен.</value>
+  </data>
+  <data name="Wifi.Open" xml:space="preserve">
+    <value>Открытая сеть</value>
+  </data>
+  <data name="Wifi.OpenLocation" xml:space="preserve">
+    <value>Открыть параметры Windows</value>
+  </data>
+  <data name="Wifi.Password" xml:space="preserve">
+    <value>Пароль для {0}</value>
+  </data>
+  <data name="Wifi.RadioFailed" xml:space="preserve">
+    <value>Не удалось переключить Wi-Fi. Проверьте переключатель на устройстве или режим «в самолёте».</value>
+  </data>
+  <data name="Wifi.Saved" xml:space="preserve">
+    <value>Сохранена</value>
+  </data>
+  <data name="Wifi.Search" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="Wifi.Secured" xml:space="preserve">
+    <value>Защищена</value>
+  </data>
+  <data name="Wifi.TurnOff" xml:space="preserve">
+    <value>Выключить</value>
+  </data>
+  <data name="Wifi.TurnOn" xml:space="preserve">
+    <value>Включить</value>
+  </data>
+  <data name="Wifi.WrongPassword" xml:space="preserve">
+    <value>Не удалось подключиться. Проверьте пароль.</value>
+  </data>
+</root>

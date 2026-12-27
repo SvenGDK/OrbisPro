@@ -1,0 +1,1953 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-1 keeps the normal volume." xml:space="preserve">
+    <value>-1 表示保持正常音量。</value>
+  </data>
+  <data name="0 is off. Values such as 200 can help games with a low frame rate." xml:space="preserve">
+    <value>0 表示关闭。对于帧率较低的游戏，200 等数值可能会有帮助。</value>
+  </data>
+  <data name="0 means no limit." xml:space="preserve">
+    <value>0 表示无限制。</value>
+  </data>
+  <data name="0 uses the speed selected by the game." xml:space="preserve">
+    <value>0 表示使用游戏指定的频率。</value>
+  </data>
+  <data name="100 is the normal size, 0 fits the picture to the window." xml:space="preserve">
+    <value>100 为正常大小，0 表示让画面适应窗口。</value>
+  </data>
+  <data name="12 hours" xml:space="preserve">
+    <value>12 小时制</value>
+  </data>
+  <data name="1x (original)" xml:space="preserve">
+    <value>1x（原始）</value>
+  </data>
+  <data name="24 hours" xml:space="preserve">
+    <value>24 小时制</value>
+  </data>
+  <data name="3D audio" xml:space="preserve">
+    <value>3D 音频</value>
+  </data>
+  <data name="60 frames per second (hack)" xml:space="preserve">
+    <value>60 FPS（Hack）</value>
+  </data>
+  <data name="60 is the normal value. Many games run at another speed when you change it." xml:space="preserve">
+    <value>正常值为 60。更改后，许多游戏的运行速度会改变。</value>
+  </data>
+  <data name="Accurate" xml:space="preserve">
+    <value>精确</value>
+  </data>
+  <data name="Adaptive" xml:space="preserve">
+    <value>自适应</value>
+  </data>
+  <data name="Address of the server" xml:space="preserve">
+    <value>服务器地址</value>
+  </data>
+  <data name="Aggressive|preset" xml:space="preserve">
+    <value>激进</value>
+  </data>
+  <data name="Aggressive|strength" xml:space="preserve">
+    <value>激进</value>
+  </data>
+  <data name="All licences" xml:space="preserve">
+    <value>所有许可证</value>
+  </data>
+  <data name="Allow homebrew programs" xml:space="preserve">
+    <value>允许自制程序</value>
+  </data>
+  <data name="Also selects the language of many games." xml:space="preserve">
+    <value>同时决定许多游戏的语言。</value>
+  </data>
+  <data name="Alternative timing" xml:space="preserve">
+    <value>备用时序</value>
+  </data>
+  <data name="Always" xml:space="preserve">
+    <value>始终</value>
+  </data>
+  <data name="America (NTSC-U)" xml:space="preserve">
+    <value>美洲（NTSC-U）</value>
+  </data>
+  <data name="America (SCEA)" xml:space="preserve">
+    <value>美洲（SCEA）</value>
+  </data>
+  <data name="Anisotropic filtering" xml:space="preserve">
+    <value>各向异性过滤</value>
+  </data>
+  <data name="Anti-aliasing" xml:space="preserve">
+    <value>抗锯齿</value>
+  </data>
+  <data name="Anti-aliasing (MSAA)" xml:space="preserve">
+    <value>抗锯齿（MSAA）</value>
+  </data>
+  <data name="Anti-aliasing (MSAA, Vulkan)" xml:space="preserve">
+    <value>抗锯齿（MSAA、Vulkan）</value>
+  </data>
+  <data name="Anti-aliasing of the whole picture (SSAA)" xml:space="preserve">
+    <value>全画面抗锯齿（SSAA）</value>
+  </data>
+  <data name="Any language for any region" xml:space="preserve">
+    <value>任何地区都可使用任何语言</value>
+  </data>
+  <data name="Approximate" xml:space="preserve">
+    <value>近似</value>
+  </data>
+  <data name="Arabic" xml:space="preserve">
+    <value>阿拉伯语</value>
+  </data>
+  <data name="Arcade stick" xml:space="preserve">
+    <value>格斗摇杆</value>
+  </data>
+  <data name="As shown" xml:space="preserve">
+    <value>与显示画面相同</value>
+  </data>
+  <data name="Asia (SCEH)" xml:space="preserve">
+    <value>亚洲（SCEH）</value>
+  </data>
+  <data name="Asian characters" xml:space="preserve">
+    <value>支持亚洲文字</value>
+  </data>
+  <data name="Ask before closing a game" xml:space="preserve">
+    <value>关闭游戏前询问</value>
+  </data>
+  <data name="Aspect ratio" xml:space="preserve">
+    <value>宽高比</value>
+  </data>
+  <data name="Aspect ratio of NTSC televisions" xml:space="preserve">
+    <value>NTSC 电视的宽高比</value>
+  </data>
+  <data name="Aspect ratio of videos" xml:space="preserve">
+    <value>视频的宽高比</value>
+  </data>
+  <data name="At most 16 characters, or fewer with letters outside the English alphabet." xml:space="preserve">
+    <value>最多 16 个英文字符或 5 个汉字。</value>
+  </data>
+  <data name="Atomic" xml:space="preserve">
+    <value>原子操作</value>
+  </data>
+  <data name="Audio" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="Audio and controllers" xml:space="preserve">
+    <value>音频和手柄</value>
+  </data>
+  <data name="Audio delay" xml:space="preserve">
+    <value>音频延迟</value>
+  </data>
+  <data name="Audio effects (NGS)" xml:space="preserve">
+    <value>音频效果（NGS）</value>
+  </data>
+  <data name="Audio filter" xml:space="preserve">
+    <value>音频滤波器</value>
+  </data>
+  <data name="Audio format" xml:space="preserve">
+    <value>音频格式</value>
+  </data>
+  <data name="Audio in its own thread" xml:space="preserve">
+    <value>音频使用独立线程</value>
+  </data>
+  <data name="Audio output" xml:space="preserve">
+    <value>音频输出</value>
+  </data>
+  <data name="Audio provider" xml:space="preserve">
+    <value>音频来源</value>
+  </data>
+  <data name="Auto" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="Auto (4:3 / 3:2)" xml:space="preserve">
+    <value>自动（4:3 / 3:2）</value>
+  </data>
+  <data name="Auto and manual" xml:space="preserve">
+    <value>自动和手动</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="AV receiver (7.1)" xml:space="preserve">
+    <value>AV 功放（7.1）</value>
+  </data>
+  <data name="Avoids short pauses when a game shows something again." xml:space="preserve">
+    <value>避免游戏再次显示相同内容时出现短暂停顿。</value>
+  </data>
+  <data name="Balanced|preset" xml:space="preserve">
+    <value>平衡</value>
+  </data>
+  <data name="Balanced|strength" xml:space="preserve">
+    <value>平衡</value>
+  </data>
+  <data name="Best quality" xml:space="preserve">
+    <value>最佳质量</value>
+  </data>
+  <data name="Bicubic" xml:space="preserve">
+    <value>双三次</value>
+  </data>
+  <data name="Bink videos" xml:space="preserve">
+    <value>Bink 视频</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>底部</value>
+  </data>
+  <data name="Bottom center" xml:space="preserve">
+    <value>中下</value>
+  </data>
+  <data name="Bottom left" xml:space="preserve">
+    <value>左下</value>
+  </data>
+  <data name="Bottom right" xml:space="preserve">
+    <value>右下</value>
+  </data>
+  <data name="Brighter picture" xml:space="preserve">
+    <value>提高画面亮度</value>
+  </data>
+  <data name="Buffer duration" xml:space="preserve">
+    <value>缓冲时长</value>
+  </data>
+  <data name="Buffered frames" xml:space="preserve">
+    <value>缓冲帧数</value>
+  </data>
+  <data name="Buffering" xml:space="preserve">
+    <value>缓冲</value>
+  </data>
+  <data name="Built-in BIOS (HLE)" xml:space="preserve">
+    <value>内置 BIOS（HLE）</value>
+  </data>
+  <data name="Cable" xml:space="preserve">
+    <value>视频线</value>
+  </data>
+  <data name="Cache for games" xml:space="preserve">
+    <value>游戏缓存</value>
+  </data>
+  <data name="Can fix missing or wrong pictures. Costs some speed." xml:space="preserve">
+    <value>可修复图像缺失或错误。会略微降低速度。</value>
+  </data>
+  <data name="Can fix missing textures and wrong transparency, for example in Resident Evil 2." xml:space="preserve">
+    <value>可修复纹理缺失和透明度错误，例如在 Resident Evil 2 中。</value>
+  </data>
+  <data name="Can help games that crash or are too slow. Light and reflections can be missing." xml:space="preserve">
+    <value>可改善游戏崩溃或运行过慢的问题。可能缺少光照和反射效果。</value>
+  </data>
+  <data name="Can help games that crash while loading." xml:space="preserve">
+    <value>可改善游戏在加载时崩溃的问题。</value>
+  </data>
+  <data name="Center" xml:space="preserve">
+    <value>中间</value>
+  </data>
+  <data name="Change discs automatically" xml:space="preserve">
+    <value>自动更换光盘</value>
+  </data>
+  <data name="Chat" xml:space="preserve">
+    <value>聊天</value>
+  </data>
+  <data name="China (SCH)" xml:space="preserve">
+    <value>中国（SCH）</value>
+  </data>
+  <data name="Chinese (Simplified)" xml:space="preserve">
+    <value>简体中文</value>
+  </data>
+  <data name="Chinese (Traditional)" xml:space="preserve">
+    <value>繁体中文</value>
+  </data>
+  <data name="Choose a higher value when the sound crackles." xml:space="preserve">
+    <value>如果声音出现爆音，可选择更大的数值。</value>
+  </data>
+  <data name="Circle" xml:space="preserve">
+    <value>○键</value>
+  </data>
+  <data name="Clock of the PS5 processor" xml:space="preserve">
+    <value>PS5 处理器时钟</value>
+  </data>
+  <data name="Clock speed" xml:space="preserve">
+    <value>时钟频率</value>
+  </data>
+  <data name="Close with the game" xml:space="preserve">
+    <value>游戏结束时关闭模拟器</value>
+  </data>
+  <data name="Color of the light bar" xml:space="preserve">
+    <value>光条颜色</value>
+  </data>
+  <data name="Compatibility" xml:space="preserve">
+    <value>兼容性</value>
+  </data>
+  <data name="Compatibility with Intel processors" xml:space="preserve">
+    <value>Intel 处理器兼容性</value>
+  </data>
+  <data name="Compiles the shaders of earlier starts in advance." xml:space="preserve">
+    <value>预先编译以往启动时用过的着色器。</value>
+  </data>
+  <data name="Compress memory cards (NTFS)" xml:space="preserve">
+    <value>压缩记忆卡（NTFS）</value>
+  </data>
+  <data name="Confirm button" xml:space="preserve">
+    <value>确认键</value>
+  </data>
+  <data name="Confirm with circle" xml:space="preserve">
+    <value>用○键确认</value>
+  </data>
+  <data name="Console" xml:space="preserve">
+    <value>主机</value>
+  </data>
+  <data name="Console language" xml:space="preserve">
+    <value>主机语言</value>
+  </data>
+  <data name="Console model" xml:space="preserve">
+    <value>主机型号</value>
+  </data>
+  <data name="Constant performance" xml:space="preserve">
+    <value>持续性能模式</value>
+  </data>
+  <data name="Content of screenshots" xml:space="preserve">
+    <value>截图内容</value>
+  </data>
+  <data name="Content of the log" xml:space="preserve">
+    <value>日志内容</value>
+  </data>
+  <data name="Continue at the last position" xml:space="preserve">
+    <value>从上次的位置继续</value>
+  </data>
+  <data name="Controller" xml:space="preserve">
+    <value>手柄</value>
+  </data>
+  <data name="Controller in the background" xml:space="preserve">
+    <value>后台手柄输入</value>
+  </data>
+  <data name="Controller input" xml:space="preserve">
+    <value>手柄输入</value>
+  </data>
+  <data name="Convert to 16 bit" xml:space="preserve">
+    <value>转换为 16 位</value>
+  </data>
+  <data name="Copy graphics buffers" xml:space="preserve">
+    <value>复制图形缓冲区</value>
+  </data>
+  <data name="Copy to texture" xml:space="preserve">
+    <value>复制到纹理</value>
+  </data>
+  <data name="Corrected" xml:space="preserve">
+    <value>已校正</value>
+  </data>
+  <data name="Creates the file _kyty.txt in the folder of KytyPS5. Games run slower." xml:space="preserve">
+    <value>在 KytyPS5 的文件夹中创建 _kyty.txt 文件。游戏运行会变慢。</value>
+  </data>
+  <data name="Cross" xml:space="preserve">
+    <value>×键</value>
+  </data>
+  <data name="Czech" xml:space="preserve">
+    <value>捷克语</value>
+  </data>
+  <data name="Dance mat" xml:space="preserve">
+    <value>跳舞毯</value>
+  </data>
+  <data name="Danish" xml:space="preserve">
+    <value>丹麦语</value>
+  </data>
+  <data name="Date format" xml:space="preserve">
+    <value>日期格式</value>
+  </data>
+  <data name="Daylight saving time" xml:space="preserve">
+    <value>夏令时</value>
+  </data>
+  <data name="DD/MM/YYYY" xml:space="preserve">
+    <value>日/月/年</value>
+  </data>
+  <data name="Decoder of the game" xml:space="preserve">
+    <value>游戏自带的解码器</value>
+  </data>
+  <data name="Default folder: BIOS" xml:space="preserve">
+    <value>默认文件夹：BIOS</value>
+  </data>
+  <data name="Default folder: Cheats" xml:space="preserve">
+    <value>默认文件夹：金手指</value>
+  </data>
+  <data name="Default folder: Languages" xml:space="preserve">
+    <value>默认文件夹：语言</value>
+  </data>
+  <data name="Default folder: Logs" xml:space="preserve">
+    <value>默认文件夹：日志</value>
+  </data>
+  <data name="Default folder: Memory cards" xml:space="preserve">
+    <value>默认文件夹：记忆卡</value>
+  </data>
+  <data name="Default folder: Plugins" xml:space="preserve">
+    <value>默认文件夹：插件</value>
+  </data>
+  <data name="Default folder: Save states" xml:space="preserve">
+    <value>默认文件夹：即时存档</value>
+  </data>
+  <data name="Default folder: Screenshots" xml:space="preserve">
+    <value>默认文件夹：截图</value>
+  </data>
+  <data name="Default folder: Widescreen patches" xml:space="preserve">
+    <value>默认文件夹：宽屏补丁</value>
+  </data>
+  <data name="Deinterlacing" xml:space="preserve">
+    <value>反交错</value>
+  </data>
+  <data name="Demo mode" xml:space="preserve">
+    <value>演示模式</value>
+  </data>
+  <data name="Details of the overlay" xml:space="preserve">
+    <value>叠加层详细程度</value>
+  </data>
+  <data name="Detect region automatically" xml:space="preserve">
+    <value>自动检测地区</value>
+  </data>
+  <data name="Detect SPU loops" xml:space="preserve">
+    <value>SPU 循环检测</value>
+  </data>
+  <data name="Direct3D 11 (exact transparency)" xml:space="preserve">
+    <value>Direct3D 11（精确透明度）</value>
+  </data>
+  <data name="Disable culling" xml:space="preserve">
+    <value>禁用剔除（Culling）</value>
+  </data>
+  <data name="Disable screen saver" xml:space="preserve">
+    <value>禁用屏幕保护程序</value>
+  </data>
+  <data name="Disable shortcuts" xml:space="preserve">
+    <value>禁用快捷键</value>
+  </data>
+  <data name="Disable surface sync" xml:space="preserve">
+    <value>禁用表面同步</value>
+  </data>
+  <data name="DJ turntable" xml:space="preserve">
+    <value>DJ 转盘</value>
+  </data>
+  <data name="DLAA (full resolution)" xml:space="preserve">
+    <value>DLAA（完整分辨率）</value>
+  </data>
+  <data name="DLSS needs an NVIDIA RTX graphics card. DLSS and FSR need their files in the folders below." xml:space="preserve">
+    <value>DLSS 需要 NVIDIA RTX 显卡。DLSS 和 FSR 的文件必须位于下方的文件夹中。</value>
+  </data>
+  <data name="Do not end games that seem to hang" xml:space="preserve">
+    <value>不关闭疑似卡死的游戏</value>
+  </data>
+  <data name="Double" xml:space="preserve">
+    <value>双倍</value>
+  </data>
+  <data name="Double volume" xml:space="preserve">
+    <value>双倍音量</value>
+  </data>
+  <data name="Drawing commands per step" xml:space="preserve">
+    <value>每步绘制命令数</value>
+  </data>
+  <data name="Drums" xml:space="preserve">
+    <value>架子鼓</value>
+  </data>
+  <data name="Duration of trophy messages" xml:space="preserve">
+    <value>奖杯通知显示时长</value>
+  </data>
+  <data name="Dutch" xml:space="preserve">
+    <value>荷兰语</value>
+  </data>
+  <data name="Effects need 60 frames per second" xml:space="preserve">
+    <value>特效需要 60 FPS</value>
+  </data>
+  <data name="Enable cheats" xml:space="preserve">
+    <value>启用金手指</value>
+  </data>
+  <data name="Encrypt saved games" xml:space="preserve">
+    <value>加密存档</value>
+  </data>
+  <data name="English (UK)" xml:space="preserve">
+    <value>英语（英国）</value>
+  </data>
+  <data name="English (US)" xml:space="preserve">
+    <value>英语（美国）</value>
+  </data>
+  <data name="Errors and warnings" xml:space="preserve">
+    <value>错误和警告</value>
+  </data>
+  <data name="Europe" xml:space="preserve">
+    <value>欧洲</value>
+  </data>
+  <data name="Europe (PAL)" xml:space="preserve">
+    <value>欧洲（PAL）</value>
+  </data>
+  <data name="Europe (SCEE)" xml:space="preserve">
+    <value>欧洲（SCEE）</value>
+  </data>
+  <data name="Europe, Japan, USA" xml:space="preserve">
+    <value>欧洲、日本、美国</value>
+  </data>
+  <data name="Europe, USA, Japan" xml:space="preserve">
+    <value>欧洲、美国、日本</value>
+  </data>
+  <data name="Even multiples" xml:space="preserve">
+    <value>偶数倍</value>
+  </data>
+  <data name="Everything" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="Exact audio calculation" xml:space="preserve">
+    <value>精确音频运算</value>
+  </data>
+  <data name="Exact synchronization of textures" xml:space="preserve">
+    <value>精确同步纹理</value>
+  </data>
+  <data name="Exclusive fullscreen" xml:space="preserve">
+    <value>独占全屏</value>
+  </data>
+  <data name="Experimental." xml:space="preserve">
+    <value>实验性功能。</value>
+  </data>
+  <data name="Experimental. Helps games that run too fast." xml:space="preserve">
+    <value>实验性功能。可改善游戏运行过快的问题。</value>
+  </data>
+  <data name="Experimental. Only helps some games." xml:space="preserve">
+    <value>实验性功能。仅对部分游戏有帮助。</value>
+  </data>
+  <data name="Experimental. Replaces instructions that only AMD processors know." xml:space="preserve">
+    <value>实验性功能。替换仅 AMD 处理器支持的指令。</value>
+  </data>
+  <data name="Experimental. Some games crash with it." xml:space="preserve">
+    <value>实验性功能。开启后部分游戏会崩溃。</value>
+  </data>
+  <data name="Fast calculation" xml:space="preserve">
+    <value>快速运算</value>
+  </data>
+  <data name="Fast memory access" xml:space="preserve">
+    <value>快速内存访问</value>
+  </data>
+  <data name="Fast shader calculation" xml:space="preserve">
+    <value>快速着色器运算</value>
+  </data>
+  <data name="Fast software rendering (JIT)" xml:space="preserve">
+    <value>快速软件渲染（JIT）</value>
+  </data>
+  <data name="Faster, but some games lose graphics." xml:space="preserve">
+    <value>速度更快，但部分游戏的画面会有缺失。</value>
+  </data>
+  <data name="Faster, but the picture can contain errors." xml:space="preserve">
+    <value>速度更快，但画面可能出错。</value>
+  </data>
+  <data name="Fast|accuracy" xml:space="preserve">
+    <value>快速</value>
+  </data>
+  <data name="Fast|speed" xml:space="preserve">
+    <value>快速</value>
+  </data>
+  <data name="File in the BIOS folder of PCSX2." xml:space="preserve">
+    <value>PCSX2 的 BIOS 文件夹中的文件。</value>
+  </data>
+  <data name='Files in the folder "bios" of ePSXe. Original BIOS files run more games than the built-in one.' xml:space="preserve">
+    <value>ePSXe 的“bios”文件夹中的文件。原版 BIOS 文件比内置 BIOS 能运行更多游戏。</value>
+  </data>
+  <data name="Fill screen" xml:space="preserve">
+    <value>填满屏幕</value>
+  </data>
+  <data name="Fill the screen, cuts off edges" xml:space="preserve">
+    <value>填满屏幕，裁切边缘</value>
+  </data>
+  <data name="Filter for the picture" xml:space="preserve">
+    <value>画面滤镜</value>
+  </data>
+  <data name="Finnish" xml:space="preserve">
+    <value>芬兰语</value>
+  </data>
+  <data name="Firmware version" xml:space="preserve">
+    <value>固件版本</value>
+  </data>
+  <data name="First licence" xml:space="preserve">
+    <value>第一个许可证</value>
+  </data>
+  <data name="Fix graphics errors" xml:space="preserve">
+    <value>修复图形错误</value>
+  </data>
+  <data name="Fixes missing effects in some games." xml:space="preserve">
+    <value>修复部分游戏中缺失的特效。</value>
+  </data>
+  <data name="Flight stick" xml:space="preserve">
+    <value>飞行摇杆</value>
+  </data>
+  <data name="Folder with the files of DLSS" xml:space="preserve">
+    <value>DLSS 文件所在的文件夹</value>
+  </data>
+  <data name="Folder with the files of FSR" xml:space="preserve">
+    <value>FSR 文件所在的文件夹</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="Follow the sound" xml:space="preserve">
+    <value>跟随声音</value>
+  </data>
+  <data name="For example #0000FF for blue. Without a color, the game decides." xml:space="preserve">
+    <value>例如 #0000FF 表示蓝色。留空则由游戏决定。</value>
+  </data>
+  <data name="For example 660 for version 6.60." xml:space="preserve">
+    <value>例如 660 表示 6.60 版本。</value>
+  </data>
+  <data name="Force the first connection" xml:space="preserve">
+    <value>强制首次连接</value>
+  </data>
+  <data name="Format of screenshots" xml:space="preserve">
+    <value>截图格式</value>
+  </data>
+  <data name="Frame divider" xml:space="preserve">
+    <value>帧率分频</value>
+  </data>
+  <data name="Frame limit" xml:space="preserve">
+    <value>帧率限制</value>
+  </data>
+  <data name="Frame rate, processor, graphics card and memory. F2 shows and hides them." xml:space="preserve">
+    <value>帧率、处理器、显卡和内存。按 F2 可显示或隐藏。</value>
+  </data>
+  <data name="French" xml:space="preserve">
+    <value>法语</value>
+  </data>
+  <data name="French (Canada)" xml:space="preserve">
+    <value>法语（加拿大）</value>
+  </data>
+  <data name="Fullscreen" xml:space="preserve">
+    <value>全屏</value>
+  </data>
+  <data name="Fullscreen without border" xml:space="preserve">
+    <value>无边框全屏</value>
+  </data>
+  <data name="Full|details" xml:space="preserve">
+    <value>完整</value>
+  </data>
+  <data name="Game fixes" xml:space="preserve">
+    <value>游戏修正</value>
+  </data>
+  <data name="Game patches" xml:space="preserve">
+    <value>游戏补丁</value>
+  </data>
+  <data name="Games can run too fast." xml:space="preserve">
+    <value>游戏可能会运行过快。</value>
+  </data>
+  <data name="Games can use the network of the PC." xml:space="preserve">
+    <value>游戏可以使用电脑的网络。</value>
+  </data>
+  <data name="Games may write into their folder" xml:space="preserve">
+    <value>允许游戏写入自身文件夹</value>
+  </data>
+  <data name="Games offer high resolutions and widescreen only with HDTV." xml:space="preserve">
+    <value>只有选择 HDTV，游戏才会提供高分辨率和宽屏。</value>
+  </data>
+  <data name="Games start faster from the second time on and stutter less." xml:space="preserve">
+    <value>从第二次启动起，游戏启动更快，卡顿更少。</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="Geometry shader" xml:space="preserve">
+    <value>几何着色器</value>
+  </data>
+  <data name="German" xml:space="preserve">
+    <value>德语</value>
+  </data>
+  <data name="Graphics" xml:space="preserve">
+    <value>图形</value>
+  </data>
+  <data name="Graphics card" xml:space="preserve">
+    <value>显卡</value>
+  </data>
+  <data name="Graphics in several threads" xml:space="preserve">
+    <value>多线程渲染</value>
+  </data>
+  <data name="Greek" xml:space="preserve">
+    <value>希腊语</value>
+  </data>
+  <data name="Guitar" xml:space="preserve">
+    <value>吉他</value>
+  </data>
+  <data name="Gun" xml:space="preserve">
+    <value>枪型手柄</value>
+  </data>
+  <data name="Hardware tessellation" xml:space="preserve">
+    <value>硬件曲面细分</value>
+  </data>
+  <data name="Hardware transform" xml:space="preserve">
+    <value>硬件几何变换</value>
+  </data>
+  <data name="HDR" xml:space="preserve">
+    <value>HDR</value>
+  </data>
+  <data name="HDR must also be turned on in Windows." xml:space="preserve">
+    <value>Windows 中也必须开启 HDR。</value>
+  </data>
+  <data name="Headphones" xml:space="preserve">
+    <value>耳机</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="Height of the console picture" xml:space="preserve">
+    <value>主机画面高度</value>
+  </data>
+  <data name="Height of the window" xml:space="preserve">
+    <value>窗口高度</value>
+  </data>
+  <data name="Helps against crackling with Bluetooth headphones." xml:space="preserve">
+    <value>有助于减少 Bluetooth 耳机的爆音。</value>
+  </data>
+  <data name="Helps games that ask for an account. Online functions still do not work." xml:space="preserve">
+    <value>适用于要求登录账号的游戏。在线功能仍然无法使用。</value>
+  </data>
+  <data name="Helps games that wait for a steering wheel without end." xml:space="preserve">
+    <value>适用于一直等待连接方向盘的游戏。</value>
+  </data>
+  <data name="Hide Bluetooth devices from games" xml:space="preserve">
+    <value>对游戏隐藏 Bluetooth 设备</value>
+  </data>
+  <data name="Hide covered objects" xml:space="preserve">
+    <value>隐藏被遮挡的物体</value>
+  </data>
+  <data name="Hide mouse pointer" xml:space="preserve">
+    <value>隐藏鼠标指针</value>
+  </data>
+  <data name="Hide trophy messages" xml:space="preserve">
+    <value>隐藏奖杯通知</value>
+  </data>
+  <data name="Hide warnings about save states" xml:space="preserve">
+    <value>隐藏有关即时存档的警告</value>
+  </data>
+  <data name="Hide warnings about slow settings" xml:space="preserve">
+    <value>隐藏有关慢速设置的警告</value>
+  </data>
+  <data name="Hide window border" xml:space="preserve">
+    <value>隐藏窗口边框</value>
+  </data>
+  <data name="Hides lights and objects that lie behind others. Costs some speed." xml:space="preserve">
+    <value>隐藏位于其他物体后方的光源和物体。会略微降低速度。</value>
+  </data>
+  <data name="High accuracy (Vulkan)" xml:space="preserve">
+    <value>高精度（Vulkan）</value>
+  </data>
+  <data name="High quality depth" xml:space="preserve">
+    <value>高质量深度缓冲区</value>
+  </data>
+  <data name="Higher values raise the frame rate of games that have no limit of their own, but can speed them up." xml:space="preserve">
+    <value>数值越高，没有帧率上限的游戏帧率也越高，但游戏速度可能变快。</value>
+  </data>
+  <data name="Highest frame rate" xml:space="preserve">
+    <value>最高帧率</value>
+  </data>
+  <data name="High|details" xml:space="preserve">
+    <value>较多</value>
+  </data>
+  <data name="High|precision" xml:space="preserve">
+    <value>高</value>
+  </data>
+  <data name="High|priority" xml:space="preserve">
+    <value>高</value>
+  </data>
+  <data name="High|quality" xml:space="preserve">
+    <value>高</value>
+  </data>
+  <data name="Hungarian" xml:space="preserve">
+    <value>匈牙利语</value>
+  </data>
+  <data name="Hybrid" xml:space="preserve">
+    <value>混合</value>
+  </data>
+  <data name="Hybrid and bicubic" xml:space="preserve">
+    <value>混合 + 双三次</value>
+  </data>
+  <data name="Ignore errors of the game" xml:space="preserve">
+    <value>忽略游戏的错误</value>
+  </data>
+  <data name="Ignore names of texture files" xml:space="preserve">
+    <value>忽略纹理文件名</value>
+  </data>
+  <data name="Ignore Windows effects" xml:space="preserve">
+    <value>忽略 Windows 视觉效果</value>
+  </data>
+  <data name="Ignore wrong memory access" xml:space="preserve">
+    <value>忽略错误的内存访问</value>
+  </data>
+  <data name="Immediate" xml:space="preserve">
+    <value>立即</value>
+  </data>
+  <data name="Immersive mode" xml:space="preserve">
+    <value>沉浸模式</value>
+  </data>
+  <data name="In the title bar" xml:space="preserve">
+    <value>在标题栏中</value>
+  </data>
+  <data name="Inaccurate" xml:space="preserve">
+    <value>不精确</value>
+  </data>
+  <data name="Indonesian" xml:space="preserve">
+    <value>印度尼西亚语</value>
+  </data>
+  <data name="Internet access for games" xml:space="preserve">
+    <value>允许游戏访问互联网</value>
+  </data>
+  <data name="Interpreter" xml:space="preserve">
+    <value>解释器</value>
+  </data>
+  <data name="Interpreter only" xml:space="preserve">
+    <value>仅解释器</value>
+  </data>
+  <data name="IR interpreter" xml:space="preserve">
+    <value>IR 解释器</value>
+  </data>
+  <data name="Italian" xml:space="preserve">
+    <value>意大利语</value>
+  </data>
+  <data name="Japan" xml:space="preserve">
+    <value>日本</value>
+  </data>
+  <data name="Japan (NTSC-J)" xml:space="preserve">
+    <value>日本（NTSC-J）</value>
+  </data>
+  <data name="Japan (SCEJ)" xml:space="preserve">
+    <value>日本（SCEJ）</value>
+  </data>
+  <data name="Japan, Europe, USA" xml:space="preserve">
+    <value>日本、欧洲、美国</value>
+  </data>
+  <data name="Japan, USA, Europe" xml:space="preserve">
+    <value>日本、美国、欧洲</value>
+  </data>
+  <data name="Japanese" xml:space="preserve">
+    <value>日语</value>
+  </data>
+  <data name="JIT (recommended)" xml:space="preserve">
+    <value>JIT（推荐）</value>
+  </data>
+  <data name="JIT with IR" xml:space="preserve">
+    <value>JIT（使用 IR）</value>
+  </data>
+  <data name="Keep aspect ratio" xml:space="preserve">
+    <value>保持宽高比</value>
+  </data>
+  <data name="Keep shaders" xml:space="preserve">
+    <value>保留着色器</value>
+  </data>
+  <data name="Keep the display on" xml:space="preserve">
+    <value>保持屏幕开启</value>
+  </data>
+  <data name="Keep updates in their own folder" xml:space="preserve">
+    <value>将游戏更新存放在单独的文件夹</value>
+  </data>
+  <data name="Keyboard" xml:space="preserve">
+    <value>键盘</value>
+  </data>
+  <data name="Korea (NTSC-K)" xml:space="preserve">
+    <value>韩国（NTSC-K）</value>
+  </data>
+  <data name="Korea (SCEK)" xml:space="preserve">
+    <value>韩国（SCEK）</value>
+  </data>
+  <data name="Korean" xml:space="preserve">
+    <value>韩语</value>
+  </data>
+  <data name="Language of shadPS4" xml:space="preserve">
+    <value>shadPS4 的语言</value>
+  </data>
+  <data name="Language of the games" xml:space="preserve">
+    <value>游戏语言</value>
+  </data>
+  <data name="Larger audio buffer" xml:space="preserve">
+    <value>增大音频缓冲区</value>
+  </data>
+  <data name="Lazy texture cache" xml:space="preserve">
+    <value>惰性纹理缓存</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>左侧</value>
+  </data>
+  <data name="Licences of downloaded games" xml:space="preserve">
+    <value>下载版游戏的许可证</value>
+  </data>
+  <data name="Like a slow UMD" xml:space="preserve">
+    <value>与慢速 UMD 相同</value>
+  </data>
+  <data name="Like the console" xml:space="preserve">
+    <value>与主机相同</value>
+  </data>
+  <data name="Like the display" xml:space="preserve">
+    <value>屏幕刷新率</value>
+  </data>
+  <data name="Like the PC" xml:space="preserve">
+    <value>与电脑相同</value>
+  </data>
+  <data name="Like the UMD" xml:space="preserve">
+    <value>与 UMD 相同</value>
+  </data>
+  <data name="Like the window" xml:space="preserve">
+    <value>与窗口相同</value>
+  </data>
+  <data name="Limit frame rate" xml:space="preserve">
+    <value>限制帧率</value>
+  </data>
+  <data name="Load disc images into memory" xml:space="preserve">
+    <value>将光盘镜像加载到内存</value>
+  </data>
+  <data name="Load own textures" xml:space="preserve">
+    <value>加载自定义纹理</value>
+  </data>
+  <data name="Load PPF patches automatically" xml:space="preserve">
+    <value>自动加载 PPF 补丁</value>
+  </data>
+  <data name="Loading speed" xml:space="preserve">
+    <value>加载速度</value>
+  </data>
+  <data name="Log lost frames" xml:space="preserve">
+    <value>记录丢帧</value>
+  </data>
+  <data name="Logs|page" xml:space="preserve">
+    <value>日志</value>
+  </data>
+  <data name="Louder noise channel" xml:space="preserve">
+    <value>提高噪声通道音量</value>
+  </data>
+  <data name="Low|details" xml:space="preserve">
+    <value>较少</value>
+  </data>
+  <data name="Low|precision" xml:space="preserve">
+    <value>低</value>
+  </data>
+  <data name="Low|quality" xml:space="preserve">
+    <value>低</value>
+  </data>
+  <data name="MAC address" xml:space="preserve">
+    <value>MAC 地址</value>
+  </data>
+  <data name="Mailbox (fast)" xml:space="preserve">
+    <value>Mailbox（快速）</value>
+  </data>
+  <data name="Manual" xml:space="preserve">
+    <value>手动</value>
+  </data>
+  <data name="Measure graphics performance" xml:space="preserve">
+    <value>测量图形性能</value>
+  </data>
+  <data name="Medium|details" xml:space="preserve">
+    <value>中等</value>
+  </data>
+  <data name="Medium|quality" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="Memory Card 1" xml:space="preserve">
+    <value>记忆卡 1</value>
+  </data>
+  <data name="Memory Card 2" xml:space="preserve">
+    <value>记忆卡 2</value>
+  </data>
+  <data name="Memory Stick inserted" xml:space="preserve">
+    <value>已插入记忆棒</value>
+  </data>
+  <data name="Minimal|details" xml:space="preserve">
+    <value>最少</value>
+  </data>
+  <data name="Mipmapping" xml:space="preserve">
+    <value>Mipmap 贴图</value>
+  </data>
+  <data name="MM/DD/YYYY" xml:space="preserve">
+    <value>月/日/年</value>
+  </data>
+  <data name="Model" xml:space="preserve">
+    <value>机型</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>模块</value>
+  </data>
+  <data name="Most games only support 1280x720. Use the resolution scale for a sharper picture." xml:space="preserve">
+    <value>大多数游戏仅支持 1280x720。要让画面更清晰，可调整分辨率缩放。</value>
+  </data>
+  <data name="Mostly harmful" xml:space="preserve">
+    <value>基本有害</value>
+  </data>
+  <data name="Motion sensor" xml:space="preserve">
+    <value>运动传感器</value>
+  </data>
+  <data name="Much faster. Only a few games have problems with it." xml:space="preserve">
+    <value>速度大幅提升，只有少数游戏会出现问题。</value>
+  </data>
+  <data name="Multithreaded graphics" xml:space="preserve">
+    <value>多线程渲染</value>
+  </data>
+  <data name="Mute" xml:space="preserve">
+    <value>静音</value>
+  </data>
+  <data name="Navigation controller" xml:space="preserve">
+    <value>导航控制器</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>网络</value>
+  </data>
+  <data name="Network connection" xml:space="preserve">
+    <value>网络连接</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>从不</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="No buffer" xml:space="preserve">
+    <value>无缓冲</value>
+  </data>
+  <data name="No graphics output" xml:space="preserve">
+    <value>禁用图形输出</value>
+  </data>
+  <data name="No limit by the screen" xml:space="preserve">
+    <value>不受屏幕刷新率限制</value>
+  </data>
+  <data name="No static without a game" xml:space="preserve">
+    <value>未运行游戏时不显示雪花</value>
+  </data>
+  <data name="No VSync in the window" xml:space="preserve">
+    <value>窗口模式下不使用 VSync</value>
+  </data>
+  <data name="None|audio output" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="None|audio source" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="None|details" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="None|filter" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="None|renderer" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="None|side" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>普通</value>
+  </data>
+  <data name="Normal speed" xml:space="preserve">
+    <value>正常速度</value>
+  </data>
+  <data name="Norwegian" xml:space="preserve">
+    <value>挪威语</value>
+  </data>
+  <data name="Number of frames" xml:space="preserve">
+    <value>帧数</value>
+  </data>
+  <data name="Number of prepared cores" xml:space="preserve">
+    <value>预备核心数</value>
+  </data>
+  <data name="Number of the plugin" xml:space="preserve">
+    <value>插件编号</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>开启</value>
+  </data>
+  <data name="Only applies while the default folder is switched off." xml:space="preserve">
+    <value>仅在默认文件夹关闭时生效。</value>
+  </data>
+  <data name="Only changes games that support the PS5 Pro." xml:space="preserve">
+    <value>仅影响支持 PS5 Pro 的游戏。</value>
+  </data>
+  <data name="Only counts after you have left the fullscreen mode with F11." xml:space="preserve">
+    <value>按 F11 退出全屏模式后才会生效。</value>
+  </data>
+  <data name="Only errors" xml:space="preserve">
+    <value>仅错误</value>
+  </data>
+  <data name="Only whole multiples of the size" xml:space="preserve">
+    <value>仅使用整数倍大小</value>
+  </data>
+  <data name="Only works in some games." xml:space="preserve">
+    <value>仅对部分游戏有效。</value>
+  </data>
+  <data name="Only works in some games. On a PS5 Pro, the game decides." xml:space="preserve">
+    <value>仅对部分游戏有效。选择 PS5 Pro 时由游戏决定。</value>
+  </data>
+  <data name="Open ports automatically (UPnP)" xml:space="preserve">
+    <value>自动打开端口（UPnP）</value>
+  </data>
+  <data name="OpenGL (exact transparency)" xml:space="preserve">
+    <value>OpenGL（精确透明度）</value>
+  </data>
+  <data name="OpenGL only supports Bilinear and FXAA." xml:space="preserve">
+    <value>OpenGL 仅支持 Bilinear 和 FXAA。</value>
+  </data>
+  <data name="Optimize normal video" xml:space="preserve">
+    <value>优化普通视频模式</value>
+  </data>
+  <data name="Optimize processor" xml:space="preserve">
+    <value>处理器优化</value>
+  </data>
+  <data name="Order for the detection" xml:space="preserve">
+    <value>检测顺序</value>
+  </data>
+  <data name="Original pixels" xml:space="preserve">
+    <value>原始像素</value>
+  </data>
+  <data name="Original size" xml:space="preserve">
+    <value>原始大小</value>
+  </data>
+  <data name="Other|region" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="Other|settings" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="Output at 60 Hz" xml:space="preserve">
+    <value>以 60 Hz 输出</value>
+  </data>
+  <data name="Output of frames" xml:space="preserve">
+    <value>帧输出方式</value>
+  </data>
+  <data name="Own folder: BIOS" xml:space="preserve">
+    <value>自定义文件夹：BIOS</value>
+  </data>
+  <data name="Own folder: Cheats" xml:space="preserve">
+    <value>自定义文件夹：金手指</value>
+  </data>
+  <data name="Own folder: Languages" xml:space="preserve">
+    <value>自定义文件夹：语言</value>
+  </data>
+  <data name="Own folder: Logs" xml:space="preserve">
+    <value>自定义文件夹：日志</value>
+  </data>
+  <data name="Own folder: Memory cards" xml:space="preserve">
+    <value>自定义文件夹：记忆卡</value>
+  </data>
+  <data name="Own folder: Plugins" xml:space="preserve">
+    <value>自定义文件夹：插件</value>
+  </data>
+  <data name="Own folder: Save states" xml:space="preserve">
+    <value>自定义文件夹：即时存档</value>
+  </data>
+  <data name="Own folder: Screenshots" xml:space="preserve">
+    <value>自定义文件夹：截图</value>
+  </data>
+  <data name="Own folder: Widescreen patches" xml:space="preserve">
+    <value>自定义文件夹：宽屏补丁</value>
+  </data>
+  <data name="Patch shaders" xml:space="preserve">
+    <value>修补着色器</value>
+  </data>
+  <data name="Patches against interlacing" xml:space="preserve">
+    <value>反交错补丁</value>
+  </data>
+  <data name="Pause in the background" xml:space="preserve">
+    <value>切换到后台时暂停</value>
+  </data>
+  <data name="Percent of the frame rate" xml:space="preserve">
+    <value>帧率百分比</value>
+  </data>
+  <data name="Performance overlay" xml:space="preserve">
+    <value>性能叠加层</value>
+  </data>
+  <data name="Picture mode" xml:space="preserve">
+    <value>画面模式</value>
+  </data>
+  <data name="Picture mode (compatible video)" xml:space="preserve">
+    <value>画面模式（兼容视频模式）</value>
+  </data>
+  <data name="Picture size" xml:space="preserve">
+    <value>画面大小</value>
+  </data>
+  <data name="Play music in the game list" xml:space="preserve">
+    <value>在游戏列表中播放音乐</value>
+  </data>
+  <data name="Player 1" xml:space="preserve">
+    <value>玩家 1</value>
+  </data>
+  <data name="Player 1, together with the gamepad" xml:space="preserve">
+    <value>玩家 1（与手柄共用）</value>
+  </data>
+  <data name="Player 2" xml:space="preserve">
+    <value>玩家 2</value>
+  </data>
+  <data name="Player 3" xml:space="preserve">
+    <value>玩家 3</value>
+  </data>
+  <data name="Player 4" xml:space="preserve">
+    <value>玩家 4</value>
+  </data>
+  <data name="Plugin" xml:space="preserve">
+    <value>插件</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>插件</value>
+  </data>
+  <data name="Pointer for light guns" xml:space="preserve">
+    <value>光枪准星</value>
+  </data>
+  <data name="Polish" xml:space="preserve">
+    <value>波兰语</value>
+  </data>
+  <data name="Port offset" xml:space="preserve">
+    <value>端口偏移</value>
+  </data>
+  <data name="Portuguese" xml:space="preserve">
+    <value>葡萄牙语</value>
+  </data>
+  <data name="Portuguese (Brazil)" xml:space="preserve">
+    <value>葡萄牙语（巴西）</value>
+  </data>
+  <data name="Position of the overlay" xml:space="preserve">
+    <value>叠加层位置</value>
+  </data>
+  <data name="Position of trophy messages" xml:space="preserve">
+    <value>奖杯通知位置</value>
+  </data>
+  <data name="PPU decoder" xml:space="preserve">
+    <value>PPU 解码器</value>
+  </data>
+  <data name="Prepare functions in advance" xml:space="preserve">
+    <value>预先加载函数</value>
+  </data>
+  <data name="Prepare shaders at the start" xml:space="preserve">
+    <value>启动时准备着色器</value>
+  </data>
+  <data name="Prepare shaders in the background" xml:space="preserve">
+    <value>在后台准备着色器</value>
+  </data>
+  <data name="Preset" xml:space="preserve">
+    <value>预设</value>
+  </data>
+  <data name="Pretend to be signed in to PSN" xml:space="preserve">
+    <value>模拟 PSN 登录状态</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>优先级</value>
+  </data>
+  <data name="Processor" xml:space="preserve">
+    <value>处理器</value>
+  </data>
+  <data name="Processor core" xml:space="preserve">
+    <value>处理器核心</value>
+  </data>
+  <data name="Protection against crashes" xml:space="preserve">
+    <value>崩溃保护</value>
+  </data>
+  <data name="PS TV mode" xml:space="preserve">
+    <value>PS TV 模式</value>
+  </data>
+  <data name="PS4 Pro mode" xml:space="preserve">
+    <value>PS4 Pro 模式</value>
+  </data>
+  <data name="PS5 Pro mode" xml:space="preserve">
+    <value>PS5 Pro 模式</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>质量</value>
+  </data>
+  <data name="Quality of curves" xml:space="preserve">
+    <value>曲线质量</value>
+  </data>
+  <data name="Quick chat" xml:space="preserve">
+    <value>快速聊天</value>
+  </data>
+  <data name="Ray tracing on the graphics card" xml:space="preserve">
+    <value>使用显卡处理光线追踪</value>
+  </data>
+  <data name="Read back images from shaders" xml:space="preserve">
+    <value>回读着色器生成的图像</value>
+  </data>
+  <data name="Read back linear images" xml:space="preserve">
+    <value>回读线性图像</value>
+  </data>
+  <data name="Read back pictures from the graphics card" xml:space="preserve">
+    <value>从显卡回读图像</value>
+  </data>
+  <data name="Read back small tiled images" xml:space="preserve">
+    <value>回读小型平铺图像</value>
+  </data>
+  <data name="Real time" xml:space="preserve">
+    <value>跟随实际时间</value>
+  </data>
+  <data name="Recompiler and interpreter" xml:space="preserve">
+    <value>重编译器和解释器</value>
+  </data>
+  <data name="Recompiler in the background" xml:space="preserve">
+    <value>后台重编译器</value>
+  </data>
+  <data name="Recompiler, one thread" xml:space="preserve">
+    <value>重编译器，单线程</value>
+  </data>
+  <data name="Record videos without loss (FFV1)" xml:space="preserve">
+    <value>无损录制视频（FFV1）</value>
+  </data>
+  <data name="Reduce bloom effects" xml:space="preserve">
+    <value>减弱泛光效果</value>
+  </data>
+  <data name="Reduces crackling when a game runs too slowly." xml:space="preserve">
+    <value>减少游戏运行过慢时出现的爆音。</value>
+  </data>
+  <data name="Refresh rate" xml:space="preserve">
+    <value>刷新率</value>
+  </data>
+  <data name="Refresh rate of the console" xml:space="preserve">
+    <value>主机刷新率</value>
+  </data>
+  <data name="Region" xml:space="preserve">
+    <value>地区</value>
+  </data>
+  <data name="Region for unknown games" xml:space="preserve">
+    <value>未知游戏的地区</value>
+  </data>
+  <data name="Region of the console" xml:space="preserve">
+    <value>主机地区</value>
+  </data>
+  <data name="Relaxed" xml:space="preserve">
+    <value>宽松</value>
+  </data>
+  <data name="Renderer" xml:space="preserve">
+    <value>渲染器</value>
+  </data>
+  <data name="Replace slow functions" xml:space="preserve">
+    <value>替换慢速函数</value>
+  </data>
+  <data name="Resolution" xml:space="preserve">
+    <value>分辨率</value>
+  </data>
+  <data name="Resolution of the console" xml:space="preserve">
+    <value>主机分辨率</value>
+  </data>
+  <data name="Resolution scale" xml:space="preserve">
+    <value>分辨率缩放</value>
+  </data>
+  <data name="Resolution, horizontal" xml:space="preserve">
+    <value>水平分辨率</value>
+  </data>
+  <data name="Resolution, vertical" xml:space="preserve">
+    <value>垂直分辨率</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>右侧</value>
+  </data>
+  <data name="Romanian" xml:space="preserve">
+    <value>罗马尼亚语</value>
+  </data>
+  <data name="RSX accuracy" xml:space="preserve">
+    <value>RSX 精度</value>
+  </data>
+  <data name="Russian" xml:space="preserve">
+    <value>俄语</value>
+  </data>
+  <data name="Safest" xml:space="preserve">
+    <value>最安全</value>
+  </data>
+  <data name="Safe|preset" xml:space="preserve">
+    <value>安全</value>
+  </data>
+  <data name="Safe|size" xml:space="preserve">
+    <value>安全</value>
+  </data>
+  <data name="Safe|strength" xml:space="preserve">
+    <value>安全</value>
+  </data>
+  <data name="Same controls for all games" xml:space="preserve">
+    <value>所有游戏使用相同的操作设置</value>
+  </data>
+  <data name="Sample rate" xml:space="preserve">
+    <value>采样率</value>
+  </data>
+  <data name="Save compiled shaders" xml:space="preserve">
+    <value>保存已编译的着色器</value>
+  </data>
+  <data name="Save graphics pipelines" xml:space="preserve">
+    <value>保存图形管线</value>
+  </data>
+  <data name="Save position when closing" xml:space="preserve">
+    <value>关闭时保存位置</value>
+  </data>
+  <data name="Save power" xml:space="preserve">
+    <value>节省电量</value>
+  </data>
+  <data name="Save screenshots as PNG" xml:space="preserve">
+    <value>将截图保存为 PNG</value>
+  </data>
+  <data name="Save shaders to files" xml:space="preserve">
+    <value>将着色器保存为文件</value>
+  </data>
+  <data name="Save textures as PNG" xml:space="preserve">
+    <value>将纹理保存为 PNG</value>
+  </data>
+  <data name="Save textures of the game" xml:space="preserve">
+    <value>保存游戏的纹理</value>
+  </data>
+  <data name="Scale textures with the graphics card" xml:space="preserve">
+    <value>使用显卡缩放纹理</value>
+  </data>
+  <data name="Scaling filter" xml:space="preserve">
+    <value>缩放滤镜</value>
+  </data>
+  <data name="Scaling of the picture" xml:space="preserve">
+    <value>画面缩放</value>
+  </data>
+  <data name="Scanlines" xml:space="preserve">
+    <value>扫描线</value>
+  </data>
+  <data name="Screen" xml:space="preserve">
+    <value>屏幕</value>
+  </data>
+  <data name="Search for updates at the start" xml:space="preserve">
+    <value>启动时检查更新</value>
+  </data>
+  <data name="Shader" xml:space="preserve">
+    <value>着色器</value>
+  </data>
+  <data name="Shader cache" xml:space="preserve">
+    <value>着色器缓存</value>
+  </data>
+  <data name="Shader mode" xml:space="preserve">
+    <value>着色器模式</value>
+  </data>
+  <data name="Shader precision" xml:space="preserve">
+    <value>着色器精度</value>
+  </data>
+  <data name="Sharp" xml:space="preserve">
+    <value>锐利</value>
+  </data>
+  <data name="Sharp (nearest)" xml:space="preserve">
+    <value>锐利（邻近）</value>
+  </data>
+  <data name="Sharp|filter" xml:space="preserve">
+    <value>锐利</value>
+  </data>
+  <data name="Shortcuts only in the foreground" xml:space="preserve">
+    <value>仅在前台使用快捷键</value>
+  </data>
+  <data name="Shortens later starts and needs space on the drive." xml:space="preserve">
+    <value>缩短以后的启动时间，但会占用存储空间。</value>
+  </data>
+  <data name="Shortest waiting time" xml:space="preserve">
+    <value>最短等待时间</value>
+  </data>
+  <data name="Show compatibility" xml:space="preserve">
+    <value>显示兼容性</value>
+  </data>
+  <data name="Show frame rate" xml:space="preserve">
+    <value>显示帧率</value>
+  </data>
+  <data name="Show game in Discord" xml:space="preserve">
+    <value>在 Discord 中显示游戏</value>
+  </data>
+  <data name="Show game in MSN Messenger" xml:space="preserve">
+    <value>在 MSN Messenger 中显示游戏</value>
+  </data>
+  <data name="Show LiveArea" xml:space="preserve">
+    <value>显示 LiveArea</value>
+  </data>
+  <data name="Show messages" xml:space="preserve">
+    <value>显示消息</value>
+  </data>
+  <data name="Show messages in the game" xml:space="preserve">
+    <value>在游戏中显示消息</value>
+  </data>
+  <data name="Show mode" xml:space="preserve">
+    <value>展示模式</value>
+  </data>
+  <data name="Show performance values" xml:space="preserve">
+    <value>显示性能数据</value>
+  </data>
+  <data name="Show preparation of shaders" xml:space="preserve">
+    <value>显示着色器准备进度</value>
+  </data>
+  <data name="Show start picture" xml:space="preserve">
+    <value>显示启动画面</value>
+  </data>
+  <data name="Show system applications" xml:space="preserve">
+    <value>显示系统应用</value>
+  </data>
+  <data name="Show touchpad pointer" xml:space="preserve">
+    <value>显示触摸板指针</value>
+  </data>
+  <data name="Show trophies" xml:space="preserve">
+    <value>显示奖杯</value>
+  </data>
+  <data name="Simple" xml:space="preserve">
+    <value>简单</value>
+  </data>
+  <data name="Size of the Memory Stick" xml:space="preserve">
+    <value>记忆棒容量</value>
+  </data>
+  <data name="Size of the picture" xml:space="preserve">
+    <value>画面大小</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="Skip buffer effects" xml:space="preserve">
+    <value>跳过缓冲效果</value>
+  </data>
+  <data name="Skip frames" xml:space="preserve">
+    <value>跳帧</value>
+  </data>
+  <data name="Skip frames at normal speed" xml:space="preserve">
+    <value>正常速度时跳帧</value>
+  </data>
+  <data name="Skip frames at turbo speed" xml:space="preserve">
+    <value>快进时跳帧</value>
+  </data>
+  <data name="Skip frames automatically" xml:space="preserve">
+    <value>自动跳帧</value>
+  </data>
+  <data name="Skip GameCube start screen" xml:space="preserve">
+    <value>跳过 GameCube 启动画面</value>
+  </data>
+  <data name="Skip logos at the start" xml:space="preserve">
+    <value>跳过启动时的标志</value>
+  </data>
+  <data name="Skip PS2 logo" xml:space="preserve">
+    <value>跳过 PS2 标志</value>
+  </data>
+  <data name="Skip ray tracing" xml:space="preserve">
+    <value>跳过光线追踪</value>
+  </data>
+  <data name="Skip reading back graphics" xml:space="preserve">
+    <value>跳过 GPU 回读</value>
+  </data>
+  <data name="Skip start animation" xml:space="preserve">
+    <value>跳过启动动画</value>
+  </data>
+  <data name="Slow motion speed" xml:space="preserve">
+    <value>慢动作速度</value>
+  </data>
+  <data name="Smart filter for 2D pictures" xml:space="preserve">
+    <value>2D 图像智能过滤</value>
+  </data>
+  <data name="Smooth" xml:space="preserve">
+    <value>平滑</value>
+  </data>
+  <data name="Smooth (linear)" xml:space="preserve">
+    <value>平滑（线性）</value>
+  </data>
+  <data name="Smooth color steps" xml:space="preserve">
+    <value>平滑色阶</value>
+  </data>
+  <data name="Smooth horizontally" xml:space="preserve">
+    <value>水平平滑</value>
+  </data>
+  <data name="Smooth picture" xml:space="preserve">
+    <value>平滑画面</value>
+  </data>
+  <data name="Smooth vertically" xml:space="preserve">
+    <value>垂直平滑</value>
+  </data>
+  <data name="Smoothing" xml:space="preserve">
+    <value>平滑处理</value>
+  </data>
+  <data name="Smooth|filter" xml:space="preserve">
+    <value>平滑</value>
+  </data>
+  <data name="Software audio buffer" xml:space="preserve">
+    <value>软件音频缓冲区</value>
+  </data>
+  <data name="Software rendering" xml:space="preserve">
+    <value>软件渲染</value>
+  </data>
+  <data name="Software skinning" xml:space="preserve">
+    <value>软件蒙皮</value>
+  </data>
+  <data name="Software|renderer" xml:space="preserve">
+    <value>软件渲染</value>
+  </data>
+  <data name="Some copies need this. Turn it off to protect the files of your games." xml:space="preserve">
+    <value>部分游戏备份需要此选项。关闭后可保护游戏文件。</value>
+  </data>
+  <data name="Some games need it for effects. It needs a fast processor." xml:space="preserve">
+    <value>部分游戏的音效需要此功能。需要高速处理器。</value>
+  </data>
+  <data name="Some games run faster without it, others then show errors." xml:space="preserve">
+    <value>关闭后，部分游戏会更快，但也有游戏会出现错误。</value>
+  </data>
+  <data name="Sound" xml:space="preserve">
+    <value>声音</value>
+  </data>
+  <data name="Sound bar (5.1)" xml:space="preserve">
+    <value>回音壁（5.1）</value>
+  </data>
+  <data name="Sound for trophies" xml:space="preserve">
+    <value>奖杯音效</value>
+  </data>
+  <data name="Spanish" xml:space="preserve">
+    <value>西班牙语</value>
+  </data>
+  <data name="Spanish (Latin America)" xml:space="preserve">
+    <value>西班牙语（拉丁美洲）</value>
+  </data>
+  <data name="Speakers" xml:space="preserve">
+    <value>扬声器</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="Speed hacks" xml:space="preserve">
+    <value>加速 Hack</value>
+  </data>
+  <data name="Speed of videos" xml:space="preserve">
+    <value>视频速度</value>
+  </data>
+  <data name="SPIR-V shaders (OpenGL)" xml:space="preserve">
+    <value>SPIR-V 着色器（OpenGL）</value>
+  </data>
+  <data name="SPU accuracy" xml:space="preserve">
+    <value>SPU 精度</value>
+  </data>
+  <data name="SPU block size" xml:space="preserve">
+    <value>SPU 块大小</value>
+  </data>
+  <data name="SPU cache" xml:space="preserve">
+    <value>SPU 缓存</value>
+  </data>
+  <data name="SPU decoder" xml:space="preserve">
+    <value>SPU 解码器</value>
+  </data>
+  <data name="SPU threads" xml:space="preserve">
+    <value>SPU 线程</value>
+  </data>
+  <data name="Stable versions" xml:space="preserve">
+    <value>稳定版</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>标准</value>
+  </data>
+  <data name="Start Mega CD from the cartridge" xml:space="preserve">
+    <value>从卡带启动 Mega CD</value>
+  </data>
+  <data name="Start own server" xml:space="preserve">
+    <value>启动自己的服务器</value>
+  </data>
+  <data name="Steering wheel" xml:space="preserve">
+    <value>方向盘</value>
+  </data>
+  <data name="Stereo" xml:space="preserve">
+    <value>立体声</value>
+  </data>
+  <data name="Stop at graphics errors" xml:space="preserve">
+    <value>出现图形错误时停止</value>
+  </data>
+  <data name="Stretch" xml:space="preserve">
+    <value>拉伸</value>
+  </data>
+  <data name="Stretch picture to the screen" xml:space="preserve">
+    <value>将画面拉伸至全屏</value>
+  </data>
+  <data name="Stretch to the screen" xml:space="preserve">
+    <value>拉伸至全屏</value>
+  </data>
+  <data name="Strict rendering" xml:space="preserve">
+    <value>严格渲染</value>
+  </data>
+  <data name="Surround sound for headphones" xml:space="preserve">
+    <value>耳机环绕声</value>
+  </data>
+  <data name="Swedish" xml:space="preserve">
+    <value>瑞典语</value>
+  </data>
+  <data name="Switch to new audio devices" xml:space="preserve">
+    <value>自动切换到新的音频设备</value>
+  </data>
+  <data name="Television" xml:space="preserve">
+    <value>电视</value>
+  </data>
+  <data name="Television (antenna)" xml:space="preserve">
+    <value>电视（天线）</value>
+  </data>
+  <data name="Television (composite)" xml:space="preserve">
+    <value>电视（复合视频）</value>
+  </data>
+  <data name="Tells games which device is connected." xml:space="preserve">
+    <value>告诉游戏连接了哪种设备。</value>
+  </data>
+  <data name="Tessellation" xml:space="preserve">
+    <value>曲面细分</value>
+  </data>
+  <data name="Test versions" xml:space="preserve">
+    <value>测试版</value>
+  </data>
+  <data name="Texture cache" xml:space="preserve">
+    <value>纹理缓存</value>
+  </data>
+  <data name="Texture cache without check" xml:space="preserve">
+    <value>纹理缓存（不校验）</value>
+  </data>
+  <data name="Texture filter" xml:space="preserve">
+    <value>纹理过滤</value>
+  </data>
+  <data name="Texture scaling" xml:space="preserve">
+    <value>纹理缩放</value>
+  </data>
+  <data name="TGA, compressed" xml:space="preserve">
+    <value>TGA（压缩）</value>
+  </data>
+  <data name="Thai" xml:space="preserve">
+    <value>泰语</value>
+  </data>
+  <data name="The files for DLSS, FSR and XeSS are installed in the window of SharpEmu." xml:space="preserve">
+    <value>DLSS、FSR 和 XeSS 的文件在 SharpEmu 的窗口中安装。</value>
+  </data>
+  <data name="The files lie in the folder user\logs of SharpEmu." xml:space="preserve">
+    <value>文件位于 SharpEmu 的 user\logs 文件夹中。</value>
+  </data>
+  <data name="The start takes longer, but the game stutters less." xml:space="preserve">
+    <value>启动时间更长，但游戏卡顿更少。</value>
+  </data>
+  <data name="The title bar is not visible in fullscreen mode." xml:space="preserve">
+    <value>全屏模式下看不到标题栏。</value>
+  </data>
+  <data name="Thread scheduler" xml:space="preserve">
+    <value>线程调度器</value>
+  </data>
+  <data name="Threshold for time stretching" xml:space="preserve">
+    <value>时间拉伸阈值</value>
+  </data>
+  <data name="Time format" xml:space="preserve">
+    <value>时间格式</value>
+  </data>
+  <data name="Time stretching" xml:space="preserve">
+    <value>时间拉伸</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>顶部</value>
+  </data>
+  <data name="Top center" xml:space="preserve">
+    <value>中上</value>
+  </data>
+  <data name="Top left" xml:space="preserve">
+    <value>左上</value>
+  </data>
+  <data name="Top right" xml:space="preserve">
+    <value>右上</value>
+  </data>
+  <data name="Touchpad area of the Share button" xml:space="preserve">
+    <value>Share 键模拟的触摸板区域</value>
+  </data>
+  <data name="Trial versions" xml:space="preserve">
+    <value>试玩版</value>
+  </data>
+  <data name="Try another value when a game stops at a video." xml:space="preserve">
+    <value>如果游戏停在视频处，可尝试其他选项。</value>
+  </data>
+  <data name="Turbo speed" xml:space="preserve">
+    <value>快进速度</value>
+  </data>
+  <data name="Turkish" xml:space="preserve">
+    <value>土耳其语</value>
+  </data>
+  <data name="Turn it off if a game shows errors." xml:space="preserve">
+    <value>如果游戏出现错误，可关闭此选项。</value>
+  </data>
+  <data name="Turn it off when surfaces look wrong." xml:space="preserve">
+    <value>如果物体表面显示异常，可关闭此选项。</value>
+  </data>
+  <data name="TV" xml:space="preserve">
+    <value>电视</value>
+  </data>
+  <data name="TV composite" xml:space="preserve">
+    <value>电视（复合视频）</value>
+  </data>
+  <data name="Two processor cores" xml:space="preserve">
+    <value>使用两个处理器核心</value>
+  </data>
+  <data name="Type of special controller" xml:space="preserve">
+    <value>特殊手柄类型</value>
+  </data>
+  <data name="Type of texture scaling" xml:space="preserve">
+    <value>纹理缩放类型</value>
+  </data>
+  <data name="Type with the PC keyboard" xml:space="preserve">
+    <value>使用电脑键盘输入</value>
+  </data>
+  <data name="Uber shader (fragment)" xml:space="preserve">
+    <value>超着色器（片段）</value>
+  </data>
+  <data name="Uber shader (vertex)" xml:space="preserve">
+    <value>超着色器（顶点）</value>
+  </data>
+  <data name="Ukrainian" xml:space="preserve">
+    <value>乌克兰语</value>
+  </data>
+  <data name="Ultra" xml:space="preserve">
+    <value>极高</value>
+  </data>
+  <data name="Unit for skipping" xml:space="preserve">
+    <value>跳帧单位</value>
+  </data>
+  <data name="Unlimited" xml:space="preserve">
+    <value>无限制</value>
+  </data>
+  <data name="Up to 1 frame" xml:space="preserve">
+    <value>最多 1 帧</value>
+  </data>
+  <data name="Up to 2 frames" xml:space="preserve">
+    <value>最多 2 帧</value>
+  </data>
+  <data name="Update compatibility at the start" xml:space="preserve">
+    <value>启动时更新兼容性数据</value>
+  </data>
+  <data name="Update format of saved games" xml:space="preserve">
+    <value>更新存档格式</value>
+  </data>
+  <data name="Updates of shadPS4" xml:space="preserve">
+    <value>shadPS4 的更新</value>
+  </data>
+  <data name="Upscaler" xml:space="preserve">
+    <value>超分辨率技术</value>
+  </data>
+  <data name="Upscaling" xml:space="preserve">
+    <value>超分辨率</value>
+  </data>
+  <data name="Upscaling in the PS5 mode" xml:space="preserve">
+    <value>PS5 模式下的超分辨率</value>
+  </data>
+  <data name="USA" xml:space="preserve">
+    <value>美国</value>
+  </data>
+  <data name="USA, Europe, Japan" xml:space="preserve">
+    <value>美国、欧洲、日本</value>
+  </data>
+  <data name="USA, Japan, Europe" xml:space="preserve">
+    <value>美国、日本、欧洲</value>
+  </data>
+  <data name="Use connected controllers" xml:space="preserve">
+    <value>使用已连接的手柄</value>
+  </data>
+  <data name="Use for this console" xml:space="preserve">
+    <value>用于此主机</value>
+  </data>
+  <data name="Use original ports with UPnP" xml:space="preserve">
+    <value>UPnP 使用原始端口</value>
+  </data>
+  <data name="Use preset" xml:space="preserve">
+    <value>使用预设</value>
+  </data>
+  <data name="Use special controller" xml:space="preserve">
+    <value>使用特殊手柄</value>
+  </data>
+  <data name="Use the whole screen" xml:space="preserve">
+    <value>使用整个屏幕</value>
+  </data>
+  <data name="User name" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="Very aggressive" xml:space="preserve">
+    <value>非常激进</value>
+  </data>
+  <data name="Vibration of the DualSense" xml:space="preserve">
+    <value>DualSense 震动强度</value>
+  </data>
+  <data name="Vietnamese" xml:space="preserve">
+    <value>越南语</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="Volume in fast forward" xml:space="preserve">
+    <value>快进时的音量</value>
+  </data>
+  <data name="Volume of achievements" xml:space="preserve">
+    <value>成就音效音量</value>
+  </data>
+  <data name="Volume of the DualSense speaker" xml:space="preserve">
+    <value>DualSense 扬声器音量</value>
+  </data>
+  <data name="Volume of the music" xml:space="preserve">
+    <value>音乐音量</value>
+  </data>
+  <data name="Volume of the reverb" xml:space="preserve">
+    <value>混响音量</value>
+  </data>
+  <data name="VSync" xml:space="preserve">
+    <value>VSync</value>
+  </data>
+  <data name="Vulkan (exact transparency)" xml:space="preserve">
+    <value>Vulkan（精确透明度）</value>
+  </data>
+  <data name="Vulkan check for developers" xml:space="preserve">
+    <value>Vulkan 验证层（供开发者使用）</value>
+  </data>
+  <data name="Wait until the shaders are ready" xml:space="preserve">
+    <value>等待着色器准备完成</value>
+  </data>
+  <data name="Waiting time for the background" xml:space="preserve">
+    <value>切换背景的等待时间</value>
+  </data>
+  <data name="Waiting time for the start screen" xml:space="preserve">
+    <value>返回开始画面的等待时间</value>
+  </data>
+  <data name="WASAPI (exclusive)" xml:space="preserve">
+    <value>WASAPI（独占）</value>
+  </data>
+  <data name="WASAPI (shared)" xml:space="preserve">
+    <value>WASAPI（共享）</value>
+  </data>
+  <data name="When idle" xml:space="preserve">
+    <value>闲置时</value>
+  </data>
+  <data name="While a preset is active, it replaces speed hacks, game fixes and processor settings." xml:space="preserve">
+    <value>预设启用时，会取代加速 Hack、游戏修正和处理器设置。</value>
+  </data>
+  <data name="Whole multiples" xml:space="preserve">
+    <value>整数倍</value>
+  </data>
+  <data name="Widescreen" xml:space="preserve">
+    <value>宽屏</value>
+  </data>
+  <data name="Widescreen cheats" xml:space="preserve">
+    <value>宽屏金手指</value>
+  </data>
+  <data name="Widescreen for all games" xml:space="preserve">
+    <value>所有游戏使用宽屏</value>
+  </data>
+  <data name="Widescreen patches" xml:space="preserve">
+    <value>宽屏补丁</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+  <data name="Width of the console picture" xml:space="preserve">
+    <value>主机画面宽度</value>
+  </data>
+  <data name="Width of the window" xml:space="preserve">
+    <value>窗口宽度</value>
+  </data>
+  <data name="Window" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="Window mode" xml:space="preserve">
+    <value>显示模式</value>
+  </data>
+  <data name="Window size" xml:space="preserve">
+    <value>窗口大小</value>
+  </data>
+  <data name="Windows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="Wireless network" xml:space="preserve">
+    <value>无线网络</value>
+  </data>
+  <data name="Without it, the game continues with missing or wrong pictures." xml:space="preserve">
+    <value>关闭后，游戏会继续运行，但画面可能缺失或出错。</value>
+  </data>
+  <data name="Write color buffers" xml:space="preserve">
+    <value>写入颜色缓冲区</value>
+  </data>
+  <data name="Write log" xml:space="preserve">
+    <value>写入日志</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="YYYY/MM/DD" xml:space="preserve">
+    <value>年/月/日</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>缩放</value>
+  </data>
+  <data name="Zoom to fill the screen" xml:space="preserve">
+    <value>缩放至填满屏幕</value>
+  </data>
+</root>

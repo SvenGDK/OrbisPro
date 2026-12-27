@@ -1,0 +1,1626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddGames.Found" xml:space="preserve">
+    <value>見つかったゲーム：{0}本</value>
+  </data>
+  <data name="AddGames.Reading" xml:space="preserve">
+    <value>ゲームを読み込み中（{0}/{1}）</value>
+  </data>
+  <data name="AddGames.Result" xml:space="preserve">
+    <value>ライブラリーに追加したゲーム：{1}本中{0}本</value>
+  </data>
+  <data name="App.FileBrowser" xml:space="preserve">
+    <value>ファイルブラウザー</value>
+  </data>
+  <data name="App.Gallery" xml:space="preserve">
+    <value>ギャラリー</value>
+  </data>
+  <data name="App.Library" xml:space="preserve">
+    <value>ライブラリー</value>
+  </data>
+  <data name="App.Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="App.Update" xml:space="preserve">
+    <value>OrbisProアップデート</value>
+  </data>
+  <data name="App.WebBrowser" xml:space="preserve">
+    <value>Webブラウザー</value>
+  </data>
+  <data name="Bluetooth.ComparePin" xml:space="preserve">
+    <value>デバイスに{0}と表示されていますか？</value>
+  </data>
+  <data name="Bluetooth.ConnectFailed" xml:space="preserve">
+    <value>デバイスに接続できませんでした。デバイスの電源を入れてください。コントローラーの場合は、PSボタンまたはXboxボタンを押してください。</value>
+  </data>
+  <data name="Bluetooth.Connected" xml:space="preserve">
+    <value>接続済み</value>
+  </data>
+  <data name="Bluetooth.DisconnectFailed" xml:space="preserve">
+    <value>デバイスを切断できませんでした。</value>
+  </data>
+  <data name="Bluetooth.EnterPin" xml:space="preserve">
+    <value>「{0}」のPIN</value>
+  </data>
+  <data name="Bluetooth.New" xml:space="preserve">
+    <value>新しいデバイス</value>
+  </data>
+  <data name="Bluetooth.NoAdapter" xml:space="preserve">
+    <value>このPCにはBluetoothアダプターがありません。</value>
+  </data>
+  <data name="Bluetooth.NoDevices" xml:space="preserve">
+    <value>デバイスが見つかりません。デバイスをペアリングモードにしてください。</value>
+  </data>
+  <data name="Bluetooth.Off" xml:space="preserve">
+    <value>Bluetoothがオフになっています。</value>
+  </data>
+  <data name="Bluetooth.Pair" xml:space="preserve">
+    <value>ペアリング</value>
+  </data>
+  <data name="Bluetooth.Paired" xml:space="preserve">
+    <value>ペアリング済み</value>
+  </data>
+  <data name="Bluetooth.PairingBusy" xml:space="preserve">
+    <value>Windowsがまだこのデバイスを処理しています。Bluetoothをオフにしてからオンに戻し、もう一度お試しください。</value>
+  </data>
+  <data name="Bluetooth.PairingFailed" xml:space="preserve">
+    <value>デバイスをペアリングできませんでした。デバイスをPCに近づけて、もう一度お試しください。</value>
+  </data>
+  <data name="Bluetooth.RadioFailed" xml:space="preserve">
+    <value>WindowsがOrbisProによるBluetoothのオン／オフの切り替えを許可しませんでした。</value>
+  </data>
+  <data name="Bluetooth.Remove" xml:space="preserve">
+    <value>デバイスを削除</value>
+  </data>
+  <data name="Bluetooth.RemoveFailed" xml:space="preserve">
+    <value>デバイスを削除できませんでした。</value>
+  </data>
+  <data name="Bluetooth.RemoveText" xml:space="preserve">
+    <value>「{0}」を削除しますか？もう一度使用するには、ペアリングし直す必要があります。</value>
+  </data>
+  <data name="Bluetooth.TypePin" xml:space="preserve">
+    <value>このPINをデバイスに入力し、デバイス側で確定してください：{0}</value>
+  </data>
+  <data name="Browser.Address" xml:space="preserve">
+    <value>アドレス／検索</value>
+  </data>
+  <data name="Browser.Click" xml:space="preserve">
+    <value>クリック</value>
+  </data>
+  <data name="Browser.Close" xml:space="preserve">
+    <value>ブラウザーを閉じる</value>
+  </data>
+  <data name="Browser.DownloadFailed" xml:space="preserve">
+    <value>ダウンロードに失敗しました</value>
+  </data>
+  <data name="Browser.DownloadStarted" xml:space="preserve">
+    <value>ダウンロードを開始しました</value>
+  </data>
+  <data name="Browser.Forward" xml:space="preserve">
+    <value>進む</value>
+  </data>
+  <data name="Browser.Reload" xml:space="preserve">
+    <value>再読み込み</value>
+  </data>
+  <data name="Browser.RuntimeMissing" xml:space="preserve">
+    <value>Webブラウザーを使用するには、MicrosoftのWebView2 Runtimeが必要です。次のアドレスからダウンロードできます：
+{0}</value>
+  </data>
+  <data name="Browser.SetStartPage" xml:space="preserve">
+    <value>スタートページに設定</value>
+  </data>
+  <data name="Browser.StartPage" xml:space="preserve">
+    <value>スタートページ</value>
+  </data>
+  <data name="Browser.Type" xml:space="preserve">
+    <value>文字を入力</value>
+  </data>
+  <data name="Browser.ZoomIn" xml:space="preserve">
+    <value>拡大</value>
+  </data>
+  <data name="Browser.ZoomOut" xml:space="preserve">
+    <value>縮小</value>
+  </data>
+  <data name="Button.Circle" xml:space="preserve">
+    <value>○</value>
+  </data>
+  <data name="Button.Cross" xml:space="preserve">
+    <value>×</value>
+  </data>
+  <data name="Button.Down" xml:space="preserve">
+    <value>下</value>
+  </data>
+  <data name="Button.Left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="Button.Right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="Button.Square" xml:space="preserve">
+    <value>□</value>
+  </data>
+  <data name="Button.TouchPad" xml:space="preserve">
+    <value>タッチパッド</value>
+  </data>
+  <data name="Button.Triangle" xml:space="preserve">
+    <value>△</value>
+  </data>
+  <data name="Button.Up" xml:space="preserve">
+    <value>上</value>
+  </data>
+  <data name="Choice.Auto" xml:space="preserve">
+    <value>自動</value>
+  </data>
+  <data name="Choice.AutoScaling" xml:space="preserve">
+    <value>画面いっぱいに表示</value>
+  </data>
+  <data name="Choice.BlueBokehDust" xml:space="preserve">
+    <value>青い玉ボケ</value>
+  </data>
+  <data name="Choice.BlueBubbles" xml:space="preserve">
+    <value>青い泡</value>
+  </data>
+  <data name="Choice.Boots" xml:space="preserve">
+    <value>起動のみ</value>
+  </data>
+  <data name="Choice.Custom" xml:space="preserve">
+    <value>カスタム背景</value>
+  </data>
+  <data name="Choice.GoldenDust" xml:space="preserve">
+    <value>金色の粒子</value>
+  </data>
+  <data name="Choice.Ingame" xml:space="preserve">
+    <value>起動するがクリア不可</value>
+  </data>
+  <data name="Choice.Menus" xml:space="preserve">
+    <value>メニュー画面まで到達</value>
+  </data>
+  <data name="Choice.None" xml:space="preserve">
+    <value>なし（黒）</value>
+  </data>
+  <data name="Choice.Nothing" xml:space="preserve">
+    <value>起動しない</value>
+  </data>
+  <data name="Choice.Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Choice.OrangeRedGradientWaves" xml:space="preserve">
+    <value>オレンジと赤の波</value>
+  </data>
+  <data name="Choice.PS2Dots" xml:space="preserve">
+    <value>PS2のドット</value>
+  </data>
+  <data name="Choice.Playable" xml:space="preserve">
+    <value>プレイ可能</value>
+  </data>
+  <data name="Choice.Reached" xml:space="preserve">
+    <value>ゲーム画面まで到達</value>
+  </data>
+  <data name="Copy.Entries" xml:space="preserve">
+    <value>{0}個の項目</value>
+  </data>
+  <data name="Copy.Exists" xml:space="preserve">
+    <value>「{0}」はすでに存在します</value>
+  </data>
+  <data name="Copy.FromTo" xml:space="preserve">
+    <value>元の場所：{0}
+保存先：{1}</value>
+  </data>
+  <data name="Copy.IntoItself" xml:space="preserve">
+    <value>「{0}」をそのフォルダー自体の中にコピーすることはできません。</value>
+  </data>
+  <data name="Copy.KeepBoth" xml:space="preserve">
+    <value>両方とも残す</value>
+  </data>
+  <data name="Copy.Replace" xml:space="preserve">
+    <value>置き換える</value>
+  </data>
+  <data name="Copy.Title" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="Customize.Finish" xml:space="preserve">
+    <value>セットアップを完了</value>
+  </data>
+  <data name="Customize.Title" xml:space="preserve">
+    <value>OrbisProをカスタマイズ</value>
+  </data>
+  <data name="Disc.Copy" xml:space="preserve">
+    <value>ディスクをコピー</value>
+  </data>
+  <data name="Disc.CopyText" xml:space="preserve">
+    <value>{0}のエミュレーターは、ドライブからこのディスクを直接読み込めません。先にOrbisProがディスクをPCにコピーし、ゲームをライブラリーに追加します。コピーが終わると、ディスクは不要になります。
+
+フォルダー：{1}</value>
+  </data>
+  <data name="Disc.CopyTitle" xml:space="preserve">
+    <value>ディスクをコピー</value>
+  </data>
+  <data name="Disc.Eject" xml:space="preserve">
+    <value>ディスクを取り出す</value>
+  </data>
+  <data name="Disc.EjectFailed" xml:space="preserve">
+    <value>ドライブ{0}のディスクは使用中のため、取り出せません。</value>
+  </data>
+  <data name="Disc.Inserted" xml:space="preserve">
+    <value>ドライブ{0}のディスク</value>
+  </data>
+  <data name="Disc.NotReadable" xml:space="preserve">
+    <value>ドライブ{0}のディスクを読み込めません。</value>
+  </data>
+  <data name="Disc.NotSupported" xml:space="preserve">
+    <value>このゲーム機のオリジナルディスクをPCのドライブで読み込めるエミュレーターはありません：{0}
+
+代わりにディスクイメージを使用してください。</value>
+  </data>
+  <data name="Disc.Unknown" xml:space="preserve">
+    <value>対応しているゲームが見つかりません</value>
+  </data>
+  <data name="Downloads.Empty" xml:space="preserve">
+    <value>ダウンロードはありません。</value>
+  </data>
+  <data name="Downloads.Remove" xml:space="preserve">
+    <value>キャンセルして削除</value>
+  </data>
+  <data name="Downloads.Title" xml:space="preserve">
+    <value>ダウンロード</value>
+  </data>
+  <data name="Drive.Ready" xml:space="preserve">
+    <value>使用できます</value>
+  </data>
+  <data name="Drive.Removed" xml:space="preserve">
+    <value>取り外されました</value>
+  </data>
+  <data name="Drive.Usb" xml:space="preserve">
+    <value>ドライブ{0}</value>
+  </data>
+  <data name="Drives.Space" xml:space="preserve">
+    <value>空き容量：{0} / {1}</value>
+  </data>
+  <data name="Drives.Text" xml:space="preserve">
+    <value>OrbisProがゲームを検索するドライブを選択してください。</value>
+  </data>
+  <data name="Drives.Title" xml:space="preserve">
+    <value>ドライブ</value>
+  </data>
+  <data name="Emulators.GitHubLimit" xml:space="preserve">
+    <value>GitHubへのリクエストは1時間に60回までです。しばらくしてからもう一度お試しください。</value>
+  </data>
+  <data name="Emulators.InUse" xml:space="preserve">
+    <value>{0}がまだ実行中です。終了してから、もう一度お試しください。</value>
+  </data>
+  <data name="Emulators.InstallNewest" xml:space="preserve">
+    <value>最新バージョンをインストール</value>
+  </data>
+  <data name="Emulators.InstallText" xml:space="preserve">
+    <value>OrbisProが公式の配布元から最新バージョンをダウンロードし、インストールします。エミュレーターのWebサイト：{0}</value>
+  </data>
+  <data name="Emulators.Installing" xml:space="preserve">
+    <value>エミュレーターのインストール</value>
+  </data>
+  <data name="Emulators.KeepText" xml:space="preserve">
+    <value>設定、セーブデータ、BIOSファイルはそのまま残ります。</value>
+  </data>
+  <data name="Emulators.Missing" xml:space="preserve">
+    <value>{0}はインストールされていません。</value>
+  </data>
+  <data name="Emulators.NoBios" xml:space="preserve">
+    <value>BIOSがありません</value>
+  </data>
+  <data name="Emulators.NoDownload" xml:space="preserve">
+    <value>最新バージョンが見つかりませんでした。エミュレーターのWebサイトからダウンロードしてください：{0}</value>
+  </data>
+  <data name="Emulators.NoFirmware" xml:space="preserve">
+    <value>システムソフトウェアがありません</value>
+  </data>
+  <data name="Emulators.NoFonts" xml:space="preserve">
+    <value>フォントパッケージがありません</value>
+  </data>
+  <data name="Emulators.NoUpdates" xml:space="preserve">
+    <value>エミュレーターはすべて最新です。</value>
+  </data>
+  <data name="Emulators.NoVisualCpp" xml:space="preserve">
+    <value>Visual C++がありません</value>
+  </data>
+  <data name="Emulators.NoteMednafen" xml:space="preserve">
+    <value>バージョン0.9からバージョン1になります。Mednafenの設定は初期値に戻ります。PC Engineのディスクは、起動前にOrbisProがPCにコピーします。</value>
+  </data>
+  <data name="Emulators.NotePcsx2" xml:space="preserve">
+    <value>バージョン1.6からバージョン2になります。メモリーカードはそのまま残りますが、PCSX2の設定は初期値に戻り、バージョン1.6のステートセーブは使用できなくなります。</value>
+  </data>
+  <data name="Emulators.NoteXenia" xml:space="preserve">
+    <value>最新版はXenia Canaryです。設定とセーブデータは別になります。古いバージョンのデータは、元のフォルダーに残ります。</value>
+  </data>
+  <data name="Emulators.Ready" xml:space="preserve">
+    <value>準備完了</value>
+  </data>
+  <data name="Emulators.ReadyText" xml:space="preserve">
+    <value>{0}の準備ができています。
+
+対応ファイル：{1}</value>
+  </data>
+  <data name="Emulators.ReadyVersion" xml:space="preserve">
+    <value>準備完了（バージョン{0}）</value>
+  </data>
+  <data name="Emulators.Search" xml:space="preserve">
+    <value>アップデートを確認</value>
+  </data>
+  <data name="Emulators.SearchFailed" xml:space="preserve">
+    <value>次のエミュレーターの最新バージョンが見つかりませんでした：
+
+{0}</value>
+  </data>
+  <data name="Emulators.Searching" xml:space="preserve">
+    <value>最新バージョンを確認中</value>
+  </data>
+  <data name="Emulators.Setup" xml:space="preserve">
+    <value>セットアップ</value>
+  </data>
+  <data name="Emulators.Unpacking" xml:space="preserve">
+    <value>「{0}」を展開中</value>
+  </data>
+  <data name="Emulators.Update" xml:space="preserve">
+    <value>アップデート</value>
+  </data>
+  <data name="Emulators.UpdateAll" xml:space="preserve">
+    <value>すべてのアップデートをインストール（{0}件）</value>
+  </data>
+  <data name="Emulators.UpdateAvailable" xml:space="preserve">
+    <value>アップデートあり：{0}</value>
+  </data>
+  <data name="Emulators.UpdateTo" xml:space="preserve">
+    <value>バージョン{0}にアップデート</value>
+  </data>
+  <data name="Emulators.UpdatesFound" xml:space="preserve">
+    <value>{0}件のアップデートが見つかりました</value>
+  </data>
+  <data name="Emulators.WrongFile" xml:space="preserve">
+    <value>ダウンロードしたファイル「{0}」にエミュレーターが含まれていません。</value>
+  </data>
+  <data name="Error.Fatal" xml:space="preserve">
+    <value>エラーが発生したため、OrbisProを終了します。
+
+{0}
+
+詳細：{1}</value>
+  </data>
+  <data name="Error.Text" xml:space="preserve">
+    <value>{0}
+
+OrbisProは引き続き使用できます。詳細は次のファイルにあります：
+{1}</value>
+  </data>
+  <data name="Error.Title" xml:space="preserve">
+    <value>問題が発生しました</value>
+  </data>
+  <data name="Explorer.AddApp" xml:space="preserve">
+    <value>アプリとして追加</value>
+  </data>
+  <data name="Explorer.AddFolder" xml:space="preserve">
+    <value>このフォルダーのゲームをすべて追加</value>
+  </data>
+  <data name="Explorer.AddGame" xml:space="preserve">
+    <value>ライブラリーに追加</value>
+  </data>
+  <data name="Explorer.Added" xml:space="preserve">
+    <value>ライブラリーに追加しました</value>
+  </data>
+  <data name="Explorer.AlreadyAdded" xml:space="preserve">
+    <value>すでにライブラリーにあります</value>
+  </data>
+  <data name="Explorer.ClearClipboard" xml:space="preserve">
+    <value>コピーリストを消去</value>
+  </data>
+  <data name="Explorer.Copy" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="Explorer.DeleteText" xml:space="preserve">
+    <value>ごみ箱に移動しますか？
+
+{0}</value>
+  </data>
+  <data name="Explorer.Empty" xml:space="preserve">
+    <value>このフォルダーは空です。</value>
+  </data>
+  <data name="Explorer.Move" xml:space="preserve">
+    <value>移動</value>
+  </data>
+  <data name="Explorer.NewFolder" xml:space="preserve">
+    <value>新しいフォルダー</value>
+  </data>
+  <data name="Explorer.NoAccess" xml:space="preserve">
+    <value>このフォルダーへのアクセスはWindowsで許可されていません。</value>
+  </data>
+  <data name="Explorer.NoEmulator" xml:space="preserve">
+    <value>このファイルを開けるエミュレーターがインストールされていません。</value>
+  </data>
+  <data name="Explorer.NotReady" xml:space="preserve">
+    <value>ドライブの準備ができていません。</value>
+  </data>
+  <data name="Explorer.OpenFolder" xml:space="preserve">
+    <value>フォルダーを開く</value>
+  </data>
+  <data name="Explorer.OpenInWindows" xml:space="preserve">
+    <value>Windowsで開く</value>
+  </data>
+  <data name="Explorer.Paste" xml:space="preserve">
+    <value>貼り付け</value>
+  </data>
+  <data name="Explorer.PickThis" xml:space="preserve">
+    <value>このフォルダーを使用</value>
+  </data>
+  <data name="Explorer.Play" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="Explorer.ReadyToCopy" xml:space="preserve">
+    <value>コピー先のフォルダーを開いて貼り付けてください。選択中：{0}件</value>
+  </data>
+  <data name="Explorer.ReadyToMove" xml:space="preserve">
+    <value>移動先のフォルダーを開いて貼り付けてください。選択中：{0}件</value>
+  </data>
+  <data name="Explorer.ShowPicture" xml:space="preserve">
+    <value>画像を表示</value>
+  </data>
+  <data name="Explorer.StartWith" xml:space="preserve">
+    <value>エミュレーターを選んで起動</value>
+  </data>
+  <data name="Explorer.UnknownType" xml:space="preserve">
+    <value>OrbisProでは、この種類のファイルを開けません。オプションメニューから、Windowsで開くことができます。</value>
+  </data>
+  <data name="Firmware.Download" xml:space="preserve">
+    <value>システムソフトウェアをダウンロード</value>
+  </data>
+  <data name="Firmware.DownloadFirst" xml:space="preserve">
+    <value>先にファイルをダウンロードしてください。</value>
+  </data>
+  <data name="Firmware.DownloadFonts" xml:space="preserve">
+    <value>フォントパッケージをダウンロード</value>
+  </data>
+  <data name="Firmware.DownloadText" xml:space="preserve">
+    <value>PlayStationの公式サーバーから最新バージョンをダウンロードします。</value>
+  </data>
+  <data name="Firmware.Downloaded" xml:space="preserve">
+    <value>ダウンロード済み</value>
+  </data>
+  <data name="Firmware.Failed" xml:space="preserve">
+    <value>ファイルをインストールできませんでした。もう一度ダウンロードしてください。</value>
+  </data>
+  <data name="Firmware.Fonts" xml:space="preserve">
+    <value>PS Vitaフォントパッケージ</value>
+  </data>
+  <data name="Firmware.Games" xml:space="preserve">
+    <value>ゲームを選択</value>
+  </data>
+  <data name="Firmware.GamesText" xml:space="preserve">
+    <value>ゲームをこのフォルダーにコピーして、ライブラリーに追加してください：{0}</value>
+  </data>
+  <data name="Firmware.Install" xml:space="preserve">
+    <value>システムソフトウェアをインストール</value>
+  </data>
+  <data name="Firmware.InstallFonts" xml:space="preserve">
+    <value>フォントパッケージをインストール</value>
+  </data>
+  <data name="Firmware.InstallInfo" xml:space="preserve">
+    <value>ダウンロードしたファイルを{0}でインストールします。</value>
+  </data>
+  <data name="Firmware.InstallNow" xml:space="preserve">
+    <value>インストール</value>
+  </data>
+  <data name="Firmware.InstallText" xml:space="preserve">
+    <value>{0}が開き、ファイルをインストールします。確認メッセージにはマウスまたはキーボードで応答し、インストールが終わったら{0}を閉じてください。</value>
+  </data>
+  <data name="Firmware.Installed" xml:space="preserve">
+    <value>インストール済み</value>
+  </data>
+  <data name="Firmware.ListFailed" xml:space="preserve">
+    <value>PlayStationサーバーが応答しません。
+
+{0}</value>
+  </data>
+  <data name="Firmware.NotDownloaded" xml:space="preserve">
+    <value>未ダウンロード</value>
+  </data>
+  <data name="Firmware.NotInstalled" xml:space="preserve">
+    <value>未インストール</value>
+  </data>
+  <data name="Firmware.OpensInfo" xml:space="preserve">
+    <value>{0}が開き、ファイルをインストールします。</value>
+  </data>
+  <data name="Firmware.Requirements" xml:space="preserve">
+    <value>動作環境</value>
+  </data>
+  <data name="Firmware.RequirementsPs3" xml:space="preserve">
+    <value>CPU：6コア12スレッド以上、AVX2対応
+GPU：Vulkan 1.2対応（例：NVIDIA GTX 900、AMD Radeon RX 400以降）
+メモリー：8 GB（デュアルチャネル）、16 GB推奨
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.RequirementsText" xml:space="preserve">
+    <value>動作に必要なPCの条件を表示します。</value>
+  </data>
+  <data name="Firmware.RequirementsVita" xml:space="preserve">
+    <value>CPU：4コア以上、AVX対応
+GPU：Vulkan 1.0、またはシェーダーインターロック対応のOpenGL 4.4
+メモリー：8 GB
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.Title" xml:space="preserve">
+    <value>{0}のセットアップ</value>
+  </data>
+  <data name="Folder.Add" xml:space="preserve">
+    <value>フォルダーに追加</value>
+  </data>
+  <data name="Folder.Added" xml:space="preserve">
+    <value>「{0}」に追加しました</value>
+  </data>
+  <data name="Folder.Content" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Folder.Count" xml:space="preserve">
+    <value>項目数</value>
+  </data>
+  <data name="Folder.Delete" xml:space="preserve">
+    <value>フォルダーを削除</value>
+  </data>
+  <data name="Folder.DeleteText" xml:space="preserve">
+    <value>フォルダー「{0}」を削除しますか？中のゲームとアプリはホーム画面に戻ります。</value>
+  </data>
+  <data name="Folder.Edit" xml:space="preserve">
+    <value>フォルダーを編集</value>
+  </data>
+  <data name="Folder.Empty" xml:space="preserve">
+    <value>ゲームまたはアプリを1つ以上選択してください。</value>
+  </data>
+  <data name="Folder.EnterName" xml:space="preserve">
+    <value>名前を入力</value>
+  </data>
+  <data name="Folder.Exists" xml:space="preserve">
+    <value>「{0}」という名前のフォルダーはすでにあります。</value>
+  </data>
+  <data name="Folder.Name" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="Folder.New" xml:space="preserve">
+    <value>新しいフォルダー</value>
+  </data>
+  <data name="Folder.Select" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="Folder.SelectTitle" xml:space="preserve">
+    <value>ゲームとアプリを選択</value>
+  </data>
+  <data name="Folder.Selected" xml:space="preserve">
+    <value>選択中：{0}件</value>
+  </data>
+  <data name="Format.List" xml:space="preserve">
+    <value>{0}、{1}</value>
+  </data>
+  <data name="Format.Pair" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Gallery.NoPictures" xml:space="preserve">
+    <value>「ピクチャ」フォルダーに画像がありません。</value>
+  </data>
+  <data name="Gallery.NoVideos" xml:space="preserve">
+    <value>「ビデオ」フォルダーにビデオがありません。</value>
+  </data>
+  <data name="Gallery.Pictures" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="Gallery.Videos" xml:space="preserve">
+    <value>ビデオ</value>
+  </data>
+  <data name="Gamepad.Connected" xml:space="preserve">
+    <value>コントローラー{0}が接続されました</value>
+  </data>
+  <data name="Gamepad.Disconnected" xml:space="preserve">
+    <value>コントローラー{0}が切断されました</value>
+  </data>
+  <data name="Gamepad.DriverMissing" xml:space="preserve">
+    <value>WindowsではDsHidMiniドライバーが必要です。</value>
+  </data>
+  <data name="Hint.Back" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="Hint.Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Hint.Check" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="Hint.CheckAll" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="Hint.Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Hint.Confirm" xml:space="preserve">
+    <value>決定</value>
+  </data>
+  <data name="Hint.Continue" xml:space="preserve">
+    <value>次へ</value>
+  </data>
+  <data name="Hint.Delete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Hint.DeleteCharacter" xml:space="preserve">
+    <value>文字削除</value>
+  </data>
+  <data name="Hint.Done" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="Hint.Information" xml:space="preserve">
+    <value>情報</value>
+  </data>
+  <data name="Hint.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Hint.Open" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="Hint.Options" xml:space="preserve">
+    <value>オプション</value>
+  </data>
+  <data name="Hint.Remove" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Hint.Select" xml:space="preserve">
+    <value>決定</value>
+  </data>
+  <data name="Hint.Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Hint.ShowPassword" xml:space="preserve">
+    <value>パスワードを表示</value>
+  </data>
+  <data name="Hint.Skip" xml:space="preserve">
+    <value>スキップ</value>
+  </data>
+  <data name="Hint.Space" xml:space="preserve">
+    <value>スペース</value>
+  </data>
+  <data name="Hint.Start" xml:space="preserve">
+    <value>起動</value>
+  </data>
+  <data name="Home.Continue" xml:space="preserve">
+    <value>再開</value>
+  </data>
+  <data name="Home.Empty" xml:space="preserve">
+    <value>ホーム画面が空です。上ボタンを押して設定を開くと、OrbisProのアプリを復元できます。</value>
+  </data>
+  <data name="Home.Functions" xml:space="preserve">
+    <value>機能エリア</value>
+  </data>
+  <data name="Home.OpenApps" xml:space="preserve">
+    <value>実行中のアプリ</value>
+  </data>
+  <data name="Home.OpenFolder" xml:space="preserve">
+    <value>フォルダーを開く</value>
+  </data>
+  <data name="Home.Power" xml:space="preserve">
+    <value>電源</value>
+  </data>
+  <data name="Info.Application" xml:space="preserve">
+    <value>アプリ</value>
+  </data>
+  <data name="Info.Compatibility" xml:space="preserve">
+    <value>互換性</value>
+  </data>
+  <data name="Info.Counting" xml:space="preserve">
+    <value>計算中</value>
+  </data>
+  <data name="Info.Emulator" xml:space="preserve">
+    <value>エミュレーター</value>
+  </data>
+  <data name="Info.Folder" xml:space="preserve">
+    <value>フォルダー</value>
+  </data>
+  <data name="Info.FolderSize" xml:space="preserve">
+    <value>{0}（ファイル数：{1}）</value>
+  </data>
+  <data name="Info.Game" xml:space="preserve">
+    <value>ゲーム</value>
+  </data>
+  <data name="Info.Location" xml:space="preserve">
+    <value>場所</value>
+  </data>
+  <data name="Info.Missing" xml:space="preserve">
+    <value>ファイルが存在しません</value>
+  </data>
+  <data name="Info.Modified" xml:space="preserve">
+    <value>更新日時</value>
+  </data>
+  <data name="Info.Platform" xml:space="preserve">
+    <value>プラットフォーム</value>
+  </data>
+  <data name="Info.Publisher" xml:space="preserve">
+    <value>発行元</value>
+  </data>
+  <data name="Info.Size" xml:space="preserve">
+    <value>サイズ</value>
+  </data>
+  <data name="Info.Status" xml:space="preserve">
+    <value>状態</value>
+  </data>
+  <data name="Info.TitleId" xml:space="preserve">
+    <value>タイトルID</value>
+  </data>
+  <data name="Info.Type" xml:space="preserve">
+    <value>種類</value>
+  </data>
+  <data name="Info.Version" xml:space="preserve">
+    <value>バージョン</value>
+  </data>
+  <data name="Item.AddToFolder" xml:space="preserve">
+    <value>フォルダーに追加</value>
+  </data>
+  <data name="Item.Close" xml:space="preserve">
+    <value>アプリを終了</value>
+  </data>
+  <data name="Item.DeleteFilesText" xml:space="preserve">
+    <value>「{0}」のファイルをごみ箱に移動しますか？
+
+{1}</value>
+  </data>
+  <data name="Item.Emulator" xml:space="preserve">
+    <value>エミュレーターを選択</value>
+  </data>
+  <data name="Item.EmulatorAuto" xml:space="preserve">
+    <value>自動（{0}）</value>
+  </data>
+  <data name="Item.NoUninstaller" xml:space="preserve">
+    <value>「{0}」のアンインストーラーがWindowsにありません。ファイルを削除するには、ファイルブラウザーを使用してください：
+
+{1}</value>
+  </data>
+  <data name="Item.Remove" xml:space="preserve">
+    <value>ライブラリーから削除</value>
+  </data>
+  <data name="Item.RemoveFromFolder" xml:space="preserve">
+    <value>フォルダーから外す</value>
+  </data>
+  <data name="Item.RemoveText" xml:space="preserve">
+    <value>「{0}」をライブラリーから削除しますか？ファイルはPCに残ります。</value>
+  </data>
+  <data name="Item.StillRunning" xml:space="preserve">
+    <value>「{0}」は実行中です。先に終了してください。</value>
+  </data>
+  <data name="Item.Uninstall" xml:space="preserve">
+    <value>アンインストール</value>
+  </data>
+  <data name="Item.UninstallText" xml:space="preserve">
+    <value>「{0}」のアンインストーラーを起動しますか？</value>
+  </data>
+  <data name="Library.AddFolder" xml:space="preserve">
+    <value>バックアップフォルダーを追加</value>
+  </data>
+  <data name="Library.AllPlatforms" xml:space="preserve">
+    <value>すべてのプラットフォーム</value>
+  </data>
+  <data name="Library.Backups" xml:space="preserve">
+    <value>バックアップ</value>
+  </data>
+  <data name="Library.Count" xml:space="preserve">
+    <value>項目数：{0}</value>
+  </data>
+  <data name="Library.Empty" xml:space="preserve">
+    <value>ライブラリーは空です。このPCのゲームを検索するには、オプションを開いてください。</value>
+  </data>
+  <data name="Library.Filter" xml:space="preserve">
+    <value>プラットフォームで絞り込む</value>
+  </data>
+  <data name="Library.FindApps" xml:space="preserve">
+    <value>アプリを検索</value>
+  </data>
+  <data name="Library.FindGames" xml:space="preserve">
+    <value>ゲームを検索</value>
+  </data>
+  <data name="Library.Installed" xml:space="preserve">
+    <value>ライブラリー</value>
+  </data>
+  <data name="Library.ItemOptions" xml:space="preserve">
+    <value>この項目のオプション</value>
+  </data>
+  <data name="Library.NoBackups" xml:space="preserve">
+    <value>ゲームが見つかりません。このフォルダーにゲームをコピーするか、オプションで別のフォルダーを追加してください：
+{0}</value>
+  </data>
+  <data name="Library.RemoveFolder" xml:space="preserve">
+    <value>バックアップフォルダーの登録を解除</value>
+  </data>
+  <data name="Library.SearchAgain" xml:space="preserve">
+    <value>再検索</value>
+  </data>
+  <data name="Network.Address" xml:space="preserve">
+    <value>IPアドレス</value>
+  </data>
+  <data name="Network.AddressV6" xml:space="preserve">
+    <value>IPv6アドレス</value>
+  </data>
+  <data name="Network.Dns" xml:space="preserve">
+    <value>DNSサーバー</value>
+  </data>
+  <data name="Network.Failed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
+  <data name="Network.Gateway" xml:space="preserve">
+    <value>ルーター</value>
+  </data>
+  <data name="Network.Internet" xml:space="preserve">
+    <value>インターネット接続</value>
+  </data>
+  <data name="Network.Mac" xml:space="preserve">
+    <value>MACアドレス</value>
+  </data>
+  <data name="Network.NoAdapter" xml:space="preserve">
+    <value>ネットワークアダプターが接続されていません。</value>
+  </data>
+  <data name="Network.ResponseTime" xml:space="preserve">
+    <value>応答時間</value>
+  </data>
+  <data name="Network.Speed" xml:space="preserve">
+    <value>ダウンロード速度</value>
+  </data>
+  <data name="Network.Testing" xml:space="preserve">
+    <value>診断中</value>
+  </data>
+  <data name="Network.Wifi" xml:space="preserve">
+    <value>Wi-Fi</value>
+  </data>
+  <data name="Network.Works" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="Notifications.Clear" xml:space="preserve">
+    <value>すべて消去</value>
+  </data>
+  <data name="Notifications.Empty" xml:space="preserve">
+    <value>お知らせはありません。</value>
+  </data>
+  <data name="Notifications.Title" xml:space="preserve">
+    <value>お知らせ</value>
+  </data>
+  <data name="Pkg.AddOn" xml:space="preserve">
+    <value>追加コンテンツ</value>
+  </data>
+  <data name="Pkg.Compatibility" xml:space="preserve">
+    <value>互換性：{0}</value>
+  </data>
+  <data name="Pkg.Damaged" xml:space="preserve">
+    <value>パッケージが破損しています。</value>
+  </data>
+  <data name="Pkg.Details" xml:space="preserve">
+    <value>{0}、{1}、バージョン{2}、{3}</value>
+  </data>
+  <data name="Pkg.Game" xml:space="preserve">
+    <value>ゲーム</value>
+  </data>
+  <data name="Pkg.GameMissing" xml:space="preserve">
+    <value>先にゲーム本体（{0}）をインストールしてください。このパッケージに含まれているのは追加データのみです。</value>
+  </data>
+  <data name="Pkg.InUse" xml:space="preserve">
+    <value>「{0}」は使用中です。ゲームと{1}を終了してから、もう一度お試しください。</value>
+  </data>
+  <data name="Pkg.Install" xml:space="preserve">
+    <value>インストール</value>
+  </data>
+  <data name="Pkg.Locked" xml:space="preserve">
+    <value>このパッケージは{0}本体用に暗号化されているため、PCにはインストールできません。</value>
+  </data>
+  <data name="Pkg.NotSupported" xml:space="preserve">
+    <value>これはPS4またはPS5のゲームのパッケージではありません。他のゲーム機のパッケージは、それぞれのエミュレーターでインストールします。</value>
+  </data>
+  <data name="Pkg.Part" xml:space="preserve">
+    <value>このファイルは、分割されたパッケージの一部です。先にすべての部分を1つのファイルに結合してください。</value>
+  </data>
+  <data name="Pkg.Replace" xml:space="preserve">
+    <value>「{0}」はすでにインストールされています。置き換えますか？</value>
+  </data>
+  <data name="Pkg.Searching" xml:space="preserve">
+    <value>確認中</value>
+  </data>
+  <data name="Pkg.Title" xml:space="preserve">
+    <value>PKGインストーラー</value>
+  </data>
+  <data name="Pkg.Unknown" xml:space="preserve">
+    <value>不明</value>
+  </data>
+  <data name="Pkg.Update" xml:space="preserve">
+    <value>アップデート</value>
+  </data>
+  <data name="Player.Aspect" xml:space="preserve">
+    <value>アスペクト比</value>
+  </data>
+  <data name="Player.AudioTrack" xml:space="preserve">
+    <value>音声トラック</value>
+  </data>
+  <data name="Player.Back" xml:space="preserve">
+    <value>10秒戻る</value>
+  </data>
+  <data name="Player.Failed" xml:space="preserve">
+    <value>「{0}」を再生できません。</value>
+  </data>
+  <data name="Player.Forward" xml:space="preserve">
+    <value>10秒進む</value>
+  </data>
+  <data name="Player.NoSubtitles" xml:space="preserve">
+    <value>このビデオには字幕がありません。</value>
+  </data>
+  <data name="Player.NotInstalled" xml:space="preserve">
+    <value>メディアプレーヤーのファイルが不足しています。OrbisProを再インストールしてください。</value>
+  </data>
+  <data name="Player.Pause" xml:space="preserve">
+    <value>一時停止</value>
+  </data>
+  <data name="Player.Play" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="Player.Speed" xml:space="preserve">
+    <value>再生速度</value>
+  </data>
+  <data name="Player.Subtitles" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="Player.Title" xml:space="preserve">
+    <value>メディアプレーヤー</value>
+  </data>
+  <data name="Player.Volume" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="Player.VolumeValue" xml:space="preserve">
+    <value>音量：{0}</value>
+  </data>
+  <data name="Power.EndText" xml:space="preserve">
+    <value>OrbisProと他のすべてのアプリが終了します。</value>
+  </data>
+  <data name="Power.Exit" xml:space="preserve">
+    <value>OrbisProを終了</value>
+  </data>
+  <data name="Power.Restart" xml:space="preserve">
+    <value>PCを再起動</value>
+  </data>
+  <data name="Power.ShutDown" xml:space="preserve">
+    <value>PCをシャットダウン</value>
+  </data>
+  <data name="Power.Sleep" xml:space="preserve">
+    <value>スリープ</value>
+  </data>
+  <data name="Power.SleepText" xml:space="preserve">
+    <value>PCをスリープ状態にしますか？</value>
+  </data>
+  <data name="Scan.AppsFound" xml:space="preserve">
+    <value>{0}件のアプリが見つかりました。追加するアプリを選択してください。</value>
+  </data>
+  <data name="Scan.AppsRunning" xml:space="preserve">
+    <value>インストール済みのアプリを検索中</value>
+  </data>
+  <data name="Scan.AppsTitle" xml:space="preserve">
+    <value>アプリ</value>
+  </data>
+  <data name="Scan.Folder" xml:space="preserve">
+    <value>検索中：{0}</value>
+  </data>
+  <data name="Scan.GamesFound" xml:space="preserve">
+    <value>{0}本のゲームが見つかりました。選択したゲームがライブラリーに追加されます。</value>
+  </data>
+  <data name="Scan.GamesRunning" xml:space="preserve">
+    <value>インストール済みのゲームを検索中</value>
+  </data>
+  <data name="Scan.GamesTitle" xml:space="preserve">
+    <value>ゲーム</value>
+  </data>
+  <data name="Scan.NoApps" xml:space="preserve">
+    <value>新しいアプリは見つかりませんでした。</value>
+  </data>
+  <data name="Scan.NoGames" xml:space="preserve">
+    <value>新しいゲームは見つかりませんでした。</value>
+  </data>
+  <data name="Settings.AppsRestored" xml:space="preserve">
+    <value>復元したアプリ：{0}件</value>
+  </data>
+  <data name="Settings.Audio" xml:space="preserve">
+    <value>オーディオ</value>
+  </data>
+  <data name="Settings.AudioLanguage" xml:space="preserve">
+    <value>音声トラックの言語</value>
+  </data>
+  <data name="Settings.Background" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Settings.BackgroundAnimation" xml:space="preserve">
+    <value>背景アニメーション</value>
+  </data>
+  <data name="Settings.BackgroundMusic" xml:space="preserve">
+    <value>BGM</value>
+  </data>
+  <data name="Settings.BackgroundPage" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Settings.Bluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="Settings.ButtonLayout" xml:space="preserve">
+    <value>ボタンのアイコン</value>
+  </data>
+  <data name="Settings.ButtonLayoutText" xml:space="preserve">
+    <value>「自動」にすると、使用中のコントローラーのボタンが表示されます。</value>
+  </data>
+  <data name="Settings.Change" xml:space="preserve">
+    <value>変更</value>
+  </data>
+  <data name="Settings.CustomBackground" xml:space="preserve">
+    <value>カスタム背景</value>
+  </data>
+  <data name="Settings.CustomBackgroundText" xml:space="preserve">
+    <value>ビデオまたは画像を選択します。</value>
+  </data>
+  <data name="Settings.Display" xml:space="preserve">
+    <value>ディスプレイ</value>
+  </data>
+  <data name="Settings.DownloadFolder" xml:space="preserve">
+    <value>ダウンロードフォルダー</value>
+  </data>
+  <data name="Settings.DownloadFolderText" xml:space="preserve">
+    <value>システムソフトウェアと、Webブラウザーでダウンロードしたファイルの保存先です。</value>
+  </data>
+  <data name="Settings.EmulatorRunning" xml:space="preserve">
+    <value>{0}は実行中です。終了してから設定を変更してください。</value>
+  </data>
+  <data name="Settings.EmulatorTitle" xml:space="preserve">
+    <value>{0}エミュレーター（{1}）</value>
+  </data>
+  <data name="Settings.Emulators" xml:space="preserve">
+    <value>エミュレーター</value>
+  </data>
+  <data name="Settings.FileDamaged" xml:space="preserve">
+    <value>{0}の設定ファイルが破損しています。新しい設定で始めますか？ 古いファイルは{1}として残ります。</value>
+  </data>
+  <data name="Settings.GameBackgrounds" xml:space="preserve">
+    <value>ゲームの背景</value>
+  </data>
+  <data name="Settings.GameBackgroundsText" xml:space="preserve">
+    <value>選択中のゲームの背景をホーム画面に表示します。</value>
+  </data>
+  <data name="Settings.GamepadTester" xml:space="preserve">
+    <value>コントローラーのテスト</value>
+  </data>
+  <data name="Settings.GamepadTesterText" xml:space="preserve">
+    <value>すべてのボタン、スティック、トリガーの入力を表示します。</value>
+  </data>
+  <data name="Settings.Gamepads" xml:space="preserve">
+    <value>コントローラーの設定</value>
+  </data>
+  <data name="Settings.HardwareDecoding" xml:space="preserve">
+    <value>GPUでビデオをデコード</value>
+  </data>
+  <data name="Settings.HardwareDecodingText" xml:space="preserve">
+    <value>ビデオの映像が乱れるときは、オフにしてください。</value>
+  </data>
+  <data name="Settings.Internet" xml:space="preserve">
+    <value>ネットワーク接続</value>
+  </data>
+  <data name="Settings.InternetFailed" xml:space="preserve">
+    <value>Windowsでネットワークアダプターを切り替えられませんでした。</value>
+  </data>
+  <data name="Settings.InternetOff" xml:space="preserve">
+    <value>すべてのネットワークアダプターをオフにしますか？ダウンロードとオンラインゲームは中断されます。</value>
+  </data>
+  <data name="Settings.InternetText" xml:space="preserve">
+    <value>PCのネットワークアダプターをオンまたはオフにします。</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="Settings.LanguageAuto" xml:space="preserve">
+    <value>自動（Windows）</value>
+  </data>
+  <data name="Settings.Mute" xml:space="preserve">
+    <value>ミュート</value>
+  </data>
+  <data name="Settings.NavigationSounds" xml:space="preserve">
+    <value>操作音</value>
+  </data>
+  <data name="Settings.NavigationSoundsText" xml:space="preserve">
+    <value>メニューを操作したときの音です。</value>
+  </data>
+  <data name="Settings.Network" xml:space="preserve">
+    <value>ネットワーク</value>
+  </data>
+  <data name="Settings.NetworkStatus" xml:space="preserve">
+    <value>接続状況</value>
+  </data>
+  <data name="Settings.NetworkTest" xml:space="preserve">
+    <value>インターネット接続を診断</value>
+  </data>
+  <data name="Settings.NoFile" xml:space="preserve">
+    <value>設定はまだありません</value>
+  </data>
+  <data name="Settings.NoFileText" xml:space="preserve">
+    <value>{0}を一度開いてください。エミュレーターの設定が作成されます。</value>
+  </data>
+  <data name="Settings.NotInstalled" xml:space="preserve">
+    <value>未インストール</value>
+  </data>
+  <data name="Settings.NotSaved" xml:space="preserve">
+    <value>設定を保存できませんでした。
+
+{0}</value>
+  </data>
+  <data name="Settings.NotificationTime" xml:space="preserve">
+    <value>お知らせの表示時間</value>
+  </data>
+  <data name="Settings.NotificationTimeText" xml:space="preserve">
+    <value>お知らせが消えるまでの時間です。</value>
+  </data>
+  <data name="Settings.Notifications" xml:space="preserve">
+    <value>お知らせ</value>
+  </data>
+  <data name="Settings.NotificationsOff" xml:space="preserve">
+    <value>お知らせをオフにする</value>
+  </data>
+  <data name="Settings.NumberRange" xml:space="preserve">
+    <value>{0}から{1}までの数値を入力してください。</value>
+  </data>
+  <data name="Settings.OpenEmulator" xml:space="preserve">
+    <value>{0}を開く</value>
+  </data>
+  <data name="Settings.OpenEmulatorText" xml:space="preserve">
+    <value>エミュレーターのウィンドウを開きます。コントローラーの設定などに使用します。</value>
+  </data>
+  <data name="Settings.PlayNext" xml:space="preserve">
+    <value>次のビデオを自動再生</value>
+  </data>
+  <data name="Settings.PlayNextText" xml:space="preserve">
+    <value>フォルダー内の次のビデオを続けて再生します。</value>
+  </data>
+  <data name="Settings.PollingInterval" xml:space="preserve">
+    <value>コントローラー{0}のポーリング間隔</value>
+  </data>
+  <data name="Settings.PollingIntervalText" xml:space="preserve">
+    <value>入力を読み取る間隔です。値が小さいほど反応が速くなります。</value>
+  </data>
+  <data name="Settings.PreferredEmulators" xml:space="preserve">
+    <value>優先するエミュレーター</value>
+  </data>
+  <data name="Settings.PreferredEmulatorsText" xml:space="preserve">
+    <value>複数のエミュレーターで遊べるゲームを、どのエミュレーターで起動するか設定します。</value>
+  </data>
+  <data name="Settings.PreferredNone" xml:space="preserve">
+    <value>どのゲーム機も、インストール済みのエミュレーターは1つだけです。</value>
+  </data>
+  <data name="Settings.Resolution" xml:space="preserve">
+    <value>OrbisProの解像度</value>
+  </data>
+  <data name="Settings.ResolutionText" xml:space="preserve">
+    <value>解像度を固定すると、OrbisProは画面中央のウィンドウに表示されます。</value>
+  </data>
+  <data name="Settings.RestoreApps" xml:space="preserve">
+    <value>OrbisProのアプリを復元</value>
+  </data>
+  <data name="Settings.RestoreAppsText" xml:space="preserve">
+    <value>Webブラウザーなど、ホーム画面から削除したアプリを元に戻します。</value>
+  </data>
+  <data name="Settings.RetroConsoles" xml:space="preserve">
+    <value>レトロゲーム</value>
+  </data>
+  <data name="Settings.SetupEmulators" xml:space="preserve">
+    <value>エミュレーターのセットアップ</value>
+  </data>
+  <data name="Settings.SetupEmulatorsText" xml:space="preserve">
+    <value>エミュレーターとそのアップデートをインストールします。足りないBIOSファイルとシステムソフトウェアも確認できます。</value>
+  </data>
+  <data name="Settings.SubtitleLanguage" xml:space="preserve">
+    <value>字幕の言語</value>
+  </data>
+  <data name="Settings.System" xml:space="preserve">
+    <value>システム</value>
+  </data>
+  <data name="Settings.Toggle" xml:space="preserve">
+    <value>オン／オフ</value>
+  </data>
+  <data name="Settings.Update" xml:space="preserve">
+    <value>アップデートを確認</value>
+  </data>
+  <data name="Settings.User" xml:space="preserve">
+    <value>ユーザー</value>
+  </data>
+  <data name="Settings.Username" xml:space="preserve">
+    <value>ユーザー名</value>
+  </data>
+  <data name="Settings.UsernameText" xml:space="preserve">
+    <value>ホーム画面に表示される名前です。</value>
+  </data>
+  <data name="Settings.Version" xml:space="preserve">
+    <value>現在のバージョン：{0}</value>
+  </data>
+  <data name="Settings.Video" xml:space="preserve">
+    <value>ビデオ</value>
+  </data>
+  <data name="Settings.Volume" xml:space="preserve">
+    <value>システム音量</value>
+  </data>
+  <data name="Settings.VolumeText" xml:space="preserve">
+    <value>左右のボタンでWindowsの音量を変更します。</value>
+  </data>
+  <data name="Settings.Wifi" xml:space="preserve">
+    <value>Wi-Fi</value>
+  </data>
+  <data name="Setup.Begin" xml:space="preserve">
+    <value>OrbisProのセットアップ手順：</value>
+  </data>
+  <data name="Setup.Controls" xml:space="preserve">
+    <value>キーボード：矢印キー、Enter（決定）、Esc（戻る）、F2（オプション）
+コントローラー：方向キー、×ボタン／Aボタン（決定）、○ボタン／Bボタン（戻る）
+マウス：左ボタン（決定）、右ボタン（戻る）</value>
+  </data>
+  <data name="Setup.Language" xml:space="preserve">
+    <value>どの言語を使用しますか？</value>
+  </data>
+  <data name="Setup.StepApps" xml:space="preserve">
+    <value>インストール済みのアプリを追加</value>
+  </data>
+  <data name="Setup.StepCustomize" xml:space="preserve">
+    <value>OrbisProをカスタマイズ</value>
+  </data>
+  <data name="Setup.StepGames" xml:space="preserve">
+    <value>インストール済みのゲームを追加</value>
+  </data>
+  <data name="Setup.StepUpdate" xml:space="preserve">
+    <value>アップデートを確認</value>
+  </data>
+  <data name="Setup.Welcome" xml:space="preserve">
+    <value>OrbisProへようこそ</value>
+  </data>
+  <data name="Start.BiosMissing" xml:space="preserve">
+    <value>{0}にはBIOSファイル（{1}など）が必要です。次のフォルダーにコピーしてください：
+
+{2}</value>
+  </data>
+  <data name="Start.ChoosePlatform" xml:space="preserve">
+    <value>どのゲーム機のゲームですか？</value>
+  </data>
+  <data name="Start.CloseText" xml:space="preserve">
+    <value>「{0}」がまだ実行中です。終了して「{1}」を起動しますか？保存していない進行状況は失われます。</value>
+  </data>
+  <data name="Start.CloseTitle" xml:space="preserve">
+    <value>「{0}」を終了</value>
+  </data>
+  <data name="Start.ClosedQuickly" xml:space="preserve">
+    <value>起動直後に終了しました</value>
+  </data>
+  <data name="Start.EmulatorMissing" xml:space="preserve">
+    <value>{0}はインストールされていません。エミュレーターを次のフォルダーにコピーしてください：
+
+{1}
+
+ダウンロード：{2}</value>
+  </data>
+  <data name="Start.EmulatorStopped" xml:space="preserve">
+    <value>エラーが発生したため、{0}が終了しました。</value>
+  </data>
+  <data name="Start.EmulatorStoppedOther" xml:space="preserve">
+    <value>エラーが発生したため、{0}が終了しました。ゲームのオプションで別のエミュレーターを選択できます。</value>
+  </data>
+  <data name="Start.Failed" xml:space="preserve">
+    <value>Windowsがプログラムを起動できませんでした。
+
+{0}</value>
+  </data>
+  <data name="Start.FileMissing" xml:space="preserve">
+    <value>ファイルが存在しません：
+
+{0}
+
+この項目をライブラリーから削除するには、オプションを開いてください。</value>
+  </data>
+  <data name="Start.FilesMissing" xml:space="preserve">
+    <value>{0}には次のファイルが必要です：{1}
+
+次のフォルダーにコピーしてください：
+{2}</value>
+  </data>
+  <data name="Start.FirmwareMissing" xml:space="preserve">
+    <value>{1}には{0}のシステムソフトウェアが必要です。設定からインストールしてください：エミュレーター &gt; エミュレーターのセットアップ &gt; {1}</value>
+  </data>
+  <data name="Start.FolderLocked" xml:space="preserve">
+    <value>OrbisProのフォルダーに書き込めません：
+{0}
+
+{1}</value>
+  </data>
+  <data name="Start.Installing" xml:space="preserve">
+    <value>ゲームをインストールしています。この処理は初回のみで、数分かかることがあります。</value>
+  </data>
+  <data name="Start.MegaCdBiosMissing" xml:space="preserve">
+    <value>{0}にはMega CDのBIOSが必要です。エミュレーターの設定で{0}を開き、Options &gt; Set Config &gt; Sega CDでBIOSファイルを選択してください。</value>
+  </data>
+  <data name="Start.MemoryLow" xml:space="preserve">
+    <value>{0}には{1}の空きメモリが必要ですが、空きは{2}しかありません。ほかのプログラムを閉じるか、Windowsのページングファイルを大きくしてください。</value>
+  </data>
+  <data name="Start.Ps3DiscKeyMissing" xml:space="preserve">
+    <value>PS3のディスクは暗号化されているため、RPCS3にはこのディスクの復号キーが必要です。.dkeyファイルまたは.keyファイルを次のフォルダーにコピーしてください：
+
+{0}</value>
+  </data>
+  <data name="Start.Ps3KeyMissing" xml:space="preserve">
+    <value>このPS3ディスクのコピーは暗号化されているため、RPCS3には復号キーが必要です。ファイル「{0}.dkey」を、ディスクイメージと同じ場所、または次のフォルダーにコピーしてください：
+
+{1}</value>
+  </data>
+  <data name="Start.RenameFile" xml:space="preserve">
+    <value>ファイル名「{0}」に、エミュレーターが対応していない文字が含まれています。ファイル名を変更してください。</value>
+  </data>
+  <data name="Start.SaturnVersion" xml:space="preserve">
+    <value>SaturnのゲームにはMednafen 1.21以降が必要です。次のフォルダーにある古いバージョンを置き換えてください：
+
+{0}
+
+ダウンロード：{1}</value>
+  </data>
+  <data name="Start.UnknownPlatform" xml:space="preserve">
+    <value>{0}のエミュレーターはありません。</value>
+  </data>
+  <data name="Start.VisualCppMissing" xml:space="preserve">
+    <value>{0}にはMicrosoftのVisual C++ランタイムが必要です。次のファイルをダウンロードしてインストールしてください：
+
+{1}</value>
+  </data>
+  <data name="Switcher.CloseText" xml:space="preserve">
+    <value>「{0}」を終了しますか？保存していないデータは失われます。</value>
+  </data>
+  <data name="Switcher.Empty" xml:space="preserve">
+    <value>他に実行中のアプリはありません。</value>
+  </data>
+  <data name="Switcher.Protected" xml:space="preserve">
+    <value>Windowsによって保護されています</value>
+  </data>
+  <data name="Switcher.Switch" xml:space="preserve">
+    <value>切り替え</value>
+  </data>
+  <data name="Switcher.Title" xml:space="preserve">
+    <value>実行中のアプリ</value>
+  </data>
+  <data name="Task.CancelText" xml:space="preserve">
+    <value>「{0}」をキャンセルしますか？</value>
+  </data>
+  <data name="Task.Cancelled" xml:space="preserve">
+    <value>キャンセル済み</value>
+  </data>
+  <data name="Task.Completed" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="Task.Continue" xml:space="preserve">
+    <value>処理を続ける</value>
+  </data>
+  <data name="Task.DriveFull" xml:space="preserve">
+    <value>ドライブ{0}の空き容量が足りません（必要：{1}、空き：{2}）。</value>
+  </data>
+  <data name="Task.EndAll" xml:space="preserve">
+    <value>キャンセルして終了</value>
+  </data>
+  <data name="Task.EndAllText" xml:space="preserve">
+    <value>コピー、ダウンロード、またはインストールがまだ実行中です。キャンセルしますか？</value>
+  </data>
+  <data name="Task.Failed" xml:space="preserve">
+    <value>失敗：{0}</value>
+  </data>
+  <data name="Task.Hide" xml:space="preserve">
+    <value>バックグラウンドで続行</value>
+  </data>
+  <data name="Task.NoAnswer" xml:space="preserve">
+    <value>サーバーが応答しません。</value>
+  </data>
+  <data name="Task.NoConnection" xml:space="preserve">
+    <value>サーバーとの接続が切れました。インターネット接続を確認してください。</value>
+  </data>
+  <data name="Task.Preparing" xml:space="preserve">
+    <value>準備中</value>
+  </data>
+  <data name="Task.Progress" xml:space="preserve">
+    <value>{0} / {1}</value>
+  </data>
+  <data name="Task.Reconnecting" xml:space="preserve">
+    <value>接続が切れたため、再試行中</value>
+  </data>
+  <data name="Task.Remaining" xml:space="preserve">
+    <value>残り{0}</value>
+  </data>
+  <data name="Task.ServerError" xml:space="preserve">
+    <value>サーバーがエラー{0}を返しました。</value>
+  </data>
+  <data name="Task.WrongSize" xml:space="preserve">
+    <value>ファイルが不完全です（本来：{1}バイト、実際：{0}バイト）。</value>
+  </data>
+  <data name="Tester.Battery" xml:space="preserve">
+    <value>バッテリー：{0}</value>
+  </data>
+  <data name="Tester.Charging" xml:space="preserve">
+    <value>バッテリー：{0}（充電中）</value>
+  </data>
+  <data name="Tester.Close" xml:space="preserve">
+    <value>この画面を閉じるには、○ボタンと□ボタン（BとX）を同時に1秒間押し続けてください。</value>
+  </data>
+  <data name="Tester.NoGamepad" xml:space="preserve">
+    <value>USBケーブルまたはBluetoothでコントローラーを接続してください。</value>
+  </data>
+  <data name="Unit.B" xml:space="preserve">
+    <value>{0} B</value>
+  </data>
+  <data name="Unit.GB" xml:space="preserve">
+    <value>{0} GB</value>
+  </data>
+  <data name="Unit.Hz" xml:space="preserve">
+    <value>{0} Hz</value>
+  </data>
+  <data name="Unit.KB" xml:space="preserve">
+    <value>{0} KB</value>
+  </data>
+  <data name="Unit.MB" xml:space="preserve">
+    <value>{0} MB</value>
+  </data>
+  <data name="Unit.MHz" xml:space="preserve">
+    <value>{0} MHz</value>
+  </data>
+  <data name="Unit.Mbit" xml:space="preserve">
+    <value>{0} Mbps</value>
+  </data>
+  <data name="Unit.PerSecond" xml:space="preserve">
+    <value>{0}/秒</value>
+  </data>
+  <data name="Unit.Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="Unit.TB" xml:space="preserve">
+    <value>{0} TB</value>
+  </data>
+  <data name="Unit.ms" xml:space="preserve">
+    <value>{0} ms</value>
+  </data>
+  <data name="Unit.px" xml:space="preserve">
+    <value>{0} px</value>
+  </data>
+  <data name="Unit.s" xml:space="preserve">
+    <value>{0}秒</value>
+  </data>
+  <data name="Update.Available" xml:space="preserve">
+    <value>OrbisPro {0}にアップデートできます</value>
+  </data>
+  <data name="Update.CheckAgain" xml:space="preserve">
+    <value>もう一度確認</value>
+  </data>
+  <data name="Update.Checking" xml:space="preserve">
+    <value>アップデートを確認中</value>
+  </data>
+  <data name="Update.Damaged" xml:space="preserve">
+    <value>ダウンロードしたデータが破損しています。もう一度お試しください。</value>
+  </data>
+  <data name="Update.Downloading" xml:space="preserve">
+    <value>OrbisPro {0}をインストールしています。完了後、OrbisProが再起動します。</value>
+  </data>
+  <data name="Update.Failed" xml:space="preserve">
+    <value>アップデートをインストールできませんでした。
+
+{0}</value>
+  </data>
+  <data name="Update.InUse" xml:space="preserve">
+    <value>前回のアップデートのファイルがまだ使用中です。OrbisProを再起動してから、もう一度お試しください。</value>
+  </data>
+  <data name="Update.Incomplete" xml:space="preserve">
+    <value>一部のファイルが別のプログラムによってロックされているため、以前のバージョンを完全には復元できませんでした。OrbisProを終了し、OrbisProのフォルダーにあるOrbisProUpdate.exeを起動してください。</value>
+  </data>
+  <data name="Update.Install" xml:space="preserve">
+    <value>アップデートをインストール</value>
+  </data>
+  <data name="Update.NotReady" xml:space="preserve">
+    <value>新しいバージョンは現在公開作業中です。数分後にもう一度お試しください。</value>
+  </data>
+  <data name="Update.NotStarted" xml:space="preserve">
+    <value>OrbisProはアップデートされましたが、再起動できませんでした。手動で起動してください。</value>
+  </data>
+  <data name="Update.Offline" xml:space="preserve">
+    <value>アップデートサーバーに接続できません。インターネット接続を確認してください。</value>
+  </data>
+  <data name="Update.Runtime" xml:space="preserve">
+    <value>Microsoftの.NET Desktop Runtime {0}をインストールしています。完了後、OrbisProが再起動します。</value>
+  </data>
+  <data name="Update.RuntimeFailed" xml:space="preserve">
+    <value>.NET Desktop Runtimeをインストールできませんでした（エラー{0}）。</value>
+  </data>
+  <data name="Update.UpToDate" xml:space="preserve">
+    <value>OrbisPro {0}は最新バージョンです。</value>
+  </data>
+  <data name="Update.UpdaterRunning" xml:space="preserve">
+    <value>OrbisProUpdate.exeが実行中です。終了するまでお待ちください。</value>
+  </data>
+  <data name="Viewer.Failed" xml:space="preserve">
+    <value>Windowsはこの画像を表示できません。</value>
+  </data>
+  <data name="Viewer.HideBars" xml:space="preserve">
+    <value>バーを隠す</value>
+  </data>
+  <data name="Viewer.Rotate" xml:space="preserve">
+    <value>回転</value>
+  </data>
+  <data name="Viewer.ZoomIn" xml:space="preserve">
+    <value>拡大</value>
+  </data>
+  <data name="Viewer.ZoomOut" xml:space="preserve">
+    <value>縮小</value>
+  </data>
+  <data name="Wifi.Blocked" xml:space="preserve">
+    <value>Wi-Fiネットワークを表示するには、Windowsで位置情報の使用を許可する必要があります。Windowsの設定で「位置情報サービス」と「デスクトップ アプリに位置情報へのアクセスを許可する」をオンにしてから、もう一度検索してください。</value>
+  </data>
+  <data name="Wifi.Connect" xml:space="preserve">
+    <value>接続</value>
+  </data>
+  <data name="Wifi.Connected" xml:space="preserve">
+    <value>接続済み</value>
+  </data>
+  <data name="Wifi.Disconnect" xml:space="preserve">
+    <value>切断</value>
+  </data>
+  <data name="Wifi.DisconnectText" xml:space="preserve">
+    <value>「{0}」との接続を切断しますか？</value>
+  </data>
+  <data name="Wifi.Failed" xml:space="preserve">
+    <value>接続できませんでした。</value>
+  </data>
+  <data name="Wifi.Forget" xml:space="preserve">
+    <value>ネットワークを削除</value>
+  </data>
+  <data name="Wifi.ForgetText" xml:space="preserve">
+    <value>「{0}」の保存済みパスワードを削除しますか？</value>
+  </data>
+  <data name="Wifi.NoAdapter" xml:space="preserve">
+    <value>このPCにはWi-Fiアダプターがありません。</value>
+  </data>
+  <data name="Wifi.NoNetworks" xml:space="preserve">
+    <value>ネットワークが見つかりません。</value>
+  </data>
+  <data name="Wifi.NotSupported" xml:space="preserve">
+    <value>このネットワークに接続するには、パスワード以外の情報も必要です。一度、Windowsの設定から接続してください。</value>
+  </data>
+  <data name="Wifi.Off" xml:space="preserve">
+    <value>Wi-Fiがオフになっています。</value>
+  </data>
+  <data name="Wifi.Open" xml:space="preserve">
+    <value>セキュリティ保護なし</value>
+  </data>
+  <data name="Wifi.OpenLocation" xml:space="preserve">
+    <value>Windowsの設定を開く</value>
+  </data>
+  <data name="Wifi.Password" xml:space="preserve">
+    <value>「{0}」のパスワード</value>
+  </data>
+  <data name="Wifi.RadioFailed" xml:space="preserve">
+    <value>Wi-Fiのオン／オフを切り替えられませんでした。PCのワイヤレススイッチまたは機内モードを確認してください。</value>
+  </data>
+  <data name="Wifi.Saved" xml:space="preserve">
+    <value>保存済み</value>
+  </data>
+  <data name="Wifi.Search" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="Wifi.Secured" xml:space="preserve">
+    <value>セキュリティ保護あり</value>
+  </data>
+  <data name="Wifi.TurnOff" xml:space="preserve">
+    <value>オフにする</value>
+  </data>
+  <data name="Wifi.TurnOn" xml:space="preserve">
+    <value>オンにする</value>
+  </data>
+  <data name="Wifi.WrongPassword" xml:space="preserve">
+    <value>接続できませんでした。パスワードを確認してください。</value>
+  </data>
+</root>

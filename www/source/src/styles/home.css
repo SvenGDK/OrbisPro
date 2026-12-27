@@ -1,0 +1,753 @@
+@layer reset, base, parts, pages;
+
+/* Home page: tour, pictures, small game, consoles and gamepad test. */
+
+@layer pages {
+  /* ---------- Tour ---------- */
+
+  .hero {
+    --selected: 0;
+    --size: clamp(5.25rem, 10vw, 9.25rem);
+    --large: calc(var(--size) * 1.65);
+    --strip: calc(var(--large) * 0.2);
+    --gap: clamp(0.35rem, 0.6vw, 0.55rem);
+
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    min-block-size: min(100svh, 56rem);
+    padding-block-start: calc(var(--header) + clamp(1.5rem, 5vh, 3.75rem));
+    background: #090b16;
+    color: var(--text);
+    overflow: clip;
+    touch-action: pan-y pinch-zoom;
+  }
+
+  .hero-pictures {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    /* Shades keep the text readable, as on the Home screen. */
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(rgb(5 7 20 / 0.62), rgb(5 7 20 / 0.12) 55%, transparent 70%),
+        linear-gradient(calc(90deg * var(--dir)), rgb(5 7 20 / 0.86), rgb(5 7 20 / 0.66) 42%, transparent 78%),
+        linear-gradient(transparent 78%, rgb(5 7 20 / 0.78));
+      opacity: 0;
+      transition: opacity 0.45s;
+    }
+
+    &:not(:has(.hero-picture:first-child.active))::after {
+      opacity: 1;
+    }
+  }
+
+  /* On a phone in landscape, the text also lies on the bright waves. */
+  @media (width < 64rem) and (orientation: landscape) {
+    .hero .waves::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(calc(90deg * var(--dir)), rgb(9 11 22 / 0.8) 20%, rgb(9 11 22 / 0.66) 80%, rgb(9 11 22 / 0.3));
+    }
+  }
+
+  .hero-picture {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.45s;
+
+    &.active {
+      opacity: 1;
+    }
+
+    &:not(.active, .needed) {
+      display: none;
+    }
+
+    & img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+      object-position: 72% 100%;
+    }
+  }
+
+  .hero-tiles {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--gap);
+    block-size: calc(var(--large) + var(--strip));
+    margin-inline-start: var(--edge);
+    transform: translateX(calc(var(--selected) * -1 * var(--dir) * (var(--size) + var(--gap))));
+    transition: transform 0.24s var(--ease);
+  }
+
+  .hero-tile {
+    position: relative;
+    flex: none;
+    inline-size: var(--size);
+    transition: inline-size 0.24s var(--ease);
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: -5px;
+      border: 3px solid #fff;
+      box-shadow: 0 0 14px rgb(255 255 255 / 0.7), inset 0 0 8px rgb(255 255 255 / 0.55);
+      opacity: 0;
+    }
+
+    &[aria-selected="true"] {
+      inline-size: var(--large);
+      z-index: 1;
+
+      &::after {
+        opacity: 1;
+      }
+
+      & .hero-tile-action {
+        display: grid;
+      }
+    }
+
+    &:focus-visible {
+      outline: none;
+    }
+
+    &:focus-visible::after {
+      opacity: 1;
+      border-color: #8db8ff;
+    }
+
+    &:hover:not([aria-selected="true"]) .hero-tile-picture {
+      filter: brightness(1.18);
+    }
+  }
+
+  .hero-tile-picture {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    background: linear-gradient(#00298c, #001b5c);
+
+    & :is(picture, img) {
+      inline-size: 100%;
+    }
+
+    & svg {
+      inline-size: 82%;
+      color: #e6ecfb;
+    }
+  }
+
+  .hero-tile-action {
+    display: none;
+    place-items: center;
+    block-size: var(--strip);
+    background: rgb(0 0 0 / 0.72);
+    color: #fff;
+    font-size: clamp(0.95rem, 1.5vw, 1.35rem);
+    font-weight: 350;
+    line-height: 1.2;
+  }
+
+  /* All texts share one place, so nothing moves when the tile changes. */
+  .hero-panels {
+    display: grid;
+    flex: 1;
+    align-content: start;
+    padding: 1.6rem var(--edge) 2rem;
+  }
+
+  .hero-panel {
+    grid-area: 1 / 1;
+    max-inline-size: 60rem;
+    visibility: hidden;
+    opacity: 0;
+
+    &.active {
+      visibility: visible;
+      opacity: 1;
+      transition: opacity 0.3s 0.05s;
+    }
+  }
+
+  .hero-detail {
+    color: var(--text-soft);
+    font-size: 1.0625rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.1rem, 1.2rem + 3.4vw, 4rem);
+    font-weight: 250;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-block: 0.15rem 0.9rem;
+  }
+
+  .hero-text {
+    max-inline-size: 39rem;
+    font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+    line-height: 1.6;
+    margin-block-end: 1.75rem;
+  }
+
+  @media (width >= 48rem) {
+    /* The title begins beside the selected tile, as in OrbisPro. */
+    .hero-panels {
+      margin-block-start: calc(-1 * (var(--large) + var(--strip) - var(--size)));
+      margin-inline-start: calc(var(--large) + 2.2 * var(--gap));
+      padding-block-start: 1.35rem;
+      pointer-events: none;
+
+      & a {
+        pointer-events: auto;
+      }
+    }
+  }
+
+  .hero-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.25rem 2rem;
+    padding: 0.5rem var(--edge) 0.9rem;
+    font-size: 1rem;
+  }
+
+  .hero-steps {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+
+    & button:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+  }
+
+  @media (width < 48rem) {
+    .hero-foot {
+      justify-content: center;
+      text-align: center;
+      padding-block-end: 1.5rem;
+    }
+
+    .hero-picture img {
+      object-position: 69% 100%;
+    }
+
+    .hero-pictures::after {
+      background: linear-gradient(rgb(5 7 20 / 0.55), rgb(5 7 20 / 0.72) 45%, rgb(5 7 20 / 0.72) 80%, rgb(5 7 20 / 0.5));
+    }
+
+    .hero .actions .button {
+      flex: 1 1 100%;
+    }
+  }
+
+  /* ---------- Row of pictures ---------- */
+
+  .film {
+    display: flex;
+    gap: clamp(1rem, 2vw, 1.75rem);
+    margin: 2rem calc(-1 * var(--edge)) 0;
+    padding: 8px var(--edge) 1.25rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--edge);
+    list-style: none;
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-strong) transparent;
+
+    & li {
+      flex: none;
+      inline-size: min(86vw, 51rem);
+      scroll-snap-align: start;
+    }
+
+    & figcaption {
+      margin-block-start: 1rem;
+      color: var(--text-soft);
+    }
+
+    & strong {
+      color: var(--text);
+      font-weight: 600;
+      margin-inline-end: 0.35rem;
+    }
+  }
+
+  /* ---------- Leave and continue ---------- */
+
+  .side-by-side {
+    display: grid;
+    gap: 2rem clamp(2rem, 5vw, 5rem);
+
+    @media (width >= 68rem) {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+      align-items: center;
+    }
+  }
+
+  .demo-screen {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    container-type: inline-size;
+    color: #fff;
+    user-select: none;
+    outline-offset: 4px;
+
+    & canvas {
+      inline-size: 100%;
+      block-size: 100%;
+      touch-action: manipulation;
+      cursor: pointer;
+    }
+  }
+
+  .demo-lights {
+    position: absolute;
+    inset-block: 3.5cqi auto;
+    inset-inline: 4cqi auto;
+    font-size: clamp(0.95rem, 2.6cqi, 1.5rem);
+    text-shadow: 0 1px 4px rgb(0 0 0 / 0.7);
+
+    .demo:not([data-state="running"]) & {
+      visibility: hidden;
+    }
+  }
+
+  /* The waiting game stays visible behind the Home screen. */
+  .demo-home {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgb(5 7 20 / 0.72), rgb(5 7 20 / 0.42));
+    transition: opacity 0.24s, visibility 0s, scale 0.24s var(--ease);
+
+    /* Hidden after the movement, but visible at once on the way back. Otherwise the tile cannot get the focus. */
+    .demo[data-state="running"] & {
+      visibility: hidden;
+      opacity: 0;
+      scale: 1.04;
+      transition-delay: 0s, 0.24s, 0s;
+    }
+  }
+
+  .demo-status {
+    position: absolute;
+    inset: 3.6cqi 5cqi auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: max(0.75rem, 1.7cqi);
+  }
+
+  .demo-tiles {
+    position: absolute;
+    inset-block: 10.5cqi auto;
+    inset-inline: 3.9cqi auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.55cqi;
+  }
+
+  .demo-other {
+    inline-size: 10.4cqi;
+    flex: none;
+
+    & img {
+      inline-size: 100%;
+    }
+  }
+
+  .demo-tile {
+    position: relative;
+    inline-size: 17.2cqi;
+    flex: none;
+
+    & > .demo-face {
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      aspect-ratio: 1;
+      background: linear-gradient(#00298c, #001b5c);
+      font-size: 1.9cqi;
+
+      & .icon {
+        inline-size: 8.5cqi;
+        block-size: 8.5cqi;
+      }
+    }
+
+    & > span:not(.demo-face) {
+      display: grid;
+      place-items: center;
+      min-block-size: 3.8cqi;
+      background: rgb(0 0 0 / 0.75);
+      color: #fff;
+      font-size: max(0.875rem, 1.75cqi);
+      line-height: 1.5;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: -0.35cqi;
+      border: max(2px, 0.22cqi) solid #fff;
+      box-shadow: 0 0 1.2cqi rgb(255 255 255 / 0.7), inset 0 0 0.7cqi rgb(255 255 255 / 0.55);
+    }
+
+    &:hover > span:not(.demo-face),
+    &:focus-visible > span:not(.demo-face) {
+      background: #1759d8;
+    }
+
+    &:focus-visible {
+      outline: none;
+    }
+  }
+
+  .demo-title {
+    position: absolute;
+    inset-block: 27cqi auto;
+    inset-inline: 33.4cqi auto;
+    font-size: max(1.05rem, 3.1cqi);
+    font-weight: 300;
+    line-height: 1.3;
+    text-shadow: 0 1px 4px rgb(0 0 0 / 0.8);
+  }
+
+  .demo-waiting {
+    font-size: max(0.8125rem, 1.6cqi);
+    font-weight: 400;
+    visibility: hidden;
+
+    .demo[data-state="waiting"] & {
+      visibility: visible;
+    }
+  }
+
+  @container (width < 36rem) {
+    .demo-tiles {
+      inset-block: 13cqi auto;
+      inset-inline: -9cqi auto;
+    }
+
+    .demo-other {
+      inline-size: 17cqi;
+    }
+
+    .demo-tile {
+      inline-size: 29cqi;
+
+      & > span:not(.demo-face) {
+        min-block-size: 7cqi;
+      }
+    }
+
+    .demo-title {
+      inset-block: 32cqi auto;
+      inset-inline: 40cqi auto;
+    }
+  }
+
+  .demo-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    margin-block-start: 1.1rem;
+
+    & .button {
+      min-inline-size: 9rem;
+      touch-action: manipulation;
+      user-select: none;
+    }
+
+    & p {
+      flex: 1 1 16rem;
+    }
+  }
+
+  .demo-keys {
+    margin-block-start: 0.75rem;
+    color: var(--text-soft);
+    font-size: 0.9375rem;
+
+    @media (hover: none) {
+      display: none;
+    }
+  }
+
+  /* ---------- Consoles ---------- */
+
+  .console-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(7.5rem, 28vw), 1fr));
+    gap: 1.5rem clamp(0.6rem, 1.2vw, 1rem);
+    margin-block-start: 2.25rem;
+  }
+
+  .console-tile {
+    display: block;
+    color: var(--text);
+    font-size: 0.9375rem;
+    line-height: 1.35;
+    text-decoration: none;
+  }
+
+  .console-picture {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    margin-block-end: 0.7rem;
+    background: var(--tile);
+
+    & img {
+      inline-size: 86%;
+    }
+
+    .console-tile:is(:hover, :focus-visible) &::after {
+      opacity: 1;
+    }
+  }
+
+  .console-tile:focus-visible {
+    outline: none;
+  }
+
+  /* ---------- Gamepad ---------- */
+
+  .pad-test {
+    display: grid;
+    gap: 2rem clamp(2rem, 5vw, 5rem);
+    margin-block-start: 1.5rem;
+
+    @media (width >= 60rem) {
+      grid-template-columns: minmax(0, 6fr) minmax(0, 7fr);
+      align-items: center;
+    }
+  }
+
+  .gamepad-picture {
+    inline-size: min(100%, 36rem);
+    margin-inline: auto;
+
+    & * {
+      transition: fill 0.05s;
+    }
+
+    & .pad-body {
+      fill: light-dark(#ffffff, #1a1f3b);
+      stroke: light-dark(#8b97c2, #6c78ad);
+      stroke-width: 2.5;
+    }
+
+    & .pad-shoulders path,
+    & .pad-cross path,
+    & .pad-touch,
+    & .pad-small,
+    & .pad-face circle {
+      fill: light-dark(#dfe5f6, #2b3260);
+      stroke: light-dark(#8b97c2, #6c78ad);
+      stroke-width: 1.5;
+    }
+
+    & .pad-well {
+      fill: light-dark(#c9d2ec, #0d1022);
+    }
+
+    & .pad-cap {
+      fill: light-dark(#ffffff, #39427a);
+      stroke: light-dark(#8b97c2, #7f8cc6);
+      stroke-width: 1.5;
+    }
+
+    & .pad-face path {
+      fill: none;
+      stroke: var(--text);
+      stroke-width: 2.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    & text {
+      fill: var(--text);
+      font: 600 17px var(--font);
+      text-anchor: middle;
+    }
+
+    & .pressed:not(g),
+    & .pressed circle {
+      fill: #00a0dc !important;
+      stroke: var(--frame) !important;
+    }
+
+    & .pad-face.pressed path {
+      stroke: #fff;
+    }
+
+    & .pressed text {
+      fill: #fff;
+    }
+  }
+
+  .for-xbox,
+  .for-nintendo,
+  .for-playstation {
+    display: none;
+  }
+
+  .pad-test:has([value="xbox"]:checked) .for-xbox,
+  .pad-test:has([value="nintendo"]:checked) .for-nintendo,
+  .pad-test:not(:has([value="xbox"]:checked, [value="nintendo"]:checked)) .for-playstation {
+    display: revert;
+  }
+
+  .pad-message {
+    min-block-size: 3.4em;
+    max-inline-size: 30rem;
+    margin: 1rem auto 0;
+    text-align: center;
+  }
+
+  .pad-functions table {
+    inline-size: 100%;
+    margin-block-start: 1rem;
+    border-collapse: collapse;
+
+    & tr {
+      border-block-end: 1px solid var(--line);
+    }
+
+    & tbody :is(th, td) {
+      block-size: 3.1rem;
+      padding: 0.35rem 0.75rem;
+      font-weight: 400;
+      text-align: start;
+      vertical-align: middle;
+    }
+
+    & td {
+      inline-size: 55%;
+      font-weight: 600 !important;
+    }
+
+    & .glyph {
+      margin-inline-end: 0.5rem;
+      vertical-align: middle;
+    }
+
+    & .pressed {
+      background: #00739e;
+      color: #fff;
+    }
+  }
+
+  .pad-test:has([value="playstation"]:checked) [data-layout]:not([data-layout="playstation"]),
+  .pad-test:has([value="xbox"]:checked) [data-layout]:not([data-layout="xbox"]),
+  .pad-test:has([value="nintendo"]:checked) [data-layout]:not([data-layout="nintendo"]),
+  .pad-test:has([value="keyboard"]:checked) [data-layout]:not([data-layout="keyboard"]),
+  .pad-test:has([value="mouse"]:checked) [data-layout]:not([data-layout="mouse"]) {
+    display: none;
+  }
+
+  /* ---------- Other sections ---------- */
+
+  .more-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+    gap: clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem);
+    list-style: none;
+
+    & h3 {
+      margin-block: 1.25rem 0.35rem;
+    }
+
+    & h3 a {
+      color: inherit;
+      text-decoration-color: var(--line-strong);
+    }
+
+    & p {
+      color: var(--text-soft);
+      max-inline-size: 38rem;
+    }
+  }
+
+  .steps {
+    display: grid;
+    gap: 2rem clamp(1.5rem, 3vw, 2.5rem);
+    counter-reset: step;
+    list-style: none;
+
+    @media (width >= 36rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (width >= 64rem) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    & li {
+      counter-increment: step;
+
+      &::before {
+        content: counter(step);
+        display: block;
+        font-size: 3.5rem;
+        font-weight: 200;
+        line-height: 1;
+        color: var(--link);
+        margin-block-end: 0.75rem;
+      }
+    }
+
+    & p {
+      color: var(--text-soft);
+      margin-block-start: 0.25rem;
+    }
+  }
+
+  .end {
+    position: relative;
+    isolation: isolate;
+    margin-block: clamp(4rem, 9vw, 7rem) calc(-1 * clamp(4rem, 9vw, 7rem));
+    padding: clamp(5rem, 12vw, 9rem) var(--edge);
+    overflow: hidden;
+
+    & .waves {
+      z-index: -1;
+    }
+
+    & h2 {
+      font-size: clamp(2rem, 1.4rem + 2.8vw, 3.6rem);
+      font-weight: 250;
+      max-inline-size: 18ch;
+    }
+
+    & > p {
+      margin-block-start: 1rem;
+      max-inline-size: 32rem;
+      font-size: 1.125rem;
+    }
+
+    & > .actions {
+      margin-block-start: 2rem;
+      max-inline-size: none;
+    }
+
+    & .quiet {
+      background: var(--panel);
+    }
+  }
+}

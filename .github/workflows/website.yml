@@ -1,0 +1,35 @@
+# Publishes the folder "www" with GitHub Pages.
+# GitHub needs this file, because without it only the main folder or the folder "docs" can be a website.
+name: Website
+
+on:
+  push:
+    branches: [main]
+    paths: ['www/**', '.github/workflows/website.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.website.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Leave out the source of the website
+        run: rm -r www/source
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: www
+      - id: website
+        uses: actions/deploy-pages@v5

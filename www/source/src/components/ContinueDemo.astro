@@ -1,0 +1,49 @@
+---
+import { fill, texts, type Language } from '../i18n/index.ts';
+import { cover } from '../lib/pictures.ts';
+import Icon from './Icon.astro';
+import Shot from './Shot.astro';
+
+/** Small game that can be left and continued, like every game in OrbisPro. See scripts/game.ts. */
+interface Props {
+  language: Language;
+}
+
+const t = texts(Astro.props.language).home.continue;
+const others = ['sonic-mania', 'god-of-war', 'the-witcher-3', 'astro-bot', 'gta-v', 'tropico-6'];
+const small = { sizes: '100px', widths: [240], fallbackWidth: 240, quality: 61 };
+---
+
+<div class="demo" data-state="ready" data-start={t.start} data-resume={t.resume} data-lights={t.lights} data-running={t.running} data-waiting={t.status}>
+  <div class="demo-screen screen dark" tabindex="-1" role="group" aria-label={t.label}>
+    <canvas width="960" height="540"></canvas>
+    <p class="demo-lights" aria-hidden="true">{fill(t.lights, 0)}</p>
+
+    <div class="demo-home">
+      <p class="demo-status" aria-hidden="true"><span>OrbisPro</span><span>20:15</span></p>
+      <div class="demo-tiles">
+        {others.slice(0, 1).map((name) => <Shot class="demo-other" image={cover(name)} alt="" {...small} />)}
+        <button class="demo-tile" type="button" data-play>
+          <span class="demo-face"><Icon name="gamepad" /><span>{t.game}</span></span>
+          <span>{t.start}</span>
+        </button>
+        {others.slice(1).map((name) => <Shot class="demo-other" image={cover(name)} alt="" {...small} />)}
+      </div>
+      <div class="demo-title">
+        <p>{t.game}</p>
+        <p class="demo-waiting">{t.waiting}<br />{t.processor}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="demo-controls" data-needs-script hidden>
+    <button class="button small" type="button" data-jump disabled>{t.jump}</button>
+    <button class="button small quiet" type="button" data-home disabled><Icon name="left" />{t.home}</button>
+    <p>{t.help}</p>
+  </div>
+  <p class="demo-keys">{t.keys}</p>
+  <p class="hidden-text" role="status" data-message></p>
+</div>
+<script>
+  import '../scripts/game.ts';
+</script>

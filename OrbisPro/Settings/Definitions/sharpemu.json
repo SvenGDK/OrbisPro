@@ -1,0 +1,70 @@
+{
+  "format": "json",
+  "on": "true",
+  "off": "false",
+  "complete": false,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "", "key": "ConsoleLanguage", "type": "choice", "title": "Console language", "text": "Also selects the language of many games.", "choices": [{"value": "Japanese", "title": "Japanese"}, {"value": "EnglishUS", "title": "English (US)"}, {"value": "French", "title": "French"}, {"value": "SpanishSpain", "title": "Spanish"}, {"value": "German", "title": "German"}, {"value": "Italian", "title": "Italian"}, {"value": "Dutch", "title": "Dutch"}, {"value": "PortuguesePortugal", "title": "Portuguese"}, {"value": "Russian", "title": "Russian"}, {"value": "Korean", "title": "Korean"}, {"value": "ChineseTraditional", "title": "Chinese (Traditional)"}, {"value": "ChineseSimplified", "title": "Chinese (Simplified)"}, {"value": "Finnish", "title": "Finnish"}, {"value": "Swedish", "title": "Swedish"}, {"value": "Danish", "title": "Danish"}, {"value": "Norwegian", "title": "Norwegian"}, {"value": "Polish", "title": "Polish"}, {"value": "PortugueseBrazil", "title": "Portuguese (Brazil)"}, {"value": "EnglishUK", "title": "English (UK)"}, {"value": "Turkish", "title": "Turkish"}, {"value": "SpanishLatinAmerica", "title": "Spanish (Latin America)"}, {"value": "Arabic", "title": "Arabic"}, {"value": "FrenchCanada", "title": "French (Canada)"}, {"value": "Czech", "title": "Czech"}, {"value": "Hungarian", "title": "Hungarian"}, {"value": "Greek", "title": "Greek"}, {"value": "Romanian", "title": "Romanian"}, {"value": "Thai", "title": "Thai"}, {"value": "Vietnamese", "title": "Vietnamese"}, {"value": "Indonesian", "title": "Indonesian"}, {"value": "Ukrainian", "title": "Ukrainian"}], "default": "EnglishUS", "file": "../gui-settings.json"},
+        {"section": "", "key": "ConsoleModel", "type": "choice", "title": "Console model", "text": "Only changes games that support the PS5 Pro.", "choices": [{"value": "PS5"}, {"value": "PS5Pro", "title": "PS5 Pro"}], "default": "PS5", "file": "../gui-settings.json"},
+        {"section": "", "key": "DefaultProfile", "type": "text", "title": "User name", "default": "Sharp", "file": "../gui-settings.json"},
+        {"section": "", "key": "TrophySound", "type": "bool", "title": "Sound for trophies", "default": "true", "file": "../gui-settings.json"},
+        {"section": "", "key": "HomebrewEnabled", "type": "bool", "title": "Allow homebrew programs", "default": "false", "file": "../gui-settings.json"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "", "key": "ScalingMode", "type": "choice", "title": "Picture size", "choices": [{"value": "Fit", "title": "Keep aspect ratio"}, {"value": "Cover", "title": "Fill the screen, cuts off edges"}, {"value": "Stretch", "title": "Stretch"}, {"value": "Integer", "title": "Whole multiples"}], "default": "Fit"},
+        {"section": "", "key": "VSync", "type": "bool", "title": "VSync", "default": "true"},
+        {"section": "", "key": "HdrMode", "type": "choice", "title": "HDR", "choices": [{"value": "Auto", "title": "Auto"}, {"value": "On", "title": "On"}, {"value": "Off", "title": "Off"}], "default": "Auto"},
+        {"section": "", "key": "FpsLimit", "type": "number", "title": "Highest frame rate", "text": "0 means no limit.", "min": 0, "max": 360, "step": 10, "default": "0"},
+        {"section": "", "key": "DisplayIndex", "type": "choice", "title": "Screen", "choices": [{"value": "0", "title": "1"}, {"value": "1", "title": "2"}, {"value": "2", "title": "3"}, {"value": "3", "title": "4"}], "default": "0"},
+        {"section": "", "key": "GpuReadbacks", "type": "choice", "title": "Read back pictures from the graphics card", "text": "Some games run faster without it, others then show errors.", "choices": [{"value": "Full", "title": "On"}, {"value": "Off", "title": "Off"}], "default": "Full"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_GNM_TESSELLATION", "type": "bool", "title": "Tessellation", "text": "Turn it off when surfaces look wrong.", "default": "1", "on": "1", "off": "0"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_SKIP_RT", "type": "bool", "title": "Skip ray tracing", "text": "Can help games that crash or are too slow. Light and reflections can be missing.", "default": "0", "on": "1", "off": "0"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_NO_FLIP_PACING", "type": "bool", "title": "No limit by the screen", "text": "Games can run too fast.", "default": "0", "on": "1", "off": "0"}
+      ]
+    },
+    {
+      "title": "Upscaling",
+      "items": [
+        {"section": "", "key": "PssrUpscaler", "type": "choice", "title": "Upscaler", "text": "The files for DLSS, FSR and XeSS are installed in the window of SharpEmu.", "choices": [{"value": "Auto", "title": "Auto"}, {"value": "Dlss", "title": "DLSS"}, {"value": "Fsr", "title": "FSR"}, {"value": "Xess", "title": "XeSS"}, {"value": "Basic", "title": "Simple"}], "default": "Auto", "file": "../gui-settings.json"},
+        {"section": "", "key": "PssrQuality", "type": "choice", "title": "Upscaling in the PS5 mode", "text": "Only works in some games. On a PS5 Pro, the game decides.", "choices": [{"value": "Off", "title": "Off"}, {"value": "Quality", "title": "Quality"}, {"value": "Dlaa", "title": "DLAA (full resolution)"}], "default": "Off", "file": "../gui-settings.json"}
+      ]
+    },
+    {
+      "title": "Speed",
+      "items": [
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_SHADER_PREWARM", "type": "bool", "title": "Prepare shaders at the start", "text": "Compiles the shaders of earlier starts in advance.", "default": "1", "on": "1", "off": "0"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_SHADER_PREWARM_WAIT", "type": "bool", "title": "Wait until the shaders are ready", "text": "The start takes longer, but the game stutters less.", "default": "1", "on": "1", "off": "0"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_VK_PIPELINE_CACHE", "type": "choice", "title": "Save graphics pipelines", "text": "Shortens later starts and needs space on the drive.", "choices": [{"value": "auto", "title": "Auto"}, {"value": "1", "title": "On"}, {"value": "0", "title": "Off"}], "default": "auto"},
+        {"section": "", "key": "OverlayEnabled", "type": "bool", "title": "Show performance values", "default": "true"},
+        {"section": "", "key": "OverlayMode", "type": "choice", "title": "Details of the overlay", "text": "The title bar is not visible in fullscreen mode.", "choices": [{"value": "Full", "title": "Full|details"}, {"value": "Minimal", "title": "Minimal|details"}, {"value": "TitleBar", "title": "In the title bar"}], "default": "TitleBar"},
+        {"section": "", "key": "OverlayCorner", "type": "choice", "title": "Position of the overlay", "choices": [{"value": "TopLeft", "title": "Top left"}, {"value": "TopRight", "title": "Top right"}, {"value": "BottomLeft", "title": "Bottom left"}, {"value": "BottomRight", "title": "Bottom right"}], "default": "TopRight"}
+      ]
+    },
+    {
+      "title": "Compatibility",
+      "items": [
+        {"section": "", "key": "BinkPlaybackMode", "type": "choice", "title": "Bink videos", "text": "Try another value when a game stops at a video.", "choices": [{"value": "Guest", "title": "Decoder of the game"}, {"value": "Host", "title": "FFmpeg"}, {"value": "Skip", "title": "Skip"}], "default": "Guest"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_MOVIE_CLOCK", "type": "choice", "title": "Speed of videos", "choices": [{"value": "audio", "title": "Follow the sound"}, {"value": "wall", "title": "Real time"}], "default": "audio"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_AUDIO_LATENCY_MS", "type": "choice", "title": "Audio delay", "text": "Choose a higher value when the sound crackles.", "choices": [{"value": "20", "title": "20 ms"}, {"value": "30", "title": "30 ms"}, {"value": "40", "title": "40 ms"}, {"value": "60", "title": "60 ms"}, {"value": "90", "title": "90 ms"}, {"value": "120", "title": "120 ms"}, {"value": "200", "title": "200 ms"}], "default": "60"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_STRICT_COMPUTE", "type": "bool", "title": "Stop at graphics errors", "text": "Without it, the game continues with missing or wrong pictures.", "default": "1", "on": "1", "off": "0"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_IGNORE_GUEST_EXCEPTIONS", "type": "bool", "title": "Ignore errors of the game", "text": "Can help games that crash while loading.", "default": "0", "on": "1", "off": "0"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_DISABLE_IMPORT_LOOP_GUARD", "type": "bool", "title": "Do not end games that seem to hang", "default": "1", "on": "1", "off": "0"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_BTHID_UNAVAILABLE", "type": "bool", "title": "Hide Bluetooth devices from games", "text": "Helps games that wait for a steering wheel without end.", "default": "0", "on": "1", "off": "0"},
+        {"section": "", "key": "EnvironmentChanges/SHARPEMU_WRITABLE_APP0", "type": "bool", "title": "Games may write into their folder", "text": "Some copies need this. Turn it off to protect the files of your games.", "default": "1", "on": "1", "off": "0"}
+      ]
+    },
+    {
+      "title": "Logs|page",
+      "items": [
+        {"section": "", "key": "LogToFile", "type": "bool", "title": "Write log", "text": "The files lie in the folder user\\logs of SharpEmu.", "default": "false"},
+        {"section": "", "key": "LogLevel", "type": "choice", "title": "Content of the log", "choices": [{"value": "Error", "title": "Only errors"}, {"value": "Warning", "title": "Errors and warnings"}, {"value": "Info", "title": "Normal"}, {"value": "Debug", "title": "Everything"}], "default": "Info"}
+      ]
+    }
+  ]
+}

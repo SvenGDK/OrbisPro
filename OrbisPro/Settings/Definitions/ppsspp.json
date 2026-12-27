@@ -1,0 +1,133 @@
+{
+  "format": "ini",
+  "on": "True",
+  "off": "False",
+  "complete": true,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "General", "key": "EnableCheats", "type": "bool", "title": "Enable cheats"},
+        {"section": "General", "key": "ScreenshotsAsPNG", "type": "bool", "title": "Save screenshots as PNG"},
+        {"section": "General", "key": "UseFFV1", "type": "bool", "title": "Record videos without loss (FFV1)"},
+        {"section": "General", "key": "MemStickInserted", "type": "bool", "title": "Memory Stick inserted"},
+        {"section": "General", "key": "EnablePlugins", "type": "bool", "title": "Plugins"},
+        {"section": "General", "key": "IgnoreBadMemAccess", "type": "bool", "title": "Ignore wrong memory access"},
+        {"section": "General", "key": "Enable Logging", "type": "bool", "title": "Write log"}
+      ]
+    },
+    {
+      "title": "Processor",
+      "items": [
+        {"section": "CPU", "key": "CPUCore", "type": "choice", "title": "Processor core", "choices": [{"value": "1", "title": "JIT (recommended)"}, {"value": "3", "title": "JIT with IR"}, {"value": "2", "title": "IR interpreter"}, {"value": "0", "title": "Interpreter"}]},
+        {"section": "CPU", "key": "IOTimingMethod", "type": "choice", "title": "Loading speed", "choices": [{"value": "0", "title": "Fast|speed"}, {"value": "1", "title": "Like the PC"}, {"value": "2", "title": "Like the UMD"}, {"value": "3", "title": "Like a slow UMD"}]},
+        {"section": "CPU", "key": "CPUSpeed", "type": "number", "title": "Clock speed", "text": "0 uses the speed selected by the game.", "min": 0, "max": 1000, "step": 37, "unit": "MHz"},
+        {"section": "CPU", "key": "FastMemoryAccess", "type": "bool", "title": "Fast memory access"},
+        {"section": "CPU", "key": "SeparateSASThread", "type": "bool", "title": "Audio in its own thread"},
+        {"section": "CPU", "key": "FunctionReplacements", "type": "bool", "title": "Replace slow functions"},
+        {"section": "CPU", "key": "PreloadFunctions", "type": "bool", "title": "Prepare functions in advance"},
+        {"section": "CPU", "key": "HideSlowWarnings", "type": "bool", "title": "Hide warnings about slow settings"},
+        {"section": "CPU", "key": "HideStateWarnings", "type": "bool", "title": "Hide warnings about save states"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "Graphics", "key": "GraphicsBackend", "type": "choice", "title": "Renderer", "choices": [{"value": "0 (OPENGL)", "title": "OpenGL"}, {"value": "1 (DIRECT3D9)", "title": "Direct3D 9"}, {"value": "2 (DIRECT3D11)", "title": "Direct3D 11"}, {"value": "3 (VULKAN)", "title": "Vulkan"}]},
+        {"section": "Graphics", "key": "FullScreen", "type": "bool", "title": "Fullscreen"},
+        {"section": "Graphics", "key": "InternalResolution", "type": "choice", "title": "Resolution", "choices": [{"value": "0", "title": "Like the window"}, {"value": "1", "title": "1x"}, {"value": "2", "title": "2x"}, {"value": "3", "title": "3x"}, {"value": "4", "title": "4x"}, {"value": "5", "title": "5x"}, {"value": "6", "title": "6x"}, {"value": "7", "title": "7x"}, {"value": "8", "title": "8x"}, {"value": "9", "title": "9x"}, {"value": "10", "title": "10x"}]},
+        {"section": "Graphics", "key": "VSync", "type": "bool", "title": "VSync"},
+        {"section": "Graphics", "key": "VerticalSync", "type": "bool", "title": "VSync"},
+        {"section": "Graphics", "key": "FrameSkip", "type": "choice", "title": "Skip frames", "choices": [{"value": "0", "title": "Off"}, {"value": "1", "title": "1"}, {"value": "2", "title": "2"}, {"value": "3", "title": "3"}, {"value": "4", "title": "4"}, {"value": "5", "title": "5"}, {"value": "6", "title": "6"}, {"value": "7", "title": "7"}, {"value": "8", "title": "8"}]},
+        {"section": "Graphics", "key": "FrameSkipType", "type": "choice", "title": "Unit for skipping", "choices": [{"value": "0", "title": "Number of frames"}, {"value": "1", "title": "Percent of the frame rate"}]},
+        {"section": "Graphics", "key": "AutoFrameSkip", "type": "bool", "title": "Skip frames automatically"},
+        {"section": "Graphics", "key": "SkipBufferEffects", "type": "bool", "title": "Skip buffer effects", "text": "Faster, but some games lose graphics."},
+        {"section": "Graphics", "key": "DisableRangeCulling", "type": "bool", "title": "Disable culling"},
+        {"section": "Graphics", "key": "SoftwareRenderer", "type": "bool", "title": "Software rendering"},
+        {"section": "Graphics", "key": "SoftwareRendererJit", "type": "bool", "title": "Fast software rendering (JIT)"},
+        {"section": "Graphics", "key": "HardwareTransform", "type": "bool", "title": "Hardware transform"},
+        {"section": "Graphics", "key": "SoftwareSkinning", "type": "bool", "title": "Software skinning"},
+        {"section": "Graphics", "key": "HardwareTessellation", "type": "bool", "title": "Hardware tessellation"},
+        {"section": "Graphics", "key": "UseGeometryShader", "type": "bool", "title": "Geometry shader"},
+        {"section": "Graphics", "key": "TextureFiltering", "type": "choice", "title": "Texture filter", "choices": [{"value": "1", "title": "Auto"}, {"value": "2", "title": "Sharp (nearest)"}, {"value": "3", "title": "Smooth (linear)"}, {"value": "4", "title": "Best quality"}]},
+        {"section": "Graphics", "key": "Smart2DTexFiltering", "type": "bool", "title": "Smart filter for 2D pictures"},
+        {"section": "Graphics", "key": "AnisotropyLevel", "type": "choice", "title": "Anisotropic filtering", "choices": [{"value": "0", "title": "Off"}, {"value": "1", "title": "2x"}, {"value": "2", "title": "4x"}, {"value": "3", "title": "8x"}, {"value": "4", "title": "16x"}]},
+        {"section": "Graphics", "key": "MultiSampleLevel", "type": "choice", "title": "Anti-aliasing (MSAA, Vulkan)", "choices": [{"value": "0", "title": "Off"}, {"value": "1", "title": "2x"}, {"value": "2", "title": "4x"}, {"value": "3", "title": "8x"}, {"value": "4", "title": "16x"}]},
+        {"section": "Graphics", "key": "BufferFiltering", "type": "choice", "title": "Filter for the picture", "choices": [{"value": "1", "title": "Smooth|filter"}, {"value": "2", "title": "Sharp|filter"}]},
+        {"section": "Graphics", "key": "HighQualityDepth", "type": "choice", "title": "High quality depth", "choices": [{"value": "0", "title": "Off"}, {"value": "1", "title": "On"}]},
+        {"section": "Graphics", "key": "TexScalingLevel", "type": "choice", "title": "Texture scaling", "choices": [{"value": "1", "title": "Off"}, {"value": "2", "title": "2x"}, {"value": "3", "title": "3x"}, {"value": "4", "title": "4x"}, {"value": "5", "title": "5x"}]},
+        {"section": "Graphics", "key": "TexScalingType", "type": "choice", "title": "Type of texture scaling", "choices": [{"value": "0", "title": "xBRZ"}, {"value": "1", "title": "Hybrid"}, {"value": "2", "title": "Bicubic"}, {"value": "3", "title": "Hybrid and bicubic"}]},
+        {"section": "Graphics", "key": "TexDeposterize", "type": "bool", "title": "Smooth color steps"},
+        {"section": "Graphics", "key": "TexHardwareScaling", "type": "bool", "title": "Scale textures with the graphics card"},
+        {"section": "Graphics", "key": "ReplaceTextures", "type": "bool", "title": "Load own textures"},
+        {"section": "Graphics", "key": "SaveNewTextures", "type": "bool", "title": "Save textures of the game"},
+        {"section": "Graphics", "key": "IgnoreTextureFilenames", "type": "bool", "title": "Ignore names of texture files"},
+        {"section": "Graphics", "key": "TextureBackoffCache", "type": "bool", "title": "Lazy texture cache"},
+        {"section": "Graphics", "key": "BloomHack", "type": "choice", "title": "Reduce bloom effects", "choices": [{"value": "0", "title": "Off"}, {"value": "1", "title": "Safe|strength"}, {"value": "2", "title": "Balanced|strength"}, {"value": "3", "title": "Aggressive|strength"}]},
+        {"section": "Graphics", "key": "SplineBezierQuality", "type": "choice", "title": "Quality of curves", "choices": [{"value": "0", "title": "Low|quality"}, {"value": "1", "title": "Medium|quality"}, {"value": "2", "title": "High|quality"}]},
+        {"section": "Graphics", "key": "SkipGPUReadbackMode", "type": "choice", "title": "Skip reading back graphics", "choices": [{"value": "0", "title": "No"}, {"value": "1", "title": "Yes"}, {"value": "2", "title": "Copy to texture"}]},
+        {"section": "Graphics", "key": "InflightFrames", "type": "choice", "title": "Buffered frames", "choices": [{"value": "1", "title": "No buffer"}, {"value": "2", "title": "Up to 1 frame"}, {"value": "3", "title": "Up to 2 frames"}]},
+        {"section": "Graphics", "key": "RenderDuplicateFrames", "type": "bool", "title": "Output at 60 Hz"},
+        {"section": "Graphics", "key": "MultiThreading", "type": "bool", "title": "Graphics in several threads"},
+        {"section": "Graphics", "key": "UberShaderVertex", "type": "bool", "title": "Uber shader (vertex)"},
+        {"section": "Graphics", "key": "UberShaderFragment", "type": "bool", "title": "Uber shader (fragment)"},
+        {"section": "Graphics", "key": "ShaderChainRequires60FPS", "type": "bool", "title": "Effects need 60 frames per second"},
+        {"section": "Graphics", "key": "ImmersiveMode", "type": "bool", "title": "Immersive mode"},
+        {"section": "Graphics", "key": "SustainedPerformanceMode", "type": "bool", "title": "Constant performance"},
+        {"section": "Graphics", "key": "IgnoreScreenInsets", "type": "bool", "title": "Use the whole screen"},
+        {"section": "Graphics", "key": "LogFrameDrops", "type": "bool", "title": "Log lost frames"},
+        {"section": "Graphics", "key": "GpuLogProfiler", "type": "bool", "title": "Measure graphics performance"}
+      ]
+    },
+    {
+      "title": "Audio",
+      "items": [
+        {"section": "Sound", "key": "Enable", "type": "bool", "title": "Sound"},
+        {"section": "Sound", "key": "AudioBackend", "type": "choice", "title": "Audio output", "choices": [{"value": "0", "title": "Auto"}, {"value": "1", "title": "DirectSound"}, {"value": "2", "title": "WASAPI"}]},
+        {"section": "Sound", "key": "GlobalVolume", "type": "number", "title": "Volume", "min": 0, "max": 10, "step": 1},
+        {"section": "Sound", "key": "GameVolume", "type": "number", "title": "Volume", "min": 0, "max": 100, "step": 5, "unit": "%"},
+        {"section": "Sound", "key": "ReverbVolume", "type": "number", "title": "Volume of the reverb", "min": 0, "max": 20, "step": 1},
+        {"section": "Sound", "key": "ReverbRelativeVolume", "type": "number", "title": "Volume of the reverb", "min": 0, "max": 200, "step": 5, "unit": "%"},
+        {"section": "Sound", "key": "AltSpeedVolume", "type": "number", "title": "Volume in fast forward", "text": "-1 keeps the normal volume.", "min": -1, "max": 10, "step": 1},
+        {"section": "Sound", "key": "AltSpeedRelativeVolume", "type": "number", "title": "Volume in fast forward", "min": 0, "max": 100, "step": 5, "unit": "%"},
+        {"section": "Sound", "key": "AchievementSoundVolume", "type": "number", "title": "Volume of achievements", "min": 0, "max": 10, "step": 1},
+        {"section": "Sound", "key": "AchievementVolume", "type": "number", "title": "Volume of achievements", "min": 0, "max": 100, "step": 5, "unit": "%"},
+        {"section": "Sound", "key": "ExtraAudioBuffering", "type": "bool", "title": "Larger audio buffer", "text": "Helps against crackling with Bluetooth headphones."},
+        {"section": "Sound", "key": "AutoAudioDevice", "type": "bool", "title": "Switch to new audio devices"}
+      ]
+    },
+    {
+      "title": "Network",
+      "items": [
+        {"section": "Network", "key": "EnableWlan", "type": "bool", "title": "Wireless network"},
+        {"section": "Network", "key": "proAdhocServer", "type": "text", "title": "Address of the server"},
+        {"section": "Network", "key": "EnableAdhocServer", "type": "bool", "title": "Start own server"},
+        {"section": "Network", "key": "PortOffset", "type": "number", "title": "Port offset", "min": 0, "max": 60000, "step": 100},
+        {"section": "Network", "key": "MinTimeout", "type": "number", "title": "Shortest waiting time", "min": 0, "max": 15000, "step": 50, "unit": "ms"},
+        {"section": "Network", "key": "ForcedFirstConnect", "type": "bool", "title": "Force the first connection"},
+        {"section": "Network", "key": "EnableUPnP", "type": "bool", "title": "Open ports automatically (UPnP)"},
+        {"section": "Network", "key": "UPnPUseOriginalPort", "type": "bool", "title": "Use original ports with UPnP"},
+        {"section": "Network", "key": "EnableNetworkChat", "type": "bool", "title": "Chat"},
+        {"section": "Network", "key": "EnableQuickChat", "type": "bool", "title": "Quick chat"}
+      ]
+    },
+    {
+      "title": "Console",
+      "items": [
+        {"section": "SystemParam", "key": "NickName", "type": "text", "title": "User name"},
+        {"section": "SystemParam", "key": "GameLanguage", "type": "choice", "title": "Language of the games", "choices": [{"value": "-1", "title": "Auto"}, {"value": "0", "title": "Japanese"}, {"value": "1", "title": "English (US)"}, {"value": "2", "title": "French"}, {"value": "3", "title": "Spanish"}, {"value": "4", "title": "German"}, {"value": "5", "title": "Italian"}, {"value": "6", "title": "Dutch"}, {"value": "7", "title": "Portuguese"}, {"value": "8", "title": "Russian"}, {"value": "9", "title": "Korean"}, {"value": "10", "title": "Chinese (Traditional)"}, {"value": "11", "title": "Chinese (Simplified)"}]},
+        {"section": "SystemParam", "key": "ButtonPreference", "type": "choice", "title": "Confirm button", "choices": [{"value": "1", "title": "Cross"}, {"value": "0", "title": "Circle"}]},
+        {"section": "SystemParam", "key": "PSPModel", "type": "choice", "title": "Model", "choices": [{"value": "0", "title": "PSP-1000"}, {"value": "1", "title": "PSP-2000 / 3000"}]},
+        {"section": "SystemParam", "key": "PSPFirmwareVersion", "type": "text", "title": "Firmware version", "text": "For example 660 for version 6.60."},
+        {"section": "SystemParam", "key": "ParamDateFormat", "type": "choice", "title": "Date format", "choices": [{"value": "0", "title": "YYYY/MM/DD"}, {"value": "1", "title": "MM/DD/YYYY"}, {"value": "2", "title": "DD/MM/YYYY"}]},
+        {"section": "SystemParam", "key": "ParamTimeFormat", "type": "choice", "title": "Time format", "choices": [{"value": "0", "title": "24 hours"}, {"value": "1", "title": "12 hours"}]},
+        {"section": "SystemParam", "key": "DayLightSavings", "type": "bool", "title": "Daylight saving time"},
+        {"section": "SystemParam", "key": "MacAddress", "type": "text", "title": "MAC address"},
+        {"section": "SystemParam", "key": "MemStickSize", "type": "number", "title": "Size of the Memory Stick", "min": 1, "max": 32, "step": 1, "unit": "GB"},
+        {"section": "SystemParam", "key": "BypassOSKWithKeyboard", "type": "bool", "title": "Type with the PC keyboard"},
+        {"section": "SystemParam", "key": "EncryptSave", "type": "bool", "title": "Encrypt saved games"},
+        {"section": "SystemParam", "key": "SavedataUpgradeVersion", "type": "bool", "title": "Update format of saved games"}
+      ]
+    }
+  ]
+}

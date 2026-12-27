@@ -1,0 +1,24 @@
+---
+import { texts, type Language } from '../i18n/index.ts';
+import { createPicture, shot } from '../lib/pictures.ts';
+import Icon from './Icon.astro';
+import Shot from './Shot.astro';
+
+/** Screenshot that can be enlarged. */
+interface Props {
+  language: Language;
+  name: string;
+  /** Describes the picture for people who cannot see it, and below the enlarged picture. */
+  text: string;
+  sizes: string;
+}
+
+const { language, name, text, sizes } = Astro.props;
+const image = shot(language, name);
+const { fallback } = await createPicture(image);
+---
+
+<a class="screen enlarge selectable" href={fallback} data-enlarge={text} title={texts(language).home.screens.open}>
+  <Shot image={image} alt={text} sizes={sizes} />
+  <span class="enlarge-symbol"><Icon name="enlarge" /></span>
+</a>

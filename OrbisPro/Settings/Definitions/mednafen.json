@@ -1,0 +1,34 @@
+{
+  "format": "mednafen",
+  "on": "1",
+  "off": "0",
+  "complete": true,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "", "key": "video.fs", "type": "bool", "title": "Fullscreen"},
+        {"section": "", "key": "video.glvsync", "type": "bool", "title": "VSync"},
+        {"section": "", "key": "video.deinterlacer", "type": "choice", "title": "Deinterlacing", "choices": [{"value": "weave"}, {"value": "bob"}, {"value": "bob_offset"}]},
+        {"section": "", "key": "sound", "type": "bool", "title": "Sound"},
+        {"section": "", "key": "sound.volume", "type": "number", "title": "Volume", "min": 0, "max": 150, "step": 5, "unit": "%"},
+        {"section": "", "key": "sound.rate", "type": "choice", "title": "Sample rate", "choices": [{"value": "22050", "title": "22050 Hz"}, {"value": "44100", "title": "44100 Hz"}, {"value": "48000", "title": "48000 Hz"}, {"value": "96000", "title": "96000 Hz"}, {"value": "192000", "title": "192000 Hz"}]},
+        {"section": "", "key": "sound.driver", "type": "choice", "title": "Audio output", "choices": [{"value": "default", "title": "Automatic"}, {"value": "wasapish", "title": "WASAPI (shared)"}, {"value": "wasapi", "title": "WASAPI (exclusive)"}, {"value": "dsound", "title": "DirectSound"}, {"value": "sdl", "title": "SDL"}]},
+        {"section": "", "key": "cd.image_memcache", "type": "bool", "title": "Load disc images into memory"}
+      ]
+    },
+    {
+      "title": "{0}",
+      "repeat": [{"value": "nes", "title": "NES"}, {"value": "snes", "title": "Super Nintendo"}, {"value": "gb", "title": "Game Boy"}, {"value": "gba", "title": "Game Boy Advance"}, {"value": "vb", "title": "Virtual Boy"}, {"value": "pce", "title": "PC Engine"}, {"value": "ss", "title": "SEGA Saturn"}, {"value": "md", "title": "SEGA Mega Drive"}, {"value": "sms", "title": "SEGA Master System"}, {"value": "gg", "title": "SEGA Game Gear"}, {"value": "ngp", "title": "Neo Geo Pocket"}, {"value": "lynx", "title": "Atari Lynx"}, {"value": "wswan", "title": "WonderSwan"}, {"value": "psx", "title": "PlayStation"}],
+      "items": [
+        {"section": "", "key": "{0}.stretch", "type": "choice", "title": "Size of the picture", "choices": [{"value": "0", "title": "Original size"}, {"value": "full", "title": "Stretch"}, {"value": "aspect", "title": "Keep aspect ratio"}, {"value": "aspect_int", "title": "Whole multiples"}, {"value": "aspect_mult2", "title": "Even multiples"}]},
+        {"section": "", "key": "{0}.videoip", "type": "choice", "title": "Smoothing", "choices": [{"value": "0", "title": "Sharp"}, {"value": "1", "title": "Smooth"}, {"value": "x", "title": "Smooth horizontally"}, {"value": "y", "title": "Smooth vertically"}]},
+        {"section": "", "key": "{0}.special", "type": "choice", "title": "Scaling filter", "choices": [{"value": "none", "title": "None|filter"}, {"value": "hq2x"}, {"value": "hq3x"}, {"value": "hq4x"}, {"value": "scale2x"}, {"value": "scale3x"}, {"value": "scale4x"}, {"value": "2xsai"}, {"value": "super2xsai"}, {"value": "supereagle"}, {"value": "nn2x"}, {"value": "nn3x"}, {"value": "nn4x"}]},
+        {"section": "", "key": "{0}.pixshader", "type": "choice", "title": "Shader", "choices": [{"value": "none", "title": "None|filter"}, {"value": "autoip"}, {"value": "autoipsharper"}, {"value": "scale2x"}, {"value": "sabr"}, {"value": "ipsharper"}, {"value": "ipxnoty"}, {"value": "ipynotx"}, {"value": "ipxnotysharper"}, {"value": "ipynotxsharper"}]},
+        {"section": "", "key": "{0}.shader", "type": "choice", "title": "Shader", "choices": [{"value": "none", "title": "None|filter"}, {"value": "autoip"}, {"value": "autoipsharper"}, {"value": "scale2x"}, {"value": "sabr"}, {"value": "ipsharper"}, {"value": "ipxnoty"}, {"value": "ipynotx"}, {"value": "ipxnotysharper"}, {"value": "ipynotxsharper"}, {"value": "goat"}]},
+        {"section": "", "key": "{0}.scanlines", "type": "number", "title": "Scanlines", "min": 0, "max": 100, "step": 5, "unit": "%"},
+        {"section": "", "key": "{0}.enable", "type": "bool", "title": "Use for this console"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddGames.Found" xml:space="preserve">
+    <value>找到 {0} 个游戏</value>
+  </data>
+  <data name="AddGames.Reading" xml:space="preserve">
+    <value>正在读取第 {0} 个游戏，共 {1} 个</value>
+  </data>
+  <data name="AddGames.Result" xml:space="preserve">
+    <value>找到 {1} 个游戏，已将 {0} 个添加到游戏库</value>
+  </data>
+  <data name="App.FileBrowser" xml:space="preserve">
+    <value>文件浏览器</value>
+  </data>
+  <data name="App.Gallery" xml:space="preserve">
+    <value>相册</value>
+  </data>
+  <data name="App.Library" xml:space="preserve">
+    <value>游戏库</value>
+  </data>
+  <data name="App.Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="App.Update" xml:space="preserve">
+    <value>OrbisPro 更新</value>
+  </data>
+  <data name="App.WebBrowser" xml:space="preserve">
+    <value>网页浏览器</value>
+  </data>
+  <data name="Bluetooth.ComparePin" xml:space="preserve">
+    <value>设备上显示的数字是 {0} 吗？</value>
+  </data>
+  <data name="Bluetooth.ConnectFailed" xml:space="preserve">
+    <value>无法连接设备。请开启设备电源。如果是手柄，请按下 PS 键或 Xbox 键。</value>
+  </data>
+  <data name="Bluetooth.Connected" xml:space="preserve">
+    <value>已连接</value>
+  </data>
+  <data name="Bluetooth.DisconnectFailed" xml:space="preserve">
+    <value>无法断开与设备的连接。</value>
+  </data>
+  <data name="Bluetooth.EnterPin" xml:space="preserve">
+    <value>{0} 的 PIN 码</value>
+  </data>
+  <data name="Bluetooth.New" xml:space="preserve">
+    <value>新设备</value>
+  </data>
+  <data name="Bluetooth.NoAdapter" xml:space="preserve">
+    <value>这台电脑没有 Bluetooth 适配器。</value>
+  </data>
+  <data name="Bluetooth.NoDevices" xml:space="preserve">
+    <value>未找到设备。请开启设备的配对模式。</value>
+  </data>
+  <data name="Bluetooth.Off" xml:space="preserve">
+    <value>Bluetooth 已关闭。</value>
+  </data>
+  <data name="Bluetooth.Pair" xml:space="preserve">
+    <value>配对</value>
+  </data>
+  <data name="Bluetooth.Paired" xml:space="preserve">
+    <value>已配对</value>
+  </data>
+  <data name="Bluetooth.PairingBusy" xml:space="preserve">
+    <value>Windows 仍在处理此设备。请先关闭再开启 Bluetooth，然后重试。</value>
+  </data>
+  <data name="Bluetooth.PairingFailed" xml:space="preserve">
+    <value>无法配对设备。请将设备放在电脑附近，然后重试。</value>
+  </data>
+  <data name="Bluetooth.RadioFailed" xml:space="preserve">
+    <value>Windows 不允许 OrbisPro 开启或关闭 Bluetooth。</value>
+  </data>
+  <data name="Bluetooth.Remove" xml:space="preserve">
+    <value>移除设备</value>
+  </data>
+  <data name="Bluetooth.RemoveFailed" xml:space="preserve">
+    <value>无法移除设备。</value>
+  </data>
+  <data name="Bluetooth.RemoveText" xml:space="preserve">
+    <value>要移除 {0} 吗？再次使用前需要重新配对。</value>
+  </data>
+  <data name="Bluetooth.TypePin" xml:space="preserve">
+    <value>请在设备上输入并确认此 PIN 码：{0}</value>
+  </data>
+  <data name="Browser.Address" xml:space="preserve">
+    <value>搜索或输入网址</value>
+  </data>
+  <data name="Browser.Click" xml:space="preserve">
+    <value>点击</value>
+  </data>
+  <data name="Browser.Close" xml:space="preserve">
+    <value>关闭浏览器</value>
+  </data>
+  <data name="Browser.DownloadFailed" xml:space="preserve">
+    <value>下载失败</value>
+  </data>
+  <data name="Browser.DownloadStarted" xml:space="preserve">
+    <value>已开始下载</value>
+  </data>
+  <data name="Browser.Forward" xml:space="preserve">
+    <value>前进</value>
+  </data>
+  <data name="Browser.Reload" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="Browser.RuntimeMissing" xml:space="preserve">
+    <value>网页浏览器需要 Microsoft 的 WebView2 Runtime。可从此处下载：
+{0}</value>
+  </data>
+  <data name="Browser.SetStartPage" xml:space="preserve">
+    <value>设为主页</value>
+  </data>
+  <data name="Browser.StartPage" xml:space="preserve">
+    <value>主页</value>
+  </data>
+  <data name="Browser.Type" xml:space="preserve">
+    <value>输入文字</value>
+  </data>
+  <data name="Browser.ZoomIn" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="Browser.ZoomOut" xml:space="preserve">
+    <value>缩小</value>
+  </data>
+  <data name="Button.Circle" xml:space="preserve">
+    <value>○</value>
+  </data>
+  <data name="Button.Cross" xml:space="preserve">
+    <value>×</value>
+  </data>
+  <data name="Button.Down" xml:space="preserve">
+    <value>下</value>
+  </data>
+  <data name="Button.Left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="Button.Right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="Button.Square" xml:space="preserve">
+    <value>□</value>
+  </data>
+  <data name="Button.TouchPad" xml:space="preserve">
+    <value>触摸板</value>
+  </data>
+  <data name="Button.Triangle" xml:space="preserve">
+    <value>△</value>
+  </data>
+  <data name="Button.Up" xml:space="preserve">
+    <value>上</value>
+  </data>
+  <data name="Choice.Auto" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="Choice.AutoScaling" xml:space="preserve">
+    <value>填满屏幕</value>
+  </data>
+  <data name="Choice.BlueBokehDust" xml:space="preserve">
+    <value>蓝色光斑微尘</value>
+  </data>
+  <data name="Choice.BlueBubbles" xml:space="preserve">
+    <value>蓝色气泡</value>
+  </data>
+  <data name="Choice.Boots" xml:space="preserve">
+    <value>只能显示启动画面</value>
+  </data>
+  <data name="Choice.Custom" xml:space="preserve">
+    <value>自定义背景</value>
+  </data>
+  <data name="Choice.GoldenDust" xml:space="preserve">
+    <value>金色微尘</value>
+  </data>
+  <data name="Choice.Ingame" xml:space="preserve">
+    <value>可以启动，但无法通关</value>
+  </data>
+  <data name="Choice.Menus" xml:space="preserve">
+    <value>只能进入菜单</value>
+  </data>
+  <data name="Choice.None" xml:space="preserve">
+    <value>无（黑色）</value>
+  </data>
+  <data name="Choice.Nothing" xml:space="preserve">
+    <value>无法启动</value>
+  </data>
+  <data name="Choice.Off" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Choice.OrangeRedGradientWaves" xml:space="preserve">
+    <value>橙红渐变波浪</value>
+  </data>
+  <data name="Choice.PS2Dots" xml:space="preserve">
+    <value>PS2 光点</value>
+  </data>
+  <data name="Choice.Playable" xml:space="preserve">
+    <value>可以正常游玩</value>
+  </data>
+  <data name="Choice.Reached" xml:space="preserve">
+    <value>可以进入游戏</value>
+  </data>
+  <data name="Copy.Entries" xml:space="preserve">
+    <value>{0} 个项目</value>
+  </data>
+  <data name="Copy.Exists" xml:space="preserve">
+    <value>{0} 已存在</value>
+  </data>
+  <data name="Copy.FromTo" xml:space="preserve">
+    <value>来源：{0}
+目标：{1}</value>
+  </data>
+  <data name="Copy.IntoItself" xml:space="preserve">
+    <value>无法将“{0}”复制到其自身内部。</value>
+  </data>
+  <data name="Copy.KeepBoth" xml:space="preserve">
+    <value>保留两者</value>
+  </data>
+  <data name="Copy.Replace" xml:space="preserve">
+    <value>替换</value>
+  </data>
+  <data name="Copy.Title" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Customize.Finish" xml:space="preserve">
+    <value>完成设置</value>
+  </data>
+  <data name="Customize.Title" xml:space="preserve">
+    <value>自定义 OrbisPro</value>
+  </data>
+  <data name="Disc.Copy" xml:space="preserve">
+    <value>复制光盘</value>
+  </data>
+  <data name="Disc.CopyText" xml:space="preserve">
+    <value>{0} 的模拟器无法读取光驱中的这张光盘。OrbisPro 会先将光盘复制到电脑，并将游戏添加到游戏库。之后不再需要这张光盘。
+
+文件夹：{1}</value>
+  </data>
+  <data name="Disc.CopyTitle" xml:space="preserve">
+    <value>复制光盘</value>
+  </data>
+  <data name="Disc.Eject" xml:space="preserve">
+    <value>弹出光盘</value>
+  </data>
+  <data name="Disc.EjectFailed" xml:space="preserve">
+    <value>光驱 {0} 中的光盘正在使用，无法弹出。</value>
+  </data>
+  <data name="Disc.Inserted" xml:space="preserve">
+    <value>光驱 {0} 中的光盘</value>
+  </data>
+  <data name="Disc.NotReadable" xml:space="preserve">
+    <value>无法读取光驱 {0} 中的光盘。</value>
+  </data>
+  <data name="Disc.NotSupported" xml:space="preserve">
+    <value>没有模拟器能通过电脑光驱读取此主机的原版光盘：{0}
+
+请改用光盘镜像。</value>
+  </data>
+  <data name="Disc.Unknown" xml:space="preserve">
+    <value>未找到支持的游戏</value>
+  </data>
+  <data name="Downloads.Empty" xml:space="preserve">
+    <value>没有下载项目。</value>
+  </data>
+  <data name="Downloads.Remove" xml:space="preserve">
+    <value>取消并移除</value>
+  </data>
+  <data name="Downloads.Title" xml:space="preserve">
+    <value>下载</value>
+  </data>
+  <data name="Drive.Ready" xml:space="preserve">
+    <value>可以使用</value>
+  </data>
+  <data name="Drive.Removed" xml:space="preserve">
+    <value>已移除</value>
+  </data>
+  <data name="Drive.Usb" xml:space="preserve">
+    <value>驱动器 {0}</value>
+  </data>
+  <data name="Drives.Space" xml:space="preserve">
+    <value>{0} 可用，共 {1}</value>
+  </data>
+  <data name="Drives.Text" xml:space="preserve">
+    <value>选择 OrbisPro 要在哪些驱动器中搜索游戏。</value>
+  </data>
+  <data name="Drives.Title" xml:space="preserve">
+    <value>驱动器</value>
+  </data>
+  <data name="Emulators.GitHubLimit" xml:space="preserve">
+    <value>GitHub 每小时只响应 60 次请求。请稍后重试。</value>
+  </data>
+  <data name="Emulators.InUse" xml:space="preserve">
+    <value>{0} 仍在运行。请将其关闭，然后重试。</value>
+  </data>
+  <data name="Emulators.InstallNewest" xml:space="preserve">
+    <value>安装最新版本</value>
+  </data>
+  <data name="Emulators.InstallText" xml:space="preserve">
+    <value>OrbisPro 会从官方来源下载最新版本并安装。模拟器网站：{0}</value>
+  </data>
+  <data name="Emulators.Installing" xml:space="preserve">
+    <value>安装模拟器</value>
+  </data>
+  <data name="Emulators.KeepText" xml:space="preserve">
+    <value>设置、存档和 BIOS 文件都会保留。</value>
+  </data>
+  <data name="Emulators.Missing" xml:space="preserve">
+    <value>{0} 未安装。</value>
+  </data>
+  <data name="Emulators.NoBios" xml:space="preserve">
+    <value>缺少 BIOS</value>
+  </data>
+  <data name="Emulators.NoDownload" xml:space="preserve">
+    <value>未找到最新版本。请从模拟器的网站下载：{0}</value>
+  </data>
+  <data name="Emulators.NoFirmware" xml:space="preserve">
+    <value>缺少系统软件</value>
+  </data>
+  <data name="Emulators.NoFonts" xml:space="preserve">
+    <value>缺少字体包</value>
+  </data>
+  <data name="Emulators.NoUpdates" xml:space="preserve">
+    <value>所有模拟器都是最新版本。</value>
+  </data>
+  <data name="Emulators.NoVisualCpp" xml:space="preserve">
+    <value>缺少 Visual C++</value>
+  </data>
+  <data name="Emulators.NoteMednafen" xml:space="preserve">
+    <value>版本将从 0.9 更新到 1。Mednafen 的设置会重置。OrbisPro 会先将 PC Engine 光盘复制到电脑，然后再启动。</value>
+  </data>
+  <data name="Emulators.NotePcsx2" xml:space="preserve">
+    <value>版本将从 1.6 更新到 2。记忆卡会保留，但 PCSX2 的设置会重置，1.6 版本的即时存档也无法再使用。</value>
+  </data>
+  <data name="Emulators.NoteXenia" xml:space="preserve">
+    <value>最新版本是 Xenia Canary，它使用自己的设置和存档。旧版本的数据会保留在原来的文件夹中。</value>
+  </data>
+  <data name="Emulators.Ready" xml:space="preserve">
+    <value>已就绪</value>
+  </data>
+  <data name="Emulators.ReadyText" xml:space="preserve">
+    <value>{0} 已就绪。
+
+支持的文件：{1}</value>
+  </data>
+  <data name="Emulators.ReadyVersion" xml:space="preserve">
+    <value>已就绪，版本 {0}</value>
+  </data>
+  <data name="Emulators.Search" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="Emulators.SearchFailed" xml:space="preserve">
+    <value>未找到以下模拟器的最新版本：
+
+{0}</value>
+  </data>
+  <data name="Emulators.Searching" xml:space="preserve">
+    <value>正在查找最新版本</value>
+  </data>
+  <data name="Emulators.Setup" xml:space="preserve">
+    <value>初始设置</value>
+  </data>
+  <data name="Emulators.Unpacking" xml:space="preserve">
+    <value>正在解压 {0}</value>
+  </data>
+  <data name="Emulators.Update" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Emulators.UpdateAll" xml:space="preserve">
+    <value>安装所有更新（{0}）</value>
+  </data>
+  <data name="Emulators.UpdateAvailable" xml:space="preserve">
+    <value>有可用更新：{0}</value>
+  </data>
+  <data name="Emulators.UpdateTo" xml:space="preserve">
+    <value>更新到 {0}</value>
+  </data>
+  <data name="Emulators.UpdatesFound" xml:space="preserve">
+    <value>找到 {0} 个更新</value>
+  </data>
+  <data name="Emulators.WrongFile" xml:space="preserve">
+    <value>下载的文件 {0} 中没有该模拟器。</value>
+  </data>
+  <data name="Error.Fatal" xml:space="preserve">
+    <value>OrbisPro 出现错误，必须关闭。
+
+{0}
+
+详细信息：{1}</value>
+  </data>
+  <data name="Error.Text" xml:space="preserve">
+    <value>{0}
+
+OrbisPro 会继续运行。详细信息请查看此文件：
+{1}</value>
+  </data>
+  <data name="Error.Title" xml:space="preserve">
+    <value>出现问题</value>
+  </data>
+  <data name="Explorer.AddApp" xml:space="preserve">
+    <value>添加到应用</value>
+  </data>
+  <data name="Explorer.AddFolder" xml:space="preserve">
+    <value>添加此文件夹中的所有游戏</value>
+  </data>
+  <data name="Explorer.AddGame" xml:space="preserve">
+    <value>添加到游戏库</value>
+  </data>
+  <data name="Explorer.Added" xml:space="preserve">
+    <value>已添加到游戏库</value>
+  </data>
+  <data name="Explorer.AlreadyAdded" xml:space="preserve">
+    <value>已在游戏库中</value>
+  </data>
+  <data name="Explorer.ClearClipboard" xml:space="preserve">
+    <value>清空复制列表</value>
+  </data>
+  <data name="Explorer.Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Explorer.DeleteText" xml:space="preserve">
+    <value>要将此项目移到回收站吗？
+
+{0}</value>
+  </data>
+  <data name="Explorer.Empty" xml:space="preserve">
+    <value>此文件夹为空。</value>
+  </data>
+  <data name="Explorer.Move" xml:space="preserve">
+    <value>移动</value>
+  </data>
+  <data name="Explorer.NewFolder" xml:space="preserve">
+    <value>新建文件夹</value>
+  </data>
+  <data name="Explorer.NoAccess" xml:space="preserve">
+    <value>Windows 不允许访问此文件夹。</value>
+  </data>
+  <data name="Explorer.NoEmulator" xml:space="preserve">
+    <value>已安装的模拟器都无法打开此文件。</value>
+  </data>
+  <data name="Explorer.NotReady" xml:space="preserve">
+    <value>驱动器未就绪。</value>
+  </data>
+  <data name="Explorer.OpenFolder" xml:space="preserve">
+    <value>打开文件夹</value>
+  </data>
+  <data name="Explorer.OpenInWindows" xml:space="preserve">
+    <value>在 Windows 中打开</value>
+  </data>
+  <data name="Explorer.Paste" xml:space="preserve">
+    <value>粘贴</value>
+  </data>
+  <data name="Explorer.PickThis" xml:space="preserve">
+    <value>使用此文件夹</value>
+  </data>
+  <data name="Explorer.Play" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="Explorer.ReadyToCopy" xml:space="preserve">
+    <value>请打开目标文件夹并粘贴。已选择的项目：{0}</value>
+  </data>
+  <data name="Explorer.ReadyToMove" xml:space="preserve">
+    <value>请打开目标文件夹并粘贴，即可移动。已选择的项目：{0}</value>
+  </data>
+  <data name="Explorer.ShowPicture" xml:space="preserve">
+    <value>显示图片</value>
+  </data>
+  <data name="Explorer.StartWith" xml:space="preserve">
+    <value>选择启动方式</value>
+  </data>
+  <data name="Explorer.UnknownType" xml:space="preserve">
+    <value>OrbisPro 无法打开此类型的文件。可通过选项菜单在 Windows 中打开。</value>
+  </data>
+  <data name="Firmware.Download" xml:space="preserve">
+    <value>下载系统软件</value>
+  </data>
+  <data name="Firmware.DownloadFirst" xml:space="preserve">
+    <value>请先下载文件。</value>
+  </data>
+  <data name="Firmware.DownloadFonts" xml:space="preserve">
+    <value>下载字体包</value>
+  </data>
+  <data name="Firmware.DownloadText" xml:space="preserve">
+    <value>从 PlayStation 官方服务器下载最新版本。</value>
+  </data>
+  <data name="Firmware.Downloaded" xml:space="preserve">
+    <value>已下载</value>
+  </data>
+  <data name="Firmware.Failed" xml:space="preserve">
+    <value>无法安装文件。请重新下载。</value>
+  </data>
+  <data name="Firmware.Fonts" xml:space="preserve">
+    <value>PS Vita 字体包</value>
+  </data>
+  <data name="Firmware.Games" xml:space="preserve">
+    <value>选择游戏</value>
+  </data>
+  <data name="Firmware.GamesText" xml:space="preserve">
+    <value>将游戏复制到文件夹 {0}，然后添加到游戏库。</value>
+  </data>
+  <data name="Firmware.Install" xml:space="preserve">
+    <value>安装系统软件</value>
+  </data>
+  <data name="Firmware.InstallFonts" xml:space="preserve">
+    <value>安装字体包</value>
+  </data>
+  <data name="Firmware.InstallInfo" xml:space="preserve">
+    <value>{0} 会安装已下载的文件。</value>
+  </data>
+  <data name="Firmware.InstallNow" xml:space="preserve">
+    <value>安装</value>
+  </data>
+  <data name="Firmware.InstallText" xml:space="preserve">
+    <value>{0} 会启动并安装文件。请使用鼠标或键盘确认提示，安装完成后关闭 {0}。</value>
+  </data>
+  <data name="Firmware.Installed" xml:space="preserve">
+    <value>已安装</value>
+  </data>
+  <data name="Firmware.ListFailed" xml:space="preserve">
+    <value>PlayStation 服务器没有响应。
+
+{0}</value>
+  </data>
+  <data name="Firmware.NotDownloaded" xml:space="preserve">
+    <value>未下载</value>
+  </data>
+  <data name="Firmware.NotInstalled" xml:space="preserve">
+    <value>未安装</value>
+  </data>
+  <data name="Firmware.OpensInfo" xml:space="preserve">
+    <value>{0} 会启动并安装文件。</value>
+  </data>
+  <data name="Firmware.Requirements" xml:space="preserve">
+    <value>系统要求</value>
+  </data>
+  <data name="Firmware.RequirementsPs3" xml:space="preserve">
+    <value>处理器：6 核 12 线程或更高，支持 AVX2
+显卡：Vulkan 1.2，例如 NVIDIA GTX 900、AMD Radeon RX 400 或更新型号
+内存：8 GB（双通道），16 GB 更佳
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.RequirementsText" xml:space="preserve">
+    <value>显示电脑需要满足的要求。</value>
+  </data>
+  <data name="Firmware.RequirementsVita" xml:space="preserve">
+    <value>处理器：4 核或更高，支持 AVX
+显卡：Vulkan 1.0，或支持 Shader Interlock 的 OpenGL 4.4
+内存：8 GB
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.Title" xml:space="preserve">
+    <value>{0} 初始设置</value>
+  </data>
+  <data name="Folder.Add" xml:space="preserve">
+    <value>添加到文件夹</value>
+  </data>
+  <data name="Folder.Added" xml:space="preserve">
+    <value>已添加到“{0}”</value>
+  </data>
+  <data name="Folder.Content" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Folder.Count" xml:space="preserve">
+    <value>项目数</value>
+  </data>
+  <data name="Folder.Delete" xml:space="preserve">
+    <value>删除文件夹</value>
+  </data>
+  <data name="Folder.DeleteText" xml:space="preserve">
+    <value>要删除文件夹“{0}”吗？其中的游戏和应用会回到主界面。</value>
+  </data>
+  <data name="Folder.Edit" xml:space="preserve">
+    <value>编辑文件夹</value>
+  </data>
+  <data name="Folder.Empty" xml:space="preserve">
+    <value>请至少选择一个游戏或应用。</value>
+  </data>
+  <data name="Folder.EnterName" xml:space="preserve">
+    <value>输入名称</value>
+  </data>
+  <data name="Folder.Exists" xml:space="preserve">
+    <value>已有名为“{0}”的文件夹。</value>
+  </data>
+  <data name="Folder.Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Folder.New" xml:space="preserve">
+    <value>新建文件夹</value>
+  </data>
+  <data name="Folder.Select" xml:space="preserve">
+    <value>选择</value>
+  </data>
+  <data name="Folder.SelectTitle" xml:space="preserve">
+    <value>选择游戏和应用</value>
+  </data>
+  <data name="Folder.Selected" xml:space="preserve">
+    <value>已选择 {0} 个项目</value>
+  </data>
+  <data name="Format.List" xml:space="preserve">
+    <value>{0}、{1}</value>
+  </data>
+  <data name="Format.Pair" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Gallery.NoPictures" xml:space="preserve">
+    <value>图片文件夹中没有图片。</value>
+  </data>
+  <data name="Gallery.NoVideos" xml:space="preserve">
+    <value>视频文件夹中没有视频。</value>
+  </data>
+  <data name="Gallery.Pictures" xml:space="preserve">
+    <value>图片</value>
+  </data>
+  <data name="Gallery.Videos" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="Gamepad.Connected" xml:space="preserve">
+    <value>手柄 {0} 已连接</value>
+  </data>
+  <data name="Gamepad.Disconnected" xml:space="preserve">
+    <value>手柄 {0} 已断开连接</value>
+  </data>
+  <data name="Gamepad.DriverMissing" xml:space="preserve">
+    <value>在 Windows 上需要 DsHidMini 驱动程序。</value>
+  </data>
+  <data name="Hint.Back" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="Hint.Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Hint.Check" xml:space="preserve">
+    <value>勾选</value>
+  </data>
+  <data name="Hint.CheckAll" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="Hint.Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Hint.Confirm" xml:space="preserve">
+    <value>确认</value>
+  </data>
+  <data name="Hint.Continue" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="Hint.Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Hint.DeleteCharacter" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Hint.Done" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="Hint.Information" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="Hint.Ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="Hint.Open" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="Hint.Options" xml:space="preserve">
+    <value>选项</value>
+  </data>
+  <data name="Hint.Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Hint.Select" xml:space="preserve">
+    <value>选择</value>
+  </data>
+  <data name="Hint.Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Hint.ShowPassword" xml:space="preserve">
+    <value>显示密码</value>
+  </data>
+  <data name="Hint.Skip" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="Hint.Space" xml:space="preserve">
+    <value>空格</value>
+  </data>
+  <data name="Hint.Start" xml:space="preserve">
+    <value>启动</value>
+  </data>
+  <data name="Home.Continue" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="Home.Empty" xml:space="preserve">
+    <value>主界面没有内容。按方向键“上”并打开设置，即可恢复 OrbisPro 应用。</value>
+  </data>
+  <data name="Home.Functions" xml:space="preserve">
+    <value>功能</value>
+  </data>
+  <data name="Home.OpenApps" xml:space="preserve">
+    <value>已打开的应用</value>
+  </data>
+  <data name="Home.OpenFolder" xml:space="preserve">
+    <value>打开文件夹</value>
+  </data>
+  <data name="Home.Power" xml:space="preserve">
+    <value>电源</value>
+  </data>
+  <data name="Info.Application" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Info.Compatibility" xml:space="preserve">
+    <value>兼容性</value>
+  </data>
+  <data name="Info.Counting" xml:space="preserve">
+    <value>正在计算</value>
+  </data>
+  <data name="Info.Emulator" xml:space="preserve">
+    <value>模拟器</value>
+  </data>
+  <data name="Info.Folder" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="Info.FolderSize" xml:space="preserve">
+    <value>{0}，{1} 个文件</value>
+  </data>
+  <data name="Info.Game" xml:space="preserve">
+    <value>游戏</value>
+  </data>
+  <data name="Info.Location" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="Info.Missing" xml:space="preserve">
+    <value>文件已不存在</value>
+  </data>
+  <data name="Info.Modified" xml:space="preserve">
+    <value>修改日期</value>
+  </data>
+  <data name="Info.Platform" xml:space="preserve">
+    <value>平台</value>
+  </data>
+  <data name="Info.Publisher" xml:space="preserve">
+    <value>发行商</value>
+  </data>
+  <data name="Info.Size" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="Info.Status" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="Info.TitleId" xml:space="preserve">
+    <value>游戏 ID</value>
+  </data>
+  <data name="Info.Type" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Info.Version" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="Item.AddToFolder" xml:space="preserve">
+    <value>添加到文件夹</value>
+  </data>
+  <data name="Item.Close" xml:space="preserve">
+    <value>关闭应用</value>
+  </data>
+  <data name="Item.DeleteFilesText" xml:space="preserve">
+    <value>要将 {0} 的文件移到回收站吗？
+
+{1}</value>
+  </data>
+  <data name="Item.Emulator" xml:space="preserve">
+    <value>选择模拟器</value>
+  </data>
+  <data name="Item.EmulatorAuto" xml:space="preserve">
+    <value>自动（{0}）</value>
+  </data>
+  <data name="Item.NoUninstaller" xml:space="preserve">
+    <value>Windows 中没有 {0} 的卸载程序。如需删除文件，请使用文件浏览器：
+
+{1}</value>
+  </data>
+  <data name="Item.Remove" xml:space="preserve">
+    <value>从游戏库移除</value>
+  </data>
+  <data name="Item.RemoveFromFolder" xml:space="preserve">
+    <value>从文件夹移除</value>
+  </data>
+  <data name="Item.RemoveText" xml:space="preserve">
+    <value>要从游戏库移除 {0} 吗？文件会保留在电脑上。</value>
+  </data>
+  <data name="Item.StillRunning" xml:space="preserve">
+    <value>{0} 正在运行。请先将其关闭。</value>
+  </data>
+  <data name="Item.Uninstall" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="Item.UninstallText" xml:space="preserve">
+    <value>要启动 {0} 的卸载程序吗？</value>
+  </data>
+  <data name="Library.AddFolder" xml:space="preserve">
+    <value>添加备份文件夹</value>
+  </data>
+  <data name="Library.AllPlatforms" xml:space="preserve">
+    <value>所有平台</value>
+  </data>
+  <data name="Library.Backups" xml:space="preserve">
+    <value>备份</value>
+  </data>
+  <data name="Library.Count" xml:space="preserve">
+    <value>{0} 个项目</value>
+  </data>
+  <data name="Library.Empty" xml:space="preserve">
+    <value>游戏库为空。打开选项即可搜索这台电脑上的游戏。</value>
+  </data>
+  <data name="Library.Filter" xml:space="preserve">
+    <value>按平台筛选</value>
+  </data>
+  <data name="Library.FindApps" xml:space="preserve">
+    <value>搜索应用</value>
+  </data>
+  <data name="Library.FindGames" xml:space="preserve">
+    <value>搜索游戏</value>
+  </data>
+  <data name="Library.Installed" xml:space="preserve">
+    <value>游戏库</value>
+  </data>
+  <data name="Library.ItemOptions" xml:space="preserve">
+    <value>此项目的选项</value>
+  </data>
+  <data name="Library.NoBackups" xml:space="preserve">
+    <value>未找到游戏。请在选项中添加其他文件夹，或将游戏复制到此文件夹：
+{0}</value>
+  </data>
+  <data name="Library.RemoveFolder" xml:space="preserve">
+    <value>移除备份文件夹</value>
+  </data>
+  <data name="Library.SearchAgain" xml:space="preserve">
+    <value>重新搜索</value>
+  </data>
+  <data name="Network.Address" xml:space="preserve">
+    <value>IP 地址</value>
+  </data>
+  <data name="Network.AddressV6" xml:space="preserve">
+    <value>IPv6 地址</value>
+  </data>
+  <data name="Network.Dns" xml:space="preserve">
+    <value>DNS 服务器</value>
+  </data>
+  <data name="Network.Failed" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="Network.Gateway" xml:space="preserve">
+    <value>路由器</value>
+  </data>
+  <data name="Network.Internet" xml:space="preserve">
+    <value>互联网连接</value>
+  </data>
+  <data name="Network.Mac" xml:space="preserve">
+    <value>MAC 地址</value>
+  </data>
+  <data name="Network.NoAdapter" xml:space="preserve">
+    <value>没有已连接的网络适配器。</value>
+  </data>
+  <data name="Network.ResponseTime" xml:space="preserve">
+    <value>响应时间</value>
+  </data>
+  <data name="Network.Speed" xml:space="preserve">
+    <value>下载速度</value>
+  </data>
+  <data name="Network.Testing" xml:space="preserve">
+    <value>正在测试</value>
+  </data>
+  <data name="Network.Wifi" xml:space="preserve">
+    <value>无线网络</value>
+  </data>
+  <data name="Network.Works" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="Notifications.Clear" xml:space="preserve">
+    <value>清空列表</value>
+  </data>
+  <data name="Notifications.Empty" xml:space="preserve">
+    <value>没有通知。</value>
+  </data>
+  <data name="Notifications.Title" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="Pkg.AddOn" xml:space="preserve">
+    <value>追加内容</value>
+  </data>
+  <data name="Pkg.Compatibility" xml:space="preserve">
+    <value>兼容性：{0}</value>
+  </data>
+  <data name="Pkg.Damaged" xml:space="preserve">
+    <value>安装包已损坏。</value>
+  </data>
+  <data name="Pkg.Details" xml:space="preserve">
+    <value>{0}，{1}，版本 {2}，{3}</value>
+  </data>
+  <data name="Pkg.Game" xml:space="preserve">
+    <value>游戏</value>
+  </data>
+  <data name="Pkg.GameMissing" xml:space="preserve">
+    <value>请先安装游戏本体（{0}）。此安装包只包含该游戏的更新或追加内容。</value>
+  </data>
+  <data name="Pkg.InUse" xml:space="preserve">
+    <value>{0} 正在使用中。请关闭游戏和 {1}，然后重试。</value>
+  </data>
+  <data name="Pkg.Install" xml:space="preserve">
+    <value>安装</value>
+  </data>
+  <data name="Pkg.Locked" xml:space="preserve">
+    <value>此安装包经过加密，只能用于 {0} 主机，无法安装在电脑上。</value>
+  </data>
+  <data name="Pkg.NotSupported" xml:space="preserve">
+    <value>这不是 PS4 或 PS5 游戏的安装包。其他主机的安装包需在对应的模拟器中安装。</value>
+  </data>
+  <data name="Pkg.Part" xml:space="preserve">
+    <value>此文件只是安装包的一部分。请先将所有部分合并为一个文件。</value>
+  </data>
+  <data name="Pkg.Replace" xml:space="preserve">
+    <value>{0} 已安装。要替换吗？</value>
+  </data>
+  <data name="Pkg.Searching" xml:space="preserve">
+    <value>正在查询</value>
+  </data>
+  <data name="Pkg.Title" xml:space="preserve">
+    <value>PKG 安装程序</value>
+  </data>
+  <data name="Pkg.Unknown" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="Pkg.Update" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Player.Aspect" xml:space="preserve">
+    <value>宽高比</value>
+  </data>
+  <data name="Player.AudioTrack" xml:space="preserve">
+    <value>音轨</value>
+  </data>
+  <data name="Player.Back" xml:space="preserve">
+    <value>-10 秒</value>
+  </data>
+  <data name="Player.Failed" xml:space="preserve">
+    <value>无法播放 {0}。</value>
+  </data>
+  <data name="Player.Forward" xml:space="preserve">
+    <value>+10 秒</value>
+  </data>
+  <data name="Player.NoSubtitles" xml:space="preserve">
+    <value>此视频没有字幕。</value>
+  </data>
+  <data name="Player.NotInstalled" xml:space="preserve">
+    <value>媒体播放器不完整。请重新安装 OrbisPro。</value>
+  </data>
+  <data name="Player.Pause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="Player.Play" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="Player.Speed" xml:space="preserve">
+    <value>播放速度</value>
+  </data>
+  <data name="Player.Subtitles" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="Player.Title" xml:space="preserve">
+    <value>媒体播放器</value>
+  </data>
+  <data name="Player.Volume" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="Player.VolumeValue" xml:space="preserve">
+    <value>音量 {0}</value>
+  </data>
+  <data name="Power.EndText" xml:space="preserve">
+    <value>OrbisPro 和所有其他程序都会关闭。</value>
+  </data>
+  <data name="Power.Exit" xml:space="preserve">
+    <value>退出 OrbisPro</value>
+  </data>
+  <data name="Power.Restart" xml:space="preserve">
+    <value>重启电脑</value>
+  </data>
+  <data name="Power.ShutDown" xml:space="preserve">
+    <value>关闭电脑</value>
+  </data>
+  <data name="Power.Sleep" xml:space="preserve">
+    <value>睡眠模式</value>
+  </data>
+  <data name="Power.SleepText" xml:space="preserve">
+    <value>要让电脑进入睡眠模式吗？</value>
+  </data>
+  <data name="Scan.AppsFound" xml:space="preserve">
+    <value>找到 {0} 个应用。请选择要添加的应用。</value>
+  </data>
+  <data name="Scan.AppsRunning" xml:space="preserve">
+    <value>正在搜索已安装的应用</value>
+  </data>
+  <data name="Scan.AppsTitle" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Scan.Folder" xml:space="preserve">
+    <value>正在搜索：{0}</value>
+  </data>
+  <data name="Scan.GamesFound" xml:space="preserve">
+    <value>找到 {0} 个游戏。所选游戏会添加到游戏库。</value>
+  </data>
+  <data name="Scan.GamesRunning" xml:space="preserve">
+    <value>正在搜索已安装的游戏</value>
+  </data>
+  <data name="Scan.GamesTitle" xml:space="preserve">
+    <value>游戏</value>
+  </data>
+  <data name="Scan.NoApps" xml:space="preserve">
+    <value>未找到新的应用。</value>
+  </data>
+  <data name="Scan.NoGames" xml:space="preserve">
+    <value>未找到新的游戏。</value>
+  </data>
+  <data name="Settings.AppsRestored" xml:space="preserve">
+    <value>已恢复 {0} 个应用</value>
+  </data>
+  <data name="Settings.Audio" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="Settings.AudioLanguage" xml:space="preserve">
+    <value>音轨语言</value>
+  </data>
+  <data name="Settings.Background" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Settings.BackgroundAnimation" xml:space="preserve">
+    <value>动态背景</value>
+  </data>
+  <data name="Settings.BackgroundMusic" xml:space="preserve">
+    <value>背景音乐</value>
+  </data>
+  <data name="Settings.BackgroundPage" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Settings.Bluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="Settings.ButtonLayout" xml:space="preserve">
+    <value>按键图标</value>
+  </data>
+  <data name="Settings.ButtonLayoutText" xml:space="preserve">
+    <value>选择“自动”时，显示当前所用手柄的按键。</value>
+  </data>
+  <data name="Settings.Change" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="Settings.CustomBackground" xml:space="preserve">
+    <value>自定义背景</value>
+  </data>
+  <data name="Settings.CustomBackgroundText" xml:space="preserve">
+    <value>选择视频或图片。</value>
+  </data>
+  <data name="Settings.Display" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="Settings.DownloadFolder" xml:space="preserve">
+    <value>下载文件夹</value>
+  </data>
+  <data name="Settings.DownloadFolderText" xml:space="preserve">
+    <value>用于存放系统软件和网页浏览器下载的文件。</value>
+  </data>
+  <data name="Settings.EmulatorRunning" xml:space="preserve">
+    <value>{0} 正在运行。请先将其关闭，再更改设置。</value>
+  </data>
+  <data name="Settings.EmulatorTitle" xml:space="preserve">
+    <value>{1} 模拟器（{0}）</value>
+  </data>
+  <data name="Settings.Emulators" xml:space="preserve">
+    <value>模拟器</value>
+  </data>
+  <data name="Settings.FileDamaged" xml:space="preserve">
+    <value>{0} 的设置文件已损坏。要使用新设置吗？旧文件将保留为 {1}。</value>
+  </data>
+  <data name="Settings.GameBackgrounds" xml:space="preserve">
+    <value>游戏背景</value>
+  </data>
+  <data name="Settings.GameBackgroundsText" xml:space="preserve">
+    <value>在主界面显示所选游戏的背景。</value>
+  </data>
+  <data name="Settings.GamepadTester" xml:space="preserve">
+    <value>测试手柄</value>
+  </data>
+  <data name="Settings.GamepadTesterText" xml:space="preserve">
+    <value>显示所有按键、摇杆和扳机。</value>
+  </data>
+  <data name="Settings.Gamepads" xml:space="preserve">
+    <value>手柄设置</value>
+  </data>
+  <data name="Settings.HardwareDecoding" xml:space="preserve">
+    <value>使用显卡解码视频</value>
+  </data>
+  <data name="Settings.HardwareDecodingText" xml:space="preserve">
+    <value>如果视频画面出错，可关闭此选项。</value>
+  </data>
+  <data name="Settings.Internet" xml:space="preserve">
+    <value>网络连接</value>
+  </data>
+  <data name="Settings.InternetFailed" xml:space="preserve">
+    <value>Windows 未能更改网络适配器的状态。</value>
+  </data>
+  <data name="Settings.InternetOff" xml:space="preserve">
+    <value>要关闭所有网络适配器吗？下载和在线游戏会中断。</value>
+  </data>
+  <data name="Settings.InternetText" xml:space="preserve">
+    <value>开启或关闭电脑的网络适配器。</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Settings.LanguageAuto" xml:space="preserve">
+    <value>自动（Windows）</value>
+  </data>
+  <data name="Settings.Mute" xml:space="preserve">
+    <value>静音</value>
+  </data>
+  <data name="Settings.NavigationSounds" xml:space="preserve">
+    <value>操作音效</value>
+  </data>
+  <data name="Settings.NavigationSoundsText" xml:space="preserve">
+    <value>操作界面时播放的音效。</value>
+  </data>
+  <data name="Settings.Network" xml:space="preserve">
+    <value>网络</value>
+  </data>
+  <data name="Settings.NetworkStatus" xml:space="preserve">
+    <value>连接状态</value>
+  </data>
+  <data name="Settings.NetworkTest" xml:space="preserve">
+    <value>测试互联网连接</value>
+  </data>
+  <data name="Settings.NoFile" xml:space="preserve">
+    <value>尚无设置</value>
+  </data>
+  <data name="Settings.NoFileText" xml:space="preserve">
+    <value>请先打开一次 {0}，模拟器会随即创建设置。</value>
+  </data>
+  <data name="Settings.NotInstalled" xml:space="preserve">
+    <value>未安装</value>
+  </data>
+  <data name="Settings.NotSaved" xml:space="preserve">
+    <value>无法保存设置。
+
+{0}</value>
+  </data>
+  <data name="Settings.NotificationTime" xml:space="preserve">
+    <value>通知显示时长</value>
+  </data>
+  <data name="Settings.NotificationTimeText" xml:space="preserve">
+    <value>通知在消失前显示的时间。</value>
+  </data>
+  <data name="Settings.Notifications" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="Settings.NotificationsOff" xml:space="preserve">
+    <value>关闭通知</value>
+  </data>
+  <data name="Settings.NumberRange" xml:space="preserve">
+    <value>请输入 {0} 到 {1} 之间的数字。</value>
+  </data>
+  <data name="Settings.OpenEmulator" xml:space="preserve">
+    <value>打开 {0}</value>
+  </data>
+  <data name="Settings.OpenEmulatorText" xml:space="preserve">
+    <value>打开模拟器的窗口，例如用于设置手柄。</value>
+  </data>
+  <data name="Settings.PlayNext" xml:space="preserve">
+    <value>自动播放下一个视频</value>
+  </data>
+  <data name="Settings.PlayNextText" xml:space="preserve">
+    <value>播完后继续播放文件夹中的下一个视频。</value>
+  </data>
+  <data name="Settings.PollingInterval" xml:space="preserve">
+    <value>手柄 {0} 的轮询间隔</value>
+  </data>
+  <data name="Settings.PollingIntervalText" xml:space="preserve">
+    <value>两次读取之间的时间。数值越小，反应越快。</value>
+  </data>
+  <data name="Settings.PreferredEmulators" xml:space="preserve">
+    <value>首选模拟器</value>
+  </data>
+  <data name="Settings.PreferredEmulatorsText" xml:space="preserve">
+    <value>有多个模拟器可运行同一游戏时，决定使用哪一个。</value>
+  </data>
+  <data name="Settings.PreferredNone" xml:space="preserve">
+    <value>每种主机都只安装了一个模拟器。</value>
+  </data>
+  <data name="Settings.Resolution" xml:space="preserve">
+    <value>OrbisPro 的分辨率</value>
+  </data>
+  <data name="Settings.ResolutionText" xml:space="preserve">
+    <value>使用固定分辨率时，OrbisPro 会在屏幕中央以窗口形式显示。</value>
+  </data>
+  <data name="Settings.RestoreApps" xml:space="preserve">
+    <value>恢复 OrbisPro 应用</value>
+  </data>
+  <data name="Settings.RestoreAppsText" xml:space="preserve">
+    <value>恢复已从主界面移除的应用，例如网页浏览器。</value>
+  </data>
+  <data name="Settings.RetroConsoles" xml:space="preserve">
+    <value>复古主机</value>
+  </data>
+  <data name="Settings.SetupEmulators" xml:space="preserve">
+    <value>模拟器初始设置</value>
+  </data>
+  <data name="Settings.SetupEmulatorsText" xml:space="preserve">
+    <value>安装模拟器及其更新，并显示缺少哪些 BIOS 文件和系统软件。</value>
+  </data>
+  <data name="Settings.SubtitleLanguage" xml:space="preserve">
+    <value>字幕语言</value>
+  </data>
+  <data name="Settings.System" xml:space="preserve">
+    <value>系统</value>
+  </data>
+  <data name="Settings.Toggle" xml:space="preserve">
+    <value>开启/关闭</value>
+  </data>
+  <data name="Settings.Update" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="Settings.User" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="Settings.Username" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="Settings.UsernameText" xml:space="preserve">
+    <value>主界面上显示的名称。</value>
+  </data>
+  <data name="Settings.Version" xml:space="preserve">
+    <value>已安装的版本：{0}</value>
+  </data>
+  <data name="Settings.Video" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="Settings.Volume" xml:space="preserve">
+    <value>系统音量</value>
+  </data>
+  <data name="Settings.VolumeText" xml:space="preserve">
+    <value>按左右方向键调整 Windows 的音量。</value>
+  </data>
+  <data name="Settings.Wifi" xml:space="preserve">
+    <value>无线网络</value>
+  </data>
+  <data name="Setup.Begin" xml:space="preserve">
+    <value>按以下步骤设置 OrbisPro：</value>
+  </data>
+  <data name="Setup.Controls" xml:space="preserve">
+    <value>键盘：方向键、Enter 键（选择）、Esc 键（返回）、F2 键（选项）
+手柄：方向键、×键 / A 键（选择）、○键 / B 键（返回）
+鼠标：左键（选择）、右键（返回）</value>
+  </data>
+  <data name="Setup.Language" xml:space="preserve">
+    <value>要使用哪种语言？</value>
+  </data>
+  <data name="Setup.StepApps" xml:space="preserve">
+    <value>添加已安装的应用</value>
+  </data>
+  <data name="Setup.StepCustomize" xml:space="preserve">
+    <value>自定义 OrbisPro</value>
+  </data>
+  <data name="Setup.StepGames" xml:space="preserve">
+    <value>添加已安装的游戏</value>
+  </data>
+  <data name="Setup.StepUpdate" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="Setup.Welcome" xml:space="preserve">
+    <value>欢迎使用 OrbisPro</value>
+  </data>
+  <data name="Start.BiosMissing" xml:space="preserve">
+    <value>{0} 需要 BIOS 文件，例如 {1}。请将文件复制到此文件夹：
+
+{2}</value>
+  </data>
+  <data name="Start.ChoosePlatform" xml:space="preserve">
+    <value>这是哪种主机的游戏？</value>
+  </data>
+  <data name="Start.CloseText" xml:space="preserve">
+    <value>{0} 仍在运行。要将其关闭并启动 {1} 吗？未保存的进度会丢失。</value>
+  </data>
+  <data name="Start.CloseTitle" xml:space="preserve">
+    <value>关闭 {0}</value>
+  </data>
+  <data name="Start.ClosedQuickly" xml:space="preserve">
+    <value>启动后立即关闭</value>
+  </data>
+  <data name="Start.EmulatorMissing" xml:space="preserve">
+    <value>{0} 未安装。请将模拟器复制到此文件夹：
+
+{1}
+
+下载地址：{2}</value>
+  </data>
+  <data name="Start.EmulatorStopped" xml:space="preserve">
+    <value>{0} 出现错误，已关闭。</value>
+  </data>
+  <data name="Start.EmulatorStoppedOther" xml:space="preserve">
+    <value>{0} 出现错误，已关闭。可在游戏的选项中选择其他模拟器。</value>
+  </data>
+  <data name="Start.Failed" xml:space="preserve">
+    <value>Windows 无法启动该程序。
+
+{0}</value>
+  </data>
+  <data name="Start.FileMissing" xml:space="preserve">
+    <value>文件已不存在：
+
+{0}
+
+可在选项中将此项目从游戏库移除。</value>
+  </data>
+  <data name="Start.FilesMissing" xml:space="preserve">
+    <value>{0} 需要以下文件：{1}
+
+请将文件复制到此文件夹：
+{2}</value>
+  </data>
+  <data name="Start.FirmwareMissing" xml:space="preserve">
+    <value>{1} 需要 {0} 系统软件。请在设置中安装：模拟器 &gt; 模拟器初始设置 &gt; {1}</value>
+  </data>
+  <data name="Start.FolderLocked" xml:space="preserve">
+    <value>OrbisPro 无法写入其文件夹：
+{0}
+
+{1}</value>
+  </data>
+  <data name="Start.Installing" xml:space="preserve">
+    <value>正在安装游戏。只需安装一次，可能需要几分钟。</value>
+  </data>
+  <data name="Start.MegaCdBiosMissing" xml:space="preserve">
+    <value>{0} 需要 Mega CD 的 BIOS。请在模拟器设置中打开 {0}，然后在 Options &gt; Set Config &gt; Sega CD 中选择 BIOS 文件。</value>
+  </data>
+  <data name="Start.MemoryLow" xml:space="preserve">
+    <value>{0} 需要 {1} 可用内存，但只剩 {2}。请关闭其他程序，或增大 Windows 的页面文件。</value>
+  </data>
+  <data name="Start.Ps3DiscKeyMissing" xml:space="preserve">
+    <value>PS3 光盘经过加密，RPCS3 需要这张光盘的密钥。请将对应的 .dkey 或 .key 文件复制到此文件夹：
+
+{0}</value>
+  </data>
+  <data name="Start.Ps3KeyMissing" xml:space="preserve">
+    <value>这份 PS3 光盘备份经过加密，RPCS3 需要其密钥。请将文件“{0}.dkey”复制到镜像所在的文件夹或此文件夹：
+
+{1}</value>
+  </data>
+  <data name="Start.RenameFile" xml:space="preserve">
+    <value>模拟器无法识别文件名“{0}”中的某些字符。请重命名该文件。</value>
+  </data>
+  <data name="Start.SaturnVersion" xml:space="preserve">
+    <value>Saturn 游戏需要 Mednafen 1.21 或更高版本。请替换此文件夹中的旧版本：
+
+{0}
+
+下载地址：{1}</value>
+  </data>
+  <data name="Start.UnknownPlatform" xml:space="preserve">
+    <value>没有适用于 {0} 的模拟器。</value>
+  </data>
+  <data name="Start.VisualCppMissing" xml:space="preserve">
+    <value>{0} 需要 Microsoft 的 Visual C++ 运行库。请下载并安装此文件：
+
+{1}</value>
+  </data>
+  <data name="Switcher.CloseText" xml:space="preserve">
+    <value>要关闭 {0} 吗？未保存的数据会丢失。</value>
+  </data>
+  <data name="Switcher.Empty" xml:space="preserve">
+    <value>没有打开其他程序。</value>
+  </data>
+  <data name="Switcher.Protected" xml:space="preserve">
+    <value>受 Windows 保护</value>
+  </data>
+  <data name="Switcher.Switch" xml:space="preserve">
+    <value>切换</value>
+  </data>
+  <data name="Switcher.Title" xml:space="preserve">
+    <value>已打开的应用</value>
+  </data>
+  <data name="Task.CancelText" xml:space="preserve">
+    <value>要取消“{0}”吗？</value>
+  </data>
+  <data name="Task.Cancelled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="Task.Completed" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="Task.Continue" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="Task.DriveFull" xml:space="preserve">
+    <value>驱动器 {0} 空间不足：需要 {1}，可用 {2}。</value>
+  </data>
+  <data name="Task.EndAll" xml:space="preserve">
+    <value>取消并退出</value>
+  </data>
+  <data name="Task.EndAllText" xml:space="preserve">
+    <value>仍有复制、下载或安装任务正在进行。要取消吗？</value>
+  </data>
+  <data name="Task.Failed" xml:space="preserve">
+    <value>失败：{0}</value>
+  </data>
+  <data name="Task.Hide" xml:space="preserve">
+    <value>在后台继续</value>
+  </data>
+  <data name="Task.NoAnswer" xml:space="preserve">
+    <value>服务器没有响应。</value>
+  </data>
+  <data name="Task.NoConnection" xml:space="preserve">
+    <value>与服务器的连接已中断。请检查互联网连接。</value>
+  </data>
+  <data name="Task.Preparing" xml:space="preserve">
+    <value>正在准备</value>
+  </data>
+  <data name="Task.Progress" xml:space="preserve">
+    <value>{0} / {1}</value>
+  </data>
+  <data name="Task.Reconnecting" xml:space="preserve">
+    <value>连接中断，正在重试</value>
+  </data>
+  <data name="Task.Remaining" xml:space="preserve">
+    <value>剩余 {0}</value>
+  </data>
+  <data name="Task.ServerError" xml:space="preserve">
+    <value>服务器报告错误 {0}。</value>
+  </data>
+  <data name="Task.WrongSize" xml:space="preserve">
+    <value>文件不完整：应为 {1} 字节，实际为 {0} 字节。</value>
+  </data>
+  <data name="Tester.Battery" xml:space="preserve">
+    <value>电量 {0}</value>
+  </data>
+  <data name="Tester.Charging" xml:space="preserve">
+    <value>电量 {0}，正在充电</value>
+  </data>
+  <data name="Tester.Close" xml:space="preserve">
+    <value>按住○键和□键（B 键和 X 键）1 秒，即可关闭此页面。</value>
+  </data>
+  <data name="Tester.NoGamepad" xml:space="preserve">
+    <value>请使用 USB 线或 Bluetooth 连接手柄。</value>
+  </data>
+  <data name="Unit.B" xml:space="preserve">
+    <value>{0} B</value>
+  </data>
+  <data name="Unit.GB" xml:space="preserve">
+    <value>{0} GB</value>
+  </data>
+  <data name="Unit.Hz" xml:space="preserve">
+    <value>{0} Hz</value>
+  </data>
+  <data name="Unit.KB" xml:space="preserve">
+    <value>{0} KB</value>
+  </data>
+  <data name="Unit.MB" xml:space="preserve">
+    <value>{0} MB</value>
+  </data>
+  <data name="Unit.MHz" xml:space="preserve">
+    <value>{0} MHz</value>
+  </data>
+  <data name="Unit.Mbit" xml:space="preserve">
+    <value>{0} Mbps</value>
+  </data>
+  <data name="Unit.PerSecond" xml:space="preserve">
+    <value>{0}/秒</value>
+  </data>
+  <data name="Unit.Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="Unit.TB" xml:space="preserve">
+    <value>{0} TB</value>
+  </data>
+  <data name="Unit.ms" xml:space="preserve">
+    <value>{0} 毫秒</value>
+  </data>
+  <data name="Unit.px" xml:space="preserve">
+    <value>{0} 像素</value>
+  </data>
+  <data name="Unit.s" xml:space="preserve">
+    <value>{0} 秒</value>
+  </data>
+  <data name="Update.Available" xml:space="preserve">
+    <value>有新版本：OrbisPro {0}</value>
+  </data>
+  <data name="Update.CheckAgain" xml:space="preserve">
+    <value>重新检查</value>
+  </data>
+  <data name="Update.Checking" xml:space="preserve">
+    <value>正在检查更新</value>
+  </data>
+  <data name="Update.Damaged" xml:space="preserve">
+    <value>下载的文件已损坏。请重试。</value>
+  </data>
+  <data name="Update.Downloading" xml:space="preserve">
+    <value>正在安装 OrbisPro {0}。完成后 OrbisPro 会重启。</value>
+  </data>
+  <data name="Update.Failed" xml:space="preserve">
+    <value>无法安装更新。
+
+{0}</value>
+  </data>
+  <data name="Update.InUse" xml:space="preserve">
+    <value>上次更新的文件仍在使用中。请重启 OrbisPro，然后重试。</value>
+  </data>
+  <data name="Update.Incomplete" xml:space="preserve">
+    <value>部分文件被其他程序占用，旧版本未能完全恢复。请关闭 OrbisPro，然后启动其文件夹中的 OrbisProUpdate.exe。</value>
+  </data>
+  <data name="Update.Install" xml:space="preserve">
+    <value>安装更新</value>
+  </data>
+  <data name="Update.NotReady" xml:space="preserve">
+    <value>新版本正在发布。请几分钟后重试。</value>
+  </data>
+  <data name="Update.NotStarted" xml:space="preserve">
+    <value>OrbisPro 已更新，但无法自动重启。请手动打开。</value>
+  </data>
+  <data name="Update.Offline" xml:space="preserve">
+    <value>无法连接到更新服务器。请检查互联网连接。</value>
+  </data>
+  <data name="Update.Runtime" xml:space="preserve">
+    <value>正在安装 Microsoft 的 .NET Desktop Runtime {0}。完成后 OrbisPro 会重启。</value>
+  </data>
+  <data name="Update.RuntimeFailed" xml:space="preserve">
+    <value>无法安装 .NET Desktop Runtime（错误 {0}）。</value>
+  </data>
+  <data name="Update.UpToDate" xml:space="preserve">
+    <value>OrbisPro {0} 已是最新版本。</value>
+  </data>
+  <data name="Update.UpdaterRunning" xml:space="preserve">
+    <value>OrbisProUpdate.exe 正在运行。请等待其完成。</value>
+  </data>
+  <data name="Viewer.Failed" xml:space="preserve">
+    <value>Windows 无法显示此图片。</value>
+  </data>
+  <data name="Viewer.HideBars" xml:space="preserve">
+    <value>隐藏界面</value>
+  </data>
+  <data name="Viewer.Rotate" xml:space="preserve">
+    <value>旋转</value>
+  </data>
+  <data name="Viewer.ZoomIn" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="Viewer.ZoomOut" xml:space="preserve">
+    <value>缩小</value>
+  </data>
+  <data name="Wifi.Blocked" xml:space="preserve">
+    <value>Windows 仅向可以使用位置信息的程序显示无线网络。请在 Windows 设置中开启“定位服务”和“让桌面应用访问你的位置”，然后重新搜索。</value>
+  </data>
+  <data name="Wifi.Connect" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="Wifi.Connected" xml:space="preserve">
+    <value>已连接</value>
+  </data>
+  <data name="Wifi.Disconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="Wifi.DisconnectText" xml:space="preserve">
+    <value>要断开与 {0} 的连接吗？</value>
+  </data>
+  <data name="Wifi.Failed" xml:space="preserve">
+    <value>连接失败。</value>
+  </data>
+  <data name="Wifi.Forget" xml:space="preserve">
+    <value>忘记网络</value>
+  </data>
+  <data name="Wifi.ForgetText" xml:space="preserve">
+    <value>要移除已保存的 {0} 密码吗？</value>
+  </data>
+  <data name="Wifi.NoAdapter" xml:space="preserve">
+    <value>这台电脑没有无线网络适配器。</value>
+  </data>
+  <data name="Wifi.NoNetworks" xml:space="preserve">
+    <value>未找到网络。</value>
+  </data>
+  <data name="Wifi.NotSupported" xml:space="preserve">
+    <value>此网络除密码外还需要其他信息。请先在 Windows 设置中连接一次。</value>
+  </data>
+  <data name="Wifi.Off" xml:space="preserve">
+    <value>无线网络已关闭。</value>
+  </data>
+  <data name="Wifi.Open" xml:space="preserve">
+    <value>开放网络</value>
+  </data>
+  <data name="Wifi.OpenLocation" xml:space="preserve">
+    <value>打开 Windows 设置</value>
+  </data>
+  <data name="Wifi.Password" xml:space="preserve">
+    <value>{0} 的密码</value>
+  </data>
+  <data name="Wifi.RadioFailed" xml:space="preserve">
+    <value>无法开启或关闭无线网络。请检查无线开关或飞行模式。</value>
+  </data>
+  <data name="Wifi.Saved" xml:space="preserve">
+    <value>已保存</value>
+  </data>
+  <data name="Wifi.Search" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="Wifi.Secured" xml:space="preserve">
+    <value>已加密</value>
+  </data>
+  <data name="Wifi.TurnOff" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Wifi.TurnOn" xml:space="preserve">
+    <value>开启</value>
+  </data>
+  <data name="Wifi.WrongPassword" xml:space="preserve">
+    <value>连接失败。请检查密码。</value>
+  </data>
+</root>

@@ -1,0 +1,1626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddGames.Found" xml:space="preserve">
+    <value>משחקים שנמצאו: {0}</value>
+  </data>
+  <data name="AddGames.Reading" xml:space="preserve">
+    <value>מתבצעת קריאה של משחק {0} מתוך {1}</value>
+  </data>
+  <data name="AddGames.Result" xml:space="preserve">
+    <value>משחקים שנוספו לספרייה: {0} מתוך {1}</value>
+  </data>
+  <data name="App.FileBrowser" xml:space="preserve">
+    <value>סייר קבצים</value>
+  </data>
+  <data name="App.Gallery" xml:space="preserve">
+    <value>גלריה</value>
+  </data>
+  <data name="App.Library" xml:space="preserve">
+    <value>ספרייה</value>
+  </data>
+  <data name="App.Settings" xml:space="preserve">
+    <value>הגדרות</value>
+  </data>
+  <data name="App.Update" xml:space="preserve">
+    <value>עדכון OrbisPro</value>
+  </data>
+  <data name="App.WebBrowser" xml:space="preserve">
+    <value>דפדפן אינטרנט</value>
+  </data>
+  <data name="Bluetooth.ComparePin" xml:space="preserve">
+    <value>האם המכשיר מציג את המספר {0}?</value>
+  </data>
+  <data name="Bluetooth.ConnectFailed" xml:space="preserve">
+    <value>חיבור המכשיר נכשל. הפעילו אותו, או לחצו על כפתור PS או Xbox בבקר המשחק.</value>
+  </data>
+  <data name="Bluetooth.Connected" xml:space="preserve">
+    <value>מחובר</value>
+  </data>
+  <data name="Bluetooth.DisconnectFailed" xml:space="preserve">
+    <value>ניתוק המכשיר נכשל.</value>
+  </data>
+  <data name="Bluetooth.EnterPin" xml:space="preserve">
+    <value>קוד PIN עבור {0}</value>
+  </data>
+  <data name="Bluetooth.New" xml:space="preserve">
+    <value>מכשיר חדש</value>
+  </data>
+  <data name="Bluetooth.NoAdapter" xml:space="preserve">
+    <value>אין מתאם Bluetooth במחשב הזה.</value>
+  </data>
+  <data name="Bluetooth.NoDevices" xml:space="preserve">
+    <value>לא נמצאו מכשירים. הפעילו את מצב הצימוד במכשיר.</value>
+  </data>
+  <data name="Bluetooth.Off" xml:space="preserve">
+    <value>ה-Bluetooth כבוי.</value>
+  </data>
+  <data name="Bluetooth.Pair" xml:space="preserve">
+    <value>צימוד</value>
+  </data>
+  <data name="Bluetooth.Paired" xml:space="preserve">
+    <value>מצומד</value>
+  </data>
+  <data name="Bluetooth.PairingBusy" xml:space="preserve">
+    <value>Windows עדיין עסוק במכשיר הזה. כבו את ה-Bluetooth, הפעילו אותו מחדש ונסו שוב.</value>
+  </data>
+  <data name="Bluetooth.PairingFailed" xml:space="preserve">
+    <value>צימוד המכשיר נכשל. קרבו אותו למחשב ונסו שוב.</value>
+  </data>
+  <data name="Bluetooth.RadioFailed" xml:space="preserve">
+    <value>Windows לא הרשה ל-OrbisPro להפעיל או לכבות את ה-Bluetooth.</value>
+  </data>
+  <data name="Bluetooth.Remove" xml:space="preserve">
+    <value>הסרת המכשיר</value>
+  </data>
+  <data name="Bluetooth.RemoveFailed" xml:space="preserve">
+    <value>הסרת המכשיר נכשלה.</value>
+  </data>
+  <data name="Bluetooth.RemoveText" xml:space="preserve">
+    <value>להסיר את {0}? לפני השימוש הבא יהיה צורך לצמד את המכשיר מחדש.</value>
+  </data>
+  <data name="Bluetooth.TypePin" xml:space="preserve">
+    <value>הקלידו את קוד ה-PIN הזה במכשיר ואשרו אותו שם: {0}</value>
+  </data>
+  <data name="Browser.Address" xml:space="preserve">
+    <value>כתובת או חיפוש</value>
+  </data>
+  <data name="Browser.Click" xml:space="preserve">
+    <value>לחיצה</value>
+  </data>
+  <data name="Browser.Close" xml:space="preserve">
+    <value>סגירת הדפדפן</value>
+  </data>
+  <data name="Browser.DownloadFailed" xml:space="preserve">
+    <value>ההורדה נכשלה</value>
+  </data>
+  <data name="Browser.DownloadStarted" xml:space="preserve">
+    <value>ההורדה התחילה</value>
+  </data>
+  <data name="Browser.Forward" xml:space="preserve">
+    <value>קדימה</value>
+  </data>
+  <data name="Browser.Reload" xml:space="preserve">
+    <value>רענון</value>
+  </data>
+  <data name="Browser.RuntimeMissing" xml:space="preserve">
+    <value>דפדפן האינטרנט צריך את WebView2 Runtime של Microsoft. אפשר להוריד אותו כאן:
+{0}</value>
+  </data>
+  <data name="Browser.SetStartPage" xml:space="preserve">
+    <value>הגדרה כדף הבית</value>
+  </data>
+  <data name="Browser.StartPage" xml:space="preserve">
+    <value>דף הבית</value>
+  </data>
+  <data name="Browser.Type" xml:space="preserve">
+    <value>הזנת טקסט</value>
+  </data>
+  <data name="Browser.ZoomIn" xml:space="preserve">
+    <value>הגדלה</value>
+  </data>
+  <data name="Browser.ZoomOut" xml:space="preserve">
+    <value>הקטנה</value>
+  </data>
+  <data name="Button.Circle" xml:space="preserve">
+    <value>עיגול</value>
+  </data>
+  <data name="Button.Cross" xml:space="preserve">
+    <value>איקס</value>
+  </data>
+  <data name="Button.Down" xml:space="preserve">
+    <value>למטה</value>
+  </data>
+  <data name="Button.Left" xml:space="preserve">
+    <value>שמאלה</value>
+  </data>
+  <data name="Button.Right" xml:space="preserve">
+    <value>ימינה</value>
+  </data>
+  <data name="Button.Square" xml:space="preserve">
+    <value>ריבוע</value>
+  </data>
+  <data name="Button.TouchPad" xml:space="preserve">
+    <value>משטח מגע</value>
+  </data>
+  <data name="Button.Triangle" xml:space="preserve">
+    <value>משולש</value>
+  </data>
+  <data name="Button.Up" xml:space="preserve">
+    <value>למעלה</value>
+  </data>
+  <data name="Choice.Auto" xml:space="preserve">
+    <value>אוטומטי</value>
+  </data>
+  <data name="Choice.AutoScaling" xml:space="preserve">
+    <value>מילוי המסך</value>
+  </data>
+  <data name="Choice.BlueBokehDust" xml:space="preserve">
+    <value>אבק בוקה כחול</value>
+  </data>
+  <data name="Choice.BlueBubbles" xml:space="preserve">
+    <value>בועות כחולות</value>
+  </data>
+  <data name="Choice.Boots" xml:space="preserve">
+    <value>מציג רק את מסך הפתיחה</value>
+  </data>
+  <data name="Choice.Custom" xml:space="preserve">
+    <value>רקע מותאם אישית</value>
+  </data>
+  <data name="Choice.GoldenDust" xml:space="preserve">
+    <value>אבק זהוב</value>
+  </data>
+  <data name="Choice.Ingame" xml:space="preserve">
+    <value>מתחיל, אבל לא ניתן לסיים אותו</value>
+  </data>
+  <data name="Choice.Menus" xml:space="preserve">
+    <value>מגיע רק עד התפריט</value>
+  </data>
+  <data name="Choice.None" xml:space="preserve">
+    <value>ללא (שחור)</value>
+  </data>
+  <data name="Choice.Nothing" xml:space="preserve">
+    <value>לא מתחיל</value>
+  </data>
+  <data name="Choice.Off" xml:space="preserve">
+    <value>כבוי</value>
+  </data>
+  <data name="Choice.OrangeRedGradientWaves" xml:space="preserve">
+    <value>גלים בגווני כתום-אדום</value>
+  </data>
+  <data name="Choice.PS2Dots" xml:space="preserve">
+    <value>נקודות PS2</value>
+  </data>
+  <data name="Choice.Playable" xml:space="preserve">
+    <value>ניתן לשחק</value>
+  </data>
+  <data name="Choice.Reached" xml:space="preserve">
+    <value>מגיע למשחק עצמו</value>
+  </data>
+  <data name="Copy.Entries" xml:space="preserve">
+    <value>פריטים: {0}</value>
+  </data>
+  <data name="Copy.Exists" xml:space="preserve">
+    <value>כבר קיים פריט בשם {0}</value>
+  </data>
+  <data name="Copy.FromTo" xml:space="preserve">
+    <value>מקור: {0}
+יעד: {1}</value>
+  </data>
+  <data name="Copy.IntoItself" xml:space="preserve">
+    <value>לא ניתן להעתיק את התיקייה ״{0}״ לתוך עצמה.</value>
+  </data>
+  <data name="Copy.KeepBoth" xml:space="preserve">
+    <value>השארת שניהם</value>
+  </data>
+  <data name="Copy.Replace" xml:space="preserve">
+    <value>החלפה</value>
+  </data>
+  <data name="Copy.Title" xml:space="preserve">
+    <value>העתקה</value>
+  </data>
+  <data name="Customize.Finish" xml:space="preserve">
+    <value>סיום ההגדרה</value>
+  </data>
+  <data name="Customize.Title" xml:space="preserve">
+    <value>התאמה אישית של OrbisPro</value>
+  </data>
+  <data name="Disc.Copy" xml:space="preserve">
+    <value>העתקת הדיסק</value>
+  </data>
+  <data name="Disc.CopyText" xml:space="preserve">
+    <value>האמולטור של {0} לא יכול לקרוא את הדיסק הזה ישירות מהכונן. OrbisPro יעתיק אותו קודם למחשב ויוסיף את המשחק לספרייה. אחרי ההעתקה אין יותר צורך בדיסק.
+
+תיקייה: {1}</value>
+  </data>
+  <data name="Disc.CopyTitle" xml:space="preserve">
+    <value>העתקת הדיסק</value>
+  </data>
+  <data name="Disc.Eject" xml:space="preserve">
+    <value>הוצאת הדיסק</value>
+  </data>
+  <data name="Disc.EjectFailed" xml:space="preserve">
+    <value>הדיסק בכונן {0} נמצא בשימוש ולא ניתן להוציא אותו.</value>
+  </data>
+  <data name="Disc.Inserted" xml:space="preserve">
+    <value>דיסק בכונן {0}</value>
+  </data>
+  <data name="Disc.NotReadable" xml:space="preserve">
+    <value>לא ניתן לקרוא את הדיסק בכונן {0}.</value>
+  </data>
+  <data name="Disc.NotSupported" xml:space="preserve">
+    <value>אף אמולטור לא יכול לקרוא דיסקים מקוריים של {0} בכונן של מחשב.
+
+השתמשו בתמונת דיסק במקום.</value>
+  </data>
+  <data name="Disc.Unknown" xml:space="preserve">
+    <value>לא נמצא משחק נתמך</value>
+  </data>
+  <data name="Downloads.Empty" xml:space="preserve">
+    <value>אין הורדות.</value>
+  </data>
+  <data name="Downloads.Remove" xml:space="preserve">
+    <value>ביטול והסרה</value>
+  </data>
+  <data name="Downloads.Title" xml:space="preserve">
+    <value>הורדות</value>
+  </data>
+  <data name="Drive.Ready" xml:space="preserve">
+    <value>מוכן לשימוש</value>
+  </data>
+  <data name="Drive.Removed" xml:space="preserve">
+    <value>נותק</value>
+  </data>
+  <data name="Drive.Usb" xml:space="preserve">
+    <value>כונן {0}</value>
+  </data>
+  <data name="Drives.Space" xml:space="preserve">
+    <value>פנוי: {0} מתוך {1}</value>
+  </data>
+  <data name="Drives.Text" xml:space="preserve">
+    <value>בחרו את הכוננים שבהם OrbisPro יחפש משחקים.</value>
+  </data>
+  <data name="Drives.Title" xml:space="preserve">
+    <value>כוננים</value>
+  </data>
+  <data name="Emulators.GitHubLimit" xml:space="preserve">
+    <value>GitHub מאפשר רק 60 בקשות בשעה. נסו שוב מאוחר יותר.</value>
+  </data>
+  <data name="Emulators.InUse" xml:space="preserve">
+    <value>האמולטור {0} עדיין פועל. סגרו אותו ונסו שוב.</value>
+  </data>
+  <data name="Emulators.InstallNewest" xml:space="preserve">
+    <value>התקנת הגרסה החדשה ביותר</value>
+  </data>
+  <data name="Emulators.InstallText" xml:space="preserve">
+    <value>OrbisPro יוריד את הגרסה החדשה ביותר מהמקור הרשמי ויתקין אותה. אתר האמולטור: {0}</value>
+  </data>
+  <data name="Emulators.Installing" xml:space="preserve">
+    <value>התקנת אמולטור</value>
+  </data>
+  <data name="Emulators.KeepText" xml:space="preserve">
+    <value>ההגדרות, המשחקים השמורים וקובצי ה-BIOS לא יימחקו.</value>
+  </data>
+  <data name="Emulators.Missing" xml:space="preserve">
+    <value>האמולטור {0} לא מותקן.</value>
+  </data>
+  <data name="Emulators.NoBios" xml:space="preserve">
+    <value>חסר BIOS</value>
+  </data>
+  <data name="Emulators.NoDownload" xml:space="preserve">
+    <value>הגרסה החדשה ביותר לא נמצאה. הורידו את האמולטור מהאתר שלו: {0}</value>
+  </data>
+  <data name="Emulators.NoFirmware" xml:space="preserve">
+    <value>חסרה תוכנת מערכת</value>
+  </data>
+  <data name="Emulators.NoFonts" xml:space="preserve">
+    <value>חסרה חבילת גופנים</value>
+  </data>
+  <data name="Emulators.NoUpdates" xml:space="preserve">
+    <value>כל האמולטורים מעודכנים.</value>
+  </data>
+  <data name="Emulators.NoVisualCpp" xml:space="preserve">
+    <value>חסר Visual C++ Runtime</value>
+  </data>
+  <data name="Emulators.NoteMednafen" xml:space="preserve">
+    <value>גרסה 0.9 תוחלף בגרסה 1. ההגדרות של Mednafen יאופסו. OrbisPro יעתיק דיסקים של PC Engine למחשב לפני ההפעלה שלהם.</value>
+  </data>
+  <data name="Emulators.NotePcsx2" xml:space="preserve">
+    <value>גרסה 1.6 תוחלף בגרסה 2. כרטיסי הזיכרון יישארו, אבל ההגדרות של PCSX2 יאופסו, ומצבים שמורים מגרסה 1.6 כבר לא יפעלו.</value>
+  </data>
+  <data name="Emulators.NoteXenia" xml:space="preserve">
+    <value>הגרסה החדשה ביותר היא Xenia Canary. יש לה הגדרות ומשחקים שמורים משלה. אלה של הגרסה הישנה נשארים בתיקייה שלהם.</value>
+  </data>
+  <data name="Emulators.Ready" xml:space="preserve">
+    <value>מוכן</value>
+  </data>
+  <data name="Emulators.ReadyText" xml:space="preserve">
+    <value>האמולטור {0} מוכן.
+
+קבצים נתמכים: {1}</value>
+  </data>
+  <data name="Emulators.ReadyVersion" xml:space="preserve">
+    <value>מוכן, גרסה {0}</value>
+  </data>
+  <data name="Emulators.Search" xml:space="preserve">
+    <value>חיפוש עדכונים</value>
+  </data>
+  <data name="Emulators.SearchFailed" xml:space="preserve">
+    <value>הגרסה החדשה ביותר לא נמצאה עבור:
+
+{0}</value>
+  </data>
+  <data name="Emulators.Searching" xml:space="preserve">
+    <value>מתבצע חיפוש של הגרסה החדשה ביותר</value>
+  </data>
+  <data name="Emulators.Setup" xml:space="preserve">
+    <value>הגדרה</value>
+  </data>
+  <data name="Emulators.Unpacking" xml:space="preserve">
+    <value>מתבצע חילוץ של {0}</value>
+  </data>
+  <data name="Emulators.Update" xml:space="preserve">
+    <value>עדכון</value>
+  </data>
+  <data name="Emulators.UpdateAll" xml:space="preserve">
+    <value>התקנת כל העדכונים ({0})</value>
+  </data>
+  <data name="Emulators.UpdateAvailable" xml:space="preserve">
+    <value>עדכון זמין: {0}</value>
+  </data>
+  <data name="Emulators.UpdateTo" xml:space="preserve">
+    <value>עדכון לגרסה {0}</value>
+  </data>
+  <data name="Emulators.UpdatesFound" xml:space="preserve">
+    <value>עדכונים שנמצאו: {0}</value>
+  </data>
+  <data name="Emulators.WrongFile" xml:space="preserve">
+    <value>הקובץ שהורד ({0}) לא מכיל את האמולטור.</value>
+  </data>
+  <data name="Error.Fatal" xml:space="preserve">
+    <value>OrbisPro חייב להיסגר בגלל שגיאה.
+
+{0}
+
+פרטים: {1}</value>
+  </data>
+  <data name="Error.Text" xml:space="preserve">
+    <value>{0}
+
+OrbisPro ממשיך לפעול. הפרטים נמצאים בקובץ הבא:
+{1}</value>
+  </data>
+  <data name="Error.Title" xml:space="preserve">
+    <value>משהו השתבש</value>
+  </data>
+  <data name="Explorer.AddApp" xml:space="preserve">
+    <value>הוספה לאפליקציות</value>
+  </data>
+  <data name="Explorer.AddFolder" xml:space="preserve">
+    <value>הוספת כל המשחקים שבתיקייה הזאת</value>
+  </data>
+  <data name="Explorer.AddGame" xml:space="preserve">
+    <value>הוספה לספרייה</value>
+  </data>
+  <data name="Explorer.Added" xml:space="preserve">
+    <value>הפריט נוסף לספרייה</value>
+  </data>
+  <data name="Explorer.AlreadyAdded" xml:space="preserve">
+    <value>הפריט כבר נמצא בספרייה</value>
+  </data>
+  <data name="Explorer.ClearClipboard" xml:space="preserve">
+    <value>ניקוי רשימת ההעתקה</value>
+  </data>
+  <data name="Explorer.Copy" xml:space="preserve">
+    <value>העתקה</value>
+  </data>
+  <data name="Explorer.DeleteText" xml:space="preserve">
+    <value>להעביר לסל המיחזור?
+
+{0}</value>
+  </data>
+  <data name="Explorer.Empty" xml:space="preserve">
+    <value>התיקייה הזאת ריקה.</value>
+  </data>
+  <data name="Explorer.Move" xml:space="preserve">
+    <value>העברה</value>
+  </data>
+  <data name="Explorer.NewFolder" xml:space="preserve">
+    <value>תיקייה חדשה</value>
+  </data>
+  <data name="Explorer.NoAccess" xml:space="preserve">
+    <value>Windows לא מאפשר גישה לתיקייה הזאת.</value>
+  </data>
+  <data name="Explorer.NoEmulator" xml:space="preserve">
+    <value>אף אמולטור מותקן לא יכול לפתוח את הקובץ הזה.</value>
+  </data>
+  <data name="Explorer.NotReady" xml:space="preserve">
+    <value>הכונן לא מוכן.</value>
+  </data>
+  <data name="Explorer.OpenFolder" xml:space="preserve">
+    <value>פתיחת התיקייה</value>
+  </data>
+  <data name="Explorer.OpenInWindows" xml:space="preserve">
+    <value>פתיחה ב-Windows</value>
+  </data>
+  <data name="Explorer.Paste" xml:space="preserve">
+    <value>הדבקה</value>
+  </data>
+  <data name="Explorer.PickThis" xml:space="preserve">
+    <value>בחירת התיקייה הזאת</value>
+  </data>
+  <data name="Explorer.Play" xml:space="preserve">
+    <value>הפעלה</value>
+  </data>
+  <data name="Explorer.ReadyToCopy" xml:space="preserve">
+    <value>פתחו את תיקיית היעד והדביקו. נבחרו: {0}</value>
+  </data>
+  <data name="Explorer.ReadyToMove" xml:space="preserve">
+    <value>פתחו את תיקיית היעד והדביקו כדי להעביר. נבחרו: {0}</value>
+  </data>
+  <data name="Explorer.ShowPicture" xml:space="preserve">
+    <value>הצגת התמונה</value>
+  </data>
+  <data name="Explorer.StartWith" xml:space="preserve">
+    <value>הפעלה באמצעות</value>
+  </data>
+  <data name="Explorer.UnknownType" xml:space="preserve">
+    <value>OrbisPro לא יכול לפתוח קבצים מהסוג הזה. אפשר לפתוח את הקובץ ב-Windows דרך תפריט האפשרויות.</value>
+  </data>
+  <data name="Firmware.Download" xml:space="preserve">
+    <value>הורדת תוכנת המערכת</value>
+  </data>
+  <data name="Firmware.DownloadFirst" xml:space="preserve">
+    <value>הורידו קודם את הקובץ.</value>
+  </data>
+  <data name="Firmware.DownloadFonts" xml:space="preserve">
+    <value>הורדת חבילת הגופנים</value>
+  </data>
+  <data name="Firmware.DownloadText" xml:space="preserve">
+    <value>הגרסה החדשה ביותר מהשרת הרשמי של PlayStation.</value>
+  </data>
+  <data name="Firmware.Downloaded" xml:space="preserve">
+    <value>הקובץ הורד</value>
+  </data>
+  <data name="Firmware.Failed" xml:space="preserve">
+    <value>התקנת הקובץ נכשלה. הורידו אותו שוב.</value>
+  </data>
+  <data name="Firmware.Fonts" xml:space="preserve">
+    <value>חבילת הגופנים של PS Vita</value>
+  </data>
+  <data name="Firmware.Games" xml:space="preserve">
+    <value>בחירת משחקים</value>
+  </data>
+  <data name="Firmware.GamesText" xml:space="preserve">
+    <value>העתיקו את המשחקים לתיקייה {0} והוסיפו אותם לספרייה.</value>
+  </data>
+  <data name="Firmware.Install" xml:space="preserve">
+    <value>התקנת תוכנת המערכת</value>
+  </data>
+  <data name="Firmware.InstallFonts" xml:space="preserve">
+    <value>התקנת חבילת הגופנים</value>
+  </data>
+  <data name="Firmware.InstallInfo" xml:space="preserve">
+    <value>האמולטור {0} מתקין את הקובץ שהורד.</value>
+  </data>
+  <data name="Firmware.InstallNow" xml:space="preserve">
+    <value>התקנה</value>
+  </data>
+  <data name="Firmware.InstallText" xml:space="preserve">
+    <value>האמולטור {0} ייפתח ויתקין את הקובץ. השתמשו בעכבר או במקלדת כדי לאשר את השאלה שתופיע, וסגרו את {0} כשההתקנה תסתיים.</value>
+  </data>
+  <data name="Firmware.Installed" xml:space="preserve">
+    <value>מותקנת</value>
+  </data>
+  <data name="Firmware.ListFailed" xml:space="preserve">
+    <value>השרת של PlayStation לא מגיב.
+
+{0}</value>
+  </data>
+  <data name="Firmware.NotDownloaded" xml:space="preserve">
+    <value>הקובץ לא הורד</value>
+  </data>
+  <data name="Firmware.NotInstalled" xml:space="preserve">
+    <value>לא מותקנת</value>
+  </data>
+  <data name="Firmware.OpensInfo" xml:space="preserve">
+    <value>האמולטור {0} נפתח ומתקין את הקובץ.</value>
+  </data>
+  <data name="Firmware.Requirements" xml:space="preserve">
+    <value>דרישות מערכת</value>
+  </data>
+  <data name="Firmware.RequirementsPs3" xml:space="preserve">
+    <value>מעבד: 6 ליבות עם 12 תהליכונים או יותר, עם תמיכה ב-AVX2
+כרטיס מסך: Vulkan 1.2, לדוגמה NVIDIA GTX 900, AMD Radeon RX 400 או חדש יותר
+זיכרון: 8 GB במצב Dual Channel, עדיף 16 GB
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.RequirementsText" xml:space="preserve">
+    <value>מה נדרש מהמחשב.</value>
+  </data>
+  <data name="Firmware.RequirementsVita" xml:space="preserve">
+    <value>מעבד: 4 ליבות או יותר, עם תמיכה ב-AVX
+כרטיס מסך: Vulkan 1.0 או OpenGL 4.4 עם Shader Interlock
+זיכרון: 8 GB
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.Title" xml:space="preserve">
+    <value>הגדרת {0}</value>
+  </data>
+  <data name="Folder.Add" xml:space="preserve">
+    <value>הוספה לתיקייה</value>
+  </data>
+  <data name="Folder.Added" xml:space="preserve">
+    <value>הפריט נוסף לתיקייה {0}</value>
+  </data>
+  <data name="Folder.Content" xml:space="preserve">
+    <value>תוכן</value>
+  </data>
+  <data name="Folder.Count" xml:space="preserve">
+    <value>מספר הפריטים</value>
+  </data>
+  <data name="Folder.Delete" xml:space="preserve">
+    <value>מחיקת התיקייה</value>
+  </data>
+  <data name="Folder.DeleteText" xml:space="preserve">
+    <value>למחוק את התיקייה ״{0}״? המשחקים והאפליקציות שבה יחזרו למסך הבית.</value>
+  </data>
+  <data name="Folder.Edit" xml:space="preserve">
+    <value>עריכת התיקייה</value>
+  </data>
+  <data name="Folder.Empty" xml:space="preserve">
+    <value>בחרו לפחות משחק אחד או אפליקציה אחת.</value>
+  </data>
+  <data name="Folder.EnterName" xml:space="preserve">
+    <value>הזנת שם</value>
+  </data>
+  <data name="Folder.Exists" xml:space="preserve">
+    <value>כבר קיימת תיקייה בשם ״{0}״.</value>
+  </data>
+  <data name="Folder.Name" xml:space="preserve">
+    <value>שם</value>
+  </data>
+  <data name="Folder.New" xml:space="preserve">
+    <value>תיקייה חדשה</value>
+  </data>
+  <data name="Folder.Select" xml:space="preserve">
+    <value>בחירה</value>
+  </data>
+  <data name="Folder.SelectTitle" xml:space="preserve">
+    <value>בחירת משחקים ואפליקציות</value>
+  </data>
+  <data name="Folder.Selected" xml:space="preserve">
+    <value>נבחרו: {0}</value>
+  </data>
+  <data name="Format.List" xml:space="preserve">
+    <value>{0}, {1}</value>
+  </data>
+  <data name="Format.Pair" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Gallery.NoPictures" xml:space="preserve">
+    <value>אין תמונות בתיקיית התמונות.</value>
+  </data>
+  <data name="Gallery.NoVideos" xml:space="preserve">
+    <value>אין סרטונים בתיקיית הסרטונים.</value>
+  </data>
+  <data name="Gallery.Pictures" xml:space="preserve">
+    <value>תמונות</value>
+  </data>
+  <data name="Gallery.Videos" xml:space="preserve">
+    <value>סרטונים</value>
+  </data>
+  <data name="Gamepad.Connected" xml:space="preserve">
+    <value>בקר משחק {0} חובר</value>
+  </data>
+  <data name="Gamepad.Disconnected" xml:space="preserve">
+    <value>בקר משחק {0} נותק</value>
+  </data>
+  <data name="Gamepad.DriverMissing" xml:space="preserve">
+    <value>ב-Windows נדרש מנהל ההתקן DsHidMini.</value>
+  </data>
+  <data name="Hint.Back" xml:space="preserve">
+    <value>חזרה</value>
+  </data>
+  <data name="Hint.Cancel" xml:space="preserve">
+    <value>ביטול</value>
+  </data>
+  <data name="Hint.Check" xml:space="preserve">
+    <value>בחירה</value>
+  </data>
+  <data name="Hint.CheckAll" xml:space="preserve">
+    <value>בחירת הכול</value>
+  </data>
+  <data name="Hint.Close" xml:space="preserve">
+    <value>סגירה</value>
+  </data>
+  <data name="Hint.Confirm" xml:space="preserve">
+    <value>אישור</value>
+  </data>
+  <data name="Hint.Continue" xml:space="preserve">
+    <value>המשך</value>
+  </data>
+  <data name="Hint.Delete" xml:space="preserve">
+    <value>מחיקה</value>
+  </data>
+  <data name="Hint.DeleteCharacter" xml:space="preserve">
+    <value>מחיקה</value>
+  </data>
+  <data name="Hint.Done" xml:space="preserve">
+    <value>סיום</value>
+  </data>
+  <data name="Hint.Information" xml:space="preserve">
+    <value>מידע</value>
+  </data>
+  <data name="Hint.Ok" xml:space="preserve">
+    <value>אישור</value>
+  </data>
+  <data name="Hint.Open" xml:space="preserve">
+    <value>פתיחה</value>
+  </data>
+  <data name="Hint.Options" xml:space="preserve">
+    <value>אפשרויות</value>
+  </data>
+  <data name="Hint.Remove" xml:space="preserve">
+    <value>הסרה</value>
+  </data>
+  <data name="Hint.Select" xml:space="preserve">
+    <value>בחירה</value>
+  </data>
+  <data name="Hint.Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Hint.ShowPassword" xml:space="preserve">
+    <value>הצגת הסיסמה</value>
+  </data>
+  <data name="Hint.Skip" xml:space="preserve">
+    <value>דילוג</value>
+  </data>
+  <data name="Hint.Space" xml:space="preserve">
+    <value>רווח</value>
+  </data>
+  <data name="Hint.Start" xml:space="preserve">
+    <value>הפעלה</value>
+  </data>
+  <data name="Home.Continue" xml:space="preserve">
+    <value>המשך</value>
+  </data>
+  <data name="Home.Empty" xml:space="preserve">
+    <value>מסך הבית ריק. לחצו על הכפתור ״למעלה״ ופתחו את ההגדרות כדי לשחזר את האפליקציות של OrbisPro.</value>
+  </data>
+  <data name="Home.Functions" xml:space="preserve">
+    <value>פונקציות</value>
+  </data>
+  <data name="Home.OpenApps" xml:space="preserve">
+    <value>אפליקציות פתוחות</value>
+  </data>
+  <data name="Home.OpenFolder" xml:space="preserve">
+    <value>פתיחת התיקייה</value>
+  </data>
+  <data name="Home.Power" xml:space="preserve">
+    <value>הפעלה/כיבוי</value>
+  </data>
+  <data name="Info.Application" xml:space="preserve">
+    <value>אפליקציה</value>
+  </data>
+  <data name="Info.Compatibility" xml:space="preserve">
+    <value>תאימות</value>
+  </data>
+  <data name="Info.Counting" xml:space="preserve">
+    <value>מתבצע חישוב</value>
+  </data>
+  <data name="Info.Emulator" xml:space="preserve">
+    <value>אמולטור</value>
+  </data>
+  <data name="Info.Folder" xml:space="preserve">
+    <value>תיקייה</value>
+  </data>
+  <data name="Info.FolderSize" xml:space="preserve">
+    <value>{0}, קבצים: {1}</value>
+  </data>
+  <data name="Info.Game" xml:space="preserve">
+    <value>משחק</value>
+  </data>
+  <data name="Info.Location" xml:space="preserve">
+    <value>מיקום</value>
+  </data>
+  <data name="Info.Missing" xml:space="preserve">
+    <value>הקובץ כבר לא קיים</value>
+  </data>
+  <data name="Info.Modified" xml:space="preserve">
+    <value>תאריך שינוי</value>
+  </data>
+  <data name="Info.Platform" xml:space="preserve">
+    <value>פלטפורמה</value>
+  </data>
+  <data name="Info.Publisher" xml:space="preserve">
+    <value>מפיץ</value>
+  </data>
+  <data name="Info.Size" xml:space="preserve">
+    <value>גודל</value>
+  </data>
+  <data name="Info.Status" xml:space="preserve">
+    <value>מצב</value>
+  </data>
+  <data name="Info.TitleId" xml:space="preserve">
+    <value>מזהה משחק</value>
+  </data>
+  <data name="Info.Type" xml:space="preserve">
+    <value>סוג</value>
+  </data>
+  <data name="Info.Version" xml:space="preserve">
+    <value>גרסה</value>
+  </data>
+  <data name="Item.AddToFolder" xml:space="preserve">
+    <value>הוספה לתיקייה</value>
+  </data>
+  <data name="Item.Close" xml:space="preserve">
+    <value>סגירת האפליקציה</value>
+  </data>
+  <data name="Item.DeleteFilesText" xml:space="preserve">
+    <value>להעביר את הקבצים של {0} לסל המיחזור?
+
+{1}</value>
+  </data>
+  <data name="Item.Emulator" xml:space="preserve">
+    <value>בחירת אמולטור</value>
+  </data>
+  <data name="Item.EmulatorAuto" xml:space="preserve">
+    <value>אוטומטי ({0})</value>
+  </data>
+  <data name="Item.NoUninstaller" xml:space="preserve">
+    <value>אין ב-Windows תוכנית להסרת ההתקנה של {0}. כדי למחוק את הקבצים, השתמשו בסייר הקבצים:
+
+{1}</value>
+  </data>
+  <data name="Item.Remove" xml:space="preserve">
+    <value>הסרה מהספרייה</value>
+  </data>
+  <data name="Item.RemoveFromFolder" xml:space="preserve">
+    <value>הסרה מהתיקייה</value>
+  </data>
+  <data name="Item.RemoveText" xml:space="preserve">
+    <value>להסיר את {0} מהספרייה? הקבצים יישארו במחשב.</value>
+  </data>
+  <data name="Item.StillRunning" xml:space="preserve">
+    <value>התוכנית {0} פועלת כעת. סגרו אותה קודם.</value>
+  </data>
+  <data name="Item.Uninstall" xml:space="preserve">
+    <value>הסרת ההתקנה</value>
+  </data>
+  <data name="Item.UninstallText" xml:space="preserve">
+    <value>להפעיל את התוכנית להסרת ההתקנה של {0}?</value>
+  </data>
+  <data name="Library.AddFolder" xml:space="preserve">
+    <value>הוספת תיקיית גיבויים</value>
+  </data>
+  <data name="Library.AllPlatforms" xml:space="preserve">
+    <value>כל הפלטפורמות</value>
+  </data>
+  <data name="Library.Backups" xml:space="preserve">
+    <value>גיבויים</value>
+  </data>
+  <data name="Library.Count" xml:space="preserve">
+    <value>פריטים: {0}</value>
+  </data>
+  <data name="Library.Empty" xml:space="preserve">
+    <value>הספרייה ריקה. פתחו את האפשרויות כדי לחפש משחקים במחשב הזה.</value>
+  </data>
+  <data name="Library.Filter" xml:space="preserve">
+    <value>סינון לפי פלטפורמה</value>
+  </data>
+  <data name="Library.FindApps" xml:space="preserve">
+    <value>חיפוש אפליקציות</value>
+  </data>
+  <data name="Library.FindGames" xml:space="preserve">
+    <value>חיפוש משחקים</value>
+  </data>
+  <data name="Library.Installed" xml:space="preserve">
+    <value>ספרייה</value>
+  </data>
+  <data name="Library.ItemOptions" xml:space="preserve">
+    <value>אפשרויות לפריט הזה</value>
+  </data>
+  <data name="Library.NoBackups" xml:space="preserve">
+    <value>לא נמצאו משחקים. הוסיפו תיקייה אחרת דרך האפשרויות, או העתיקו את המשחקים לתיקייה הבאה:
+{0}</value>
+  </data>
+  <data name="Library.RemoveFolder" xml:space="preserve">
+    <value>הסרת תיקיית גיבויים</value>
+  </data>
+  <data name="Library.SearchAgain" xml:space="preserve">
+    <value>חיפוש מחדש</value>
+  </data>
+  <data name="Network.Address" xml:space="preserve">
+    <value>כתובת IP</value>
+  </data>
+  <data name="Network.AddressV6" xml:space="preserve">
+    <value>כתובת IPv6</value>
+  </data>
+  <data name="Network.Dns" xml:space="preserve">
+    <value>שרת DNS</value>
+  </data>
+  <data name="Network.Failed" xml:space="preserve">
+    <value>נכשל</value>
+  </data>
+  <data name="Network.Gateway" xml:space="preserve">
+    <value>נתב</value>
+  </data>
+  <data name="Network.Internet" xml:space="preserve">
+    <value>חיבור לאינטרנט</value>
+  </data>
+  <data name="Network.Mac" xml:space="preserve">
+    <value>כתובת MAC</value>
+  </data>
+  <data name="Network.NoAdapter" xml:space="preserve">
+    <value>אין מתאם רשת מחובר.</value>
+  </data>
+  <data name="Network.ResponseTime" xml:space="preserve">
+    <value>זמן תגובה</value>
+  </data>
+  <data name="Network.Speed" xml:space="preserve">
+    <value>מהירות הורדה</value>
+  </data>
+  <data name="Network.Testing" xml:space="preserve">
+    <value>בבדיקה</value>
+  </data>
+  <data name="Network.Wifi" xml:space="preserve">
+    <value>רשת Wi-Fi</value>
+  </data>
+  <data name="Network.Works" xml:space="preserve">
+    <value>הצליח</value>
+  </data>
+  <data name="Notifications.Clear" xml:space="preserve">
+    <value>ניקוי הרשימה</value>
+  </data>
+  <data name="Notifications.Empty" xml:space="preserve">
+    <value>אין התראות.</value>
+  </data>
+  <data name="Notifications.Title" xml:space="preserve">
+    <value>התראות</value>
+  </data>
+  <data name="Pkg.AddOn" xml:space="preserve">
+    <value>תוכן נוסף</value>
+  </data>
+  <data name="Pkg.Compatibility" xml:space="preserve">
+    <value>תאימות: {0}</value>
+  </data>
+  <data name="Pkg.Damaged" xml:space="preserve">
+    <value>החבילה פגומה.</value>
+  </data>
+  <data name="Pkg.Details" xml:space="preserve">
+    <value>{0}, {1}, גרסה {2}, {3}</value>
+  </data>
+  <data name="Pkg.Game" xml:space="preserve">
+    <value>משחק</value>
+  </data>
+  <data name="Pkg.GameMissing" xml:space="preserve">
+    <value>התקינו קודם את המשחק עצמו ({0}). החבילה הזאת מכילה רק תוספת למשחק.</value>
+  </data>
+  <data name="Pkg.InUse" xml:space="preserve">
+    <value>הקבצים של {0} נמצאים בשימוש. סגרו את המשחק ואת {1}, ונסו שוב.</value>
+  </data>
+  <data name="Pkg.Install" xml:space="preserve">
+    <value>התקנה</value>
+  </data>
+  <data name="Pkg.Locked" xml:space="preserve">
+    <value>החבילה הזאת מוצפנת עבור קונסולת {0} ולא ניתן להתקין אותה במחשב.</value>
+  </data>
+  <data name="Pkg.NotSupported" xml:space="preserve">
+    <value>החבילה הזאת לא מכילה משחק PS4 או PS5. חבילות של קונסולות אחרות מותקנות באמולטורים שלהן.</value>
+  </data>
+  <data name="Pkg.Part" xml:space="preserve">
+    <value>הקובץ הזה הוא רק חלק אחד מחבילה. יש לחבר קודם את כל החלקים לקובץ אחד.</value>
+  </data>
+  <data name="Pkg.Replace" xml:space="preserve">
+    <value>כבר קיימת התקנה של {0}. להחליף אותה?</value>
+  </data>
+  <data name="Pkg.Searching" xml:space="preserve">
+    <value>מתבצע חיפוש</value>
+  </data>
+  <data name="Pkg.Title" xml:space="preserve">
+    <value>התקנת PKG</value>
+  </data>
+  <data name="Pkg.Unknown" xml:space="preserve">
+    <value>לא ידוע</value>
+  </data>
+  <data name="Pkg.Update" xml:space="preserve">
+    <value>עדכון</value>
+  </data>
+  <data name="Player.Aspect" xml:space="preserve">
+    <value>יחס גובה-רוחב</value>
+  </data>
+  <data name="Player.AudioTrack" xml:space="preserve">
+    <value>רצועת שמע</value>
+  </data>
+  <data name="Player.Back" xml:space="preserve">
+    <value>10 שניות אחורה</value>
+  </data>
+  <data name="Player.Failed" xml:space="preserve">
+    <value>לא ניתן להפעיל את הקובץ {0}.</value>
+  </data>
+  <data name="Player.Forward" xml:space="preserve">
+    <value>10 שניות קדימה</value>
+  </data>
+  <data name="Player.NoSubtitles" xml:space="preserve">
+    <value>לסרטון הזה אין כתוביות.</value>
+  </data>
+  <data name="Player.NotInstalled" xml:space="preserve">
+    <value>חסרים קבצים של נגן המדיה. התקינו את OrbisPro מחדש.</value>
+  </data>
+  <data name="Player.Pause" xml:space="preserve">
+    <value>השהיה</value>
+  </data>
+  <data name="Player.Play" xml:space="preserve">
+    <value>הפעלה</value>
+  </data>
+  <data name="Player.Speed" xml:space="preserve">
+    <value>מהירות</value>
+  </data>
+  <data name="Player.Subtitles" xml:space="preserve">
+    <value>כתוביות</value>
+  </data>
+  <data name="Player.Title" xml:space="preserve">
+    <value>נגן מדיה</value>
+  </data>
+  <data name="Player.Volume" xml:space="preserve">
+    <value>עוצמת קול</value>
+  </data>
+  <data name="Player.VolumeValue" xml:space="preserve">
+    <value>עוצמת קול: {0}</value>
+  </data>
+  <data name="Power.EndText" xml:space="preserve">
+    <value>OrbisPro וכל התוכניות האחרות ייסגרו.</value>
+  </data>
+  <data name="Power.Exit" xml:space="preserve">
+    <value>יציאה מ-OrbisPro</value>
+  </data>
+  <data name="Power.Restart" xml:space="preserve">
+    <value>הפעלת המחשב מחדש</value>
+  </data>
+  <data name="Power.ShutDown" xml:space="preserve">
+    <value>כיבוי המחשב</value>
+  </data>
+  <data name="Power.Sleep" xml:space="preserve">
+    <value>מצב שינה</value>
+  </data>
+  <data name="Power.SleepText" xml:space="preserve">
+    <value>להעביר את המחשב למצב שינה?</value>
+  </data>
+  <data name="Scan.AppsFound" xml:space="preserve">
+    <value>אפליקציות שנמצאו: {0}. בחרו אילו להוסיף.</value>
+  </data>
+  <data name="Scan.AppsRunning" xml:space="preserve">
+    <value>מתבצע חיפוש של אפליקציות מותקנות</value>
+  </data>
+  <data name="Scan.AppsTitle" xml:space="preserve">
+    <value>אפליקציות</value>
+  </data>
+  <data name="Scan.Folder" xml:space="preserve">
+    <value>מתבצע חיפוש: {0}</value>
+  </data>
+  <data name="Scan.GamesFound" xml:space="preserve">
+    <value>משחקים שנמצאו: {0}. המשחקים שייבחרו יתווספו לספרייה.</value>
+  </data>
+  <data name="Scan.GamesRunning" xml:space="preserve">
+    <value>מתבצע חיפוש של משחקים מותקנים</value>
+  </data>
+  <data name="Scan.GamesTitle" xml:space="preserve">
+    <value>משחקים</value>
+  </data>
+  <data name="Scan.NoApps" xml:space="preserve">
+    <value>לא נמצאו אפליקציות חדשות.</value>
+  </data>
+  <data name="Scan.NoGames" xml:space="preserve">
+    <value>לא נמצאו משחקים חדשים.</value>
+  </data>
+  <data name="Settings.AppsRestored" xml:space="preserve">
+    <value>אפליקציות ששוחזרו: {0}</value>
+  </data>
+  <data name="Settings.Audio" xml:space="preserve">
+    <value>שמע</value>
+  </data>
+  <data name="Settings.AudioLanguage" xml:space="preserve">
+    <value>שפת רצועת השמע</value>
+  </data>
+  <data name="Settings.Background" xml:space="preserve">
+    <value>רקע</value>
+  </data>
+  <data name="Settings.BackgroundAnimation" xml:space="preserve">
+    <value>רקע מונפש</value>
+  </data>
+  <data name="Settings.BackgroundMusic" xml:space="preserve">
+    <value>מוזיקת רקע</value>
+  </data>
+  <data name="Settings.BackgroundPage" xml:space="preserve">
+    <value>רקע</value>
+  </data>
+  <data name="Settings.Bluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="Settings.ButtonLayout" xml:space="preserve">
+    <value>סמלי הכפתורים</value>
+  </data>
+  <data name="Settings.ButtonLayoutText" xml:space="preserve">
+    <value>״אוטומטי״ מציג את הכפתורים של בקר המשחק שבשימוש.</value>
+  </data>
+  <data name="Settings.Change" xml:space="preserve">
+    <value>שינוי</value>
+  </data>
+  <data name="Settings.CustomBackground" xml:space="preserve">
+    <value>רקע מותאם אישית</value>
+  </data>
+  <data name="Settings.CustomBackgroundText" xml:space="preserve">
+    <value>בחרו סרטון או תמונה.</value>
+  </data>
+  <data name="Settings.Display" xml:space="preserve">
+    <value>תצוגה</value>
+  </data>
+  <data name="Settings.DownloadFolder" xml:space="preserve">
+    <value>תיקיית הורדות</value>
+  </data>
+  <data name="Settings.DownloadFolderText" xml:space="preserve">
+    <value>תיקייה לתוכנת מערכת ולקבצים מדפדפן האינטרנט.</value>
+  </data>
+  <data name="Settings.EmulatorRunning" xml:space="preserve">
+    <value>האמולטור {0} פועל כעת. סגרו אותו לפני שינוי ההגדרות שלו.</value>
+  </data>
+  <data name="Settings.EmulatorTitle" xml:space="preserve">
+    <value>אמולטור {0} ({1})</value>
+  </data>
+  <data name="Settings.Emulators" xml:space="preserve">
+    <value>אמולטורים</value>
+  </data>
+  <data name="Settings.FileDamaged" xml:space="preserve">
+    <value>קובץ ההגדרות של {0} פגום. להתחיל עם הגדרות חדשות? הקובץ הישן יישאר בשם {1}.</value>
+  </data>
+  <data name="Settings.GameBackgrounds" xml:space="preserve">
+    <value>רקעים של משחקים</value>
+  </data>
+  <data name="Settings.GameBackgroundsText" xml:space="preserve">
+    <value>הצגת הרקע של המשחק הנבחר במסך הבית.</value>
+  </data>
+  <data name="Settings.GamepadTester" xml:space="preserve">
+    <value>בדיקת בקר משחק</value>
+  </data>
+  <data name="Settings.GamepadTesterText" xml:space="preserve">
+    <value>הצגת כל הכפתורים, המוטות האנלוגיים וההדקים.</value>
+  </data>
+  <data name="Settings.Gamepads" xml:space="preserve">
+    <value>הגדרות בקרי משחק</value>
+  </data>
+  <data name="Settings.HardwareDecoding" xml:space="preserve">
+    <value>פענוח סרטונים בכרטיס המסך</value>
+  </data>
+  <data name="Settings.HardwareDecodingText" xml:space="preserve">
+    <value>כבו את האפשרות הזאת אם יש שגיאות תמונה בסרטונים.</value>
+  </data>
+  <data name="Settings.Internet" xml:space="preserve">
+    <value>חיבור לרשת</value>
+  </data>
+  <data name="Settings.InternetFailed" xml:space="preserve">
+    <value>Windows לא שינה את מתאמי הרשת.</value>
+  </data>
+  <data name="Settings.InternetOff" xml:space="preserve">
+    <value>לכבות את כל מתאמי הרשת? הורדות ומשחקים מקוונים ייקטעו.</value>
+  </data>
+  <data name="Settings.InternetText" xml:space="preserve">
+    <value>הפעלה או כיבוי של מתאמי הרשת במחשב.</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>שפה</value>
+  </data>
+  <data name="Settings.LanguageAuto" xml:space="preserve">
+    <value>אוטומטי (Windows)</value>
+  </data>
+  <data name="Settings.Mute" xml:space="preserve">
+    <value>השתקה</value>
+  </data>
+  <data name="Settings.NavigationSounds" xml:space="preserve">
+    <value>צלילי ניווט</value>
+  </data>
+  <data name="Settings.NavigationSoundsText" xml:space="preserve">
+    <value>הצלילים של הממשק.</value>
+  </data>
+  <data name="Settings.Network" xml:space="preserve">
+    <value>רשת</value>
+  </data>
+  <data name="Settings.NetworkStatus" xml:space="preserve">
+    <value>מצב החיבור</value>
+  </data>
+  <data name="Settings.NetworkTest" xml:space="preserve">
+    <value>בדיקת החיבור לאינטרנט</value>
+  </data>
+  <data name="Settings.NoFile" xml:space="preserve">
+    <value>עדיין אין הגדרות</value>
+  </data>
+  <data name="Settings.NoFileText" xml:space="preserve">
+    <value>פתחו את {0} פעם אחת. לאחר מכן האמולטור ייצור את ההגדרות שלו.</value>
+  </data>
+  <data name="Settings.NotInstalled" xml:space="preserve">
+    <value>לא מותקן</value>
+  </data>
+  <data name="Settings.NotSaved" xml:space="preserve">
+    <value>שמירת ההגדרות נכשלה.
+
+{0}</value>
+  </data>
+  <data name="Settings.NotificationTime" xml:space="preserve">
+    <value>משך הצגת ההתראות</value>
+  </data>
+  <data name="Settings.NotificationTimeText" xml:space="preserve">
+    <value>הזמן עד שהתראה נעלמת.</value>
+  </data>
+  <data name="Settings.Notifications" xml:space="preserve">
+    <value>התראות</value>
+  </data>
+  <data name="Settings.NotificationsOff" xml:space="preserve">
+    <value>כיבוי ההתראות</value>
+  </data>
+  <data name="Settings.NumberRange" xml:space="preserve">
+    <value>הזינו מספר בין {0} ל-{1}.</value>
+  </data>
+  <data name="Settings.OpenEmulator" xml:space="preserve">
+    <value>פתיחת {0}</value>
+  </data>
+  <data name="Settings.OpenEmulatorText" xml:space="preserve">
+    <value>פתיחת חלון האמולטור, לדוגמה כדי להגדיר בקרי משחק.</value>
+  </data>
+  <data name="Settings.PlayNext" xml:space="preserve">
+    <value>הפעלת הסרטון הבא</value>
+  </data>
+  <data name="Settings.PlayNextText" xml:space="preserve">
+    <value>המשך אוטומטי לסרטון הבא בתיקייה.</value>
+  </data>
+  <data name="Settings.PollingInterval" xml:space="preserve">
+    <value>מרווח הדגימה של בקר משחק {0}</value>
+  </data>
+  <data name="Settings.PollingIntervalText" xml:space="preserve">
+    <value>הזמן בין שתי דגימות. ערכים נמוכים יותר מגיבים מהר יותר.</value>
+  </data>
+  <data name="Settings.PreferredEmulators" xml:space="preserve">
+    <value>אמולטורים מועדפים</value>
+  </data>
+  <data name="Settings.PreferredEmulatorsText" xml:space="preserve">
+    <value>בחירת האמולטור שיפעיל משחק כשיש כמה מתאימים.</value>
+  </data>
+  <data name="Settings.PreferredNone" xml:space="preserve">
+    <value>לכל קונסולה מותקן רק אמולטור אחד.</value>
+  </data>
+  <data name="Settings.Resolution" xml:space="preserve">
+    <value>הרזולוציה של OrbisPro</value>
+  </data>
+  <data name="Settings.ResolutionText" xml:space="preserve">
+    <value>ברזולוציה קבועה OrbisPro מוצג בחלון במרכז המסך.</value>
+  </data>
+  <data name="Settings.RestoreApps" xml:space="preserve">
+    <value>שחזור האפליקציות של OrbisPro</value>
+  </data>
+  <data name="Settings.RestoreAppsText" xml:space="preserve">
+    <value>החזרת אפליקציות שהוסרו ממסך הבית, כמו דפדפן האינטרנט.</value>
+  </data>
+  <data name="Settings.RetroConsoles" xml:space="preserve">
+    <value>רטרו</value>
+  </data>
+  <data name="Settings.SetupEmulators" xml:space="preserve">
+    <value>הגדרת אמולטורים</value>
+  </data>
+  <data name="Settings.SetupEmulatorsText" xml:space="preserve">
+    <value>התקנה של אמולטורים ועדכונים, והצגה של קובצי BIOS ותוכנות מערכת חסרים.</value>
+  </data>
+  <data name="Settings.SubtitleLanguage" xml:space="preserve">
+    <value>שפת הכתוביות</value>
+  </data>
+  <data name="Settings.System" xml:space="preserve">
+    <value>מערכת</value>
+  </data>
+  <data name="Settings.Toggle" xml:space="preserve">
+    <value>הפעלה/כיבוי</value>
+  </data>
+  <data name="Settings.Update" xml:space="preserve">
+    <value>חיפוש עדכונים</value>
+  </data>
+  <data name="Settings.User" xml:space="preserve">
+    <value>משתמש</value>
+  </data>
+  <data name="Settings.Username" xml:space="preserve">
+    <value>שם משתמש</value>
+  </data>
+  <data name="Settings.UsernameText" xml:space="preserve">
+    <value>השם שמוצג במסך הבית.</value>
+  </data>
+  <data name="Settings.Version" xml:space="preserve">
+    <value>גרסה מותקנת: {0}</value>
+  </data>
+  <data name="Settings.Video" xml:space="preserve">
+    <value>וידאו</value>
+  </data>
+  <data name="Settings.Volume" xml:space="preserve">
+    <value>עוצמת הקול של המערכת</value>
+  </data>
+  <data name="Settings.VolumeText" xml:space="preserve">
+    <value>שנו את עוצמת הקול של Windows בלחיצה שמאלה או ימינה.</value>
+  </data>
+  <data name="Settings.Wifi" xml:space="preserve">
+    <value>רשת Wi-Fi</value>
+  </data>
+  <data name="Setup.Begin" xml:space="preserve">
+    <value>כך מגדירים את OrbisPro:</value>
+  </data>
+  <data name="Setup.Controls" xml:space="preserve">
+    <value>מקלדת: מקשי החיצים, Enter (בחירה), Esc (חזרה), F2 (אפשרויות)
+בקר משחק: כפתורי הכיוון, איקס / A (בחירה), עיגול / B (חזרה)
+עכבר: כפתור שמאלי (בחירה), כפתור ימני (חזרה)</value>
+  </data>
+  <data name="Setup.Language" xml:space="preserve">
+    <value>באיזו שפה להשתמש?</value>
+  </data>
+  <data name="Setup.StepApps" xml:space="preserve">
+    <value>הוספת אפליקציות מותקנות</value>
+  </data>
+  <data name="Setup.StepCustomize" xml:space="preserve">
+    <value>התאמה אישית של OrbisPro</value>
+  </data>
+  <data name="Setup.StepGames" xml:space="preserve">
+    <value>הוספת משחקים מותקנים</value>
+  </data>
+  <data name="Setup.StepUpdate" xml:space="preserve">
+    <value>חיפוש עדכונים</value>
+  </data>
+  <data name="Setup.Welcome" xml:space="preserve">
+    <value>ברוכים הבאים ל-OrbisPro</value>
+  </data>
+  <data name="Start.BiosMissing" xml:space="preserve">
+    <value>האמולטור {0} צריך קובץ BIOS, לדוגמה {1}. העתיקו אותו לתיקייה הבאה:
+
+{2}</value>
+  </data>
+  <data name="Start.ChoosePlatform" xml:space="preserve">
+    <value>לאיזו קונסולה מיועד המשחק הזה?</value>
+  </data>
+  <data name="Start.CloseText" xml:space="preserve">
+    <value>התוכנית {0} עדיין פועלת. לסגור אותה ולהפעיל את {1}? התקדמות שלא נשמרה תאבד.</value>
+  </data>
+  <data name="Start.CloseTitle" xml:space="preserve">
+    <value>סגירת {0}</value>
+  </data>
+  <data name="Start.ClosedQuickly" xml:space="preserve">
+    <value>התוכנית נסגרה מיד אחרי ההפעלה</value>
+  </data>
+  <data name="Start.EmulatorMissing" xml:space="preserve">
+    <value>האמולטור {0} לא מותקן. העתיקו אותו לתיקייה הבאה:
+
+{1}
+
+הורדה: {2}</value>
+  </data>
+  <data name="Start.EmulatorStopped" xml:space="preserve">
+    <value>האמולטור {0} נעצר בגלל שגיאה.</value>
+  </data>
+  <data name="Start.EmulatorStoppedOther" xml:space="preserve">
+    <value>האמולטור {0} נעצר בגלל שגיאה. אפשר לבחור אמולטור אחר דרך האפשרויות של המשחק.</value>
+  </data>
+  <data name="Start.Failed" xml:space="preserve">
+    <value>Windows לא הצליח להפעיל את התוכנית.
+
+{0}</value>
+  </data>
+  <data name="Start.FileMissing" xml:space="preserve">
+    <value>הקובץ כבר לא קיים:
+
+{0}
+
+פתחו את האפשרויות כדי להסיר את הפריט מהספרייה.</value>
+  </data>
+  <data name="Start.FilesMissing" xml:space="preserve">
+    <value>האמולטור {0} צריך את הקבצים הבאים: {1}
+
+העתיקו אותם לתיקייה הבאה:
+{2}</value>
+  </data>
+  <data name="Start.FirmwareMissing" xml:space="preserve">
+    <value>האמולטור {1} צריך את תוכנת המערכת של {0}. התקינו אותה דרך ההגדרות: אמולטורים &gt; הגדרת אמולטורים &gt; {1}</value>
+  </data>
+  <data name="Start.FolderLocked" xml:space="preserve">
+    <value>OrbisPro לא יכול לכתוב לתיקייה שלו:
+{0}
+
+{1}</value>
+  </data>
+  <data name="Start.Installing" xml:space="preserve">
+    <value>מתבצעת התקנה של המשחק. זה נדרש רק פעם אחת ויכול להימשך כמה דקות.</value>
+  </data>
+  <data name="Start.MegaCdBiosMissing" xml:space="preserve">
+    <value>האמולטור {0} צריך BIOS של Mega CD. פתחו את {0} דרך הגדרות האמולטור, ובחרו את קובצי ה-BIOS תחת Options &gt; Set Config &gt; Sega CD.</value>
+  </data>
+  <data name="Start.MemoryLow" xml:space="preserve">
+    <value>{0} צריך {1} של זיכרון פנוי, אבל פנויים רק {2}. סגרו תוכניות אחרות או הגדילו את קובץ ההחלפה של Windows.</value>
+  </data>
+  <data name="Start.Ps3DiscKeyMissing" xml:space="preserve">
+    <value>דיסקים של PS3 מוצפנים, ו-RPCS3 צריך את המפתח של הדיסק הזה. העתיקו את קובץ המפתח (.dkey או .key) לתיקייה הבאה:
+
+{0}</value>
+  </data>
+  <data name="Start.Ps3KeyMissing" xml:space="preserve">
+    <value>העותק הזה של דיסק PS3 מוצפן, ו-RPCS3 צריך את המפתח שלו. העתיקו את הקובץ ״{0}.dkey״ לתיקייה של תמונת הדיסק או לתיקייה הבאה:
+
+{1}</value>
+  </data>
+  <data name="Start.RenameFile" xml:space="preserve">
+    <value>האמולטור לא מזהה את כל התווים בשם הקובץ ״{0}״. שנו את שם הקובץ.</value>
+  </data>
+  <data name="Start.SaturnVersion" xml:space="preserve">
+    <value>משחקי Saturn דורשים Mednafen בגרסה 1.21 או חדשה יותר. החליפו את הגרסה הישנה בתיקייה הבאה:
+
+{0}
+
+הורדה: {1}</value>
+  </data>
+  <data name="Start.UnknownPlatform" xml:space="preserve">
+    <value>אין אמולטור עבור {0}.</value>
+  </data>
+  <data name="Start.VisualCppMissing" xml:space="preserve">
+    <value>האמולטור {0} צריך את Visual C++ Runtime של Microsoft. הורידו את הקובץ הבא והתקינו אותו:
+
+{1}</value>
+  </data>
+  <data name="Switcher.CloseText" xml:space="preserve">
+    <value>לסגור את {0}? נתונים שלא נשמרו יאבדו.</value>
+  </data>
+  <data name="Switcher.Empty" xml:space="preserve">
+    <value>אין אפליקציות פתוחות אחרות.</value>
+  </data>
+  <data name="Switcher.Protected" xml:space="preserve">
+    <value>מוגן על ידי Windows</value>
+  </data>
+  <data name="Switcher.Switch" xml:space="preserve">
+    <value>מעבר</value>
+  </data>
+  <data name="Switcher.Title" xml:space="preserve">
+    <value>אפליקציות פתוחות</value>
+  </data>
+  <data name="Task.CancelText" xml:space="preserve">
+    <value>לבטל את ״{0}״?</value>
+  </data>
+  <data name="Task.Cancelled" xml:space="preserve">
+    <value>בוטל</value>
+  </data>
+  <data name="Task.Completed" xml:space="preserve">
+    <value>הושלם</value>
+  </data>
+  <data name="Task.Continue" xml:space="preserve">
+    <value>המשך</value>
+  </data>
+  <data name="Task.DriveFull" xml:space="preserve">
+    <value>אין מספיק מקום בכונן {0}. נדרש: {1}, פנוי: {2}.</value>
+  </data>
+  <data name="Task.EndAll" xml:space="preserve">
+    <value>ביטול וסגירה</value>
+  </data>
+  <data name="Task.EndAllText" xml:space="preserve">
+    <value>העתקות, הורדות או התקנות עדיין מתבצעות. לבטל אותן?</value>
+  </data>
+  <data name="Task.Failed" xml:space="preserve">
+    <value>נכשל: {0}</value>
+  </data>
+  <data name="Task.Hide" xml:space="preserve">
+    <value>המשך ברקע</value>
+  </data>
+  <data name="Task.NoAnswer" xml:space="preserve">
+    <value>השרת לא מגיב.</value>
+  </data>
+  <data name="Task.NoConnection" xml:space="preserve">
+    <value>החיבור לשרת נותק. בדקו את החיבור לאינטרנט.</value>
+  </data>
+  <data name="Task.Preparing" xml:space="preserve">
+    <value>בהכנה</value>
+  </data>
+  <data name="Task.Progress" xml:space="preserve">
+    <value>{0} מתוך {1}</value>
+  </data>
+  <data name="Task.Reconnecting" xml:space="preserve">
+    <value>החיבור נותק, מתבצע ניסיון נוסף</value>
+  </data>
+  <data name="Task.Remaining" xml:space="preserve">
+    <value>נותרו {0}</value>
+  </data>
+  <data name="Task.ServerError" xml:space="preserve">
+    <value>השרת מדווח על שגיאה {0}.</value>
+  </data>
+  <data name="Task.WrongSize" xml:space="preserve">
+    <value>הקובץ לא שלם: {0} במקום {1} בתים.</value>
+  </data>
+  <data name="Tester.Battery" xml:space="preserve">
+    <value>סוללה: {0}</value>
+  </data>
+  <data name="Tester.Charging" xml:space="preserve">
+    <value>סוללה: {0}, בטעינה</value>
+  </data>
+  <data name="Tester.Close" xml:space="preserve">
+    <value>לחצו על עיגול וריבוע (B ו-X) יחד במשך שנייה אחת כדי לסגור את הדף הזה.</value>
+  </data>
+  <data name="Tester.NoGamepad" xml:space="preserve">
+    <value>חברו בקר משחק באמצעות כבל USB או Bluetooth.</value>
+  </data>
+  <data name="Unit.B" xml:space="preserve">
+    <value>{0} B</value>
+  </data>
+  <data name="Unit.GB" xml:space="preserve">
+    <value>{0} GB</value>
+  </data>
+  <data name="Unit.Hz" xml:space="preserve">
+    <value>{0} Hz</value>
+  </data>
+  <data name="Unit.KB" xml:space="preserve">
+    <value>{0} KB</value>
+  </data>
+  <data name="Unit.MB" xml:space="preserve">
+    <value>{0} MB</value>
+  </data>
+  <data name="Unit.MHz" xml:space="preserve">
+    <value>{0} MHz</value>
+  </data>
+  <data name="Unit.Mbit" xml:space="preserve">
+    <value>{0} Mbps</value>
+  </data>
+  <data name="Unit.PerSecond" xml:space="preserve">
+    <value>{0}/s</value>
+  </data>
+  <data name="Unit.Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="Unit.TB" xml:space="preserve">
+    <value>{0} TB</value>
+  </data>
+  <data name="Unit.ms" xml:space="preserve">
+    <value>{0} ms</value>
+  </data>
+  <data name="Unit.px" xml:space="preserve">
+    <value>{0} px</value>
+  </data>
+  <data name="Unit.s" xml:space="preserve">
+    <value>{0} שנ׳</value>
+  </data>
+  <data name="Update.Available" xml:space="preserve">
+    <value>גרסה {0} של OrbisPro זמינה</value>
+  </data>
+  <data name="Update.CheckAgain" xml:space="preserve">
+    <value>חיפוש מחדש</value>
+  </data>
+  <data name="Update.Checking" xml:space="preserve">
+    <value>מתבצע חיפוש עדכונים</value>
+  </data>
+  <data name="Update.Damaged" xml:space="preserve">
+    <value>הקובץ שהורד פגום. נסו שוב.</value>
+  </data>
+  <data name="Update.Downloading" xml:space="preserve">
+    <value>מתבצעת התקנה של OrbisPro {0}. לאחר מכן OrbisPro יופעל מחדש.</value>
+  </data>
+  <data name="Update.Failed" xml:space="preserve">
+    <value>התקנת העדכון נכשלה.
+
+{0}</value>
+  </data>
+  <data name="Update.InUse" xml:space="preserve">
+    <value>קבצים מהעדכון הקודם עדיין בשימוש. הפעילו מחדש את OrbisPro ונסו שוב.</value>
+  </data>
+  <data name="Update.Incomplete" xml:space="preserve">
+    <value>תוכנית אחרת חוסמת חלק מהקבצים, והגרסה הישנה לא שוחזרה במלואה. סגרו את OrbisPro והפעילו את OrbisProUpdate.exe מהתיקייה שלו.</value>
+  </data>
+  <data name="Update.Install" xml:space="preserve">
+    <value>התקנת העדכון</value>
+  </data>
+  <data name="Update.NotReady" xml:space="preserve">
+    <value>הגרסה החדשה מתפרסמת ברגעים אלה. נסו שוב בעוד כמה דקות.</value>
+  </data>
+  <data name="Update.NotStarted" xml:space="preserve">
+    <value>OrbisPro עודכן, אבל ההפעלה מחדש נכשלה. פתחו אותו ידנית.</value>
+  </data>
+  <data name="Update.Offline" xml:space="preserve">
+    <value>אין גישה לשרת העדכונים. בדקו את החיבור לאינטרנט.</value>
+  </data>
+  <data name="Update.Runtime" xml:space="preserve">
+    <value>מתבצעת התקנה של Microsoft .NET Desktop Runtime {0}. לאחר מכן OrbisPro יופעל מחדש.</value>
+  </data>
+  <data name="Update.RuntimeFailed" xml:space="preserve">
+    <value>התקנת Microsoft .NET Desktop Runtime נכשלה (שגיאה {0}).</value>
+  </data>
+  <data name="Update.UpToDate" xml:space="preserve">
+    <value>OrbisPro מעודכן (גרסה {0}).</value>
+  </data>
+  <data name="Update.UpdaterRunning" xml:space="preserve">
+    <value>OrbisProUpdate.exe פועל כעת. המתינו עד שיסיים.</value>
+  </data>
+  <data name="Viewer.Failed" xml:space="preserve">
+    <value>Windows לא יכול להציג את התמונה הזאת.</value>
+  </data>
+  <data name="Viewer.HideBars" xml:space="preserve">
+    <value>הסתרת הסרגלים</value>
+  </data>
+  <data name="Viewer.Rotate" xml:space="preserve">
+    <value>סיבוב</value>
+  </data>
+  <data name="Viewer.ZoomIn" xml:space="preserve">
+    <value>הגדלה</value>
+  </data>
+  <data name="Viewer.ZoomOut" xml:space="preserve">
+    <value>הקטנה</value>
+  </data>
+  <data name="Wifi.Blocked" xml:space="preserve">
+    <value>Windows מציג רשתות Wi-Fi רק לאפליקציות שיש להן גישה למיקום. הפעילו בהגדרות Windows את ״שירותי מיקום״ ואת ״אפשר לאפליקציות שולחן עבודה לגשת אל המיקום שלך״, ואז חפשו שוב.</value>
+  </data>
+  <data name="Wifi.Connect" xml:space="preserve">
+    <value>חיבור</value>
+  </data>
+  <data name="Wifi.Connected" xml:space="preserve">
+    <value>מחובר</value>
+  </data>
+  <data name="Wifi.Disconnect" xml:space="preserve">
+    <value>ניתוק</value>
+  </data>
+  <data name="Wifi.DisconnectText" xml:space="preserve">
+    <value>להתנתק מהרשת {0}?</value>
+  </data>
+  <data name="Wifi.Failed" xml:space="preserve">
+    <value>החיבור נכשל.</value>
+  </data>
+  <data name="Wifi.Forget" xml:space="preserve">
+    <value>הסרת הרשת</value>
+  </data>
+  <data name="Wifi.ForgetText" xml:space="preserve">
+    <value>להסיר את הסיסמה השמורה של הרשת {0}?</value>
+  </data>
+  <data name="Wifi.NoAdapter" xml:space="preserve">
+    <value>אין מתאם Wi-Fi במחשב הזה.</value>
+  </data>
+  <data name="Wifi.NoNetworks" xml:space="preserve">
+    <value>לא נמצאו רשתות.</value>
+  </data>
+  <data name="Wifi.NotSupported" xml:space="preserve">
+    <value>הרשת הזאת דורשת יותר מסיסמה. התחברו אליה פעם אחת דרך הגדרות Windows.</value>
+  </data>
+  <data name="Wifi.Off" xml:space="preserve">
+    <value>ה-Wi-Fi כבוי.</value>
+  </data>
+  <data name="Wifi.Open" xml:space="preserve">
+    <value>רשת פתוחה</value>
+  </data>
+  <data name="Wifi.OpenLocation" xml:space="preserve">
+    <value>פתיחת הגדרות Windows</value>
+  </data>
+  <data name="Wifi.Password" xml:space="preserve">
+    <value>סיסמה לרשת {0}</value>
+  </data>
+  <data name="Wifi.RadioFailed" xml:space="preserve">
+    <value>לא ניתן היה להפעיל או לכבות את ה-Wi-Fi. בדקו את מתג ה-Wi-Fi במחשב או את מצב הטיסה.</value>
+  </data>
+  <data name="Wifi.Saved" xml:space="preserve">
+    <value>רשת שמורה</value>
+  </data>
+  <data name="Wifi.Search" xml:space="preserve">
+    <value>חיפוש</value>
+  </data>
+  <data name="Wifi.Secured" xml:space="preserve">
+    <value>רשת מאובטחת</value>
+  </data>
+  <data name="Wifi.TurnOff" xml:space="preserve">
+    <value>כיבוי</value>
+  </data>
+  <data name="Wifi.TurnOn" xml:space="preserve">
+    <value>הפעלה</value>
+  </data>
+  <data name="Wifi.WrongPassword" xml:space="preserve">
+    <value>החיבור נכשל. בדקו את הסיסמה.</value>
+  </data>
+</root>

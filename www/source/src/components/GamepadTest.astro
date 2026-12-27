@@ -1,0 +1,58 @@
+---
+import { functions, type ButtonLayout } from '../data/buttons.ts';
+import { texts, type Language } from '../i18n/index.ts';
+import type { GlyphName } from '../lib/icons.ts';
+import GamepadPicture from './GamepadPicture.astro';
+import Glyph from './Glyph.astro';
+
+/** Shows what each button does, and reacts to a connected gamepad. See scripts/gamepad.ts. */
+interface Props {
+  language: Language;
+}
+
+const t = texts(Astro.props.language).home.gamepad;
+const layouts = Object.entries(t.layouts) as [ButtonLayout, string][];
+const nameOf = (key: string) => (/^[#@]/.test(key) ? t.buttons[key.slice(1) as keyof typeof t.buttons] : key);
+---
+
+<div class="pad-test" data-connected={t.connected} data-waiting={t.waiting} data-missing={t.missing} data-unused={t.unused}>
+  <div class="pad-view">
+    <GamepadPicture />
+    <p class="pad-message" role="status">{t.waiting}</p>
+  </div>
+
+  <div class="pad-functions">
+    <fieldset class="segments">
+      <legend class="hidden-text">{t.layout}</legend>
+      {
+        layouts.map(([id, name], index) => (
+          <label>
+            <input type="radio" name="pad-layout" value={id} checked={index === 0} />
+            <span>{name}</span>
+          </label>
+        ))
+      }
+    </fieldset>
+    <table>
+      <thead class="hidden-text"><tr><th scope="col">{t.function}</th>{layouts.map(([id, name]) => <th scope="col" data-layout={id}>{t.button}: {name}</th>)}</tr></thead>
+      <tbody>
+        {
+          functions.map(({ id, keys }) => (
+            <tr data-function={id}>
+              <th scope="row">{t.functions[id]}</th>
+              {layouts.map(([layout]) => (
+                <td data-layout={layout}>
+                  {keys[layout].startsWith('@') && <Glyph name={keys[layout].slice(1) as GlyphName} />}
+                  {nameOf(keys[layout])}
+                </td>
+              ))}
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</div>
+<script>
+  import '../scripts/gamepad.ts';
+</script>

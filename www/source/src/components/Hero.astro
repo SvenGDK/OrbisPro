@@ -1,0 +1,109 @@
+---
+import { tour } from '../data/tour.ts';
+import { fill, texts, type Language } from '../i18n/index.ts';
+import type { Links } from '../lib/links.ts';
+import { cover, createPicture, scene } from '../lib/pictures.ts';
+import { version } from '../site.ts';
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+import Shot from './Shot.astro';
+import Waves from './Waves.astro';
+
+/** The Home screen of OrbisPro as a tour: every tile shows one function. See scripts/hero.ts. */
+interface Props {
+  language: Language;
+  links: Links;
+}
+
+const { language, links } = Astro.props;
+const { home, site } = texts(language);
+
+const tiles = await Promise.all(
+  home.panels.map(async (panel, index) => {
+    const { name, picture } = tour[index] ?? { name: panel.title };
+    if (!picture) return { ...panel, tile: name, picture: undefined, background: undefined };
+    return { ...panel, tile: name, picture: cover(picture), background: await createPicture(scene(picture), { widths: [960, 1920], quality: 52 }) };
+  }),
+);
+---
+
+<section class="hero dark" aria-labelledby="hero-title">
+  <div class="hero-pictures">
+    <div class="hero-picture active"><Waves id="hero" moving /></div>
+    {
+      tiles.map(
+        ({ background }) =>
+          background && (
+            <picture class="hero-picture">
+              <source type="image/avif" srcset={background.sources} sizes="max(100vw, 178vh)" />
+              <img src={background.fallback} width={background.width} height={background.height} alt="" loading="lazy" decoding="async" />
+            </picture>
+          ),
+      )
+    }
+  </div>
+
+  <div class="hero-tiles" role="tablist" aria-label={home.tour}>
+    {
+      tiles.map(({ tile, action, picture }, index) => (
+        <button
+          type="button"
+          role="tab"
+          id={`tile-${index}`}
+          aria-controls={`tour-${index}`}
+          aria-selected={index === 0 ? 'true' : 'false'}
+          tabindex={index === 0 ? undefined : -1}
+          class="hero-tile"
+        >
+          <span class="hero-tile-picture">
+            {picture ? <Shot image={picture} alt="" sizes="(min-width: 120rem) 25rem, (min-width: 64rem) 15.5rem, 10rem" widths={[240, 300]} fallbackWidth={300} quality={61} eager /> : <Logo />}
+          </span>
+          <span class="hidden-text">{tile}</span>
+          <span class="hero-tile-action" aria-hidden="true">
+            {action}
+          </span>
+        </button>
+      ))
+    }
+  </div>
+
+  <div class="hero-panels">
+    {
+      tiles.map(({ detail, title, text, link, href }, index) => {
+        const Title = index === 0 ? 'h1' : 'h2';
+        return (
+          <div class:list={['hero-panel', { active: index === 0 }]} role="tabpanel" id={`tour-${index}`} aria-labelledby={`tile-${index}`}>
+            <p class="hero-detail">{detail}</p>
+            <Title class="hero-title" id={index === 0 ? 'hero-title' : undefined}>
+              {title}
+            </Title>
+            <p class="hero-text">{text}</p>
+            <p class="actions">
+              {index === 0 && (
+                <a class="button selectable" href={links.to('download/')}>
+                  <Icon name="download" />
+                  {site.download}
+                </a>
+              )}
+              <a class:list={['button', 'selectable', { quiet: index === 0 }]} href={links.to(href)}>
+                {link}
+              </a>
+            </p>
+          </div>
+        );
+      })
+    }
+  </div>
+
+  <div class="hero-foot">
+    <p>{fill(home.facts, version)}</p>
+    <p class="hero-steps" data-needs-script hidden>
+      <button class="round" type="button" data-step="-1" aria-label={home.previous}><Icon name="left" /></button>
+      <span aria-hidden="true">{home.tourHint}</span>
+      <button class="round" type="button" data-step="1" aria-label={home.next}><Icon name="right" /></button>
+    </p>
+  </div>
+</section>
+<script>
+  import '../scripts/hero.ts';
+</script>

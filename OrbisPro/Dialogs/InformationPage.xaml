@@ -1,0 +1,38 @@
+<s:OrbisPage x:Class="OrbisPro.Dialogs.InformationPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             xmlns:l="clr-namespace:OrbisPro.Localization"
+             x:ClassModifier="internal">
+    <c:PageFrame Title="{l:Text Hint.Information}" Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}">
+        <Grid Margin="140,60,140,30">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="420" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Border Width="360" Height="360" HorizontalAlignment="Left" VerticalAlignment="Top" Background="{StaticResource PanelLightBrush}">
+                <Image x:Name="Picture" RenderOptions.BitmapScalingMode="HighQuality" />
+            </Border>
+            <ScrollViewer x:Name="Scroller" Grid.Column="1" VerticalScrollBarVisibility="Hidden" Focusable="False">
+                <StackPanel>
+                    <TextBlock x:Name="Heading" Style="{StaticResource Text}" FontSize="48" TextWrapping="Wrap" Margin="0,-8,0,26" />
+                    <ItemsControl x:Name="Rows" Focusable="False">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Grid Margin="0,9">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="330" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Style="{StaticResource Text}" FontSize="30" Foreground="{StaticResource DimBrush}" Text="{Binding Name}" />
+                                    <TextBlock Grid.Column="1" Style="{StaticResource Text}" FontSize="30" TextWrapping="Wrap" TextTrimming="None" Text="{Binding Value}" />
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </ScrollViewer>
+        </Grid>
+    </c:PageFrame>
+</s:OrbisPage>

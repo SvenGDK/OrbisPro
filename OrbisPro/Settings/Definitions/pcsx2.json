@@ -1,0 +1,39 @@
+{
+  "format": "ini",
+  "file": "PCSX2.ini",
+  "on": "true",
+  "off": "false",
+  "complete": true,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "Filenames", "key": "BIOS", "type": "files", "title": "BIOS", "text": "File in the BIOS folder of PCSX2.", "folder": "bios", "pattern": "*"},
+        {"section": "EmuCore", "key": "EnableFastBoot", "type": "bool", "title": "Skip PS2 logo"},
+        {"section": "EmuCore", "key": "EnablePatches", "type": "bool", "title": "Game patches"},
+        {"section": "EmuCore", "key": "EnableCheats", "type": "bool", "title": "Enable cheats"},
+        {"section": "EmuCore", "key": "EnableWideScreenPatches", "type": "bool", "title": "Widescreen patches"},
+        {"section": "EmuCore", "key": "EnableNoInterlacingPatches", "type": "bool", "title": "Patches against interlacing"},
+        {"section": "MemoryCards", "key": "Slot1_Enable", "type": "bool", "title": "Memory Card 1"},
+        {"section": "MemoryCards", "key": "Slot2_Enable", "type": "bool", "title": "Memory Card 2"},
+        {"section": "UI", "key": "ConfirmShutdown", "type": "bool", "title": "Ask before closing a game"},
+        {"section": "UI", "key": "StartFullscreen", "type": "bool", "title": "Fullscreen"},
+        {"section": "SPU2/Output", "key": "StandardVolume", "type": "number", "title": "Volume", "min": 0, "max": 200, "step": 5, "unit": "%"},
+        {"section": "SPU2/Output", "key": "OutputVolume", "type": "number", "title": "Volume", "min": 0, "max": 200, "step": 5, "unit": "%"},
+        {"section": "SPU2/Output", "key": "StandardVolume", "type": "number", "title": "Volume", "min": 0, "max": 200, "step": 5, "unit": "%"},
+        {"section": "SPU2/Output", "key": "OutputMuted", "type": "bool", "title": "Mute"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "EmuCore/GS", "key": "Renderer", "type": "choice", "title": "Renderer", "choices": [{"value": "-1", "title": "Auto"}, {"value": "12", "title": "OpenGL"}, {"value": "14", "title": "Vulkan"}, {"value": "3", "title": "Direct3D 11"}, {"value": "15", "title": "Direct3D 12"}, {"value": "13", "title": "Software|renderer"}, {"value": "11", "title": "None|renderer"}]},
+        {"section": "EmuCore/GS", "key": "upscale_multiplier", "type": "choice", "title": "Resolution", "choices": [{"value": "1", "title": "1x (original)"}, {"value": "2", "title": "2x"}, {"value": "3", "title": "3x"}, {"value": "4", "title": "4x"}, {"value": "5", "title": "5x"}, {"value": "6", "title": "6x"}, {"value": "7", "title": "7x"}, {"value": "8", "title": "8x"}]},
+        {"section": "EmuCore/GS", "key": "AspectRatio", "type": "choice", "title": "Aspect ratio", "choices": [{"value": "Auto 4:3/3:2", "title": "Auto (4:3 / 3:2)"}, {"value": "4:3"}, {"value": "16:9"}, {"value": "10:7"}, {"value": "Stretch", "title": "Stretch"}]},
+        {"section": "EmuCore/GS", "key": "VsyncEnable", "type": "bool", "title": "VSync"},
+        {"section": "EmuCore/GS", "key": "hw_mipmap", "type": "bool", "title": "Mipmapping"},
+        {"section": "EmuCore/GS", "key": "MaxAnisotropy", "type": "choice", "title": "Anisotropic filtering", "choices": [{"value": "0", "title": "Off"}, {"value": "2", "title": "2x"}, {"value": "4", "title": "4x"}, {"value": "8", "title": "8x"}, {"value": "16", "title": "16x"}]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<Window x:Class="OrbisPro.Shell.ShellWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:OrbisPro.Localization"
+        x:ClassModifier="internal"
+        Title="OrbisPro" Icon="/OrbisProIcon.ico" Background="Black" WindowStyle="None" ResizeMode="NoResize"
+        WindowStartupLocation="Manual" UseLayoutRounding="True" SnapsToDevicePixels="True" Focusable="True"
+        FocusVisualStyle="{x:Null}" TextOptions.TextFormattingMode="Ideal" NumberSubstitution.Substitution="European">
+    <Grid>
+        <!-- Visible while no background video is available -->
+        <Rectangle x:Name="PlainBackground">
+            <Rectangle.Fill>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Offset="0" Color="#FF001A4D" />
+                    <GradientStop Offset="0.55" Color="#FF003791" />
+                    <GradientStop Offset="1" Color="#FF000D26" />
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+
+        <Image x:Name="BackgroundPicture" Stretch="UniformToFill" HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False" />
+        <MediaElement x:Name="BackgroundVideo" LoadedBehavior="Manual" UnloadedBehavior="Manual" ScrubbingEnabled="True" Stretch="UniformToFill"
+                      HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False" Visibility="Collapsed"
+                      MediaOpened="OnVideoOpened" MediaEnded="OnVideoEnded" MediaFailed="OnVideoFailed" />
+
+        <!-- Background of the selected game -->
+        <Grid x:Name="GameBackgroundHost" IsHitTestVisible="False" />
+
+        <Grid x:Name="FullWindowHost" />
+
+        <!-- Everything inside is designed for 1920 x 1080 units and scaled to the window. Arabic and Hebrew mirror it. -->
+        <Viewbox Stretch="Uniform">
+            <Grid Width="1920" Height="1080" FlowDirection="{Binding Direction, Source={x:Static l:Loc.Instance}}">
+                <Grid x:Name="PageHost" />
+                <Grid x:Name="OverlayHost" />
+                <Canvas x:Name="ToastHost" IsHitTestVisible="False" />
+            </Grid>
+        </Viewbox>
+
+        <Rectangle x:Name="Curtain" Fill="Black" IsHitTestVisible="False" />
+    </Grid>
+</Window>

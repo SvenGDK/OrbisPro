@@ -1,0 +1,19 @@
+<UserControl x:Class="OrbisPro.Shell.Toast"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:ClassModifier="internal"
+             Width="580" MinHeight="104" Focusable="False">
+    <Grid Background="White">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="104" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <Border Background="#FF003791">
+            <Image x:Name="Picture" Width="68" Height="68" />
+        </Border>
+        <StackPanel Grid.Column="1" Margin="22,10,16,12" VerticalAlignment="Center">
+            <TextBlock x:Name="Heading" Style="{StaticResource Text}" FontSize="30" Foreground="Black" />
+            <TextBlock x:Name="Detail" Style="{StaticResource Text}" FontSize="25" Foreground="#FF5F5F5F" TextWrapping="Wrap" MaxHeight="136" />
+        </StackPanel>
+    </Grid>
+</UserControl>

@@ -1,0 +1,40 @@
+<s:OrbisPage x:Class="OrbisPro.Dialogs.ChooseFolderPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             xmlns:l="clr-namespace:OrbisPro.Localization"
+             x:ClassModifier="internal">
+    <c:PageFrame Title="{l:Text Folder.Add}" Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}">
+        <c:OrbisList x:Name="Folders" Margin="160,30,160,20" ItemClicked="OnClicked">
+            <c:OrbisList.ItemTemplate>
+                <DataTemplate>
+                    <Grid Height="112" Background="{StaticResource PanelLightBrush}" Margin="0,4">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="110" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <Image Source="{Binding Picture}" Width="64" Height="64" />
+                        <TextBlock Grid.Column="1" Style="{StaticResource Text}" Text="{Binding Text}" VerticalAlignment="Center" />
+                        <StackPanel Grid.Column="2" Orientation="Horizontal" Margin="0,0,24,0">
+                            <ItemsControl ItemsSource="{Binding Items}" VerticalAlignment="Center" Focusable="False">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <StackPanel Orientation="Horizontal" />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Image Source="{Binding Icon}" Width="72" Height="72" Margin="6,0" />
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                            <TextBlock Style="{StaticResource Text}" Text="{Binding Count}" Width="80" TextAlignment="Right" VerticalAlignment="Center" />
+                        </StackPanel>
+                    </Grid>
+                </DataTemplate>
+            </c:OrbisList.ItemTemplate>
+        </c:OrbisList>
+    </c:PageFrame>
+</s:OrbisPage>

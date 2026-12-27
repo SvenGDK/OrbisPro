@@ -1,0 +1,1626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddGames.Found" xml:space="preserve">
+    <value>Games gevonden: {0}</value>
+  </data>
+  <data name="AddGames.Reading" xml:space="preserve">
+    <value>Game {0} van {1} wordt gelezen</value>
+  </data>
+  <data name="AddGames.Result" xml:space="preserve">
+    <value>Games toegevoegd aan de bibliotheek: {0} van {1}</value>
+  </data>
+  <data name="App.FileBrowser" xml:space="preserve">
+    <value>Bestandsbeheer</value>
+  </data>
+  <data name="App.Gallery" xml:space="preserve">
+    <value>Galerie</value>
+  </data>
+  <data name="App.Library" xml:space="preserve">
+    <value>Bibliotheek</value>
+  </data>
+  <data name="App.Settings" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="App.Update" xml:space="preserve">
+    <value>OrbisPro-update</value>
+  </data>
+  <data name="App.WebBrowser" xml:space="preserve">
+    <value>Webbrowser</value>
+  </data>
+  <data name="Bluetooth.ComparePin" xml:space="preserve">
+    <value>Toont het apparaat het nummer {0}?</value>
+  </data>
+  <data name="Bluetooth.ConnectFailed" xml:space="preserve">
+    <value>Er kon geen verbinding met het apparaat worden gemaakt. Schakel het in of druk op de PS- of Xbox-toets van de controller.</value>
+  </data>
+  <data name="Bluetooth.Connected" xml:space="preserve">
+    <value>Verbonden</value>
+  </data>
+  <data name="Bluetooth.DisconnectFailed" xml:space="preserve">
+    <value>De verbinding met het apparaat kon niet worden verbroken.</value>
+  </data>
+  <data name="Bluetooth.EnterPin" xml:space="preserve">
+    <value>Pincode voor {0}</value>
+  </data>
+  <data name="Bluetooth.New" xml:space="preserve">
+    <value>Nieuw apparaat</value>
+  </data>
+  <data name="Bluetooth.NoAdapter" xml:space="preserve">
+    <value>Deze pc heeft geen Bluetooth-adapter.</value>
+  </data>
+  <data name="Bluetooth.NoDevices" xml:space="preserve">
+    <value>Geen apparaten gevonden. Schakel de koppelingsmodus van je apparaat in.</value>
+  </data>
+  <data name="Bluetooth.Off" xml:space="preserve">
+    <value>Bluetooth is uitgeschakeld.</value>
+  </data>
+  <data name="Bluetooth.Pair" xml:space="preserve">
+    <value>Koppelen</value>
+  </data>
+  <data name="Bluetooth.Paired" xml:space="preserve">
+    <value>Gekoppeld</value>
+  </data>
+  <data name="Bluetooth.PairingBusy" xml:space="preserve">
+    <value>Windows is nog bezig met dit apparaat. Schakel Bluetooth uit en weer in en probeer het opnieuw.</value>
+  </data>
+  <data name="Bluetooth.PairingFailed" xml:space="preserve">
+    <value>Het apparaat kon niet worden gekoppeld. Houd het dicht bij de pc en probeer het opnieuw.</value>
+  </data>
+  <data name="Bluetooth.RadioFailed" xml:space="preserve">
+    <value>Windows staat niet toe dat OrbisPro Bluetooth in- of uitschakelt.</value>
+  </data>
+  <data name="Bluetooth.Remove" xml:space="preserve">
+    <value>Apparaat verwijderen</value>
+  </data>
+  <data name="Bluetooth.RemoveFailed" xml:space="preserve">
+    <value>Het apparaat kon niet worden verwijderd.</value>
+  </data>
+  <data name="Bluetooth.RemoveText" xml:space="preserve">
+    <value>{0} verwijderen? Je moet het apparaat daarna opnieuw koppelen om het te gebruiken.</value>
+  </data>
+  <data name="Bluetooth.TypePin" xml:space="preserve">
+    <value>Voer deze pincode in op het apparaat en bevestig de code daar: {0}</value>
+  </data>
+  <data name="Browser.Address" xml:space="preserve">
+    <value>Adres of zoekterm</value>
+  </data>
+  <data name="Browser.Click" xml:space="preserve">
+    <value>Klikken</value>
+  </data>
+  <data name="Browser.Close" xml:space="preserve">
+    <value>Browser sluiten</value>
+  </data>
+  <data name="Browser.DownloadFailed" xml:space="preserve">
+    <value>De download is mislukt</value>
+  </data>
+  <data name="Browser.DownloadStarted" xml:space="preserve">
+    <value>Download gestart</value>
+  </data>
+  <data name="Browser.Forward" xml:space="preserve">
+    <value>Vooruit</value>
+  </data>
+  <data name="Browser.Reload" xml:space="preserve">
+    <value>Vernieuwen</value>
+  </data>
+  <data name="Browser.RuntimeMissing" xml:space="preserve">
+    <value>De webbrowser heeft de WebView2 Runtime van Microsoft nodig. Je kunt deze hier downloaden:
+{0}</value>
+  </data>
+  <data name="Browser.SetStartPage" xml:space="preserve">
+    <value>Als startpagina gebruiken</value>
+  </data>
+  <data name="Browser.StartPage" xml:space="preserve">
+    <value>Startpagina</value>
+  </data>
+  <data name="Browser.Type" xml:space="preserve">
+    <value>Tekst invoeren</value>
+  </data>
+  <data name="Browser.ZoomIn" xml:space="preserve">
+    <value>Vergroten</value>
+  </data>
+  <data name="Browser.ZoomOut" xml:space="preserve">
+    <value>Verkleinen</value>
+  </data>
+  <data name="Button.Circle" xml:space="preserve">
+    <value>Cirkel</value>
+  </data>
+  <data name="Button.Cross" xml:space="preserve">
+    <value>Kruis</value>
+  </data>
+  <data name="Button.Down" xml:space="preserve">
+    <value>Omlaag</value>
+  </data>
+  <data name="Button.Left" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="Button.Right" xml:space="preserve">
+    <value>Rechts</value>
+  </data>
+  <data name="Button.Square" xml:space="preserve">
+    <value>Vierkant</value>
+  </data>
+  <data name="Button.TouchPad" xml:space="preserve">
+    <value>Touchpad</value>
+  </data>
+  <data name="Button.Triangle" xml:space="preserve">
+    <value>Driehoek</value>
+  </data>
+  <data name="Button.Up" xml:space="preserve">
+    <value>Omhoog</value>
+  </data>
+  <data name="Choice.Auto" xml:space="preserve">
+    <value>Automatisch</value>
+  </data>
+  <data name="Choice.AutoScaling" xml:space="preserve">
+    <value>Scherm vullen</value>
+  </data>
+  <data name="Choice.BlueBokehDust" xml:space="preserve">
+    <value>Blauw bokehstof</value>
+  </data>
+  <data name="Choice.BlueBubbles" xml:space="preserve">
+    <value>Blauwe bubbels</value>
+  </data>
+  <data name="Choice.Boots" xml:space="preserve">
+    <value>toont alleen het startscherm</value>
+  </data>
+  <data name="Choice.Custom" xml:space="preserve">
+    <value>Eigen achtergrond</value>
+  </data>
+  <data name="Choice.GoldenDust" xml:space="preserve">
+    <value>Goudstof</value>
+  </data>
+  <data name="Choice.Ingame" xml:space="preserve">
+    <value>start, maar is niet uit te spelen</value>
+  </data>
+  <data name="Choice.Menus" xml:space="preserve">
+    <value>komt niet verder dan het menu</value>
+  </data>
+  <data name="Choice.None" xml:space="preserve">
+    <value>Geen (zwart)</value>
+  </data>
+  <data name="Choice.Nothing" xml:space="preserve">
+    <value>start niet</value>
+  </data>
+  <data name="Choice.Off" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="Choice.OrangeRedGradientWaves" xml:space="preserve">
+    <value>Oranje-rode golven</value>
+  </data>
+  <data name="Choice.PS2Dots" xml:space="preserve">
+    <value>PS2-stippen</value>
+  </data>
+  <data name="Choice.Playable" xml:space="preserve">
+    <value>speelbaar</value>
+  </data>
+  <data name="Choice.Reached" xml:space="preserve">
+    <value>komt tot in de game</value>
+  </data>
+  <data name="Copy.Entries" xml:space="preserve">
+    <value>{0} items</value>
+  </data>
+  <data name="Copy.Exists" xml:space="preserve">
+    <value>{0} bestaat al</value>
+  </data>
+  <data name="Copy.FromTo" xml:space="preserve">
+    <value>Van: {0}
+Naar: {1}</value>
+  </data>
+  <data name="Copy.IntoItself" xml:space="preserve">
+    <value>“{0}” kan niet naar zichzelf worden gekopieerd.</value>
+  </data>
+  <data name="Copy.KeepBoth" xml:space="preserve">
+    <value>Beide behouden</value>
+  </data>
+  <data name="Copy.Replace" xml:space="preserve">
+    <value>Vervangen</value>
+  </data>
+  <data name="Copy.Title" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="Customize.Finish" xml:space="preserve">
+    <value>Instellen voltooien</value>
+  </data>
+  <data name="Customize.Title" xml:space="preserve">
+    <value>OrbisPro aanpassen</value>
+  </data>
+  <data name="Disc.Copy" xml:space="preserve">
+    <value>Disk kopiëren</value>
+  </data>
+  <data name="Disc.CopyText" xml:space="preserve">
+    <value>De emulator voor {0} kan deze disk niet in het station lezen. OrbisPro kopieert de disk eerst naar je pc en voegt de game toe aan je bibliotheek. Daarna heb je de disk niet meer nodig.
+
+Map: {1}</value>
+  </data>
+  <data name="Disc.CopyTitle" xml:space="preserve">
+    <value>Disk kopiëren</value>
+  </data>
+  <data name="Disc.Eject" xml:space="preserve">
+    <value>Disk uitwerpen</value>
+  </data>
+  <data name="Disc.EjectFailed" xml:space="preserve">
+    <value>De disk in station {0} is in gebruik en kan niet worden uitgeworpen.</value>
+  </data>
+  <data name="Disc.Inserted" xml:space="preserve">
+    <value>Disk in station {0}</value>
+  </data>
+  <data name="Disc.NotReadable" xml:space="preserve">
+    <value>De disk in station {0} kan niet worden gelezen.</value>
+  </data>
+  <data name="Disc.NotSupported" xml:space="preserve">
+    <value>Geen enkele emulator kan originele disks van deze console in een pc-station lezen: {0}
+
+Gebruik in plaats daarvan een disk-image.</value>
+  </data>
+  <data name="Disc.Unknown" xml:space="preserve">
+    <value>Geen ondersteunde game gevonden</value>
+  </data>
+  <data name="Downloads.Empty" xml:space="preserve">
+    <value>Er zijn geen downloads.</value>
+  </data>
+  <data name="Downloads.Remove" xml:space="preserve">
+    <value>Annuleren en verwijderen</value>
+  </data>
+  <data name="Downloads.Title" xml:space="preserve">
+    <value>Downloads</value>
+  </data>
+  <data name="Drive.Ready" xml:space="preserve">
+    <value>Klaar voor gebruik</value>
+  </data>
+  <data name="Drive.Removed" xml:space="preserve">
+    <value>Verwijderd</value>
+  </data>
+  <data name="Drive.Usb" xml:space="preserve">
+    <value>Station {0}</value>
+  </data>
+  <data name="Drives.Space" xml:space="preserve">
+    <value>{0} van {1} vrij</value>
+  </data>
+  <data name="Drives.Text" xml:space="preserve">
+    <value>Selecteer de stations waarop OrbisPro naar games zoekt.</value>
+  </data>
+  <data name="Drives.Title" xml:space="preserve">
+    <value>Stations</value>
+  </data>
+  <data name="Emulators.GitHubLimit" xml:space="preserve">
+    <value>GitHub beantwoordt maar 60 aanvragen per uur. Probeer het later opnieuw.</value>
+  </data>
+  <data name="Emulators.InUse" xml:space="preserve">
+    <value>{0} is nog actief. Sluit de emulator en probeer het opnieuw.</value>
+  </data>
+  <data name="Emulators.InstallNewest" xml:space="preserve">
+    <value>Nieuwste versie installeren</value>
+  </data>
+  <data name="Emulators.InstallText" xml:space="preserve">
+    <value>OrbisPro downloadt de nieuwste versie van de officiële bron en installeert deze. Website van de emulator: {0}</value>
+  </data>
+  <data name="Emulators.Installing" xml:space="preserve">
+    <value>Emulator installeren</value>
+  </data>
+  <data name="Emulators.KeepText" xml:space="preserve">
+    <value>Instellingen, opgeslagen data en BIOS-bestanden blijven behouden.</value>
+  </data>
+  <data name="Emulators.Missing" xml:space="preserve">
+    <value>{0} is niet geïnstalleerd.</value>
+  </data>
+  <data name="Emulators.NoBios" xml:space="preserve">
+    <value>BIOS ontbreekt</value>
+  </data>
+  <data name="Emulators.NoDownload" xml:space="preserve">
+    <value>De nieuwste versie is niet gevonden. Download de emulator van de website: {0}</value>
+  </data>
+  <data name="Emulators.NoFirmware" xml:space="preserve">
+    <value>Systeemsoftware ontbreekt</value>
+  </data>
+  <data name="Emulators.NoFonts" xml:space="preserve">
+    <value>Lettertypepakket ontbreekt</value>
+  </data>
+  <data name="Emulators.NoUpdates" xml:space="preserve">
+    <value>Alle emulators zijn up-to-date.</value>
+  </data>
+  <data name="Emulators.NoVisualCpp" xml:space="preserve">
+    <value>Visual C++ ontbreekt</value>
+  </data>
+  <data name="Emulators.NoteMednafen" xml:space="preserve">
+    <value>Versie 0.9 wordt versie 1. Mednafen begint weer met de standaardinstellingen. OrbisPro kopieert PC Engine-disks vóór het starten naar de pc.</value>
+  </data>
+  <data name="Emulators.NotePcsx2" xml:space="preserve">
+    <value>Versie 1.6 wordt versie 2. Geheugenkaarten blijven behouden, maar PCSX2 begint weer met de standaardinstellingen en savestates van versie 1.6 werken niet meer.</value>
+  </data>
+  <data name="Emulators.NoteXenia" xml:space="preserve">
+    <value>De nieuwste versie is Xenia Canary. Die heeft eigen instellingen en opgeslagen data. Die van de oude versie blijven in hun map.</value>
+  </data>
+  <data name="Emulators.Ready" xml:space="preserve">
+    <value>Gereed</value>
+  </data>
+  <data name="Emulators.ReadyText" xml:space="preserve">
+    <value>{0} is gereed.
+
+Ondersteunde bestanden: {1}</value>
+  </data>
+  <data name="Emulators.ReadyVersion" xml:space="preserve">
+    <value>Gereed, versie {0}</value>
+  </data>
+  <data name="Emulators.Search" xml:space="preserve">
+    <value>Naar updates zoeken</value>
+  </data>
+  <data name="Emulators.SearchFailed" xml:space="preserve">
+    <value>De nieuwste versie van deze emulators is niet gevonden:
+
+{0}</value>
+  </data>
+  <data name="Emulators.Searching" xml:space="preserve">
+    <value>Zoeken naar de nieuwste versie</value>
+  </data>
+  <data name="Emulators.Setup" xml:space="preserve">
+    <value>Gereedmaken</value>
+  </data>
+  <data name="Emulators.Unpacking" xml:space="preserve">
+    <value>{0} wordt uitgepakt</value>
+  </data>
+  <data name="Emulators.Update" xml:space="preserve">
+    <value>Bijwerken</value>
+  </data>
+  <data name="Emulators.UpdateAll" xml:space="preserve">
+    <value>Alle updates installeren ({0})</value>
+  </data>
+  <data name="Emulators.UpdateAvailable" xml:space="preserve">
+    <value>Update beschikbaar: {0}</value>
+  </data>
+  <data name="Emulators.UpdateTo" xml:space="preserve">
+    <value>Bijwerken naar {0}</value>
+  </data>
+  <data name="Emulators.UpdatesFound" xml:space="preserve">
+    <value>Updates gevonden: {0}</value>
+  </data>
+  <data name="Emulators.WrongFile" xml:space="preserve">
+    <value>Het gedownloade bestand {0} bevat de emulator niet.</value>
+  </data>
+  <data name="Error.Fatal" xml:space="preserve">
+    <value>OrbisPro moet worden gesloten vanwege een fout.
+
+{0}
+
+Details: {1}</value>
+  </data>
+  <data name="Error.Text" xml:space="preserve">
+    <value>{0}
+
+OrbisPro blijft werken. De details staan in dit bestand:
+{1}</value>
+  </data>
+  <data name="Error.Title" xml:space="preserve">
+    <value>Er is iets misgegaan</value>
+  </data>
+  <data name="Explorer.AddApp" xml:space="preserve">
+    <value>Toevoegen aan applicaties</value>
+  </data>
+  <data name="Explorer.AddFolder" xml:space="preserve">
+    <value>Alle games in deze map toevoegen</value>
+  </data>
+  <data name="Explorer.AddGame" xml:space="preserve">
+    <value>Toevoegen aan bibliotheek</value>
+  </data>
+  <data name="Explorer.Added" xml:space="preserve">
+    <value>Toegevoegd aan de bibliotheek</value>
+  </data>
+  <data name="Explorer.AlreadyAdded" xml:space="preserve">
+    <value>Staat al in de bibliotheek</value>
+  </data>
+  <data name="Explorer.ClearClipboard" xml:space="preserve">
+    <value>Kopieerlijst wissen</value>
+  </data>
+  <data name="Explorer.Copy" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="Explorer.DeleteText" xml:space="preserve">
+    <value>Dit naar de Prullenbak verplaatsen?
+
+{0}</value>
+  </data>
+  <data name="Explorer.Empty" xml:space="preserve">
+    <value>Deze map is leeg.</value>
+  </data>
+  <data name="Explorer.Move" xml:space="preserve">
+    <value>Verplaatsen</value>
+  </data>
+  <data name="Explorer.NewFolder" xml:space="preserve">
+    <value>Nieuwe map</value>
+  </data>
+  <data name="Explorer.NoAccess" xml:space="preserve">
+    <value>Windows geeft geen toegang tot deze map.</value>
+  </data>
+  <data name="Explorer.NoEmulator" xml:space="preserve">
+    <value>Geen enkele geïnstalleerde emulator kan dit bestand openen.</value>
+  </data>
+  <data name="Explorer.NotReady" xml:space="preserve">
+    <value>Het station is niet gereed.</value>
+  </data>
+  <data name="Explorer.OpenFolder" xml:space="preserve">
+    <value>Map openen</value>
+  </data>
+  <data name="Explorer.OpenInWindows" xml:space="preserve">
+    <value>Openen in Windows</value>
+  </data>
+  <data name="Explorer.Paste" xml:space="preserve">
+    <value>Plakken</value>
+  </data>
+  <data name="Explorer.PickThis" xml:space="preserve">
+    <value>Deze map gebruiken</value>
+  </data>
+  <data name="Explorer.Play" xml:space="preserve">
+    <value>Afspelen</value>
+  </data>
+  <data name="Explorer.ReadyToCopy" xml:space="preserve">
+    <value>Open de doelmap en kies Plakken. Geselecteerd: {0}</value>
+  </data>
+  <data name="Explorer.ReadyToMove" xml:space="preserve">
+    <value>Open de doelmap en kies Plakken om te verplaatsen. Geselecteerd: {0}</value>
+  </data>
+  <data name="Explorer.ShowPicture" xml:space="preserve">
+    <value>Afbeelding weergeven</value>
+  </data>
+  <data name="Explorer.StartWith" xml:space="preserve">
+    <value>Starten met</value>
+  </data>
+  <data name="Explorer.UnknownType" xml:space="preserve">
+    <value>OrbisPro kan bestanden van dit type niet openen. Via het optiemenu kun je het bestand in Windows openen.</value>
+  </data>
+  <data name="Firmware.Download" xml:space="preserve">
+    <value>Systeemsoftware downloaden</value>
+  </data>
+  <data name="Firmware.DownloadFirst" xml:space="preserve">
+    <value>Download eerst het bestand.</value>
+  </data>
+  <data name="Firmware.DownloadFonts" xml:space="preserve">
+    <value>Lettertypepakket downloaden</value>
+  </data>
+  <data name="Firmware.DownloadText" xml:space="preserve">
+    <value>Downloadt de nieuwste versie van de officiële PlayStation-server.</value>
+  </data>
+  <data name="Firmware.Downloaded" xml:space="preserve">
+    <value>Gedownload</value>
+  </data>
+  <data name="Firmware.Failed" xml:space="preserve">
+    <value>Het bestand kon niet worden geïnstalleerd. Download het opnieuw.</value>
+  </data>
+  <data name="Firmware.Fonts" xml:space="preserve">
+    <value>PS Vita-lettertypepakket</value>
+  </data>
+  <data name="Firmware.Games" xml:space="preserve">
+    <value>Games selecteren</value>
+  </data>
+  <data name="Firmware.GamesText" xml:space="preserve">
+    <value>Kopieer je games naar deze map en voeg ze toe aan de bibliotheek: {0}</value>
+  </data>
+  <data name="Firmware.Install" xml:space="preserve">
+    <value>Systeemsoftware installeren</value>
+  </data>
+  <data name="Firmware.InstallFonts" xml:space="preserve">
+    <value>Lettertypepakket installeren</value>
+  </data>
+  <data name="Firmware.InstallInfo" xml:space="preserve">
+    <value>{0} installeert het gedownloade bestand.</value>
+  </data>
+  <data name="Firmware.InstallNow" xml:space="preserve">
+    <value>Installeren</value>
+  </data>
+  <data name="Firmware.InstallText" xml:space="preserve">
+    <value>{0} wordt geopend en installeert het bestand. Bevestig de vraag met een muis of toetsenbord en sluit {0} als de installatie klaar is.</value>
+  </data>
+  <data name="Firmware.Installed" xml:space="preserve">
+    <value>Geïnstalleerd</value>
+  </data>
+  <data name="Firmware.ListFailed" xml:space="preserve">
+    <value>De PlayStation-server reageert niet.
+
+{0}</value>
+  </data>
+  <data name="Firmware.NotDownloaded" xml:space="preserve">
+    <value>Niet gedownload</value>
+  </data>
+  <data name="Firmware.NotInstalled" xml:space="preserve">
+    <value>Niet geïnstalleerd</value>
+  </data>
+  <data name="Firmware.OpensInfo" xml:space="preserve">
+    <value>{0} wordt geopend en installeert het bestand.</value>
+  </data>
+  <data name="Firmware.Requirements" xml:space="preserve">
+    <value>Vereisten</value>
+  </data>
+  <data name="Firmware.RequirementsPs3" xml:space="preserve">
+    <value>Processor: 6 kernen met 12 threads of meer, met AVX2
+Videokaart: Vulkan 1.2, bijvoorbeeld NVIDIA GTX 900, AMD Radeon RX 400 of nieuwer
+Geheugen: 8 GB in dual-channelmodus, 16 GB is beter
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.RequirementsText" xml:space="preserve">
+    <value>Toont wat je pc nodig heeft.</value>
+  </data>
+  <data name="Firmware.RequirementsVita" xml:space="preserve">
+    <value>Processor: 4 kernen of meer, met AVX
+Videokaart: Vulkan 1.0 of OpenGL 4.4 met shader interlock
+Geheugen: 8 GB
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.Title" xml:space="preserve">
+    <value>{0} gereedmaken</value>
+  </data>
+  <data name="Folder.Add" xml:space="preserve">
+    <value>Toevoegen aan map</value>
+  </data>
+  <data name="Folder.Added" xml:space="preserve">
+    <value>Toegevoegd aan {0}</value>
+  </data>
+  <data name="Folder.Content" xml:space="preserve">
+    <value>Inhoud</value>
+  </data>
+  <data name="Folder.Count" xml:space="preserve">
+    <value>Aantal items</value>
+  </data>
+  <data name="Folder.Delete" xml:space="preserve">
+    <value>Map verwijderen</value>
+  </data>
+  <data name="Folder.DeleteText" xml:space="preserve">
+    <value>De map “{0}” verwijderen? De games en applicaties in de map gaan terug naar het beginscherm.</value>
+  </data>
+  <data name="Folder.Edit" xml:space="preserve">
+    <value>Map bewerken</value>
+  </data>
+  <data name="Folder.Empty" xml:space="preserve">
+    <value>Selecteer minstens één game of applicatie.</value>
+  </data>
+  <data name="Folder.EnterName" xml:space="preserve">
+    <value>Voer een naam in</value>
+  </data>
+  <data name="Folder.Exists" xml:space="preserve">
+    <value>Er is al een map met de naam “{0}”.</value>
+  </data>
+  <data name="Folder.Name" xml:space="preserve">
+    <value>Naam</value>
+  </data>
+  <data name="Folder.New" xml:space="preserve">
+    <value>Nieuwe map</value>
+  </data>
+  <data name="Folder.Select" xml:space="preserve">
+    <value>Selecteren</value>
+  </data>
+  <data name="Folder.SelectTitle" xml:space="preserve">
+    <value>Games en applicaties selecteren</value>
+  </data>
+  <data name="Folder.Selected" xml:space="preserve">
+    <value>{0} geselecteerd</value>
+  </data>
+  <data name="Format.List" xml:space="preserve">
+    <value>{0}, {1}</value>
+  </data>
+  <data name="Format.Pair" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Gallery.NoPictures" xml:space="preserve">
+    <value>Er staan geen afbeeldingen in je map Afbeeldingen.</value>
+  </data>
+  <data name="Gallery.NoVideos" xml:space="preserve">
+    <value>Er staan geen video's in je map Video's.</value>
+  </data>
+  <data name="Gallery.Pictures" xml:space="preserve">
+    <value>Afbeeldingen</value>
+  </data>
+  <data name="Gallery.Videos" xml:space="preserve">
+    <value>Video's</value>
+  </data>
+  <data name="Gamepad.Connected" xml:space="preserve">
+    <value>Controller {0} verbonden</value>
+  </data>
+  <data name="Gamepad.Disconnected" xml:space="preserve">
+    <value>Verbinding met controller {0} verbroken</value>
+  </data>
+  <data name="Gamepad.DriverMissing" xml:space="preserve">
+    <value>Vereist in Windows het stuurprogramma DsHidMini.</value>
+  </data>
+  <data name="Hint.Back" xml:space="preserve">
+    <value>Terug</value>
+  </data>
+  <data name="Hint.Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="Hint.Check" xml:space="preserve">
+    <value>Selecteren</value>
+  </data>
+  <data name="Hint.CheckAll" xml:space="preserve">
+    <value>Alles selecteren</value>
+  </data>
+  <data name="Hint.Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="Hint.Confirm" xml:space="preserve">
+    <value>Bevestigen</value>
+  </data>
+  <data name="Hint.Continue" xml:space="preserve">
+    <value>Doorgaan</value>
+  </data>
+  <data name="Hint.Delete" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="Hint.DeleteCharacter" xml:space="preserve">
+    <value>Wissen</value>
+  </data>
+  <data name="Hint.Done" xml:space="preserve">
+    <value>Gereed</value>
+  </data>
+  <data name="Hint.Information" xml:space="preserve">
+    <value>Informatie</value>
+  </data>
+  <data name="Hint.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Hint.Open" xml:space="preserve">
+    <value>Openen</value>
+  </data>
+  <data name="Hint.Options" xml:space="preserve">
+    <value>Opties</value>
+  </data>
+  <data name="Hint.Remove" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="Hint.Select" xml:space="preserve">
+    <value>Selecteren</value>
+  </data>
+  <data name="Hint.Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Hint.ShowPassword" xml:space="preserve">
+    <value>Wachtwoord tonen</value>
+  </data>
+  <data name="Hint.Skip" xml:space="preserve">
+    <value>Overslaan</value>
+  </data>
+  <data name="Hint.Space" xml:space="preserve">
+    <value>Spatie</value>
+  </data>
+  <data name="Hint.Start" xml:space="preserve">
+    <value>Starten</value>
+  </data>
+  <data name="Home.Continue" xml:space="preserve">
+    <value>Doorgaan</value>
+  </data>
+  <data name="Home.Empty" xml:space="preserve">
+    <value>Je beginscherm is leeg. Druk op omhoog en open de instellingen om de OrbisPro-applicaties te herstellen.</value>
+  </data>
+  <data name="Home.Functions" xml:space="preserve">
+    <value>Functies</value>
+  </data>
+  <data name="Home.OpenApps" xml:space="preserve">
+    <value>Geopende applicaties</value>
+  </data>
+  <data name="Home.OpenFolder" xml:space="preserve">
+    <value>Map openen</value>
+  </data>
+  <data name="Home.Power" xml:space="preserve">
+    <value>Aan/uit</value>
+  </data>
+  <data name="Info.Application" xml:space="preserve">
+    <value>Applicatie</value>
+  </data>
+  <data name="Info.Compatibility" xml:space="preserve">
+    <value>Compatibiliteit</value>
+  </data>
+  <data name="Info.Counting" xml:space="preserve">
+    <value>Wordt berekend</value>
+  </data>
+  <data name="Info.Emulator" xml:space="preserve">
+    <value>Emulator</value>
+  </data>
+  <data name="Info.Folder" xml:space="preserve">
+    <value>Map</value>
+  </data>
+  <data name="Info.FolderSize" xml:space="preserve">
+    <value>{0}, bestanden: {1}</value>
+  </data>
+  <data name="Info.Game" xml:space="preserve">
+    <value>Game</value>
+  </data>
+  <data name="Info.Location" xml:space="preserve">
+    <value>Locatie</value>
+  </data>
+  <data name="Info.Missing" xml:space="preserve">
+    <value>Het bestand bestaat niet meer</value>
+  </data>
+  <data name="Info.Modified" xml:space="preserve">
+    <value>Gewijzigd</value>
+  </data>
+  <data name="Info.Platform" xml:space="preserve">
+    <value>Platform</value>
+  </data>
+  <data name="Info.Publisher" xml:space="preserve">
+    <value>Uitgever</value>
+  </data>
+  <data name="Info.Size" xml:space="preserve">
+    <value>Grootte</value>
+  </data>
+  <data name="Info.Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Info.TitleId" xml:space="preserve">
+    <value>Titel-ID</value>
+  </data>
+  <data name="Info.Type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Info.Version" xml:space="preserve">
+    <value>Versie</value>
+  </data>
+  <data name="Item.AddToFolder" xml:space="preserve">
+    <value>Toevoegen aan map</value>
+  </data>
+  <data name="Item.Close" xml:space="preserve">
+    <value>Applicatie sluiten</value>
+  </data>
+  <data name="Item.DeleteFilesText" xml:space="preserve">
+    <value>De bestanden van {0} naar de Prullenbak verplaatsen?
+
+{1}</value>
+  </data>
+  <data name="Item.Emulator" xml:space="preserve">
+    <value>Emulator kiezen</value>
+  </data>
+  <data name="Item.EmulatorAuto" xml:space="preserve">
+    <value>Automatisch ({0})</value>
+  </data>
+  <data name="Item.NoUninstaller" xml:space="preserve">
+    <value>Windows heeft geen de-installatieprogramma voor {0}. Gebruik Bestandsbeheer als je de bestanden wilt verwijderen:
+
+{1}</value>
+  </data>
+  <data name="Item.Remove" xml:space="preserve">
+    <value>Uit bibliotheek verwijderen</value>
+  </data>
+  <data name="Item.RemoveFromFolder" xml:space="preserve">
+    <value>Uit map verwijderen</value>
+  </data>
+  <data name="Item.RemoveText" xml:space="preserve">
+    <value>{0} uit de bibliotheek verwijderen? De bestanden blijven op je pc staan.</value>
+  </data>
+  <data name="Item.StillRunning" xml:space="preserve">
+    <value>{0} is actief. Sluit eerst de applicatie.</value>
+  </data>
+  <data name="Item.Uninstall" xml:space="preserve">
+    <value>De-installeren</value>
+  </data>
+  <data name="Item.UninstallText" xml:space="preserve">
+    <value>Het de-installatieprogramma van {0} starten?</value>
+  </data>
+  <data name="Library.AddFolder" xml:space="preserve">
+    <value>Back-upmap toevoegen</value>
+  </data>
+  <data name="Library.AllPlatforms" xml:space="preserve">
+    <value>Alle platforms</value>
+  </data>
+  <data name="Library.Backups" xml:space="preserve">
+    <value>Back-ups</value>
+  </data>
+  <data name="Library.Count" xml:space="preserve">
+    <value>Items: {0}</value>
+  </data>
+  <data name="Library.Empty" xml:space="preserve">
+    <value>Je bibliotheek is leeg. Open de opties om op deze pc naar games te zoeken.</value>
+  </data>
+  <data name="Library.Filter" xml:space="preserve">
+    <value>Filteren op platform</value>
+  </data>
+  <data name="Library.FindApps" xml:space="preserve">
+    <value>Naar applicaties zoeken</value>
+  </data>
+  <data name="Library.FindGames" xml:space="preserve">
+    <value>Naar games zoeken</value>
+  </data>
+  <data name="Library.Installed" xml:space="preserve">
+    <value>Bibliotheek</value>
+  </data>
+  <data name="Library.ItemOptions" xml:space="preserve">
+    <value>Opties voor dit item</value>
+  </data>
+  <data name="Library.NoBackups" xml:space="preserve">
+    <value>Geen games gevonden. Kopieer je games naar deze map of voeg via de opties een andere map toe:
+{0}</value>
+  </data>
+  <data name="Library.RemoveFolder" xml:space="preserve">
+    <value>Back-upmap uit lijst verwijderen</value>
+  </data>
+  <data name="Library.SearchAgain" xml:space="preserve">
+    <value>Opnieuw zoeken</value>
+  </data>
+  <data name="Network.Address" xml:space="preserve">
+    <value>IP-adres</value>
+  </data>
+  <data name="Network.AddressV6" xml:space="preserve">
+    <value>IPv6-adres</value>
+  </data>
+  <data name="Network.Dns" xml:space="preserve">
+    <value>DNS-server</value>
+  </data>
+  <data name="Network.Failed" xml:space="preserve">
+    <value>Mislukt</value>
+  </data>
+  <data name="Network.Gateway" xml:space="preserve">
+    <value>Router</value>
+  </data>
+  <data name="Network.Internet" xml:space="preserve">
+    <value>Internetverbinding</value>
+  </data>
+  <data name="Network.Mac" xml:space="preserve">
+    <value>MAC-adres</value>
+  </data>
+  <data name="Network.NoAdapter" xml:space="preserve">
+    <value>Er is geen netwerkadapter verbonden.</value>
+  </data>
+  <data name="Network.ResponseTime" xml:space="preserve">
+    <value>Reactietijd</value>
+  </data>
+  <data name="Network.Speed" xml:space="preserve">
+    <value>Downloadsnelheid</value>
+  </data>
+  <data name="Network.Testing" xml:space="preserve">
+    <value>Wordt getest</value>
+  </data>
+  <data name="Network.Wifi" xml:space="preserve">
+    <value>Wi-Fi</value>
+  </data>
+  <data name="Network.Works" xml:space="preserve">
+    <value>Geslaagd</value>
+  </data>
+  <data name="Notifications.Clear" xml:space="preserve">
+    <value>Lijst wissen</value>
+  </data>
+  <data name="Notifications.Empty" xml:space="preserve">
+    <value>Er zijn geen meldingen.</value>
+  </data>
+  <data name="Notifications.Title" xml:space="preserve">
+    <value>Meldingen</value>
+  </data>
+  <data name="Pkg.AddOn" xml:space="preserve">
+    <value>Add-on</value>
+  </data>
+  <data name="Pkg.Compatibility" xml:space="preserve">
+    <value>Compatibiliteit: {0}</value>
+  </data>
+  <data name="Pkg.Damaged" xml:space="preserve">
+    <value>Het pakket is beschadigd.</value>
+  </data>
+  <data name="Pkg.Details" xml:space="preserve">
+    <value>{0}, {1}, versie {2}, {3}</value>
+  </data>
+  <data name="Pkg.Game" xml:space="preserve">
+    <value>Game</value>
+  </data>
+  <data name="Pkg.GameMissing" xml:space="preserve">
+    <value>Installeer eerst de game zelf ({0}). Dit pakket bevat alleen een aanvulling op de game.</value>
+  </data>
+  <data name="Pkg.InUse" xml:space="preserve">
+    <value>{0} is in gebruik. Sluit de game en {1}. Probeer het daarna opnieuw.</value>
+  </data>
+  <data name="Pkg.Install" xml:space="preserve">
+    <value>Installeren</value>
+  </data>
+  <data name="Pkg.Locked" xml:space="preserve">
+    <value>Dit pakket is versleuteld voor een {0}-console en kan niet op een pc worden geïnstalleerd.</value>
+  </data>
+  <data name="Pkg.NotSupported" xml:space="preserve">
+    <value>Dit is geen pakket met een PS4- of PS5-game. Pakketten voor andere consoles installeer je in de bijbehorende emulator.</value>
+  </data>
+  <data name="Pkg.Part" xml:space="preserve">
+    <value>Dit bestand is maar één deel van een pakket. Voeg eerst alle delen samen tot één bestand.</value>
+  </data>
+  <data name="Pkg.Replace" xml:space="preserve">
+    <value>{0} is al geïnstalleerd. Vervangen?</value>
+  </data>
+  <data name="Pkg.Searching" xml:space="preserve">
+    <value>wordt opgezocht</value>
+  </data>
+  <data name="Pkg.Title" xml:space="preserve">
+    <value>PKG-installatie</value>
+  </data>
+  <data name="Pkg.Unknown" xml:space="preserve">
+    <value>onbekend</value>
+  </data>
+  <data name="Pkg.Update" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="Player.Aspect" xml:space="preserve">
+    <value>Beeldverhouding</value>
+  </data>
+  <data name="Player.AudioTrack" xml:space="preserve">
+    <value>Audiospoor</value>
+  </data>
+  <data name="Player.Back" xml:space="preserve">
+    <value>-10 seconden</value>
+  </data>
+  <data name="Player.Failed" xml:space="preserve">
+    <value>{0} kan niet worden afgespeeld.</value>
+  </data>
+  <data name="Player.Forward" xml:space="preserve">
+    <value>+10 seconden</value>
+  </data>
+  <data name="Player.NoSubtitles" xml:space="preserve">
+    <value>Deze video heeft geen ondertiteling.</value>
+  </data>
+  <data name="Player.NotInstalled" xml:space="preserve">
+    <value>De mediaspeler is onvolledig. Installeer OrbisPro opnieuw.</value>
+  </data>
+  <data name="Player.Pause" xml:space="preserve">
+    <value>Pauzeren</value>
+  </data>
+  <data name="Player.Play" xml:space="preserve">
+    <value>Afspelen</value>
+  </data>
+  <data name="Player.Speed" xml:space="preserve">
+    <value>Snelheid</value>
+  </data>
+  <data name="Player.Subtitles" xml:space="preserve">
+    <value>Ondertiteling</value>
+  </data>
+  <data name="Player.Title" xml:space="preserve">
+    <value>Mediaspeler</value>
+  </data>
+  <data name="Player.Volume" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+  <data name="Player.VolumeValue" xml:space="preserve">
+    <value>Volume {0}</value>
+  </data>
+  <data name="Power.EndText" xml:space="preserve">
+    <value>OrbisPro en alle andere programma's worden gesloten.</value>
+  </data>
+  <data name="Power.Exit" xml:space="preserve">
+    <value>OrbisPro sluiten</value>
+  </data>
+  <data name="Power.Restart" xml:space="preserve">
+    <value>Pc opnieuw opstarten</value>
+  </data>
+  <data name="Power.ShutDown" xml:space="preserve">
+    <value>Pc uitschakelen</value>
+  </data>
+  <data name="Power.Sleep" xml:space="preserve">
+    <value>Slaapstand</value>
+  </data>
+  <data name="Power.SleepText" xml:space="preserve">
+    <value>De pc in de slaapstand zetten?</value>
+  </data>
+  <data name="Scan.AppsFound" xml:space="preserve">
+    <value>Applicaties gevonden: {0}. Selecteer welke je wilt toevoegen.</value>
+  </data>
+  <data name="Scan.AppsRunning" xml:space="preserve">
+    <value>Zoeken naar geïnstalleerde applicaties</value>
+  </data>
+  <data name="Scan.AppsTitle" xml:space="preserve">
+    <value>Applicaties</value>
+  </data>
+  <data name="Scan.Folder" xml:space="preserve">
+    <value>Zoeken in: {0}</value>
+  </data>
+  <data name="Scan.GamesFound" xml:space="preserve">
+    <value>Games gevonden: {0}. Geselecteerde games worden aan je bibliotheek toegevoegd.</value>
+  </data>
+  <data name="Scan.GamesRunning" xml:space="preserve">
+    <value>Zoeken naar geïnstalleerde games</value>
+  </data>
+  <data name="Scan.GamesTitle" xml:space="preserve">
+    <value>Games</value>
+  </data>
+  <data name="Scan.NoApps" xml:space="preserve">
+    <value>Geen nieuwe applicaties gevonden.</value>
+  </data>
+  <data name="Scan.NoGames" xml:space="preserve">
+    <value>Geen nieuwe games gevonden.</value>
+  </data>
+  <data name="Settings.AppsRestored" xml:space="preserve">
+    <value>Applicaties hersteld: {0}</value>
+  </data>
+  <data name="Settings.Audio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="Settings.AudioLanguage" xml:space="preserve">
+    <value>Taal van het audiospoor</value>
+  </data>
+  <data name="Settings.Background" xml:space="preserve">
+    <value>Achtergrond</value>
+  </data>
+  <data name="Settings.BackgroundAnimation" xml:space="preserve">
+    <value>Bewegende achtergrond</value>
+  </data>
+  <data name="Settings.BackgroundMusic" xml:space="preserve">
+    <value>Achtergrondmuziek</value>
+  </data>
+  <data name="Settings.BackgroundPage" xml:space="preserve">
+    <value>Achtergrond</value>
+  </data>
+  <data name="Settings.Bluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="Settings.ButtonLayout" xml:space="preserve">
+    <value>Toetspictogrammen</value>
+  </data>
+  <data name="Settings.ButtonLayoutText" xml:space="preserve">
+    <value>“Automatisch” toont de toetsen van de controller die je gebruikt.</value>
+  </data>
+  <data name="Settings.Change" xml:space="preserve">
+    <value>Wijzigen</value>
+  </data>
+  <data name="Settings.CustomBackground" xml:space="preserve">
+    <value>Eigen achtergrond</value>
+  </data>
+  <data name="Settings.CustomBackgroundText" xml:space="preserve">
+    <value>Selecteer een video of een afbeelding.</value>
+  </data>
+  <data name="Settings.Display" xml:space="preserve">
+    <value>Beeldscherm</value>
+  </data>
+  <data name="Settings.DownloadFolder" xml:space="preserve">
+    <value>Downloadmap</value>
+  </data>
+  <data name="Settings.DownloadFolderText" xml:space="preserve">
+    <value>Map voor systeemsoftware en bestanden uit de webbrowser.</value>
+  </data>
+  <data name="Settings.EmulatorRunning" xml:space="preserve">
+    <value>{0} is actief. Sluit de emulator voordat je de instellingen wijzigt.</value>
+  </data>
+  <data name="Settings.EmulatorTitle" xml:space="preserve">
+    <value>{0}-emulator ({1})</value>
+  </data>
+  <data name="Settings.Emulators" xml:space="preserve">
+    <value>Emulators</value>
+  </data>
+  <data name="Settings.FileDamaged" xml:space="preserve">
+    <value>Het instellingenbestand van {0} is beschadigd. Wil je met nieuwe instellingen beginnen? Het oude bestand blijft bewaard als {1}.</value>
+  </data>
+  <data name="Settings.GameBackgrounds" xml:space="preserve">
+    <value>Achtergronden van games</value>
+  </data>
+  <data name="Settings.GameBackgroundsText" xml:space="preserve">
+    <value>Toont op het beginscherm de achtergrond van de geselecteerde game.</value>
+  </data>
+  <data name="Settings.GamepadTester" xml:space="preserve">
+    <value>Controller testen</value>
+  </data>
+  <data name="Settings.GamepadTesterText" xml:space="preserve">
+    <value>Toont alle toetsen, joysticks en triggers.</value>
+  </data>
+  <data name="Settings.Gamepads" xml:space="preserve">
+    <value>Controllerinstellingen</value>
+  </data>
+  <data name="Settings.HardwareDecoding" xml:space="preserve">
+    <value>Video's decoderen met de videokaart</value>
+  </data>
+  <data name="Settings.HardwareDecodingText" xml:space="preserve">
+    <value>Schakel dit uit als video's beeldfouten vertonen.</value>
+  </data>
+  <data name="Settings.Internet" xml:space="preserve">
+    <value>Netwerkverbinding</value>
+  </data>
+  <data name="Settings.InternetFailed" xml:space="preserve">
+    <value>Windows heeft de netwerkadapters niet gewijzigd.</value>
+  </data>
+  <data name="Settings.InternetOff" xml:space="preserve">
+    <value>Alle netwerkadapters uitschakelen? Downloads en online games worden onderbroken.</value>
+  </data>
+  <data name="Settings.InternetText" xml:space="preserve">
+    <value>Schakelt de netwerkadapters van de pc in of uit.</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>Taal</value>
+  </data>
+  <data name="Settings.LanguageAuto" xml:space="preserve">
+    <value>Automatisch (Windows)</value>
+  </data>
+  <data name="Settings.Mute" xml:space="preserve">
+    <value>Dempen</value>
+  </data>
+  <data name="Settings.NavigationSounds" xml:space="preserve">
+    <value>Navigatiegeluiden</value>
+  </data>
+  <data name="Settings.NavigationSoundsText" xml:space="preserve">
+    <value>Geluiden van de interface.</value>
+  </data>
+  <data name="Settings.Network" xml:space="preserve">
+    <value>Netwerk</value>
+  </data>
+  <data name="Settings.NetworkStatus" xml:space="preserve">
+    <value>Verbindingsstatus</value>
+  </data>
+  <data name="Settings.NetworkTest" xml:space="preserve">
+    <value>Internetverbinding testen</value>
+  </data>
+  <data name="Settings.NoFile" xml:space="preserve">
+    <value>Nog geen instellingen</value>
+  </data>
+  <data name="Settings.NoFileText" xml:space="preserve">
+    <value>Open {0} één keer. De emulator maakt dan de instellingen aan.</value>
+  </data>
+  <data name="Settings.NotInstalled" xml:space="preserve">
+    <value>Niet geïnstalleerd</value>
+  </data>
+  <data name="Settings.NotSaved" xml:space="preserve">
+    <value>De instellingen konden niet worden opgeslagen.
+
+{0}</value>
+  </data>
+  <data name="Settings.NotificationTime" xml:space="preserve">
+    <value>Duur van meldingen</value>
+  </data>
+  <data name="Settings.NotificationTimeText" xml:space="preserve">
+    <value>Tijd tot een melding verdwijnt.</value>
+  </data>
+  <data name="Settings.Notifications" xml:space="preserve">
+    <value>Meldingen</value>
+  </data>
+  <data name="Settings.NotificationsOff" xml:space="preserve">
+    <value>Meldingen uitschakelen</value>
+  </data>
+  <data name="Settings.NumberRange" xml:space="preserve">
+    <value>Voer een getal in van {0} tot en met {1}.</value>
+  </data>
+  <data name="Settings.OpenEmulator" xml:space="preserve">
+    <value>{0} openen</value>
+  </data>
+  <data name="Settings.OpenEmulatorText" xml:space="preserve">
+    <value>Opent het venster van de emulator, bijvoorbeeld om controllers in te stellen.</value>
+  </data>
+  <data name="Settings.PlayNext" xml:space="preserve">
+    <value>Volgende video afspelen</value>
+  </data>
+  <data name="Settings.PlayNextText" xml:space="preserve">
+    <value>Gaat verder met de volgende video in de map.</value>
+  </data>
+  <data name="Settings.PollingInterval" xml:space="preserve">
+    <value>Leesinterval van controller {0}</value>
+  </data>
+  <data name="Settings.PollingIntervalText" xml:space="preserve">
+    <value>Tijd tussen twee uitlezingen. Lagere waarden geven een snellere reactie.</value>
+  </data>
+  <data name="Settings.PreferredEmulators" xml:space="preserve">
+    <value>Voorkeursemulators</value>
+  </data>
+  <data name="Settings.PreferredEmulatorsText" xml:space="preserve">
+    <value>Bepaalt welke emulator een game start als meerdere emulators dat kunnen.</value>
+  </data>
+  <data name="Settings.PreferredNone" xml:space="preserve">
+    <value>Voor elke console is maar één emulator geïnstalleerd.</value>
+  </data>
+  <data name="Settings.Resolution" xml:space="preserve">
+    <value>Resolutie van OrbisPro</value>
+  </data>
+  <data name="Settings.ResolutionText" xml:space="preserve">
+    <value>Met een vaste resolutie staat OrbisPro in een venster in het midden van het scherm.</value>
+  </data>
+  <data name="Settings.RestoreApps" xml:space="preserve">
+    <value>OrbisPro-applicaties herstellen</value>
+  </data>
+  <data name="Settings.RestoreAppsText" xml:space="preserve">
+    <value>Zet applicaties terug die je van het beginscherm hebt verwijderd, zoals de webbrowser.</value>
+  </data>
+  <data name="Settings.RetroConsoles" xml:space="preserve">
+    <value>Retro</value>
+  </data>
+  <data name="Settings.SetupEmulators" xml:space="preserve">
+    <value>Emulators gereedmaken</value>
+  </data>
+  <data name="Settings.SetupEmulatorsText" xml:space="preserve">
+    <value>Installeert emulators en updates en toont welke BIOS-bestanden en systeemsoftware ontbreken.</value>
+  </data>
+  <data name="Settings.SubtitleLanguage" xml:space="preserve">
+    <value>Taal van de ondertiteling</value>
+  </data>
+  <data name="Settings.System" xml:space="preserve">
+    <value>Systeem</value>
+  </data>
+  <data name="Settings.Toggle" xml:space="preserve">
+    <value>In-/uitschakelen</value>
+  </data>
+  <data name="Settings.Update" xml:space="preserve">
+    <value>Naar updates zoeken</value>
+  </data>
+  <data name="Settings.User" xml:space="preserve">
+    <value>Gebruiker</value>
+  </data>
+  <data name="Settings.Username" xml:space="preserve">
+    <value>Gebruikersnaam</value>
+  </data>
+  <data name="Settings.UsernameText" xml:space="preserve">
+    <value>De naam op het beginscherm.</value>
+  </data>
+  <data name="Settings.Version" xml:space="preserve">
+    <value>Geïnstalleerde versie: {0}</value>
+  </data>
+  <data name="Settings.Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="Settings.Volume" xml:space="preserve">
+    <value>Systeemvolume</value>
+  </data>
+  <data name="Settings.VolumeText" xml:space="preserve">
+    <value>Wijzig het volume van Windows met links en rechts.</value>
+  </data>
+  <data name="Settings.Wifi" xml:space="preserve">
+    <value>Wi-Fi</value>
+  </data>
+  <data name="Setup.Begin" xml:space="preserve">
+    <value>Zo stel je OrbisPro in:</value>
+  </data>
+  <data name="Setup.Controls" xml:space="preserve">
+    <value>Toetsenbord: pijltoetsen, Enter (selecteren), Esc (terug), F2 (opties)
+Controller: richtingstoetsen, kruis / A (selecteren), cirkel / B (terug)
+Muis: linkerknop (selecteren), rechterknop (terug)</value>
+  </data>
+  <data name="Setup.Language" xml:space="preserve">
+    <value>Welke taal wil je gebruiken?</value>
+  </data>
+  <data name="Setup.StepApps" xml:space="preserve">
+    <value>Geïnstalleerde applicaties toevoegen</value>
+  </data>
+  <data name="Setup.StepCustomize" xml:space="preserve">
+    <value>OrbisPro aanpassen</value>
+  </data>
+  <data name="Setup.StepGames" xml:space="preserve">
+    <value>Geïnstalleerde games toevoegen</value>
+  </data>
+  <data name="Setup.StepUpdate" xml:space="preserve">
+    <value>Naar updates zoeken</value>
+  </data>
+  <data name="Setup.Welcome" xml:space="preserve">
+    <value>Welkom bij OrbisPro</value>
+  </data>
+  <data name="Start.BiosMissing" xml:space="preserve">
+    <value>{0} heeft een BIOS-bestand nodig, bijvoorbeeld {1}. Kopieer het naar deze map:
+
+{2}</value>
+  </data>
+  <data name="Start.ChoosePlatform" xml:space="preserve">
+    <value>Voor welke console is deze game?</value>
+  </data>
+  <data name="Start.CloseText" xml:space="preserve">
+    <value>{0} is nog actief. Sluiten en {1} starten? Niet-opgeslagen voortgang gaat verloren.</value>
+  </data>
+  <data name="Start.CloseTitle" xml:space="preserve">
+    <value>{0} sluiten</value>
+  </data>
+  <data name="Start.ClosedQuickly" xml:space="preserve">
+    <value>Direct na het starten gesloten</value>
+  </data>
+  <data name="Start.EmulatorMissing" xml:space="preserve">
+    <value>{0} is niet geïnstalleerd. Kopieer de emulator naar deze map:
+
+{1}
+
+Download: {2}</value>
+  </data>
+  <data name="Start.EmulatorStopped" xml:space="preserve">
+    <value>{0} is gestopt vanwege een fout.</value>
+  </data>
+  <data name="Start.EmulatorStoppedOther" xml:space="preserve">
+    <value>{0} is gestopt vanwege een fout. Je kunt in de opties van de game een andere emulator kiezen.</value>
+  </data>
+  <data name="Start.Failed" xml:space="preserve">
+    <value>Windows kon het programma niet starten.
+
+{0}</value>
+  </data>
+  <data name="Start.FileMissing" xml:space="preserve">
+    <value>Het bestand bestaat niet meer:
+
+{0}
+
+Open de opties om het item uit de bibliotheek te verwijderen.</value>
+  </data>
+  <data name="Start.FilesMissing" xml:space="preserve">
+    <value>{0} heeft deze bestanden nodig: {1}
+
+Kopieer ze naar deze map:
+{2}</value>
+  </data>
+  <data name="Start.FirmwareMissing" xml:space="preserve">
+    <value>{1} heeft de {0}-systeemsoftware nodig. Installeer deze via de instellingen: Emulators &gt; Emulators gereedmaken &gt; {1}</value>
+  </data>
+  <data name="Start.FolderLocked" xml:space="preserve">
+    <value>OrbisPro kan niet in de eigen map schrijven:
+{0}
+
+{1}</value>
+  </data>
+  <data name="Start.Installing" xml:space="preserve">
+    <value>De game wordt geïnstalleerd. Dit is maar één keer nodig en kan enkele minuten duren.</value>
+  </data>
+  <data name="Start.MegaCdBiosMissing" xml:space="preserve">
+    <value>{0} heeft een Mega CD-BIOS nodig. Open {0} in de emulatorinstellingen en selecteer de BIOS-bestanden onder Options &gt; Set Config &gt; Sega CD.</value>
+  </data>
+  <data name="Start.MemoryLow" xml:space="preserve">
+    <value>{0} heeft {1} vrij geheugen nodig, maar er is maar {2} vrij. Sluit andere programma's of vergroot het wisselbestand van Windows.</value>
+  </data>
+  <data name="Start.Ps3DiscKeyMissing" xml:space="preserve">
+    <value>PS3-disks zijn versleuteld en RPCS3 heeft de sleutel van deze disk nodig. Kopieer het .dkey- of .key-bestand van de disk naar deze map:
+
+{0}</value>
+  </data>
+  <data name="Start.Ps3KeyMissing" xml:space="preserve">
+    <value>Deze kopie van een PS3-disk is versleuteld en RPCS3 heeft de sleutel nodig. Kopieer het bestand “{0}.dkey” naar de map met de disk-image of naar deze map:
+
+{1}</value>
+  </data>
+  <data name="Start.RenameFile" xml:space="preserve">
+    <value>De emulator begrijpt niet alle tekens in de bestandsnaam “{0}”. Wijzig de naam van het bestand.</value>
+  </data>
+  <data name="Start.SaturnVersion" xml:space="preserve">
+    <value>Saturn-games hebben Mednafen 1.21 of nieuwer nodig. Vervang de oude versie in deze map:
+
+{0}
+
+Download: {1}</value>
+  </data>
+  <data name="Start.UnknownPlatform" xml:space="preserve">
+    <value>Er is geen emulator voor {0}.</value>
+  </data>
+  <data name="Start.VisualCppMissing" xml:space="preserve">
+    <value>{0} heeft de Visual C++-runtime van Microsoft nodig. Download dit bestand en installeer het:
+
+{1}</value>
+  </data>
+  <data name="Switcher.CloseText" xml:space="preserve">
+    <value>{0} sluiten? Niet-opgeslagen gegevens gaan verloren.</value>
+  </data>
+  <data name="Switcher.Empty" xml:space="preserve">
+    <value>Er zijn geen andere programma's geopend.</value>
+  </data>
+  <data name="Switcher.Protected" xml:space="preserve">
+    <value>Beveiligd door Windows</value>
+  </data>
+  <data name="Switcher.Switch" xml:space="preserve">
+    <value>Overschakelen</value>
+  </data>
+  <data name="Switcher.Title" xml:space="preserve">
+    <value>Geopende applicaties</value>
+  </data>
+  <data name="Task.CancelText" xml:space="preserve">
+    <value>“{0}” annuleren?</value>
+  </data>
+  <data name="Task.Cancelled" xml:space="preserve">
+    <value>Geannuleerd</value>
+  </data>
+  <data name="Task.Completed" xml:space="preserve">
+    <value>Voltooid</value>
+  </data>
+  <data name="Task.Continue" xml:space="preserve">
+    <value>Doorgaan</value>
+  </data>
+  <data name="Task.DriveFull" xml:space="preserve">
+    <value>Station {0} heeft niet genoeg ruimte: {1} nodig, {2} vrij.</value>
+  </data>
+  <data name="Task.EndAll" xml:space="preserve">
+    <value>Annuleren en sluiten</value>
+  </data>
+  <data name="Task.EndAllText" xml:space="preserve">
+    <value>Er zijn nog kopieeracties, downloads of installaties bezig. Annuleren?</value>
+  </data>
+  <data name="Task.Failed" xml:space="preserve">
+    <value>Mislukt: {0}</value>
+  </data>
+  <data name="Task.Hide" xml:space="preserve">
+    <value>Doorgaan op de achtergrond</value>
+  </data>
+  <data name="Task.NoAnswer" xml:space="preserve">
+    <value>De server reageert niet.</value>
+  </data>
+  <data name="Task.NoConnection" xml:space="preserve">
+    <value>De verbinding met de server is verbroken. Controleer je internetverbinding.</value>
+  </data>
+  <data name="Task.Preparing" xml:space="preserve">
+    <value>Wordt voorbereid</value>
+  </data>
+  <data name="Task.Progress" xml:space="preserve">
+    <value>{0} van {1}</value>
+  </data>
+  <data name="Task.Reconnecting" xml:space="preserve">
+    <value>Verbinding verbroken, nieuwe poging</value>
+  </data>
+  <data name="Task.Remaining" xml:space="preserve">
+    <value>nog {0}</value>
+  </data>
+  <data name="Task.ServerError" xml:space="preserve">
+    <value>De server meldt fout {0}.</value>
+  </data>
+  <data name="Task.WrongSize" xml:space="preserve">
+    <value>Het bestand is onvolledig: {0} in plaats van {1} bytes.</value>
+  </data>
+  <data name="Tester.Battery" xml:space="preserve">
+    <value>Batterij {0}</value>
+  </data>
+  <data name="Tester.Charging" xml:space="preserve">
+    <value>Batterij {0}, laadt op</value>
+  </data>
+  <data name="Tester.Close" xml:space="preserve">
+    <value>Houd cirkel en vierkant (B en X) één seconde ingedrukt om deze pagina te sluiten.</value>
+  </data>
+  <data name="Tester.NoGamepad" xml:space="preserve">
+    <value>Verbind een controller via een USB-kabel of Bluetooth.</value>
+  </data>
+  <data name="Unit.B" xml:space="preserve">
+    <value>{0} B</value>
+  </data>
+  <data name="Unit.GB" xml:space="preserve">
+    <value>{0} GB</value>
+  </data>
+  <data name="Unit.Hz" xml:space="preserve">
+    <value>{0} Hz</value>
+  </data>
+  <data name="Unit.KB" xml:space="preserve">
+    <value>{0} KB</value>
+  </data>
+  <data name="Unit.MB" xml:space="preserve">
+    <value>{0} MB</value>
+  </data>
+  <data name="Unit.MHz" xml:space="preserve">
+    <value>{0} MHz</value>
+  </data>
+  <data name="Unit.Mbit" xml:space="preserve">
+    <value>{0} Mbit/s</value>
+  </data>
+  <data name="Unit.PerSecond" xml:space="preserve">
+    <value>{0}/s</value>
+  </data>
+  <data name="Unit.Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="Unit.TB" xml:space="preserve">
+    <value>{0} TB</value>
+  </data>
+  <data name="Unit.ms" xml:space="preserve">
+    <value>{0} ms</value>
+  </data>
+  <data name="Unit.px" xml:space="preserve">
+    <value>{0} px</value>
+  </data>
+  <data name="Unit.s" xml:space="preserve">
+    <value>{0} s</value>
+  </data>
+  <data name="Update.Available" xml:space="preserve">
+    <value>OrbisPro {0} is beschikbaar</value>
+  </data>
+  <data name="Update.CheckAgain" xml:space="preserve">
+    <value>Opnieuw zoeken</value>
+  </data>
+  <data name="Update.Checking" xml:space="preserve">
+    <value>Zoeken naar updates</value>
+  </data>
+  <data name="Update.Damaged" xml:space="preserve">
+    <value>De download is beschadigd. Probeer het opnieuw.</value>
+  </data>
+  <data name="Update.Downloading" xml:space="preserve">
+    <value>OrbisPro {0} wordt geïnstalleerd. Daarna start OrbisPro opnieuw.</value>
+  </data>
+  <data name="Update.Failed" xml:space="preserve">
+    <value>De update kon niet worden geïnstalleerd.
+
+{0}</value>
+  </data>
+  <data name="Update.InUse" xml:space="preserve">
+    <value>Bestanden van de vorige update zijn nog in gebruik. Start OrbisPro opnieuw en probeer het nog een keer.</value>
+  </data>
+  <data name="Update.Incomplete" xml:space="preserve">
+    <value>Sommige bestanden worden geblokkeerd door een ander programma en de oude versie kon niet volledig worden hersteld. Sluit OrbisPro en start OrbisProUpdate.exe in de OrbisPro-map.</value>
+  </data>
+  <data name="Update.Install" xml:space="preserve">
+    <value>Update installeren</value>
+  </data>
+  <data name="Update.NotReady" xml:space="preserve">
+    <value>De nieuwe versie wordt op dit moment gepubliceerd. Probeer het over enkele minuten opnieuw.</value>
+  </data>
+  <data name="Update.NotStarted" xml:space="preserve">
+    <value>OrbisPro is bijgewerkt, maar kon niet opnieuw worden gestart. Open OrbisPro zelf.</value>
+  </data>
+  <data name="Update.Offline" xml:space="preserve">
+    <value>De updateserver is niet bereikbaar. Controleer je internetverbinding.</value>
+  </data>
+  <data name="Update.Runtime" xml:space="preserve">
+    <value>De .NET Desktop Runtime {0} van Microsoft wordt geïnstalleerd. Daarna start OrbisPro opnieuw.</value>
+  </data>
+  <data name="Update.RuntimeFailed" xml:space="preserve">
+    <value>De .NET Desktop Runtime kon niet worden geïnstalleerd (fout {0}).</value>
+  </data>
+  <data name="Update.UpToDate" xml:space="preserve">
+    <value>OrbisPro {0} is up-to-date.</value>
+  </data>
+  <data name="Update.UpdaterRunning" xml:space="preserve">
+    <value>OrbisProUpdate.exe is actief. Wacht tot het programma klaar is.</value>
+  </data>
+  <data name="Viewer.Failed" xml:space="preserve">
+    <value>Windows kan deze afbeelding niet weergeven.</value>
+  </data>
+  <data name="Viewer.HideBars" xml:space="preserve">
+    <value>Balken verbergen</value>
+  </data>
+  <data name="Viewer.Rotate" xml:space="preserve">
+    <value>Draaien</value>
+  </data>
+  <data name="Viewer.ZoomIn" xml:space="preserve">
+    <value>Vergroten</value>
+  </data>
+  <data name="Viewer.ZoomOut" xml:space="preserve">
+    <value>Verkleinen</value>
+  </data>
+  <data name="Wifi.Blocked" xml:space="preserve">
+    <value>Windows toont Wi-Fi-netwerken alleen aan programma's die de locatie mogen gebruiken. Schakel in de Windows-instellingen “Locatieservices” en “Bureaublad-apps toegang geven tot uw locatie” in en zoek daarna opnieuw.</value>
+  </data>
+  <data name="Wifi.Connect" xml:space="preserve">
+    <value>Verbinden</value>
+  </data>
+  <data name="Wifi.Connected" xml:space="preserve">
+    <value>Verbonden</value>
+  </data>
+  <data name="Wifi.Disconnect" xml:space="preserve">
+    <value>Verbinding verbreken</value>
+  </data>
+  <data name="Wifi.DisconnectText" xml:space="preserve">
+    <value>De verbinding met {0} verbreken?</value>
+  </data>
+  <data name="Wifi.Failed" xml:space="preserve">
+    <value>De verbinding is mislukt.</value>
+  </data>
+  <data name="Wifi.Forget" xml:space="preserve">
+    <value>Netwerk vergeten</value>
+  </data>
+  <data name="Wifi.ForgetText" xml:space="preserve">
+    <value>Het opgeslagen wachtwoord van {0} verwijderen?</value>
+  </data>
+  <data name="Wifi.NoAdapter" xml:space="preserve">
+    <value>Deze pc heeft geen Wi-Fi-adapter.</value>
+  </data>
+  <data name="Wifi.NoNetworks" xml:space="preserve">
+    <value>Geen netwerken gevonden.</value>
+  </data>
+  <data name="Wifi.NotSupported" xml:space="preserve">
+    <value>Voor dit netwerk is meer nodig dan een wachtwoord. Maak één keer verbinding via de Windows-instellingen.</value>
+  </data>
+  <data name="Wifi.Off" xml:space="preserve">
+    <value>Wi-Fi is uitgeschakeld.</value>
+  </data>
+  <data name="Wifi.Open" xml:space="preserve">
+    <value>Open netwerk</value>
+  </data>
+  <data name="Wifi.OpenLocation" xml:space="preserve">
+    <value>Windows-instellingen openen</value>
+  </data>
+  <data name="Wifi.Password" xml:space="preserve">
+    <value>Wachtwoord voor {0}</value>
+  </data>
+  <data name="Wifi.RadioFailed" xml:space="preserve">
+    <value>Wi-Fi kon niet worden in- of uitgeschakeld. Controleer de vliegtuigstand of de Wi-Fi-schakelaar op de pc.</value>
+  </data>
+  <data name="Wifi.Saved" xml:space="preserve">
+    <value>Opgeslagen</value>
+  </data>
+  <data name="Wifi.Search" xml:space="preserve">
+    <value>Zoeken</value>
+  </data>
+  <data name="Wifi.Secured" xml:space="preserve">
+    <value>Beveiligd</value>
+  </data>
+  <data name="Wifi.TurnOff" xml:space="preserve">
+    <value>Uitschakelen</value>
+  </data>
+  <data name="Wifi.TurnOn" xml:space="preserve">
+    <value>Inschakelen</value>
+  </data>
+  <data name="Wifi.WrongPassword" xml:space="preserve">
+    <value>De verbinding is mislukt. Controleer het wachtwoord.</value>
+  </data>
+</root>

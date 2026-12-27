@@ -1,0 +1,19 @@
+{
+  "format": "registry",
+  "on": "1",
+  "off": "0",
+  "complete": false,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "", "key": "BiosName", "type": "files", "title": "BIOS", "text": "Files in the folder \"bios\" of ePSXe. Original BIOS files run more games than the built-in one.", "folder": "bios", "pattern": "*.bin", "prefix": "bios\\", "choices": [{"value": "BiosHLE", "title": "Built-in BIOS (HLE)"}], "default": "bios\\scph1001.bin"},
+        {"section": "", "key": "GPUScreenRatio", "type": "choice", "title": "Aspect ratio", "choices": [{"value": "1", "title": "4:3"}, {"value": "2", "title": "Widescreen"}, {"value": "0", "title": "Stretch"}], "default": "1"},
+        {"section": "", "key": "GPUVsync", "type": "bool", "title": "VSync", "default": "0"},
+        {"section": "", "key": "GPUFrameLimit", "type": "bool", "title": "Limit frame rate", "default": "1"},
+        {"section": "", "key": "GPUShowFPS", "type": "bool", "title": "Show frame rate", "default": "0"},
+        {"section": "", "key": "AutoPpfLoad", "type": "bool", "title": "Load PPF patches automatically", "default": "0"}
+      ]
+    }
+  ]
+}

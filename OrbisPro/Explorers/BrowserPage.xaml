@@ -1,0 +1,44 @@
+<s:OrbisPage x:Class="OrbisPro.Explorers.BrowserPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             xmlns:web="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+             xmlns:l="clr-namespace:OrbisPro.Localization"
+             x:ClassModifier="internal">
+    <!-- Not scaled like the other pages, because scaled web pages would be blurred. -->
+    <Grid Background="#FF101010">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <Viewbox x:Name="TopBar">
+            <Grid Width="1920" Height="92" Background="#FF001B5C" FlowDirection="{Binding Direction, Source={x:Static l:Loc.Instance}}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="560" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Image x:Name="Favicon" Width="40" Height="40" Margin="40,0,20,0" />
+                <TextBlock x:Name="PageTitle" Grid.Column="1" Style="{StaticResource Text}" FontSize="28" VerticalAlignment="Center" />
+                <c:OrbisButton x:Name="AddressBar" Grid.Column="2" Height="60" FontSize="26" HorizontalContentAlignment="Left" Margin="30,0,40,0" Clicked="OnAddressClicked" />
+            </Grid>
+        </Viewbox>
+        <Grid Grid.Row="1" x:Name="WebHost" ClipToBounds="True" SizeChanged="OnSizeChanged">
+            <web:WebView2CompositionControl x:Name="Web" DefaultBackgroundColor="White" />
+            <Canvas IsHitTestVisible="False">
+                <Path x:Name="Pointer" Data="M0,0 L0,26 L6.5,20 L11,30 L15,28.2 L10.6,18.6 L19,18.6 Z" Fill="White" Stroke="Black" StrokeThickness="1.4" Visibility="Collapsed">
+                    <Path.LayoutTransform>
+                        <ScaleTransform x:Name="PointerScale" />
+                    </Path.LayoutTransform>
+                </Path>
+            </Canvas>
+        </Grid>
+        <Viewbox x:Name="BottomBar" Grid.Row="2">
+            <Grid Width="1920" Height="76" Background="#FF101010" FlowDirection="{Binding Direction, Source={x:Static l:Loc.Instance}}">
+                <c:HintBar Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}" Height="60" Margin="60,0" />
+            </Grid>
+        </Viewbox>
+    </Grid>
+</s:OrbisPage>

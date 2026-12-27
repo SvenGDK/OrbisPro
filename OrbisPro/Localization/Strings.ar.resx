@@ -1,0 +1,1626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddGames.Found" xml:space="preserve">
+    <value>الألعاب التي تم العثور عليها: {0}</value>
+  </data>
+  <data name="AddGames.Reading" xml:space="preserve">
+    <value>جارٍ قراءة اللعبة {0} من {1}</value>
+  </data>
+  <data name="AddGames.Result" xml:space="preserve">
+    <value>الألعاب المضافة إلى المكتبة: {0} من {1}</value>
+  </data>
+  <data name="App.FileBrowser" xml:space="preserve">
+    <value>متصفح الملفات</value>
+  </data>
+  <data name="App.Gallery" xml:space="preserve">
+    <value>المعرض</value>
+  </data>
+  <data name="App.Library" xml:space="preserve">
+    <value>المكتبة</value>
+  </data>
+  <data name="App.Settings" xml:space="preserve">
+    <value>الإعدادات</value>
+  </data>
+  <data name="App.Update" xml:space="preserve">
+    <value>تحديث OrbisPro</value>
+  </data>
+  <data name="App.WebBrowser" xml:space="preserve">
+    <value>متصفح الويب</value>
+  </data>
+  <data name="Bluetooth.ComparePin" xml:space="preserve">
+    <value>هل يظهر الرقم {0} على الجهاز؟</value>
+  </data>
+  <data name="Bluetooth.ConnectFailed" xml:space="preserve">
+    <value>تعذر الاتصال بالجهاز. شغّله، أو اضغط على زر PS أو زر Xbox في وحدة التحكم.</value>
+  </data>
+  <data name="Bluetooth.Connected" xml:space="preserve">
+    <value>متصل</value>
+  </data>
+  <data name="Bluetooth.DisconnectFailed" xml:space="preserve">
+    <value>تعذر قطع الاتصال بالجهاز.</value>
+  </data>
+  <data name="Bluetooth.EnterPin" xml:space="preserve">
+    <value>رمز PIN للجهاز {0}</value>
+  </data>
+  <data name="Bluetooth.New" xml:space="preserve">
+    <value>جهاز جديد</value>
+  </data>
+  <data name="Bluetooth.NoAdapter" xml:space="preserve">
+    <value>لا يوجد محول Bluetooth في هذا الكمبيوتر.</value>
+  </data>
+  <data name="Bluetooth.NoDevices" xml:space="preserve">
+    <value>لم يتم العثور على أجهزة. شغّل وضع الإقران في جهازك.</value>
+  </data>
+  <data name="Bluetooth.Off" xml:space="preserve">
+    <value>اتصال Bluetooth متوقف.</value>
+  </data>
+  <data name="Bluetooth.Pair" xml:space="preserve">
+    <value>إقران</value>
+  </data>
+  <data name="Bluetooth.Paired" xml:space="preserve">
+    <value>مقترن</value>
+  </data>
+  <data name="Bluetooth.PairingBusy" xml:space="preserve">
+    <value>ما زال Windows مشغولًا بهذا الجهاز. أوقف Bluetooth وشغّله من جديد، ثم حاول مرة أخرى.</value>
+  </data>
+  <data name="Bluetooth.PairingFailed" xml:space="preserve">
+    <value>تعذر إقران الجهاز. ضعه بالقرب من الكمبيوتر وحاول مرة أخرى.</value>
+  </data>
+  <data name="Bluetooth.RadioFailed" xml:space="preserve">
+    <value>لم يسمح Windows لبرنامج OrbisPro بتشغيل Bluetooth أو إيقافه.</value>
+  </data>
+  <data name="Bluetooth.Remove" xml:space="preserve">
+    <value>إزالة الجهاز</value>
+  </data>
+  <data name="Bluetooth.RemoveFailed" xml:space="preserve">
+    <value>تعذرت إزالة الجهاز.</value>
+  </data>
+  <data name="Bluetooth.RemoveText" xml:space="preserve">
+    <value>هل تريد إزالة {0}؟ يجب إقران الجهاز من جديد قبل استخدامه.</value>
+  </data>
+  <data name="Bluetooth.TypePin" xml:space="preserve">
+    <value>اكتب رمز PIN هذا على الجهاز وأكّده هناك: {0}</value>
+  </data>
+  <data name="Browser.Address" xml:space="preserve">
+    <value>العنوان أو البحث</value>
+  </data>
+  <data name="Browser.Click" xml:space="preserve">
+    <value>نقر</value>
+  </data>
+  <data name="Browser.Close" xml:space="preserve">
+    <value>إغلاق المتصفح</value>
+  </data>
+  <data name="Browser.DownloadFailed" xml:space="preserve">
+    <value>فشل التنزيل</value>
+  </data>
+  <data name="Browser.DownloadStarted" xml:space="preserve">
+    <value>بدأ التنزيل</value>
+  </data>
+  <data name="Browser.Forward" xml:space="preserve">
+    <value>للأمام</value>
+  </data>
+  <data name="Browser.Reload" xml:space="preserve">
+    <value>إعادة التحميل</value>
+  </data>
+  <data name="Browser.RuntimeMissing" xml:space="preserve">
+    <value>يحتاج متصفح الويب إلى WebView2 Runtime من Microsoft. يمكنك تنزيله من هنا:
+{0}</value>
+  </data>
+  <data name="Browser.SetStartPage" xml:space="preserve">
+    <value>تعيين كصفحة بدء</value>
+  </data>
+  <data name="Browser.StartPage" xml:space="preserve">
+    <value>صفحة البدء</value>
+  </data>
+  <data name="Browser.Type" xml:space="preserve">
+    <value>إدخال نص</value>
+  </data>
+  <data name="Browser.ZoomIn" xml:space="preserve">
+    <value>تكبير</value>
+  </data>
+  <data name="Browser.ZoomOut" xml:space="preserve">
+    <value>تصغير</value>
+  </data>
+  <data name="Button.Circle" xml:space="preserve">
+    <value>الدائرة</value>
+  </data>
+  <data name="Button.Cross" xml:space="preserve">
+    <value>إكس</value>
+  </data>
+  <data name="Button.Down" xml:space="preserve">
+    <value>أسفل</value>
+  </data>
+  <data name="Button.Left" xml:space="preserve">
+    <value>يسار</value>
+  </data>
+  <data name="Button.Right" xml:space="preserve">
+    <value>يمين</value>
+  </data>
+  <data name="Button.Square" xml:space="preserve">
+    <value>المربع</value>
+  </data>
+  <data name="Button.TouchPad" xml:space="preserve">
+    <value>لوحة اللمس</value>
+  </data>
+  <data name="Button.Triangle" xml:space="preserve">
+    <value>المثلث</value>
+  </data>
+  <data name="Button.Up" xml:space="preserve">
+    <value>أعلى</value>
+  </data>
+  <data name="Choice.Auto" xml:space="preserve">
+    <value>تلقائي</value>
+  </data>
+  <data name="Choice.AutoScaling" xml:space="preserve">
+    <value>ملء الشاشة</value>
+  </data>
+  <data name="Choice.BlueBokehDust" xml:space="preserve">
+    <value>غبار أزرق ضبابي</value>
+  </data>
+  <data name="Choice.BlueBubbles" xml:space="preserve">
+    <value>فقاعات زرقاء</value>
+  </data>
+  <data name="Choice.Boots" xml:space="preserve">
+    <value>تعرض شاشة البدء فقط</value>
+  </data>
+  <data name="Choice.Custom" xml:space="preserve">
+    <value>خلفية مخصصة</value>
+  </data>
+  <data name="Choice.GoldenDust" xml:space="preserve">
+    <value>غبار ذهبي</value>
+  </data>
+  <data name="Choice.Ingame" xml:space="preserve">
+    <value>تبدأ لكن لا يمكن إكمالها</value>
+  </data>
+  <data name="Choice.Menus" xml:space="preserve">
+    <value>تصل إلى القائمة فقط</value>
+  </data>
+  <data name="Choice.None" xml:space="preserve">
+    <value>بدون (أسود)</value>
+  </data>
+  <data name="Choice.Nothing" xml:space="preserve">
+    <value>لا تبدأ</value>
+  </data>
+  <data name="Choice.Off" xml:space="preserve">
+    <value>إيقاف</value>
+  </data>
+  <data name="Choice.OrangeRedGradientWaves" xml:space="preserve">
+    <value>أمواج متدرجة برتقالية وحمراء</value>
+  </data>
+  <data name="Choice.PS2Dots" xml:space="preserve">
+    <value>نقاط PS2</value>
+  </data>
+  <data name="Choice.Playable" xml:space="preserve">
+    <value>قابلة للعب</value>
+  </data>
+  <data name="Choice.Reached" xml:space="preserve">
+    <value>تصل إلى مرحلة اللعب</value>
+  </data>
+  <data name="Copy.Entries" xml:space="preserve">
+    <value>العناصر: {0}</value>
+  </data>
+  <data name="Copy.Exists" xml:space="preserve">
+    <value>العنصر موجود بالفعل: {0}</value>
+  </data>
+  <data name="Copy.FromTo" xml:space="preserve">
+    <value>من: {0}
+إلى: {1}</value>
+  </data>
+  <data name="Copy.IntoItself" xml:space="preserve">
+    <value>لا يمكن نسخ المجلد «{0}» إلى داخل نفسه.</value>
+  </data>
+  <data name="Copy.KeepBoth" xml:space="preserve">
+    <value>الاحتفاظ بكليهما</value>
+  </data>
+  <data name="Copy.Replace" xml:space="preserve">
+    <value>استبدال</value>
+  </data>
+  <data name="Copy.Title" xml:space="preserve">
+    <value>نسخ</value>
+  </data>
+  <data name="Customize.Finish" xml:space="preserve">
+    <value>إنهاء الإعداد</value>
+  </data>
+  <data name="Customize.Title" xml:space="preserve">
+    <value>تخصيص OrbisPro</value>
+  </data>
+  <data name="Disc.Copy" xml:space="preserve">
+    <value>نسخ القرص</value>
+  </data>
+  <data name="Disc.CopyText" xml:space="preserve">
+    <value>لا يستطيع محاكي {0} قراءة هذا القرص من محرك الأقراص. ينسخه OrbisPro أولًا إلى الكمبيوتر ويضيف اللعبة إلى مكتبتك. بعد ذلك لن تحتاج إلى القرص.
+
+المجلد: {1}</value>
+  </data>
+  <data name="Disc.CopyTitle" xml:space="preserve">
+    <value>نسخ القرص</value>
+  </data>
+  <data name="Disc.Eject" xml:space="preserve">
+    <value>إخراج القرص</value>
+  </data>
+  <data name="Disc.EjectFailed" xml:space="preserve">
+    <value>القرص في محرك الأقراص {0} قيد الاستخدام ولا يمكن إخراجه.</value>
+  </data>
+  <data name="Disc.Inserted" xml:space="preserve">
+    <value>قرص في محرك الأقراص {0}</value>
+  </data>
+  <data name="Disc.NotReadable" xml:space="preserve">
+    <value>لا يمكن قراءة القرص في محرك الأقراص {0}.</value>
+  </data>
+  <data name="Disc.NotSupported" xml:space="preserve">
+    <value>لا يوجد محاكٍ يستطيع قراءة أقراص {0} الأصلية في محرك أقراص الكمبيوتر.
+
+استخدم صورة قرص بدلًا من ذلك.</value>
+  </data>
+  <data name="Disc.Unknown" xml:space="preserve">
+    <value>لم يتم العثور على لعبة مدعومة</value>
+  </data>
+  <data name="Downloads.Empty" xml:space="preserve">
+    <value>لا توجد تنزيلات.</value>
+  </data>
+  <data name="Downloads.Remove" xml:space="preserve">
+    <value>إلغاء وإزالة</value>
+  </data>
+  <data name="Downloads.Title" xml:space="preserve">
+    <value>التنزيلات</value>
+  </data>
+  <data name="Drive.Ready" xml:space="preserve">
+    <value>جاهز للاستخدام</value>
+  </data>
+  <data name="Drive.Removed" xml:space="preserve">
+    <value>تمت إزالته</value>
+  </data>
+  <data name="Drive.Usb" xml:space="preserve">
+    <value>محرك الأقراص {0}</value>
+  </data>
+  <data name="Drives.Space" xml:space="preserve">
+    <value>المساحة المتوفرة: {0} من {1}</value>
+  </data>
+  <data name="Drives.Text" xml:space="preserve">
+    <value>حدد محركات الأقراص التي يبحث فيها OrbisPro عن الألعاب.</value>
+  </data>
+  <data name="Drives.Title" xml:space="preserve">
+    <value>محركات الأقراص</value>
+  </data>
+  <data name="Emulators.GitHubLimit" xml:space="preserve">
+    <value>لا يجيب GitHub إلا عن 60 طلبًا في الساعة. حاول مرة أخرى لاحقًا.</value>
+  </data>
+  <data name="Emulators.InUse" xml:space="preserve">
+    <value>ما زال المحاكي {0} قيد التشغيل. أغلقه ثم حاول مرة أخرى.</value>
+  </data>
+  <data name="Emulators.InstallNewest" xml:space="preserve">
+    <value>تثبيت أحدث إصدار</value>
+  </data>
+  <data name="Emulators.InstallText" xml:space="preserve">
+    <value>ينزّل OrbisPro أحدث إصدار من المصدر الرسمي ويثبّته. موقع المحاكي على الويب: {0}</value>
+  </data>
+  <data name="Emulators.Installing" xml:space="preserve">
+    <value>تثبيت المحاكي</value>
+  </data>
+  <data name="Emulators.KeepText" xml:space="preserve">
+    <value>تبقى الإعدادات وملفات الحفظ وملفات BIOS كما هي.</value>
+  </data>
+  <data name="Emulators.Missing" xml:space="preserve">
+    <value>المحاكي {0} غير مثبت.</value>
+  </data>
+  <data name="Emulators.NoBios" xml:space="preserve">
+    <value>ملف BIOS غير موجود</value>
+  </data>
+  <data name="Emulators.NoDownload" xml:space="preserve">
+    <value>لم يتم العثور على أحدث إصدار. نزّل المحاكي من موقعه على الويب: {0}</value>
+  </data>
+  <data name="Emulators.NoFirmware" xml:space="preserve">
+    <value>برمجيات النظام غير موجودة</value>
+  </data>
+  <data name="Emulators.NoFonts" xml:space="preserve">
+    <value>حزمة الخطوط غير موجودة</value>
+  </data>
+  <data name="Emulators.NoUpdates" xml:space="preserve">
+    <value>جميع المحاكيات محدّثة.</value>
+  </data>
+  <data name="Emulators.NoVisualCpp" xml:space="preserve">
+    <value>Visual C++ Runtime غير موجود</value>
+  </data>
+  <data name="Emulators.NoteMednafen" xml:space="preserve">
+    <value>يتغير الإصدار من 0.9 إلى 1. تعود إعداداتك في Mednafen إلى القيم الافتراضية. ينسخ OrbisPro أقراص PC Engine إلى الكمبيوتر قبل تشغيلها.</value>
+  </data>
+  <data name="Emulators.NotePcsx2" xml:space="preserve">
+    <value>يتغير الإصدار من 1.6 إلى 2. تبقى بطاقات الذاكرة، لكن إعداداتك في PCSX2 تعود إلى القيم الافتراضية، ولن تعمل حالات الحفظ من الإصدار 1.6 بعد ذلك.</value>
+  </data>
+  <data name="Emulators.NoteXenia" xml:space="preserve">
+    <value>أحدث إصدار هو Xenia Canary، وله إعدادات وملفات حفظ خاصة به. تبقى ملفات الإصدار القديم في مجلدها.</value>
+  </data>
+  <data name="Emulators.Ready" xml:space="preserve">
+    <value>جاهز</value>
+  </data>
+  <data name="Emulators.ReadyText" xml:space="preserve">
+    <value>المحاكي {0} جاهز.
+
+الملفات المدعومة: {1}</value>
+  </data>
+  <data name="Emulators.ReadyVersion" xml:space="preserve">
+    <value>جاهز، الإصدار {0}</value>
+  </data>
+  <data name="Emulators.Search" xml:space="preserve">
+    <value>البحث عن تحديثات</value>
+  </data>
+  <data name="Emulators.SearchFailed" xml:space="preserve">
+    <value>لم يتم العثور على أحدث إصدار من هذه المحاكيات:
+
+{0}</value>
+  </data>
+  <data name="Emulators.Searching" xml:space="preserve">
+    <value>جارٍ البحث عن أحدث إصدار</value>
+  </data>
+  <data name="Emulators.Setup" xml:space="preserve">
+    <value>إعداد</value>
+  </data>
+  <data name="Emulators.Unpacking" xml:space="preserve">
+    <value>جارٍ فك ضغط {0}</value>
+  </data>
+  <data name="Emulators.Update" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="Emulators.UpdateAll" xml:space="preserve">
+    <value>تثبيت جميع التحديثات ({0})</value>
+  </data>
+  <data name="Emulators.UpdateAvailable" xml:space="preserve">
+    <value>تحديث متوفر: {0}</value>
+  </data>
+  <data name="Emulators.UpdateTo" xml:space="preserve">
+    <value>التحديث إلى الإصدار {0}</value>
+  </data>
+  <data name="Emulators.UpdatesFound" xml:space="preserve">
+    <value>التحديثات التي تم العثور عليها: {0}</value>
+  </data>
+  <data name="Emulators.WrongFile" xml:space="preserve">
+    <value>الملف {0} الذي تم تنزيله لا يحتوي على المحاكي.</value>
+  </data>
+  <data name="Error.Fatal" xml:space="preserve">
+    <value>يجب إغلاق OrbisPro بسبب خطأ.
+
+{0}
+
+التفاصيل: {1}</value>
+  </data>
+  <data name="Error.Text" xml:space="preserve">
+    <value>{0}
+
+يواصل OrbisPro العمل. التفاصيل موجودة في هذا الملف:
+{1}</value>
+  </data>
+  <data name="Error.Title" xml:space="preserve">
+    <value>حدث خطأ ما</value>
+  </data>
+  <data name="Explorer.AddApp" xml:space="preserve">
+    <value>إضافة إلى التطبيقات</value>
+  </data>
+  <data name="Explorer.AddFolder" xml:space="preserve">
+    <value>إضافة جميع الألعاب في هذا المجلد</value>
+  </data>
+  <data name="Explorer.AddGame" xml:space="preserve">
+    <value>إضافة إلى المكتبة</value>
+  </data>
+  <data name="Explorer.Added" xml:space="preserve">
+    <value>تمت الإضافة إلى المكتبة</value>
+  </data>
+  <data name="Explorer.AlreadyAdded" xml:space="preserve">
+    <value>العنصر موجود في المكتبة بالفعل</value>
+  </data>
+  <data name="Explorer.ClearClipboard" xml:space="preserve">
+    <value>مسح قائمة النسخ</value>
+  </data>
+  <data name="Explorer.Copy" xml:space="preserve">
+    <value>نسخ</value>
+  </data>
+  <data name="Explorer.DeleteText" xml:space="preserve">
+    <value>هل تريد النقل إلى سلة المحذوفات؟
+
+{0}</value>
+  </data>
+  <data name="Explorer.Empty" xml:space="preserve">
+    <value>هذا المجلد فارغ.</value>
+  </data>
+  <data name="Explorer.Move" xml:space="preserve">
+    <value>نقل</value>
+  </data>
+  <data name="Explorer.NewFolder" xml:space="preserve">
+    <value>مجلد جديد</value>
+  </data>
+  <data name="Explorer.NoAccess" xml:space="preserve">
+    <value>لا يسمح Windows بالوصول إلى هذا المجلد.</value>
+  </data>
+  <data name="Explorer.NoEmulator" xml:space="preserve">
+    <value>لا يوجد محاكٍ مثبت يمكنه فتح هذا الملف.</value>
+  </data>
+  <data name="Explorer.NotReady" xml:space="preserve">
+    <value>محرك الأقراص غير جاهز.</value>
+  </data>
+  <data name="Explorer.OpenFolder" xml:space="preserve">
+    <value>فتح المجلد</value>
+  </data>
+  <data name="Explorer.OpenInWindows" xml:space="preserve">
+    <value>فتح في Windows</value>
+  </data>
+  <data name="Explorer.Paste" xml:space="preserve">
+    <value>لصق</value>
+  </data>
+  <data name="Explorer.PickThis" xml:space="preserve">
+    <value>استخدام هذا المجلد</value>
+  </data>
+  <data name="Explorer.Play" xml:space="preserve">
+    <value>تشغيل</value>
+  </data>
+  <data name="Explorer.ReadyToCopy" xml:space="preserve">
+    <value>افتح مجلد الوجهة واختر «لصق». العناصر المحددة: {0}</value>
+  </data>
+  <data name="Explorer.ReadyToMove" xml:space="preserve">
+    <value>افتح مجلد الوجهة واختر «لصق» للنقل. العناصر المحددة: {0}</value>
+  </data>
+  <data name="Explorer.ShowPicture" xml:space="preserve">
+    <value>عرض الصورة</value>
+  </data>
+  <data name="Explorer.StartWith" xml:space="preserve">
+    <value>تشغيل باستخدام</value>
+  </data>
+  <data name="Explorer.UnknownType" xml:space="preserve">
+    <value>لا يمكن لبرنامج OrbisPro فتح ملفات من هذا النوع. يمكنك فتح الملف في Windows من قائمة الخيارات.</value>
+  </data>
+  <data name="Firmware.Download" xml:space="preserve">
+    <value>تنزيل برمجيات النظام</value>
+  </data>
+  <data name="Firmware.DownloadFirst" xml:space="preserve">
+    <value>نزّل الملف أولًا.</value>
+  </data>
+  <data name="Firmware.DownloadFonts" xml:space="preserve">
+    <value>تنزيل حزمة الخطوط</value>
+  </data>
+  <data name="Firmware.DownloadText" xml:space="preserve">
+    <value>ينزّل أحدث إصدار من خادم PlayStation الرسمي.</value>
+  </data>
+  <data name="Firmware.Downloaded" xml:space="preserve">
+    <value>تم التنزيل</value>
+  </data>
+  <data name="Firmware.Failed" xml:space="preserve">
+    <value>تعذر تثبيت الملف. نزّله مرة أخرى.</value>
+  </data>
+  <data name="Firmware.Fonts" xml:space="preserve">
+    <value>حزمة خطوط PS Vita</value>
+  </data>
+  <data name="Firmware.Games" xml:space="preserve">
+    <value>اختيار الألعاب</value>
+  </data>
+  <data name="Firmware.GamesText" xml:space="preserve">
+    <value>انسخ ألعابك إلى هذا المجلد وأضفها إلى المكتبة: {0}</value>
+  </data>
+  <data name="Firmware.Install" xml:space="preserve">
+    <value>تثبيت برمجيات النظام</value>
+  </data>
+  <data name="Firmware.InstallFonts" xml:space="preserve">
+    <value>تثبيت حزمة الخطوط</value>
+  </data>
+  <data name="Firmware.InstallInfo" xml:space="preserve">
+    <value>يثبّت المحاكي {0} الملف الذي تم تنزيله.</value>
+  </data>
+  <data name="Firmware.InstallNow" xml:space="preserve">
+    <value>تثبيت</value>
+  </data>
+  <data name="Firmware.InstallText" xml:space="preserve">
+    <value>يُفتح المحاكي {0} ويثبّت الملف. عند ظهور سؤال، أكّده بالماوس أو لوحة المفاتيح. أغلق {0} بعد انتهاء التثبيت.</value>
+  </data>
+  <data name="Firmware.Installed" xml:space="preserve">
+    <value>تم التثبيت</value>
+  </data>
+  <data name="Firmware.ListFailed" xml:space="preserve">
+    <value>لا يستجيب خادم PlayStation.
+
+{0}</value>
+  </data>
+  <data name="Firmware.NotDownloaded" xml:space="preserve">
+    <value>لم يتم التنزيل</value>
+  </data>
+  <data name="Firmware.NotInstalled" xml:space="preserve">
+    <value>لم يتم التثبيت</value>
+  </data>
+  <data name="Firmware.OpensInfo" xml:space="preserve">
+    <value>يُفتح المحاكي {0} ويثبّت الملف.</value>
+  </data>
+  <data name="Firmware.Requirements" xml:space="preserve">
+    <value>المتطلبات</value>
+  </data>
+  <data name="Firmware.RequirementsPs3" xml:space="preserve">
+    <value>المعالج: 6 أنوية مع 12 خيط معالجة أو أكثر، ودعم AVX2
+بطاقة الرسومات: Vulkan 1.2، مثل NVIDIA GTX 900 أو AMD Radeon RX 400 أو أحدث
+الذاكرة: 8 GB بوضع القناة المزدوجة، والأفضل 16 GB
+Microsoft Visual C++ 2015-2022 Redistributable x64</value>
+  </data>
+  <data name="Firmware.RequirementsText" xml:space="preserve">
+    <value>يعرض ما يحتاج إليه الكمبيوتر.</value>
+  </data>
+  <data name="Firmware.RequirementsVita" xml:space="preserve">
+    <value>المعالج: 4 أنوية أو أكثر، ودعم AVX
+بطاقة الرسومات: Vulkan 1.0 أو OpenGL 4.4 مع Shader Interlock
+الذاكرة: 8 GB
+Microsoft Visual C++ 2015-2022 Redistributable x64</value>
+  </data>
+  <data name="Firmware.Title" xml:space="preserve">
+    <value>إعداد {0}</value>
+  </data>
+  <data name="Folder.Add" xml:space="preserve">
+    <value>إضافة إلى مجلد</value>
+  </data>
+  <data name="Folder.Added" xml:space="preserve">
+    <value>تمت الإضافة إلى المجلد {0}</value>
+  </data>
+  <data name="Folder.Content" xml:space="preserve">
+    <value>المحتوى</value>
+  </data>
+  <data name="Folder.Count" xml:space="preserve">
+    <value>عدد العناصر</value>
+  </data>
+  <data name="Folder.Delete" xml:space="preserve">
+    <value>حذف المجلد</value>
+  </data>
+  <data name="Folder.DeleteText" xml:space="preserve">
+    <value>هل تريد حذف المجلد «{0}»؟ ستعود ألعابه وتطبيقاته إلى الشاشة الرئيسية.</value>
+  </data>
+  <data name="Folder.Edit" xml:space="preserve">
+    <value>تعديل المجلد</value>
+  </data>
+  <data name="Folder.Empty" xml:space="preserve">
+    <value>حدد لعبة واحدة أو تطبيقًا واحدًا على الأقل.</value>
+  </data>
+  <data name="Folder.EnterName" xml:space="preserve">
+    <value>إدخال الاسم</value>
+  </data>
+  <data name="Folder.Exists" xml:space="preserve">
+    <value>يوجد بالفعل مجلد باسم «{0}».</value>
+  </data>
+  <data name="Folder.Name" xml:space="preserve">
+    <value>الاسم</value>
+  </data>
+  <data name="Folder.New" xml:space="preserve">
+    <value>مجلد جديد</value>
+  </data>
+  <data name="Folder.Select" xml:space="preserve">
+    <value>تحديد</value>
+  </data>
+  <data name="Folder.SelectTitle" xml:space="preserve">
+    <value>تحديد الألعاب والتطبيقات</value>
+  </data>
+  <data name="Folder.Selected" xml:space="preserve">
+    <value>العناصر المحددة: {0}</value>
+  </data>
+  <data name="Format.List" xml:space="preserve">
+    <value>{0}، {1}</value>
+  </data>
+  <data name="Format.Pair" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Gallery.NoPictures" xml:space="preserve">
+    <value>لا توجد صور في مجلد الصور.</value>
+  </data>
+  <data name="Gallery.NoVideos" xml:space="preserve">
+    <value>لا توجد مقاطع فيديو في مجلد الفيديو.</value>
+  </data>
+  <data name="Gallery.Pictures" xml:space="preserve">
+    <value>الصور</value>
+  </data>
+  <data name="Gallery.Videos" xml:space="preserve">
+    <value>مقاطع الفيديو</value>
+  </data>
+  <data name="Gamepad.Connected" xml:space="preserve">
+    <value>وحدة التحكم {0} متصلة</value>
+  </data>
+  <data name="Gamepad.Disconnected" xml:space="preserve">
+    <value>وحدة التحكم {0} غير متصلة</value>
+  </data>
+  <data name="Gamepad.DriverMissing" xml:space="preserve">
+    <value>يلزم تثبيت برنامج التشغيل DsHidMini في Windows.</value>
+  </data>
+  <data name="Hint.Back" xml:space="preserve">
+    <value>رجوع</value>
+  </data>
+  <data name="Hint.Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="Hint.Check" xml:space="preserve">
+    <value>تحديد</value>
+  </data>
+  <data name="Hint.CheckAll" xml:space="preserve">
+    <value>تحديد الكل</value>
+  </data>
+  <data name="Hint.Close" xml:space="preserve">
+    <value>إغلاق</value>
+  </data>
+  <data name="Hint.Confirm" xml:space="preserve">
+    <value>تأكيد</value>
+  </data>
+  <data name="Hint.Continue" xml:space="preserve">
+    <value>متابعة</value>
+  </data>
+  <data name="Hint.Delete" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="Hint.DeleteCharacter" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="Hint.Done" xml:space="preserve">
+    <value>تم</value>
+  </data>
+  <data name="Hint.Information" xml:space="preserve">
+    <value>معلومات</value>
+  </data>
+  <data name="Hint.Ok" xml:space="preserve">
+    <value>موافق</value>
+  </data>
+  <data name="Hint.Open" xml:space="preserve">
+    <value>فتح</value>
+  </data>
+  <data name="Hint.Options" xml:space="preserve">
+    <value>خيارات</value>
+  </data>
+  <data name="Hint.Remove" xml:space="preserve">
+    <value>إزالة</value>
+  </data>
+  <data name="Hint.Select" xml:space="preserve">
+    <value>اختيار</value>
+  </data>
+  <data name="Hint.Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Hint.ShowPassword" xml:space="preserve">
+    <value>إظهار كلمة المرور</value>
+  </data>
+  <data name="Hint.Skip" xml:space="preserve">
+    <value>تخطي</value>
+  </data>
+  <data name="Hint.Space" xml:space="preserve">
+    <value>مسافة</value>
+  </data>
+  <data name="Hint.Start" xml:space="preserve">
+    <value>تشغيل</value>
+  </data>
+  <data name="Home.Continue" xml:space="preserve">
+    <value>متابعة</value>
+  </data>
+  <data name="Home.Empty" xml:space="preserve">
+    <value>الشاشة الرئيسية فارغة. اضغط على زر الاتجاه لأعلى وافتح الإعدادات لاستعادة تطبيقات OrbisPro.</value>
+  </data>
+  <data name="Home.Functions" xml:space="preserve">
+    <value>الوظائف</value>
+  </data>
+  <data name="Home.OpenApps" xml:space="preserve">
+    <value>التطبيقات المفتوحة</value>
+  </data>
+  <data name="Home.OpenFolder" xml:space="preserve">
+    <value>فتح المجلد</value>
+  </data>
+  <data name="Home.Power" xml:space="preserve">
+    <value>الطاقة</value>
+  </data>
+  <data name="Info.Application" xml:space="preserve">
+    <value>تطبيق</value>
+  </data>
+  <data name="Info.Compatibility" xml:space="preserve">
+    <value>التوافق</value>
+  </data>
+  <data name="Info.Counting" xml:space="preserve">
+    <value>جارٍ الحساب</value>
+  </data>
+  <data name="Info.Emulator" xml:space="preserve">
+    <value>المحاكي</value>
+  </data>
+  <data name="Info.Folder" xml:space="preserve">
+    <value>المجلد</value>
+  </data>
+  <data name="Info.FolderSize" xml:space="preserve">
+    <value>{0}، الملفات: {1}</value>
+  </data>
+  <data name="Info.Game" xml:space="preserve">
+    <value>لعبة</value>
+  </data>
+  <data name="Info.Location" xml:space="preserve">
+    <value>الموقع</value>
+  </data>
+  <data name="Info.Missing" xml:space="preserve">
+    <value>لم يعد الملف موجودًا</value>
+  </data>
+  <data name="Info.Modified" xml:space="preserve">
+    <value>تاريخ التعديل</value>
+  </data>
+  <data name="Info.Platform" xml:space="preserve">
+    <value>المنصة</value>
+  </data>
+  <data name="Info.Publisher" xml:space="preserve">
+    <value>الناشر</value>
+  </data>
+  <data name="Info.Size" xml:space="preserve">
+    <value>الحجم</value>
+  </data>
+  <data name="Info.Status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="Info.TitleId" xml:space="preserve">
+    <value>معرّف اللعبة</value>
+  </data>
+  <data name="Info.Type" xml:space="preserve">
+    <value>النوع</value>
+  </data>
+  <data name="Info.Version" xml:space="preserve">
+    <value>الإصدار</value>
+  </data>
+  <data name="Item.AddToFolder" xml:space="preserve">
+    <value>إضافة إلى مجلد</value>
+  </data>
+  <data name="Item.Close" xml:space="preserve">
+    <value>إغلاق التطبيق</value>
+  </data>
+  <data name="Item.DeleteFilesText" xml:space="preserve">
+    <value>هل تريد نقل ملفات {0} إلى سلة المحذوفات؟
+
+{1}</value>
+  </data>
+  <data name="Item.Emulator" xml:space="preserve">
+    <value>اختيار المحاكي</value>
+  </data>
+  <data name="Item.EmulatorAuto" xml:space="preserve">
+    <value>تلقائي ({0})</value>
+  </data>
+  <data name="Item.NoUninstaller" xml:space="preserve">
+    <value>لا يوجد في Windows برنامج لإلغاء تثبيت {0}. لحذف الملفات، استخدم متصفح الملفات:
+
+{1}</value>
+  </data>
+  <data name="Item.Remove" xml:space="preserve">
+    <value>إزالة من المكتبة</value>
+  </data>
+  <data name="Item.RemoveFromFolder" xml:space="preserve">
+    <value>إزالة من المجلد</value>
+  </data>
+  <data name="Item.RemoveText" xml:space="preserve">
+    <value>هل تريد إزالة {0} من المكتبة؟ ستبقى الملفات على الكمبيوتر.</value>
+  </data>
+  <data name="Item.StillRunning" xml:space="preserve">
+    <value>{0} قيد التشغيل. أغلق التطبيق أولًا.</value>
+  </data>
+  <data name="Item.Uninstall" xml:space="preserve">
+    <value>إلغاء التثبيت</value>
+  </data>
+  <data name="Item.UninstallText" xml:space="preserve">
+    <value>هل تريد تشغيل برنامج إلغاء تثبيت {0}؟</value>
+  </data>
+  <data name="Library.AddFolder" xml:space="preserve">
+    <value>إضافة مجلد نسخ احتياطية</value>
+  </data>
+  <data name="Library.AllPlatforms" xml:space="preserve">
+    <value>جميع المنصات</value>
+  </data>
+  <data name="Library.Backups" xml:space="preserve">
+    <value>النسخ الاحتياطية</value>
+  </data>
+  <data name="Library.Count" xml:space="preserve">
+    <value>العناصر: {0}</value>
+  </data>
+  <data name="Library.Empty" xml:space="preserve">
+    <value>مكتبتك فارغة. افتح الخيارات للبحث عن ألعاب على هذا الكمبيوتر.</value>
+  </data>
+  <data name="Library.Filter" xml:space="preserve">
+    <value>تصفية حسب المنصة</value>
+  </data>
+  <data name="Library.FindApps" xml:space="preserve">
+    <value>البحث عن تطبيقات</value>
+  </data>
+  <data name="Library.FindGames" xml:space="preserve">
+    <value>البحث عن ألعاب</value>
+  </data>
+  <data name="Library.Installed" xml:space="preserve">
+    <value>المكتبة</value>
+  </data>
+  <data name="Library.ItemOptions" xml:space="preserve">
+    <value>خيارات هذا العنصر</value>
+  </data>
+  <data name="Library.NoBackups" xml:space="preserve">
+    <value>لم يتم العثور على ألعاب. انسخ ألعابك إلى هذا المجلد، أو أضف مجلدًا آخر من الخيارات:
+{0}</value>
+  </data>
+  <data name="Library.RemoveFolder" xml:space="preserve">
+    <value>إزالة مجلد نسخ احتياطية</value>
+  </data>
+  <data name="Library.SearchAgain" xml:space="preserve">
+    <value>إعادة البحث</value>
+  </data>
+  <data name="Network.Address" xml:space="preserve">
+    <value>عنوان IP</value>
+  </data>
+  <data name="Network.AddressV6" xml:space="preserve">
+    <value>عنوان IPv6</value>
+  </data>
+  <data name="Network.Dns" xml:space="preserve">
+    <value>خادم DNS</value>
+  </data>
+  <data name="Network.Failed" xml:space="preserve">
+    <value>فشل</value>
+  </data>
+  <data name="Network.Gateway" xml:space="preserve">
+    <value>جهاز التوجيه</value>
+  </data>
+  <data name="Network.Internet" xml:space="preserve">
+    <value>الاتصال بالإنترنت</value>
+  </data>
+  <data name="Network.Mac" xml:space="preserve">
+    <value>عنوان MAC</value>
+  </data>
+  <data name="Network.NoAdapter" xml:space="preserve">
+    <value>لا يوجد محول شبكة متصل.</value>
+  </data>
+  <data name="Network.ResponseTime" xml:space="preserve">
+    <value>زمن الاستجابة</value>
+  </data>
+  <data name="Network.Speed" xml:space="preserve">
+    <value>سرعة التنزيل</value>
+  </data>
+  <data name="Network.Testing" xml:space="preserve">
+    <value>جارٍ الاختبار</value>
+  </data>
+  <data name="Network.Wifi" xml:space="preserve">
+    <value>شبكة Wi-Fi</value>
+  </data>
+  <data name="Network.Works" xml:space="preserve">
+    <value>ناجح</value>
+  </data>
+  <data name="Notifications.Clear" xml:space="preserve">
+    <value>مسح القائمة</value>
+  </data>
+  <data name="Notifications.Empty" xml:space="preserve">
+    <value>لا توجد تنبيهات.</value>
+  </data>
+  <data name="Notifications.Title" xml:space="preserve">
+    <value>التنبيهات</value>
+  </data>
+  <data name="Pkg.AddOn" xml:space="preserve">
+    <value>محتوى إضافي</value>
+  </data>
+  <data name="Pkg.Compatibility" xml:space="preserve">
+    <value>التوافق: {0}</value>
+  </data>
+  <data name="Pkg.Damaged" xml:space="preserve">
+    <value>الحزمة تالفة.</value>
+  </data>
+  <data name="Pkg.Details" xml:space="preserve">
+    <value>{0}، {1}، الإصدار {2}، {3}</value>
+  </data>
+  <data name="Pkg.Game" xml:space="preserve">
+    <value>لعبة</value>
+  </data>
+  <data name="Pkg.GameMissing" xml:space="preserve">
+    <value>ثبّت اللعبة نفسها أولًا ({0}). تحتوي هذه الحزمة على إضافة للعبة فقط.</value>
+  </data>
+  <data name="Pkg.InUse" xml:space="preserve">
+    <value>{0} قيد الاستخدام. أغلق اللعبة والمحاكي {1}، ثم حاول مرة أخرى.</value>
+  </data>
+  <data name="Pkg.Install" xml:space="preserve">
+    <value>تثبيت</value>
+  </data>
+  <data name="Pkg.Locked" xml:space="preserve">
+    <value>هذه الحزمة مشفّرة لجهاز {0} ولا يمكن تثبيتها على الكمبيوتر.</value>
+  </data>
+  <data name="Pkg.NotSupported" xml:space="preserve">
+    <value>لا تحتوي هذه الحزمة على لعبة PS4 أو PS5. تُثبّت حزم أجهزة الألعاب الأخرى في محاكياتها.</value>
+  </data>
+  <data name="Pkg.Part" xml:space="preserve">
+    <value>هذا الملف جزء واحد فقط من حزمة. اجمع كل الأجزاء في ملف واحد أولاً.</value>
+  </data>
+  <data name="Pkg.Replace" xml:space="preserve">
+    <value>تم تثبيت {0} بالفعل. هل تريد الاستبدال؟</value>
+  </data>
+  <data name="Pkg.Searching" xml:space="preserve">
+    <value>جارٍ البحث</value>
+  </data>
+  <data name="Pkg.Title" xml:space="preserve">
+    <value>مثبّت حزم PKG</value>
+  </data>
+  <data name="Pkg.Unknown" xml:space="preserve">
+    <value>غير معروف</value>
+  </data>
+  <data name="Pkg.Update" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="Player.Aspect" xml:space="preserve">
+    <value>نسبة العرض إلى الارتفاع</value>
+  </data>
+  <data name="Player.AudioTrack" xml:space="preserve">
+    <value>المسار الصوتي</value>
+  </data>
+  <data name="Player.Back" xml:space="preserve">
+    <value>ترجيع 10 ثوانٍ</value>
+  </data>
+  <data name="Player.Failed" xml:space="preserve">
+    <value>لا يمكن تشغيل {0}.</value>
+  </data>
+  <data name="Player.Forward" xml:space="preserve">
+    <value>تقديم 10 ثوانٍ</value>
+  </data>
+  <data name="Player.NoSubtitles" xml:space="preserve">
+    <value>لا تتوفر ترجمة لهذا الفيديو.</value>
+  </data>
+  <data name="Player.NotInstalled" xml:space="preserve">
+    <value>مشغل الوسائط غير مكتمل. أعد تثبيت OrbisPro.</value>
+  </data>
+  <data name="Player.Pause" xml:space="preserve">
+    <value>إيقاف مؤقت</value>
+  </data>
+  <data name="Player.Play" xml:space="preserve">
+    <value>تشغيل</value>
+  </data>
+  <data name="Player.Speed" xml:space="preserve">
+    <value>السرعة</value>
+  </data>
+  <data name="Player.Subtitles" xml:space="preserve">
+    <value>الترجمة</value>
+  </data>
+  <data name="Player.Title" xml:space="preserve">
+    <value>مشغل الوسائط</value>
+  </data>
+  <data name="Player.Volume" xml:space="preserve">
+    <value>مستوى الصوت</value>
+  </data>
+  <data name="Player.VolumeValue" xml:space="preserve">
+    <value>مستوى الصوت: {0}</value>
+  </data>
+  <data name="Power.EndText" xml:space="preserve">
+    <value>سيتم إغلاق OrbisPro وجميع البرامج الأخرى.</value>
+  </data>
+  <data name="Power.Exit" xml:space="preserve">
+    <value>الخروج من OrbisPro</value>
+  </data>
+  <data name="Power.Restart" xml:space="preserve">
+    <value>إعادة تشغيل الكمبيوتر</value>
+  </data>
+  <data name="Power.ShutDown" xml:space="preserve">
+    <value>إيقاف تشغيل الكمبيوتر</value>
+  </data>
+  <data name="Power.Sleep" xml:space="preserve">
+    <value>وضع السكون</value>
+  </data>
+  <data name="Power.SleepText" xml:space="preserve">
+    <value>هل تريد إدخال الكمبيوتر في وضع السكون؟</value>
+  </data>
+  <data name="Scan.AppsFound" xml:space="preserve">
+    <value>التطبيقات التي تم العثور عليها: {0}. حدد التطبيقات التي تريد إضافتها.</value>
+  </data>
+  <data name="Scan.AppsRunning" xml:space="preserve">
+    <value>جارٍ البحث عن التطبيقات المثبتة</value>
+  </data>
+  <data name="Scan.AppsTitle" xml:space="preserve">
+    <value>التطبيقات</value>
+  </data>
+  <data name="Scan.Folder" xml:space="preserve">
+    <value>جارٍ البحث في: {0}</value>
+  </data>
+  <data name="Scan.GamesFound" xml:space="preserve">
+    <value>الألعاب التي تم العثور عليها: {0}. ستُضاف الألعاب المحددة إلى مكتبتك.</value>
+  </data>
+  <data name="Scan.GamesRunning" xml:space="preserve">
+    <value>جارٍ البحث عن الألعاب المثبتة</value>
+  </data>
+  <data name="Scan.GamesTitle" xml:space="preserve">
+    <value>الألعاب</value>
+  </data>
+  <data name="Scan.NoApps" xml:space="preserve">
+    <value>لم يتم العثور على تطبيقات جديدة.</value>
+  </data>
+  <data name="Scan.NoGames" xml:space="preserve">
+    <value>لم يتم العثور على ألعاب جديدة.</value>
+  </data>
+  <data name="Settings.AppsRestored" xml:space="preserve">
+    <value>التطبيقات المستعادة: {0}</value>
+  </data>
+  <data name="Settings.Audio" xml:space="preserve">
+    <value>الصوت</value>
+  </data>
+  <data name="Settings.AudioLanguage" xml:space="preserve">
+    <value>لغة المسار الصوتي</value>
+  </data>
+  <data name="Settings.Background" xml:space="preserve">
+    <value>الخلفية</value>
+  </data>
+  <data name="Settings.BackgroundAnimation" xml:space="preserve">
+    <value>خلفية متحركة</value>
+  </data>
+  <data name="Settings.BackgroundMusic" xml:space="preserve">
+    <value>موسيقى الخلفية</value>
+  </data>
+  <data name="Settings.BackgroundPage" xml:space="preserve">
+    <value>الخلفية</value>
+  </data>
+  <data name="Settings.Bluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="Settings.ButtonLayout" xml:space="preserve">
+    <value>رموز الأزرار</value>
+  </data>
+  <data name="Settings.ButtonLayoutText" xml:space="preserve">
+    <value>يعرض الخيار «تلقائي» أزرار وحدة التحكم التي تستخدمها.</value>
+  </data>
+  <data name="Settings.Change" xml:space="preserve">
+    <value>تغيير</value>
+  </data>
+  <data name="Settings.CustomBackground" xml:space="preserve">
+    <value>خلفية مخصصة</value>
+  </data>
+  <data name="Settings.CustomBackgroundText" xml:space="preserve">
+    <value>اختر مقطع فيديو أو صورة.</value>
+  </data>
+  <data name="Settings.Display" xml:space="preserve">
+    <value>الشاشة</value>
+  </data>
+  <data name="Settings.DownloadFolder" xml:space="preserve">
+    <value>مجلد التنزيلات</value>
+  </data>
+  <data name="Settings.DownloadFolderText" xml:space="preserve">
+    <value>مجلد برمجيات النظام والملفات التي ينزّلها متصفح الويب.</value>
+  </data>
+  <data name="Settings.EmulatorRunning" xml:space="preserve">
+    <value>المحاكي {0} قيد التشغيل. أغلقه قبل تغيير إعداداته.</value>
+  </data>
+  <data name="Settings.EmulatorTitle" xml:space="preserve">
+    <value>{1} (محاكي {0})</value>
+  </data>
+  <data name="Settings.Emulators" xml:space="preserve">
+    <value>المحاكيات</value>
+  </data>
+  <data name="Settings.FileDamaged" xml:space="preserve">
+    <value>ملف إعدادات {0} تالف. هل تريد البدء بإعدادات جديدة؟ يبقى الملف القديم باسم {1}.</value>
+  </data>
+  <data name="Settings.GameBackgrounds" xml:space="preserve">
+    <value>خلفيات الألعاب</value>
+  </data>
+  <data name="Settings.GameBackgroundsText" xml:space="preserve">
+    <value>يعرض خلفية اللعبة المحددة على الشاشة الرئيسية.</value>
+  </data>
+  <data name="Settings.GamepadTester" xml:space="preserve">
+    <value>اختبار وحدة التحكم</value>
+  </data>
+  <data name="Settings.GamepadTesterText" xml:space="preserve">
+    <value>يعرض جميع الأزرار وعصي التحكم وأزرار الزناد.</value>
+  </data>
+  <data name="Settings.Gamepads" xml:space="preserve">
+    <value>إعدادات وحدة التحكم</value>
+  </data>
+  <data name="Settings.HardwareDecoding" xml:space="preserve">
+    <value>فك ترميز الفيديو عبر بطاقة الرسومات</value>
+  </data>
+  <data name="Settings.HardwareDecodingText" xml:space="preserve">
+    <value>أوقف هذا الخيار إذا ظهرت أخطاء في صورة الفيديو.</value>
+  </data>
+  <data name="Settings.Internet" xml:space="preserve">
+    <value>الاتصال بالشبكة</value>
+  </data>
+  <data name="Settings.InternetFailed" xml:space="preserve">
+    <value>لم يغيّر Windows حالة محولات الشبكة.</value>
+  </data>
+  <data name="Settings.InternetOff" xml:space="preserve">
+    <value>هل تريد إيقاف جميع محولات الشبكة؟ ستنقطع التنزيلات والألعاب عبر الإنترنت.</value>
+  </data>
+  <data name="Settings.InternetText" xml:space="preserve">
+    <value>يشغّل محولات الشبكة في الكمبيوتر أو يوقفها.</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>اللغة</value>
+  </data>
+  <data name="Settings.LanguageAuto" xml:space="preserve">
+    <value>تلقائي (Windows)</value>
+  </data>
+  <data name="Settings.Mute" xml:space="preserve">
+    <value>كتم الصوت</value>
+  </data>
+  <data name="Settings.NavigationSounds" xml:space="preserve">
+    <value>أصوات التنقل</value>
+  </data>
+  <data name="Settings.NavigationSoundsText" xml:space="preserve">
+    <value>أصوات الواجهة.</value>
+  </data>
+  <data name="Settings.Network" xml:space="preserve">
+    <value>الشبكة</value>
+  </data>
+  <data name="Settings.NetworkStatus" xml:space="preserve">
+    <value>حالة الاتصال</value>
+  </data>
+  <data name="Settings.NetworkTest" xml:space="preserve">
+    <value>اختبار الاتصال بالإنترنت</value>
+  </data>
+  <data name="Settings.NoFile" xml:space="preserve">
+    <value>لا توجد إعدادات بعد</value>
+  </data>
+  <data name="Settings.NoFileText" xml:space="preserve">
+    <value>افتح {0} مرة واحدة. ينشئ المحاكي إعداداته بعد ذلك.</value>
+  </data>
+  <data name="Settings.NotInstalled" xml:space="preserve">
+    <value>غير مثبت</value>
+  </data>
+  <data name="Settings.NotSaved" xml:space="preserve">
+    <value>تعذر حفظ الإعدادات.
+
+{0}</value>
+  </data>
+  <data name="Settings.NotificationTime" xml:space="preserve">
+    <value>مدة ظهور التنبيهات</value>
+  </data>
+  <data name="Settings.NotificationTimeText" xml:space="preserve">
+    <value>الوقت قبل اختفاء التنبيه.</value>
+  </data>
+  <data name="Settings.Notifications" xml:space="preserve">
+    <value>التنبيهات</value>
+  </data>
+  <data name="Settings.NotificationsOff" xml:space="preserve">
+    <value>إيقاف التنبيهات</value>
+  </data>
+  <data name="Settings.NumberRange" xml:space="preserve">
+    <value>أدخل رقمًا من {0} إلى {1}.</value>
+  </data>
+  <data name="Settings.OpenEmulator" xml:space="preserve">
+    <value>فتح {0}</value>
+  </data>
+  <data name="Settings.OpenEmulatorText" xml:space="preserve">
+    <value>يفتح نافذة المحاكي، لإعداد وحدات التحكم مثلًا.</value>
+  </data>
+  <data name="Settings.PlayNext" xml:space="preserve">
+    <value>تشغيل الفيديو التالي</value>
+  </data>
+  <data name="Settings.PlayNextText" xml:space="preserve">
+    <value>ينتقل إلى الفيديو التالي في المجلد.</value>
+  </data>
+  <data name="Settings.PollingInterval" xml:space="preserve">
+    <value>الفاصل الزمني لقراءة وحدة التحكم {0}</value>
+  </data>
+  <data name="Settings.PollingIntervalText" xml:space="preserve">
+    <value>الوقت بين قراءتين. القيم الأقل تستجيب أسرع.</value>
+  </data>
+  <data name="Settings.PreferredEmulators" xml:space="preserve">
+    <value>المحاكيات المفضلة</value>
+  </data>
+  <data name="Settings.PreferredEmulatorsText" xml:space="preserve">
+    <value>يحدد المحاكي الذي يشغّل اللعبة عندما تدعمها عدة محاكيات.</value>
+  </data>
+  <data name="Settings.PreferredNone" xml:space="preserve">
+    <value>يوجد محاكٍ مثبت واحد فقط لكل جهاز ألعاب.</value>
+  </data>
+  <data name="Settings.Resolution" xml:space="preserve">
+    <value>دقة OrbisPro</value>
+  </data>
+  <data name="Settings.ResolutionText" xml:space="preserve">
+    <value>تعرض الدقة الثابتة OrbisPro في نافذة وسط الشاشة.</value>
+  </data>
+  <data name="Settings.RestoreApps" xml:space="preserve">
+    <value>استعادة تطبيقات OrbisPro</value>
+  </data>
+  <data name="Settings.RestoreAppsText" xml:space="preserve">
+    <value>يعيد التطبيقات التي أزلتها من الشاشة الرئيسية، مثل متصفح الويب.</value>
+  </data>
+  <data name="Settings.RetroConsoles" xml:space="preserve">
+    <value>أجهزة قديمة</value>
+  </data>
+  <data name="Settings.SetupEmulators" xml:space="preserve">
+    <value>إعداد المحاكيات</value>
+  </data>
+  <data name="Settings.SetupEmulatorsText" xml:space="preserve">
+    <value>يثبّت المحاكيات وتحديثاتها، ويعرض ما ينقص من ملفات BIOS وبرمجيات النظام.</value>
+  </data>
+  <data name="Settings.SubtitleLanguage" xml:space="preserve">
+    <value>لغة الترجمة</value>
+  </data>
+  <data name="Settings.System" xml:space="preserve">
+    <value>النظام</value>
+  </data>
+  <data name="Settings.Toggle" xml:space="preserve">
+    <value>تشغيل/إيقاف</value>
+  </data>
+  <data name="Settings.Update" xml:space="preserve">
+    <value>البحث عن تحديثات</value>
+  </data>
+  <data name="Settings.User" xml:space="preserve">
+    <value>المستخدم</value>
+  </data>
+  <data name="Settings.Username" xml:space="preserve">
+    <value>اسم المستخدم</value>
+  </data>
+  <data name="Settings.UsernameText" xml:space="preserve">
+    <value>الاسم الظاهر على الشاشة الرئيسية.</value>
+  </data>
+  <data name="Settings.Version" xml:space="preserve">
+    <value>الإصدار المثبت: {0}</value>
+  </data>
+  <data name="Settings.Video" xml:space="preserve">
+    <value>الفيديو</value>
+  </data>
+  <data name="Settings.Volume" xml:space="preserve">
+    <value>مستوى صوت النظام</value>
+  </data>
+  <data name="Settings.VolumeText" xml:space="preserve">
+    <value>غيّر مستوى صوت Windows باستخدام زري الاتجاه لليسار ولليمين.</value>
+  </data>
+  <data name="Settings.Wifi" xml:space="preserve">
+    <value>شبكة Wi-Fi</value>
+  </data>
+  <data name="Setup.Begin" xml:space="preserve">
+    <value>خطوات إعداد OrbisPro:</value>
+  </data>
+  <data name="Setup.Controls" xml:space="preserve">
+    <value>لوحة المفاتيح: مفاتيح الأسهم، Enter (اختيار)، Esc (رجوع)، F2 (خيارات)
+وحدة التحكم: أزرار الاتجاهات، إكس / A (اختيار)، الدائرة / B (رجوع)
+الماوس: الزر الأيسر (اختيار)، الزر الأيمن (رجوع)</value>
+  </data>
+  <data name="Setup.Language" xml:space="preserve">
+    <value>ما اللغة التي تريد استخدامها؟</value>
+  </data>
+  <data name="Setup.StepApps" xml:space="preserve">
+    <value>إضافة التطبيقات المثبتة</value>
+  </data>
+  <data name="Setup.StepCustomize" xml:space="preserve">
+    <value>تخصيص OrbisPro</value>
+  </data>
+  <data name="Setup.StepGames" xml:space="preserve">
+    <value>إضافة الألعاب المثبتة</value>
+  </data>
+  <data name="Setup.StepUpdate" xml:space="preserve">
+    <value>البحث عن تحديثات</value>
+  </data>
+  <data name="Setup.Welcome" xml:space="preserve">
+    <value>مرحبًا بك في OrbisPro</value>
+  </data>
+  <data name="Start.BiosMissing" xml:space="preserve">
+    <value>يحتاج المحاكي {0} إلى ملف BIOS، مثل {1}. انسخه إلى هذا المجلد:
+
+{2}</value>
+  </data>
+  <data name="Start.ChoosePlatform" xml:space="preserve">
+    <value>لأي جهاز ألعاب هذه اللعبة؟</value>
+  </data>
+  <data name="Start.CloseText" xml:space="preserve">
+    <value>{0} قيد التشغيل. هل تريد إغلاق التطبيق وتشغيل {1}؟ سيُفقد التقدم غير المحفوظ.</value>
+  </data>
+  <data name="Start.CloseTitle" xml:space="preserve">
+    <value>إغلاق {0}</value>
+  </data>
+  <data name="Start.ClosedQuickly" xml:space="preserve">
+    <value>تم الإغلاق مباشرة بعد التشغيل</value>
+  </data>
+  <data name="Start.EmulatorMissing" xml:space="preserve">
+    <value>المحاكي {0} غير مثبت. انسخه إلى هذا المجلد:
+
+{1}
+
+رابط التنزيل: {2}</value>
+  </data>
+  <data name="Start.EmulatorStopped" xml:space="preserve">
+    <value>توقف {0} بسبب خطأ.</value>
+  </data>
+  <data name="Start.EmulatorStoppedOther" xml:space="preserve">
+    <value>توقف {0} بسبب خطأ. يمكنك اختيار محاكٍ آخر من خيارات اللعبة.</value>
+  </data>
+  <data name="Start.Failed" xml:space="preserve">
+    <value>تعذر على Windows تشغيل البرنامج.
+
+{0}</value>
+  </data>
+  <data name="Start.FileMissing" xml:space="preserve">
+    <value>لم يعد الملف موجودًا:
+
+{0}
+
+افتح الخيارات لإزالة العنصر من المكتبة.</value>
+  </data>
+  <data name="Start.FilesMissing" xml:space="preserve">
+    <value>يحتاج المحاكي {0} إلى هذه الملفات: {1}
+
+انسخها إلى هذا المجلد:
+{2}</value>
+  </data>
+  <data name="Start.FirmwareMissing" xml:space="preserve">
+    <value>يحتاج المحاكي {1} إلى برمجيات نظام {0}. ثبّتها من الإعدادات: المحاكيات &gt; إعداد المحاكيات &gt; {1}</value>
+  </data>
+  <data name="Start.FolderLocked" xml:space="preserve">
+    <value>لا يمكن لبرنامج OrbisPro الكتابة في مجلده:
+{0}
+
+{1}</value>
+  </data>
+  <data name="Start.Installing" xml:space="preserve">
+    <value>جارٍ تثبيت اللعبة. هذه الخطوة مطلوبة مرة واحدة فقط وقد تستغرق بضع دقائق.</value>
+  </data>
+  <data name="Start.MegaCdBiosMissing" xml:space="preserve">
+    <value>يحتاج المحاكي {0} إلى ملفات BIOS لجهاز Mega CD. افتح {0} من إعدادات المحاكي وحدد ملفات BIOS ضمن Options &gt; Set Config &gt; Sega CD.</value>
+  </data>
+  <data name="Start.MemoryLow" xml:space="preserve">
+    <value>يحتاج {0} إلى {1} من الذاكرة الحرة، والمتاح {2} فقط. أغلق البرامج الأخرى أو كبّر ملف ترحيل الصفحات في Windows.</value>
+  </data>
+  <data name="Start.Ps3DiscKeyMissing" xml:space="preserve">
+    <value>أقراص PS3 مشفّرة، ويحتاج RPCS3 إلى مفتاح هذا القرص. انسخ ملف المفتاح، مثل disc.dkey أو disc.key، إلى هذا المجلد:
+
+{0}</value>
+  </data>
+  <data name="Start.Ps3KeyMissing" xml:space="preserve">
+    <value>نسخة قرص PS3 هذه مشفّرة، ويحتاج RPCS3 إلى مفتاحها. انسخ الملف «{0}.dkey» إلى مجلد صورة القرص أو إلى هذا المجلد:
+
+{1}</value>
+  </data>
+  <data name="Start.RenameFile" xml:space="preserve">
+    <value>لا يفهم المحاكي جميع الأحرف في اسم الملف «{0}». غيّر اسم الملف.</value>
+  </data>
+  <data name="Start.SaturnVersion" xml:space="preserve">
+    <value>تحتاج ألعاب Saturn إلى Mednafen 1.21 أو إصدار أحدث. استبدل الإصدار القديم في هذا المجلد:
+
+{0}
+
+رابط التنزيل: {1}</value>
+  </data>
+  <data name="Start.UnknownPlatform" xml:space="preserve">
+    <value>لا يوجد محاكٍ لمنصة {0}.</value>
+  </data>
+  <data name="Start.VisualCppMissing" xml:space="preserve">
+    <value>يحتاج المحاكي {0} إلى Visual C++ Runtime من Microsoft. نزّل هذا الملف وثبّته:
+
+{1}</value>
+  </data>
+  <data name="Switcher.CloseText" xml:space="preserve">
+    <value>هل تريد إغلاق {0}؟ ستُفقد البيانات غير المحفوظة.</value>
+  </data>
+  <data name="Switcher.Empty" xml:space="preserve">
+    <value>لا توجد برامج أخرى مفتوحة.</value>
+  </data>
+  <data name="Switcher.Protected" xml:space="preserve">
+    <value>محمي بواسطة Windows</value>
+  </data>
+  <data name="Switcher.Switch" xml:space="preserve">
+    <value>التبديل إليه</value>
+  </data>
+  <data name="Switcher.Title" xml:space="preserve">
+    <value>التطبيقات المفتوحة</value>
+  </data>
+  <data name="Task.CancelText" xml:space="preserve">
+    <value>هل تريد إلغاء «{0}»؟</value>
+  </data>
+  <data name="Task.Cancelled" xml:space="preserve">
+    <value>تم الإلغاء</value>
+  </data>
+  <data name="Task.Completed" xml:space="preserve">
+    <value>اكتمل</value>
+  </data>
+  <data name="Task.Continue" xml:space="preserve">
+    <value>متابعة</value>
+  </data>
+  <data name="Task.DriveFull" xml:space="preserve">
+    <value>لا توجد مساحة كافية على محرك الأقراص {0}. المطلوب: {1}، المتوفر: {2}.</value>
+  </data>
+  <data name="Task.EndAll" xml:space="preserve">
+    <value>إلغاء وإغلاق</value>
+  </data>
+  <data name="Task.EndAllText" xml:space="preserve">
+    <value>ما زالت هناك عمليات نسخ أو تنزيل أو تثبيت قيد التنفيذ. هل تريد إلغاءها؟</value>
+  </data>
+  <data name="Task.Failed" xml:space="preserve">
+    <value>فشلت العملية: {0}</value>
+  </data>
+  <data name="Task.Hide" xml:space="preserve">
+    <value>متابعة في الخلفية</value>
+  </data>
+  <data name="Task.NoAnswer" xml:space="preserve">
+    <value>لا يستجيب الخادم.</value>
+  </data>
+  <data name="Task.NoConnection" xml:space="preserve">
+    <value>انقطع الاتصال بالخادم. تحقق من اتصالك بالإنترنت.</value>
+  </data>
+  <data name="Task.Preparing" xml:space="preserve">
+    <value>جارٍ التحضير</value>
+  </data>
+  <data name="Task.Progress" xml:space="preserve">
+    <value>{0} من {1}</value>
+  </data>
+  <data name="Task.Reconnecting" xml:space="preserve">
+    <value>انقطع الاتصال، جارٍ المحاولة مرة أخرى</value>
+  </data>
+  <data name="Task.Remaining" xml:space="preserve">
+    <value>المتبقي: {0}</value>
+  </data>
+  <data name="Task.ServerError" xml:space="preserve">
+    <value>أبلغ الخادم عن الخطأ {0}.</value>
+  </data>
+  <data name="Task.WrongSize" xml:space="preserve">
+    <value>الملف غير مكتمل: {0} بدلًا من {1} بايت.</value>
+  </data>
+  <data name="Tester.Battery" xml:space="preserve">
+    <value>البطارية: {0}</value>
+  </data>
+  <data name="Tester.Charging" xml:space="preserve">
+    <value>البطارية: {0}، قيد الشحن</value>
+  </data>
+  <data name="Tester.Close" xml:space="preserve">
+    <value>اضغط مع الاستمرار على زري الدائرة والمربع (B وX) لمدة ثانية واحدة لإغلاق هذه الصفحة.</value>
+  </data>
+  <data name="Tester.NoGamepad" xml:space="preserve">
+    <value>وصّل وحدة تحكم بكبل USB أو عبر Bluetooth.</value>
+  </data>
+  <data name="Unit.B" xml:space="preserve">
+    <value>{0} بايت</value>
+  </data>
+  <data name="Unit.GB" xml:space="preserve">
+    <value>{0} GB</value>
+  </data>
+  <data name="Unit.Hz" xml:space="preserve">
+    <value>{0} هرتز</value>
+  </data>
+  <data name="Unit.KB" xml:space="preserve">
+    <value>{0} KB</value>
+  </data>
+  <data name="Unit.MB" xml:space="preserve">
+    <value>{0} MB</value>
+  </data>
+  <data name="Unit.MHz" xml:space="preserve">
+    <value>{0} MHz</value>
+  </data>
+  <data name="Unit.Mbit" xml:space="preserve">
+    <value>{0} Mbps</value>
+  </data>
+  <data name="Unit.PerSecond" xml:space="preserve">
+    <value>{0}/s</value>
+  </data>
+  <data name="Unit.Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="Unit.TB" xml:space="preserve">
+    <value>{0} TB</value>
+  </data>
+  <data name="Unit.ms" xml:space="preserve">
+    <value>{0} ms</value>
+  </data>
+  <data name="Unit.px" xml:space="preserve">
+    <value>{0} بكسل</value>
+  </data>
+  <data name="Unit.s" xml:space="preserve">
+    <value>{0} ث</value>
+  </data>
+  <data name="Update.Available" xml:space="preserve">
+    <value>يتوفر الإصدار {0} من OrbisPro</value>
+  </data>
+  <data name="Update.CheckAgain" xml:space="preserve">
+    <value>إعادة البحث</value>
+  </data>
+  <data name="Update.Checking" xml:space="preserve">
+    <value>جارٍ البحث عن تحديثات</value>
+  </data>
+  <data name="Update.Damaged" xml:space="preserve">
+    <value>الملف الذي تم تنزيله تالف. حاول مرة أخرى.</value>
+  </data>
+  <data name="Update.Downloading" xml:space="preserve">
+    <value>جارٍ تثبيت OrbisPro {0}. سيُعاد تشغيل OrbisPro بعد ذلك.</value>
+  </data>
+  <data name="Update.Failed" xml:space="preserve">
+    <value>تعذر تثبيت التحديث.
+
+{0}</value>
+  </data>
+  <data name="Update.InUse" xml:space="preserve">
+    <value>ما زالت ملفات التحديث الأخير قيد الاستخدام. أعد تشغيل OrbisPro وحاول مرة أخرى.</value>
+  </data>
+  <data name="Update.Incomplete" xml:space="preserve">
+    <value>بعض الملفات مقفلة بواسطة برنامج آخر، وتعذرت استعادة الإصدار القديم بالكامل. أغلق OrbisPro وشغّل OrbisProUpdate.exe من مجلده.</value>
+  </data>
+  <data name="Update.Install" xml:space="preserve">
+    <value>تثبيت التحديث</value>
+  </data>
+  <data name="Update.NotReady" xml:space="preserve">
+    <value>يجري الآن نشر الإصدار الجديد. حاول مرة أخرى بعد بضع دقائق.</value>
+  </data>
+  <data name="Update.NotStarted" xml:space="preserve">
+    <value>تم تحديث OrbisPro، لكن تعذرت إعادة تشغيله. افتحه بنفسك.</value>
+  </data>
+  <data name="Update.Offline" xml:space="preserve">
+    <value>لا يمكن الوصول إلى خادم التحديث. تحقق من اتصالك بالإنترنت.</value>
+  </data>
+  <data name="Update.Runtime" xml:space="preserve">
+    <value>جارٍ تثبيت Microsoft .NET Desktop Runtime {0}. سيُعاد تشغيل OrbisPro بعد ذلك.</value>
+  </data>
+  <data name="Update.RuntimeFailed" xml:space="preserve">
+    <value>تعذر تثبيت Microsoft .NET Desktop Runtime (الخطأ {0}).</value>
+  </data>
+  <data name="Update.UpToDate" xml:space="preserve">
+    <value>الإصدار {0} من OrbisPro هو الأحدث.</value>
+  </data>
+  <data name="Update.UpdaterRunning" xml:space="preserve">
+    <value>OrbisProUpdate.exe قيد التشغيل. انتظر حتى ينتهي.</value>
+  </data>
+  <data name="Viewer.Failed" xml:space="preserve">
+    <value>لا يمكن لنظام Windows عرض هذه الصورة.</value>
+  </data>
+  <data name="Viewer.HideBars" xml:space="preserve">
+    <value>إخفاء الأشرطة</value>
+  </data>
+  <data name="Viewer.Rotate" xml:space="preserve">
+    <value>تدوير</value>
+  </data>
+  <data name="Viewer.ZoomIn" xml:space="preserve">
+    <value>تكبير</value>
+  </data>
+  <data name="Viewer.ZoomOut" xml:space="preserve">
+    <value>تصغير</value>
+  </data>
+  <data name="Wifi.Blocked" xml:space="preserve">
+    <value>لا يعرض Windows شبكات Wi-Fi إلا للبرامج المسموح لها باستخدام الموقع. شغّل «خدمات الموقع» و«السماح لتطبيقات سطح المكتب بالوصول إلى موقعك» في إعدادات Windows، ثم أعد البحث.</value>
+  </data>
+  <data name="Wifi.Connect" xml:space="preserve">
+    <value>اتصال</value>
+  </data>
+  <data name="Wifi.Connected" xml:space="preserve">
+    <value>متصل</value>
+  </data>
+  <data name="Wifi.Disconnect" xml:space="preserve">
+    <value>قطع الاتصال</value>
+  </data>
+  <data name="Wifi.DisconnectText" xml:space="preserve">
+    <value>هل تريد قطع الاتصال بالشبكة {0}؟</value>
+  </data>
+  <data name="Wifi.Failed" xml:space="preserve">
+    <value>فشل الاتصال.</value>
+  </data>
+  <data name="Wifi.Forget" xml:space="preserve">
+    <value>نسيان الشبكة</value>
+  </data>
+  <data name="Wifi.ForgetText" xml:space="preserve">
+    <value>هل تريد إزالة كلمة المرور المحفوظة للشبكة {0}؟</value>
+  </data>
+  <data name="Wifi.NoAdapter" xml:space="preserve">
+    <value>لا يوجد محول Wi-Fi في هذا الكمبيوتر.</value>
+  </data>
+  <data name="Wifi.NoNetworks" xml:space="preserve">
+    <value>لم يتم العثور على شبكات.</value>
+  </data>
+  <data name="Wifi.NotSupported" xml:space="preserve">
+    <value>تتطلب هذه الشبكة أكثر من كلمة مرور. اتصل بها مرة واحدة من إعدادات Windows.</value>
+  </data>
+  <data name="Wifi.Off" xml:space="preserve">
+    <value>اتصال Wi-Fi متوقف.</value>
+  </data>
+  <data name="Wifi.Open" xml:space="preserve">
+    <value>شبكة مفتوحة</value>
+  </data>
+  <data name="Wifi.OpenLocation" xml:space="preserve">
+    <value>فتح إعدادات Windows</value>
+  </data>
+  <data name="Wifi.Password" xml:space="preserve">
+    <value>كلمة مرور الشبكة {0}</value>
+  </data>
+  <data name="Wifi.RadioFailed" xml:space="preserve">
+    <value>تعذر تشغيل Wi-Fi أو إيقافه. تحقق من مفتاح Wi-Fi في الجهاز أو من وضع الطيران.</value>
+  </data>
+  <data name="Wifi.Saved" xml:space="preserve">
+    <value>محفوظة</value>
+  </data>
+  <data name="Wifi.Search" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="Wifi.Secured" xml:space="preserve">
+    <value>محمية</value>
+  </data>
+  <data name="Wifi.TurnOff" xml:space="preserve">
+    <value>إيقاف التشغيل</value>
+  </data>
+  <data name="Wifi.TurnOn" xml:space="preserve">
+    <value>تشغيل</value>
+  </data>
+  <data name="Wifi.WrongPassword" xml:space="preserve">
+    <value>فشل الاتصال. تحقق من كلمة المرور.</value>
+  </data>
+</root>

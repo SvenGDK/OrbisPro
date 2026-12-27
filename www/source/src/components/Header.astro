@@ -1,0 +1,88 @@
+---
+import type { Links } from '../lib/links.ts';
+import { texts, type Language } from '../i18n/index.ts';
+import { repository } from '../site.ts';
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+
+interface Props {
+  language: Language;
+  links: Links;
+  /** The header lies on a large picture. */
+  onPicture?: boolean;
+}
+
+const { language, links, onPicture = false } = Astro.props;
+const { site, search } = texts(language);
+
+const pages = [
+  { page: 'features/', text: site.features },
+  { page: 'consoles/', text: site.consoles },
+  { page: 'guide/', text: site.guide },
+  { page: 'faq/', text: site.faq },
+];
+const extra = [
+  { page: 'download/', text: site.download },
+  { page: 'changelog/', text: site.changelog },
+];
+const isOpen = (page: string) => links.page.startsWith(page);
+---
+
+<a class="skip" href="#content">{site.skip}</a>
+<header class:list={['site-header', { 'on-picture': onPicture }]}>
+  <a class="logo" href={links.to('')} aria-label={site.home}><Logo /></a>
+
+  <nav class="main-menu" id="menu" popover aria-label={site.pages}>
+    <ul>
+      {
+        pages.map(({ page, text }) => (
+          <li>
+            <a href={links.to(page)} aria-current={links.page === page ? 'page' : isOpen(page) ? 'true' : undefined}>
+              {text}
+            </a>
+          </li>
+        ))
+      }
+      {
+        extra.map(({ page, text }) => (
+          <li class="menu-extra">
+            <a href={links.to(page)} aria-current={links.page === page ? 'page' : undefined}>
+              {text}
+            </a>
+          </li>
+        ))
+      }
+      <li class="menu-extra"><a class="external" href={repository} rel="noopener">{site.github}</a></li>
+    </ul>
+  </nav>
+
+  <button class="round" type="button" data-search hidden aria-label={search.open} title={search.open}><Icon name="search" /></button>
+
+  <button class="round" type="button" popovertarget="theme-menu" data-needs-script hidden aria-label={site.appearance} title={site.appearance}>
+    <Icon name="automatic" />
+  </button>
+  <div class="choice-menu" id="theme-menu" popover>
+    <button type="button" data-theme-choice="light" aria-pressed="false"><Icon name="sun" />{site.light}</button>
+    <button type="button" data-theme-choice="dark" aria-pressed="false"><Icon name="moon" />{site.dark}</button>
+    <button type="button" data-theme-choice="" aria-pressed="true"><Icon name="automatic" />{site.automatic}</button>
+  </div>
+
+  <button class="round wide" type="button" popovertarget="language-menu">
+    <Icon name="globe" /><span class="code">{language.split('-')[0]?.toUpperCase()}</span>
+    <span class="hidden-text">{site.languages}: {texts(language).language.name}</span>
+  </button>
+  <ul class="choice-menu" id="language-menu" popover>
+    {
+      links.versions.map(({ code, href }) => (
+        <li>
+          <a href={href} hreflang={code} lang={code} aria-current={code === language ? 'true' : undefined} data-language={code} data-available={texts(code).site.available} data-close={texts(code).site.closeNote}>
+            {texts(code).language.name}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  <a class="button small selectable" href={links.to('download/')}>{site.download}</a>
+  <button class="round menu-button" type="button" popovertarget="menu" aria-label={site.menu}><Icon name="menu" /></button>
+</header>

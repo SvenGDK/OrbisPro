@@ -1,0 +1,155 @@
+---
+import '../../styles/home.css';
+import ConsoleTile from '../../components/ConsoleTile.astro';
+import ContinueDemo from '../../components/ContinueDemo.astro';
+import GamepadTest from '../../components/GamepadTest.astro';
+import Glyph from '../../components/Glyph.astro';
+import Hero from '../../components/Hero.astro';
+import Icon from '../../components/Icon.astro';
+import Question from '../../components/Question.astro';
+import Screen from '../../components/Screen.astro';
+import Viewer from '../../components/Viewer.astro';
+import Waves from '../../components/Waves.astro';
+import { consoles } from '../../data/consoles.ts';
+import { languagePaths, texts, type Language } from '../../i18n/index.ts';
+import Base from '../../layouts/Base.astro';
+import { absolute, linksFor } from '../../lib/links.ts';
+import { application, website } from '../../lib/schema.ts';
+import { repository } from '../../site.ts';
+
+export const getStaticPaths = languagePaths;
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const t = texts(language);
+const { home } = t;
+const links = linksFor(Astro.url, language);
+const questions = t.faq.groups.flatMap((group) => group.items).filter((item) => item.home);
+---
+
+<Base language={language} title={home.title} description={home.description} isHome data={[website(language), application(language, absolute(links.path))]}>
+  <Hero language={language} links={links} />
+
+  <section class="page-part" aria-labelledby="screens-title">
+    <header class="part-head"><h2 id="screens-title">{home.screens.title}</h2></header>
+    <div class="part-body">
+      <p class="part-text">{home.screens.text}</p>
+      <ul class="film" tabindex="0" aria-label={home.screens.label}>
+        {
+          home.screens.items.map(({ shot, title, text }) => (
+            <li>
+              <figure>
+                <Screen language={language} name={shot} text={`${title}. ${text}`} sizes="(min-width: 64rem) 820px, 86vw" />
+                <figcaption>
+                  <strong>{title}</strong> {text}
+                </figcaption>
+              </figure>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+    <footer class="part-foot">
+      <a class="hint" href={links.to('features/')}><Glyph name="cross" />{home.panels[0]?.link}</a>
+    </footer>
+  </section>
+
+  <section class="page-part" id="continue" aria-labelledby="continue-title">
+    <header class="part-head"><h2 id="continue-title">{home.continue.title}</h2></header>
+    <div class="part-body side-by-side">
+      <div>
+        <p class="part-text">{home.continue.text}</p>
+        <p class="remark"><Icon name="info" />{home.continue.note}</p>
+      </div>
+      <ContinueDemo language={language} />
+    </div>
+    <footer class="part-foot">
+      <a class="hint" href={links.to('guide/home-screen/')}><Glyph name="triangle" />{t.guide.topics['home-screen'].title}</a>
+    </footer>
+  </section>
+
+  <section class="page-part" aria-labelledby="consoles-title">
+    <header class="part-head"><h2 id="consoles-title">{home.consoles.title}</h2></header>
+    <div class="part-body">
+      <p class="part-text">{home.consoles.text}</p>
+      <ul class="console-grid tile-list">
+        {consoles.map((entry) => <li><ConsoleTile entry={entry} href={links.to(`consoles/#${entry.id}`)} /></li>)}
+      </ul>
+      <p class="remark"><Icon name="info" />{t.site.noGames}</p>
+    </div>
+    <footer class="part-foot">
+      <a class="hint" href={links.to('consoles/')}><Glyph name="cross" />{home.consoles.link}</a>
+    </footer>
+  </section>
+
+  <section class="page-part" id="gamepad" aria-labelledby="gamepad-title">
+    <header class="part-head"><h2 id="gamepad-title">{home.gamepad.title}</h2></header>
+    <div class="part-body">
+      <p class="part-text">{home.gamepad.text}</p>
+      <GamepadTest language={language} />
+    </div>
+    <footer class="part-foot">
+      <a class="hint" href={links.to('guide/controls/')}><Glyph name="cross" />{home.gamepad.link}</a>
+    </footer>
+  </section>
+
+  <section class="page-part" aria-labelledby="more-title">
+    <header class="part-head"><h2 id="more-title">{home.more.title}</h2></header>
+    <ul class="part-body more-list">
+      {
+        home.more.items.map(({ shot, title, text, href }) => (
+          <li>
+            <Screen language={language} name={shot} text={title} sizes="(min-width: 64rem) 640px, 92vw" />
+            <h3><a href={links.to(href)}>{title}</a></h3>
+            <p>{text}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="page-part" aria-labelledby="start-title">
+    <header class="part-head"><h2 id="start-title">{home.start.title}</h2></header>
+    <div class="part-body">
+      <ol class="steps">
+        {
+          home.start.steps.map(({ title, text }) => (
+            <li>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </li>
+          ))
+        }
+      </ol>
+      <p class="remark"><Icon name="info" />{home.start.needs}</p>
+    </div>
+    <footer class="part-foot">
+      <a class="hint" href={links.to('download/')}><Glyph name="cross" />{home.start.link}</a>
+    </footer>
+  </section>
+
+  <section class="page-part" aria-labelledby="questions-title">
+    <header class="part-head"><h2 id="questions-title">{home.questions.title}</h2></header>
+    <div class="part-body">
+      {questions.map((item) => <Question {...item} links={links} />)}
+    </div>
+    <footer class="part-foot">
+      <a class="hint" href={links.to('faq/')}><Glyph name="triangle" />{home.questions.link}</a>
+    </footer>
+  </section>
+
+  <section class="end" aria-labelledby="end-title">
+    <Waves id="end" />
+    <h2 id="end-title">{home.end.title}</h2>
+    <p>{home.end.text}</p>
+    <p class="actions">
+      <a class="button selectable" href={links.to('download/')}><Icon name="download" />{t.site.download}</a>
+      <a class="button quiet selectable" href={repository} rel="noopener"><Icon name="github" />{t.site.source}</a>
+    </p>
+  </section>
+
+  <Viewer language={language} />
+</Base>

@@ -1,0 +1,30 @@
+<s:OrbisPage x:Class="OrbisPro.Queues.SwitcherPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             xmlns:l="clr-namespace:OrbisPro.Localization"
+             x:ClassModifier="internal">
+    <c:PageFrame Title="{l:Text Switcher.Title}" Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}">
+        <Grid>
+            <TextBlock x:Name="EmptyText" Style="{StaticResource HeadingText}" Text="{l:Text Switcher.Empty}" VerticalAlignment="Center" Visibility="Collapsed" />
+            <c:OrbisList x:Name="Windows" Margin="223,24,133,10" ItemClicked="OnClicked">
+                <c:OrbisList.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Height="126" Background="{StaticResource PanelLightBrush}" Margin="0,4">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="134" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Image Source="{Binding Picture}" Width="84" Height="84" RenderOptions.BitmapScalingMode="HighQuality" />
+                            <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="0,0,24,0">
+                                <TextBlock Style="{StaticResource Text}" Text="{Binding Window.Title}" />
+                                <TextBlock Style="{StaticResource SmallText}" Text="{Binding Detail}" Margin="0,4,0,0" />
+                            </StackPanel>
+                        </Grid>
+                    </DataTemplate>
+                </c:OrbisList.ItemTemplate>
+            </c:OrbisList>
+        </Grid>
+    </c:PageFrame>
+</s:OrbisPage>

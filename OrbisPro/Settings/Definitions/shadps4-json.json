@@ -1,0 +1,59 @@
+{
+  "format": "json",
+  "on": "true",
+  "off": "false",
+  "complete": true,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "General", "key": "neo_mode", "type": "bool", "title": "PS4 Pro mode"},
+        {"section": "General", "key": "console_language", "type": "choice", "title": "Console language", "text": "Also selects the language of many games.", "choices": [{"value": "0", "title": "Japanese"}, {"value": "1", "title": "English (US)"}, {"value": "2", "title": "French"}, {"value": "3", "title": "Spanish"}, {"value": "4", "title": "German"}, {"value": "5", "title": "Italian"}, {"value": "6", "title": "Dutch"}, {"value": "7", "title": "Portuguese"}, {"value": "8", "title": "Russian"}, {"value": "9", "title": "Korean"}, {"value": "10", "title": "Chinese (Traditional)"}, {"value": "11", "title": "Chinese (Simplified)"}, {"value": "12", "title": "Finnish"}, {"value": "13", "title": "Swedish"}, {"value": "14", "title": "Danish"}, {"value": "15", "title": "Norwegian"}, {"value": "16", "title": "Polish"}, {"value": "17", "title": "Portuguese (Brazil)"}, {"value": "18", "title": "English (UK)"}, {"value": "19", "title": "Turkish"}, {"value": "20", "title": "Spanish (Latin America)"}, {"value": "21", "title": "Arabic"}, {"value": "22", "title": "French (Canada)"}, {"value": "23", "title": "Czech"}, {"value": "24", "title": "Hungarian"}, {"value": "25", "title": "Greek"}, {"value": "26", "title": "Romanian"}, {"value": "27", "title": "Thai"}, {"value": "28", "title": "Vietnamese"}, {"value": "29", "title": "Indonesian"}, {"value": "30", "title": "Ukrainian"}]},
+        {"section": "General", "key": "show_splash", "type": "bool", "title": "Show start picture"},
+        {"section": "General", "key": "volume_slider", "type": "number", "title": "Volume", "min": 0, "max": 100, "step": 5, "unit": "%"},
+        {"section": "General", "key": "show_fps_counter", "type": "bool", "title": "Show frame rate"},
+        {"section": "Network", "key": "connected_to_network", "type": "bool", "title": "Network connection"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "GPU", "key": "full_screen", "type": "bool", "title": "Fullscreen"},
+        {"section": "GPU", "key": "full_screen_mode", "type": "choice", "title": "Window mode", "choices": [{"value": "Windowed", "title": "Window"}, {"value": "Fullscreen", "title": "Fullscreen"}, {"value": "Fullscreen (Borderless)", "title": "Fullscreen without border"}]},
+        {"section": "GPU", "key": "present_mode", "type": "choice", "title": "Output of frames", "choices": [{"value": "Mailbox", "title": "Mailbox (fast)"}, {"value": "Fifo", "title": "VSync"}, {"value": "Immediate", "title": "Immediate"}]},
+        {"section": "GPU", "key": "window_width", "type": "number", "title": "Width of the window", "min": 640, "max": 7680, "step": 80, "unit": "px"},
+        {"section": "GPU", "key": "window_height", "type": "number", "title": "Height of the window", "min": 360, "max": 4320, "step": 60, "unit": "px"},
+        {"section": "GPU", "key": "internal_screen_width", "type": "number", "title": "Width of the console picture", "min": 640, "max": 7680, "step": 80, "unit": "px"},
+        {"section": "GPU", "key": "internal_screen_height", "type": "number", "title": "Height of the console picture", "min": 360, "max": 4320, "step": 60, "unit": "px"},
+        {"section": "GPU", "key": "vblank_frequency", "type": "number", "title": "Refresh rate", "min": 30, "max": 360, "step": 10, "unit": "Hz"},
+        {"section": "GPU", "key": "hdr_allowed", "type": "bool", "title": "HDR"},
+        {"section": "GPU", "key": "fsr_enabled", "type": "bool", "title": "FidelityFX Super Resolution"},
+        {"section": "GPU", "key": "copy_gpu_buffers", "type": "bool", "title": "Copy graphics buffers"},
+        {"section": "GPU", "key": "patch_shaders", "type": "bool", "title": "Patch shaders"},
+        {"section": "GPU", "key": "dump_shaders", "type": "bool", "title": "Save shaders to files"},
+        {"section": "GPU", "key": "null_gpu", "type": "bool", "title": "No graphics output"}
+      ]
+    },
+    {
+      "title": "Controller",
+      "items": [
+        {"section": "Input", "key": "motion_controls_enabled", "type": "bool", "title": "Motion sensor"},
+        {"section": "Input", "key": "use_unified_input_config", "type": "bool", "title": "Same controls for all games"},
+        {"section": "Input", "key": "use_special_pad", "type": "bool", "title": "Use special controller"},
+        {"section": "Input", "key": "special_pad_class", "type": "choice", "title": "Type of special controller", "choices": [{"value": "0", "title": "Standard"}, {"value": "1", "title": "Guitar"}, {"value": "2", "title": "Drums"}, {"value": "3", "title": "DJ turntable"}, {"value": "4", "title": "Dance mat"}, {"value": "5", "title": "Navigation controller"}, {"value": "6", "title": "Steering wheel"}, {"value": "7", "title": "Arcade stick"}, {"value": "8", "title": "Flight stick"}, {"value": "9", "title": "Gun"}]},
+        {"section": "Input", "key": "cursor_state", "type": "choice", "title": "Hide mouse pointer", "choices": [{"value": "0", "title": "Never"}, {"value": "1", "title": "When idle"}, {"value": "2", "title": "Always"}]},
+        {"section": "Input", "key": "is_circle_enter", "type": "bool", "title": "Confirm with circle"},
+        {"section": "Input", "key": "background_controller_input", "type": "bool", "title": "Controller in the background"}
+      ]
+    },
+    {
+      "title": "Other|settings",
+      "items": [
+        {"section": "General", "key": "notification_popup_disabled", "type": "bool", "title": "Hide trophy messages"},
+        {"section": "General", "key": "notification_duration", "type": "number", "title": "Duration of trophy messages", "min": 1, "max": 15, "step": 0.5, "unit": "s", "decimals": 1},
+        {"section": "General", "key": "notification_side", "type": "choice", "title": "Position of trophy messages", "choices": [{"value": "left", "title": "Left"}, {"value": "right", "title": "Right"}, {"value": "top", "title": "Top"}, {"value": "bottom", "title": "Bottom"}]},
+        {"section": "General", "key": "discord_rpc_enabled", "type": "bool", "title": "Show game in Discord"}
+      ]
+    }
+  ]
+}

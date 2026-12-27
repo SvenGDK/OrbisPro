@@ -1,0 +1,12 @@
+---
+import { glyphs, type GlyphName } from '../lib/icons.ts';
+
+/** Picture of a gamepad button in front of a link. Only decoration. */
+interface Props {
+  name: GlyphName;
+}
+
+const { name } = Astro.props;
+---
+
+<span class:list={['glyph', name]} aria-hidden="true"><svg viewBox="0 0 16 16" set:html={glyphs[name]} /></span>

@@ -1,0 +1,58 @@
+{
+  "format": "ini",
+  "on": "1",
+  "off": "0",
+  "complete": true,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "", "key": "CurrentCountry", "type": "choice", "title": "Region", "choices": [{"value": "0", "title": "USA"}, {"value": "1", "title": "Japan"}, {"value": "2", "title": "Europe"}]},
+        {"section": "", "key": "CountryAutoDetect", "type": "bool", "title": "Detect region automatically"},
+        {"section": "", "key": "CountryOrder", "type": "choice", "title": "Order for the detection", "choices": [{"value": "0", "title": "USA, Europe, Japan"}, {"value": "1", "title": "USA, Japan, Europe"}, {"value": "2", "title": "Europe, USA, Japan"}, {"value": "3", "title": "Europe, Japan, USA"}, {"value": "4", "title": "Japan, USA, Europe"}, {"value": "5", "title": "Japan, Europe, USA"}]},
+        {"section": "", "key": "ScreenshotType", "type": "choice", "title": "Format of screenshots", "choices": [{"value": "0", "title": "TGA, compressed"}, {"value": "1", "title": "TGA"}, {"value": "2", "title": "BMP"}]},
+        {"section": "", "key": "ScreenshotMode", "type": "choice", "title": "Content of screenshots", "choices": [{"value": "0", "title": "As shown"}, {"value": "1", "title": "Corrected"}, {"value": "2", "title": "Original pixels"}]},
+        {"section": "", "key": "FPSEnabled", "type": "bool", "title": "Show frame rate"},
+        {"section": "", "key": "LightgunCursor", "type": "bool", "title": "Pointer for light guns"},
+        {"section": "", "key": "ThreadPriority", "type": "choice", "title": "Priority", "choices": [{"value": "0", "title": "Normal"}, {"value": "1", "title": "High|priority"}]},
+        {"section": "", "key": "AllowSleeping", "type": "bool", "title": "Save power"},
+        {"section": "", "key": "AlternateTiming", "type": "bool", "title": "Alternative timing"},
+        {"section": "", "key": "DisableShortcuts", "type": "bool", "title": "Disable shortcuts"},
+        {"section": "", "key": "CartBootEnabled", "type": "bool", "title": "Start Mega CD from the cartridge"},
+        {"section": "", "key": "MSNStatusEnabled", "type": "bool", "title": "Show game in MSN Messenger"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "", "key": "DRenderMode", "type": "choice", "title": "Picture mode", "choices": [{"value": "0", "title": "Normal"}, {"value": "1", "title": "Television (antenna)"}, {"value": "2", "title": "Television (composite)"}, {"value": "3", "title": "Plugin"}]},
+        {"section": "", "key": "CurrentRenderMode", "type": "choice", "title": "Picture mode (compatible video)", "choices": [{"value": "0", "title": "Normal"}, {"value": "1", "title": "Double"}, {"value": "2", "title": "Scanlines"}, {"value": "3", "title": "Television"}, {"value": "4", "title": "Plugin"}]},
+        {"section": "", "key": "CurrentRenderPlugin", "type": "number", "title": "Number of the plugin", "min": 0, "max": 50, "step": 1},
+        {"section": "", "key": "DScanlines", "type": "choice", "title": "Scanlines", "choices": [{"value": "4", "title": "Off"}, {"value": "3", "title": "25 %"}, {"value": "2", "title": "50 %"}, {"value": "1", "title": "75 %"}, {"value": "0", "title": "100 %"}]},
+        {"section": "", "key": "DFixedAspect", "type": "bool", "title": "Keep aspect ratio"},
+        {"section": "", "key": "DFixedZoom", "type": "bool", "title": "Zoom to fill the screen"},
+        {"section": "", "key": "DFiltered", "type": "bool", "title": "Smooth picture"},
+        {"section": "", "key": "DNTSCAspect", "type": "bool", "title": "Aspect ratio of NTSC televisions"},
+        {"section": "", "key": "DNearestMultiple", "type": "bool", "title": "Only whole multiples of the size"},
+        {"section": "", "key": "VSyncEnabled", "type": "bool", "title": "VSync"},
+        {"section": "", "key": "Brighten", "type": "bool", "title": "Brighter picture"},
+        {"section": "", "key": "StaticDisabled", "type": "bool", "title": "No static without a game"},
+        {"section": "", "key": "EnhancedGFXOpt", "type": "bool", "title": "Optimize normal video"},
+        {"section": "", "key": "VistaAeroIgnore", "type": "bool", "title": "Ignore Windows effects"},
+        {"section": "", "key": "VistaNoWndVSync", "type": "bool", "title": "No VSync in the window"}
+      ]
+    },
+    {
+      "title": "Audio",
+      "items": [
+        {"section": "", "key": "SoundDisabled", "type": "bool", "title": "Mute"},
+        {"section": "", "key": "CurrentWaveFormat", "type": "choice", "title": "Sample rate", "choices": [{"value": "1", "title": "22050 Hz"}, {"value": "2", "title": "44100 Hz"}]},
+        {"section": "", "key": "SoundSuperHQ", "type": "bool", "title": "Best quality"},
+        {"section": "", "key": "SoundOverdrive", "type": "bool", "title": "Double volume"},
+        {"section": "", "key": "SoundFilter", "type": "bool", "title": "Audio filter"},
+        {"section": "", "key": "PSGNoiseBoost", "type": "bool", "title": "Louder noise channel"},
+        {"section": "", "key": "ForceSWBuffer", "type": "bool", "title": "Software audio buffer"}
+      ]
+    }
+  ]
+}

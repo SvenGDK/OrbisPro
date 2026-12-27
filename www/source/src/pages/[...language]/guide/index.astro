@@ -1,0 +1,42 @@
+---
+import '../../../styles/pages.css';
+import PageHead from '../../../components/PageHead.astro';
+import { guide } from '../../../data/guide.ts';
+import { languagePaths, texts, type Language } from '../../../i18n/index.ts';
+import Base from '../../../layouts/Base.astro';
+import { linksFor } from '../../../lib/links.ts';
+import { breadcrumbs } from '../../../lib/schema.ts';
+
+export const getStaticPaths = languagePaths;
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const { guide: t } = texts(language);
+const links = linksFor(Astro.url, language);
+---
+
+<Base language={language} title={t.heading} description={t.description} data={[breadcrumbs(language, [{ name: t.title, page: links.page }])]}>
+  <PageHead language={language} links={links} title={t.heading} text={t.intro} name={t.title} />
+  <div class="topic-groups">
+    {
+      guide.map(({ group, topics }) => (
+        <section>
+          <h2>{t.groups[group]}</h2>
+          <ul>
+            {topics.map((topic) => (
+              <li>
+                <a class="selectable" href={links.to(`guide/${topic}/`)}>
+                  <h3>{t.topics[topic].title}</h3>
+                  <p>{t.topics[topic].short}</p>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</Base>

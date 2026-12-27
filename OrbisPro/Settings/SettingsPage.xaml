@@ -1,0 +1,50 @@
+<s:OrbisPage x:Class="OrbisPro.Settings.SettingsPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             x:ClassModifier="internal">
+    <c:PageFrame x:Name="Frame" Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}">
+        <Grid>
+            <c:OrbisList x:Name="Items" Margin="285,14,285,6" ItemClicked="OnClicked" SelectionChanged="OnSelectionChanged">
+                <c:OrbisList.ItemTemplate>
+                    <DataTemplate>
+                        <Grid MinHeight="98" Background="Transparent">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="104" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Image Source="{Binding Icon}" Width="58" Height="58" Margin="0,20" VerticalAlignment="Top" />
+                            <StackPanel Grid.Column="1" Margin="0,24" VerticalAlignment="Center">
+                                <TextBlock Style="{StaticResource Text}" Text="{Binding Title}" />
+                                <TextBlock x:Name="Explanation" Style="{StaticResource SmallText}" FontSize="26" Text="{Binding Description}" TextWrapping="Wrap" TextTrimming="None"
+                                           Margin="0,8,0,0" Visibility="Collapsed" />
+                            </StackPanel>
+                            <TextBlock x:Name="ValueText" Grid.Column="2" Style="{StaticResource Text}" FontSize="30" Foreground="{StaticResource DimBrush}" Text="{Binding Value}"
+                                       MaxWidth="560" Margin="24,28,26,0" VerticalAlignment="Top" />
+                            <Border x:Name="Box" Grid.Column="2" Width="46" Height="46" Margin="24,26,30,0" VerticalAlignment="Top" BorderBrush="White" BorderThickness="2.5" Background="#40000000" Visibility="Collapsed">
+                                <Path Style="{StaticResource Mark}" Data="M7,20 L16,30 L34,9" StrokeThickness="5" Visibility="{Binding IsOn, Converter={StaticResource ShowWhenTrue}}" />
+                            </Border>
+                            <Rectangle Grid.ColumnSpan="3" Height="1.5" Fill="#30FFFFFF" VerticalAlignment="Bottom" />
+                        </Grid>
+                        <DataTemplate.Triggers>
+                            <DataTrigger Binding="{Binding IsSwitch}" Value="True">
+                                <Setter TargetName="Box" Property="Visibility" Value="Visible" />
+                                <Setter TargetName="ValueText" Property="Visibility" Value="Collapsed" />
+                            </DataTrigger>
+                            <MultiDataTrigger>
+                                <MultiDataTrigger.Conditions>
+                                    <Condition Binding="{Binding IsSelected, RelativeSource={RelativeSource AncestorType=ListBoxItem}}" Value="True" />
+                                    <Condition Binding="{Binding HasDescription}" Value="True" />
+                                </MultiDataTrigger.Conditions>
+                                <Setter TargetName="Explanation" Property="Visibility" Value="Visible" />
+                            </MultiDataTrigger>
+                        </DataTemplate.Triggers>
+                    </DataTemplate>
+                </c:OrbisList.ItemTemplate>
+            </c:OrbisList>
+            <TextBlock x:Name="Message" Style="{StaticResource HeadingText}" FontSize="36" VerticalAlignment="Center" Margin="260,0" />
+        </Grid>
+    </c:PageFrame>
+</s:OrbisPage>

@@ -1,0 +1,143 @@
+---
+import '../../styles/pages.css';
+import Icon from '../../components/Icon.astro';
+import PageHead from '../../components/PageHead.astro';
+import Screen from '../../components/Screen.astro';
+import Viewer from '../../components/Viewer.astro';
+import { languagePaths, texts, type Language } from '../../i18n/index.ts';
+import Base from '../../layouts/Base.astro';
+import { absolute, linksFor } from '../../lib/links.ts';
+import { inline } from '../../lib/markdown.ts';
+import { application, breadcrumbs } from '../../lib/schema.ts';
+import { latestRelease, releases, runtime, updater, version } from '../../site.ts';
+
+export const getStaticPaths = languagePaths;
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const { download: t } = texts(language);
+const { steps } = t;
+const links = linksFor(Astro.url, language);
+---
+
+<Base language={language} title={t.heading} description={t.description} data={[breadcrumbs(language, [{ name: t.title, page: links.page }]), application(language, absolute(links.path))]}>
+  <PageHead language={language} links={links} title={t.heading} text={t.intro} name={t.title} />
+
+  <div class="notice device" data-device="other">
+    <Icon name="info" />
+    <p data-for="windows">{t.device.ok}</p>
+    <p data-for="arm">{t.device.arm}</p>
+    <p data-for="other">{t.device.other}</p>
+    <button class="button small quiet" type="button" data-share hidden data-copied={t.device.copied}><Icon name="share" /><span>{t.device.share}</span></button>
+  </div>
+
+  <div class="download-layout">
+    <ol class="download-steps">
+      <li>
+        <div>
+          <h2>{steps.runtime.title}</h2>
+          <p>{steps.runtime.text}</p>
+          <a class="button quiet selectable" href={runtime} rel="noopener"><Icon name="download" />{steps.runtime.button}</a>
+        </div>
+      </li>
+      <li>
+        <div data-files data-version={version} data-updater={updater} data-failed={steps.files.failed} data-list={steps.files.list} data-total={steps.files.total}>
+          <h2>{steps.files.title}</h2>
+          <p>{steps.files.text}</p>
+          <div class="notice warn" data-older hidden data-title={t.older.title} data-text={t.older.text} data-legacy={t.older.legacy}>
+            <Icon name="warning" />
+            <div><h3></h3><p></p></div>
+          </div>
+          <ul class="file-list" hidden></ul>
+          <p class="file-state loading" role="status" hidden>{steps.files.loading}</p>
+          <a class="button selectable" href={latestRelease} rel="noopener"><Icon name="github" />{steps.files.button}</a>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h2>{steps.extract.title}</h2>
+          <p set:html={inline(steps.extract.text, links)} />
+        </div>
+      </li>
+      <li>
+        <div>
+          <h2>{steps.start.title}</h2>
+          <p set:html={inline(steps.start.text, links)} />
+        </div>
+      </li>
+    </ol>
+
+    <aside>
+      <Screen language={language} name="setup" text={t.picture} sizes="(min-width: 72rem) 480px, 92vw" />
+      <div class="notice warn">
+        <Icon name="warning" />
+        <div>
+          <h2>{t.warning.title}</h2>
+          <p set:html={inline(t.warning.text, links)} />
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script is:inline>
+    // Runs before the page appears, so nothing moves afterwards. scripts/download.ts does the rest.
+    {
+      const { userAgentData, userAgent } = navigator;
+      const isWindows = userAgentData ? userAgentData.platform === 'Windows' : userAgent.includes('Windows NT');
+      const note = document.querySelector('[data-device]');
+      note.dataset.device = isWindows ? 'windows' : 'other';
+      note.querySelector('[data-share]').hidden = isWindows;
+      document.querySelector('.file-state').hidden = false;
+    }
+  </script>
+
+  <section aria-labelledby="requirements">
+    <header class="part-head"><h2 id="requirements">{t.requirements.title}</h2></header>
+    <div class="part-body prose">
+      <table role="table" class="columns-3">
+        <thead role="rowgroup">
+          <tr role="row"><td role="cell"></td><th role="columnheader" scope="col">{t.requirements.minimum}</th><th role="columnheader" scope="col">{t.requirements.recommended}</th></tr>
+        </thead>
+        <tbody role="rowgroup">
+          {
+            t.requirements.rows.map(({ name, minimum, recommended }) => (
+              <tr role="row">
+                <th role="rowheader" scope="row">{name}</th>
+                <td role="cell" data-label={t.requirements.minimum}>{minimum}</td>
+                <td role="cell" data-label={t.requirements.recommended}>{recommended}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+      <p class="remark"><Icon name="info" />{t.requirements.note}</p>
+    </div>
+  </section>
+
+  <section class="page-part" aria-labelledby="existing">
+    <header class="part-head"><h2 id="existing">{t.existing.title}</h2></header>
+    <div class="part-body">
+      <div class="hint-list">
+        {
+          t.existing.items.map(({ title, text, href }) => (
+            <section>
+              <h3><a href={links.to(href)}>{title}</a></h3>
+              <p set:html={inline(text, links)} />
+            </section>
+          ))
+        }
+      </div>
+    </div>
+    <footer class="part-foot">
+      <a class="hint external" href={updater} rel="noopener">{t.existing.updater}</a>
+      <a class="hint external" href={releases} rel="noopener">{t.existing.all}</a>
+    </footer>
+  </section>
+  <Viewer language={language} />
+</Base>
+<script>
+  import '../../scripts/download.ts';
+</script>

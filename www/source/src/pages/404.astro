@@ -1,0 +1,84 @@
+---
+import '../styles/base.css';
+import '../styles/parts.css';
+import '../styles/site.css';
+import '../styles/pages.css';
+import Logo from '../components/Logo.astro';
+import Waves from '../components/Waves.astro';
+import { languages, texts } from '../i18n/index.ts';
+import { pathOf } from '../lib/links.ts';
+import { address } from '../site.ts';
+
+/** GitHub Pages shows this page for every wrong address. So all links begin at the main folder of the website. */
+const base = new URL(address).pathname;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{texts('en').missing.title} | OrbisPro</title>
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href={`${base}favicon.ico`} sizes="32x32" />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+  </head>
+  <body>
+    <main class="missing">
+      <Waves id="missing" moving />
+      <a class="logo" href={base} aria-label={texts('en').site.home}><Logo /></a>
+      {
+        languages.map((language) => {
+          const { missing } = texts(language);
+          return (
+            <section lang={language} dir={texts(language).language.direction} data-title={`${missing.title} | OrbisPro`}>
+              <h1>{missing.heading}</h1>
+              <p>{missing.text}</p>
+              <p class="actions">
+                <a class="button selectable" href={base + pathOf(language, '')}>
+                  {missing.home}
+                </a>
+                <a class="button quiet selectable" href={base + pathOf(language, 'guide/')}>
+                  {missing.guide}
+                </a>
+              </p>
+            </section>
+          );
+        })
+      }
+    </main>
+    <script is:inline data-base={base}>
+      {
+        const { base } = document.currentScript.dataset;
+        const sections = [...document.querySelectorAll('.missing section')];
+        const read = (key) => {
+          try {
+            return localStorage.getItem(key);
+          } catch {
+            return null;
+          }
+        };
+
+        // The language of the wrong address counts first, then the choice of the visitor, then the browser.
+        const versionOf = (code) => {
+          const [language, ...rest] = code.toLowerCase().split('-');
+          const region = rest.at(-1) ?? '';
+          if (language === 'es') return region === '' || region === 'es' ? 'es' : 'es-419';
+          if (language === 'pt') return region === '' || region === 'br' ? 'pt-BR' : 'pt-PT';
+          if (language === 'zh') return rest.includes('hant') || (!rest.includes('hans') && ['tw', 'hk', 'mo'].includes(region)) ? 'zh-Hant' : 'zh-Hans';
+          return language === 'iw' ? 'he' : language;
+        };
+        const wanted = [location.pathname.slice(base.length).split('/')[0], read('language'), ...navigator.languages.map(versionOf)];
+        const code = wanted.find((language) => sections.some((section) => section.lang === language)) ?? 'en';
+        for (const section of sections) section.hidden = section.lang !== code;
+        document.documentElement.lang = code;
+        document.documentElement.dir = sections.find((section) => section.lang === code).dir;
+        document.title = sections.find((section) => section.lang === code).dataset.title;
+
+        const theme = read('theme');
+        if (theme) document.documentElement.dataset.theme = theme;
+      }
+    </script>
+  </body>
+</html>

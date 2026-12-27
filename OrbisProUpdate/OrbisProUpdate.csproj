@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Compiled to machine code, because the PCs with older versions do not have the current .NET yet. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishAot>true</PublishAot>
+    <OptimizationPreference>Size</OptimizationPreference>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <EventSourceSupport>false</EventSourceSupport>
+    <DebuggerSupport>false</DebuggerSupport>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>OrbisPro.Updater</RootNamespace>
+    <AssemblyName>OrbisProUpdate</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\OrbisPro\OrbisProIcon.ico</ApplicationIcon>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Version>0.5.0</Version>
+    <AssemblyVersion>0.5.0.0</AssemblyVersion>
+    <FileVersion>0.5.0.0</FileVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Title>OrbisPro Update</Title>
+    <Product>OrbisPro</Product>
+    <Authors>SvenGDK</Authors>
+    <Company>SvenGDK</Company>
+    <Copyright>SvenGDK</Copyright>
+    <Description>Installs the newest version of OrbisPro.</Description>
+    <PackageProjectUrl>https://github.com/SvenGDK/OrbisPro</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/SvenGDK/OrbisPro.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <!-- OrbisPro uses the same code for the updates that it installs itself. -->
+  <ItemGroup>
+    <Compile Include="..\OrbisPro\Updates\*.cs" LinkBase="Updates" />
+    <Compile Include="..\OrbisPro\Localization\LanguageCodes.cs;..\OrbisPro\Localization\MixedText.cs" LinkBase="Localization" />
+    <EmbeddedResource Include="Texts\*.txt" LogicalName="%(Filename).txt" />
+  </ItemGroup>
+
+  <!-- The program does not contain the folder on the PC that compiled it. -->
+  <ItemGroup>
+    <LinkerArg Include="/PDBALTPATH:%25_PDB%25" />
+  </ItemGroup>
+
+</Project>

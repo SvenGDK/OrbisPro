@@ -1,0 +1,82 @@
+---
+import type { Links } from '../lib/links.ts';
+import { texts, type Language } from '../i18n/index.ts';
+import { issues, repository } from '../site.ts';
+import Logo from './Logo.astro';
+
+interface Props {
+  language: Language;
+  links: Links;
+}
+
+const { language, links } = Astro.props;
+const { site, guide } = texts(language);
+
+const columns = [
+  {
+    title: site.footerTry,
+    items: [
+      { text: site.download, href: links.to('download/') },
+      { text: guide.topics.installation.title, href: links.to('guide/installation/') },
+      { text: site.features, href: links.to('features/') },
+      { text: site.consoles, href: links.to('consoles/') },
+    ],
+  },
+  {
+    title: site.footerHelp,
+    items: [
+      { text: site.guide, href: links.to('guide/') },
+      { text: site.faq, href: links.to('faq/') },
+      { text: guide.topics.troubleshooting.title, href: links.to('guide/troubleshooting/') },
+      { text: site.report, href: issues },
+    ],
+  },
+  {
+    title: site.footerProject,
+    items: [
+      { text: site.changelog, href: links.to('changelog/') },
+      { text: site.source, href: repository },
+      { text: site.credits, href: links.to('credits/') },
+      { text: site.privacy, href: links.to('privacy/') },
+    ],
+  },
+];
+---
+
+<footer class="site-footer">
+  <div class="footer-columns">
+    <a class="logo" href={links.to('')} aria-label={site.home}><Logo /></a>
+    {
+      columns.map(({ title, items }) => (
+        <div>
+          <h2>{title}</h2>
+          <ul>
+            {items.map(({ text, href }) => (
+              <li>
+                <a href={href} class:list={{ external: href.startsWith('https:') }} rel={href.startsWith('https:') ? 'noopener' : undefined}>{text}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+    <div class="footer-languages">
+      <h2>{site.languages}</h2>
+      <ul>
+        {
+          links.versions.map(({ code, href }) => (
+            <li>
+              <a href={href} hreflang={code} lang={code} data-language={code}>
+                {texts(code).language.name}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+  <div class="footer-note">
+    <p>{site.noGames}</p>
+    <p>{site.trademarks}</p>
+  </div>
+</footer>

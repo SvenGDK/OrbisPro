@@ -1,0 +1,24 @@
+---
+import { texts, type Language } from '../i18n/index.ts';
+import Icon from './Icon.astro';
+
+/** Full window for enlarged pictures, see scripts/viewer.ts. */
+interface Props {
+  language: Language;
+}
+
+const { home, guide } = texts(Astro.props.language);
+---
+
+<dialog class="viewer" aria-label={home.screens.label}>
+  <div class="viewer-picture"></div>
+  <div class="viewer-bar">
+    <p></p>
+    <button class="round" type="button" data-previous aria-label={guide.previous}><Icon name="left" /></button>
+    <button class="round" type="button" data-next aria-label={guide.next}><Icon name="right" /></button>
+    <button class="round" type="button" data-close aria-label={home.screens.close} autofocus><Icon name="close" /></button>
+  </div>
+</dialog>
+<script>
+  import '../scripts/viewer.ts';
+</script>

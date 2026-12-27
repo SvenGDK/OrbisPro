@@ -1,0 +1,46 @@
+<s:OrbisPage x:Class="OrbisPro.Multimedia.GalleryPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             xmlns:l="clr-namespace:OrbisPro.Localization"
+             x:ClassModifier="internal">
+    <c:PageFrame Title="{l:Text App.Gallery}" Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}">
+        <Grid>
+            <TextBlock x:Name="CountText" Style="{StaticResource SmallText}" FontSize="28" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,-72,101,0" />
+            <Grid Margin="70,14,60,6">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="190" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <c:OrbisList x:Name="Tabs" IsActive="False" ItemClicked="OnTabClicked" Activated="OnTabsActivated">
+                    <c:OrbisList.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Height="150" Background="Transparent">
+                                <Image Source="{Binding Picture}" Width="84" Height="84" Margin="0,12,0,4" />
+                                <TextBlock Style="{StaticResource Text}" FontSize="24" Text="{Binding Text}" TextAlignment="Center" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </c:OrbisList.ItemTemplate>
+                </c:OrbisList>
+                <c:OrbisList x:Name="Tiles" Grid.Column="1" Margin="22,0,0,0" SelectionMargin="5" ItemClicked="OnTileClicked" Activated="OnTilesActivated">
+                    <c:OrbisList.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <c:TilePanel TileWidth="394" TileHeight="262" />
+                        </ItemsPanelTemplate>
+                    </c:OrbisList.ItemsPanel>
+                    <c:OrbisList.ItemTemplate>
+                        <DataTemplate>
+                            <Grid Margin="8" Background="{StaticResource PanelLightBrush}">
+                                <Image Source="{Binding Picture}" Margin="4,4,4,42" RenderOptions.BitmapScalingMode="HighQuality" />
+                                <TextBlock Style="{StaticResource Text}" FontSize="22" Text="{Binding Name}" TextAlignment="Center" VerticalAlignment="Bottom" Margin="10,0,10,8" />
+                            </Grid>
+                        </DataTemplate>
+                    </c:OrbisList.ItemTemplate>
+                </c:OrbisList>
+                <TextBlock x:Name="Message" Grid.Column="1" Style="{StaticResource HeadingText}" FontSize="36" VerticalAlignment="Center" Margin="80,0" />
+                <c:Spinner x:Name="Waiting" Grid.Column="1" Width="90" Height="90" Visibility="Collapsed" />
+            </Grid>
+        </Grid>
+    </c:PageFrame>
+</s:OrbisPage>

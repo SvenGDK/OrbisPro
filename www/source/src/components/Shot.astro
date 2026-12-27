@@ -1,0 +1,30 @@
+---
+import type { ImageMetadata } from 'astro';
+import { createPicture, type PictureOptions } from '../lib/pictures.ts';
+
+/** Picture in all sizes. The browser loads the smallest file that is sharp on its display, and a JPEG when it does not know AVIF. */
+interface Props extends PictureOptions {
+  image: ImageMetadata;
+  alt: string;
+  /** Width on the page, as in the attribute "sizes". */
+  sizes: string;
+  /** True for pictures that are visible at once. */
+  eager?: boolean;
+  class?: string;
+}
+
+const { image, alt, sizes, eager = false, class: className, ...options } = Astro.props;
+const picture = await createPicture(image, options);
+---
+
+<picture class={className}>
+  <source type="image/avif" srcset={picture.sources} sizes={sizes} />
+  <img
+    src={picture.fallback}
+    width={picture.width}
+    height={picture.height}
+    alt={alt}
+    loading={eager ? 'eager' : 'lazy'}
+    decoding="async"
+  />
+</picture>

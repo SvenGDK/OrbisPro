@@ -1,0 +1,7 @@
+* text=auto eol=lf linguist-documentation
+*.html linguist-generated
+assets/** linguist-generated
+search.json linguist-generated
+sitemap.xml linguist-generated
+sw.js linguist-generated
+source/published.json linguist-generated

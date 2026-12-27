@@ -1,0 +1,36 @@
+---
+import { logo } from '../lib/logo.ts';
+
+/** The logo in the color of the text, or with its own colors. */
+interface Props {
+  colored?: boolean;
+}
+
+const { colored = false } = Astro.props;
+const { frame } = logo;
+const paint = colored ? 'url(#logo-colors)' : 'currentColor';
+---
+
+<svg viewBox="16 134 476 240" aria-hidden="true">
+  {
+    colored && (
+      <linearGradient id="logo-colors" x1="0" y1="138" x2="0" y2="370" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#0b4fc4" />
+        <stop offset=".22" stop-color="#4b53b9" />
+        <stop offset=".48" stop-color="#7c54ac" />
+        <stop offset=".7" stop-color="#a150a0" />
+        <stop offset="1" stop-color="#ce4190" />
+      </linearGradient>
+    )
+  }
+  <path fill={paint} d={logo.orbis + logo.pro}></path>
+  <rect
+    x={frame.x}
+    y={frame.y}
+    width={frame.width}
+    height={frame.height}
+    rx={frame.radius}
+    fill="none"
+    stroke={paint}
+    stroke-width={frame.line}></rect>
+</svg>

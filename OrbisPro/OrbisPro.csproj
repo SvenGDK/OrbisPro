@@ -1,0 +1,113 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>OrbisPro</RootNamespace>
+    <AssemblyName>OrbisPro</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>OrbisProIcon.ico</ApplicationIcon>
+    <NeutralLanguage>en</NeutralLanguage>
+    <SatelliteResourceLanguages>en;de;es;es-419;fr;it;nl;pl;pt-BR;pt-PT;tr;ru;he;ar;ja;ko;zh-Hans;zh-Hant</SatelliteResourceLanguages>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- Leaves out the documentation files of the packages. -->
+    <AllowedReferenceRelatedFileExtensions>.pdb</AllowedReferenceRelatedFileExtensions>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Version>0.5.0</Version>
+    <AssemblyVersion>0.5.0.0</AssemblyVersion>
+    <FileVersion>0.5.0.0</FileVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Title>OrbisPro</Title>
+    <Product>OrbisPro</Product>
+    <Authors>SvenGDK</Authors>
+    <Company>SvenGDK</Company>
+    <Copyright>SvenGDK</Copyright>
+    <Description>Media center and game launcher for Windows in the style of PS4's UI.</Description>
+    <PackageProjectUrl>https://github.com/SvenGDK/OrbisPro</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/SvenGDK/OrbisPro.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <!-- Log files show the names of the source files without the folder on the PC that compiled them. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <PathMap>$(MSBuildProjectDirectory)=OrbisPro</PathMap>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Icons\**\*.png" />
+    <!-- The excluded sounds belong to no sound pack. -->
+    <EmbeddedResource Include="Resources\*.wav" Exclude="Resources\ps4_home.wav;Resources\ps4_trophy_offline.wav;Resources\ps5_boot.wav" LogicalName="Sounds.%(Filename).wav" />
+    <EmbeddedResource Include="Settings\Definitions\*.json" LogicalName="Settings.%(Filename).json" />
+    <EmbeddedResource Include="Typing\*.txt" LogicalName="Typing.%(Filename).txt" />
+    <Resource Include="OrbisProIcon.ico" />
+    <None Include="Licenses\*.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="LibVLCSharp.WPF" Version="3.10.2" />
+    <PackageReference Include="ManagedNativeWifi" Version="3.2.0" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4443.33" />
+    <PackageReference Include="NAudio.Wasapi" Version="3.4.0" />
+    <PackageReference Include="ppy.SDL3-CS" Version="2026.1217.0" />
+    <PackageReference Include="SharpCompress" Version="0.50.12" />
+    <PackageReference Include="System.Management" Version="11.0.1" />
+    <PackageReference Include="VideoLAN.LibVLC.Windows" Version="3.0.24" />
+  </ItemGroup>
+
+  <!-- Only the x64 build of VLC is needed -->
+  <PropertyGroup>
+    <VlcWindowsX86Enabled>false</VlcWindowsX86Enabled>
+    <VlcWindowsArm64Enabled>false</VlcWindowsArm64Enabled>
+  </PropertyGroup>
+
+  <!--
+    OrbisPro only plays files from the PC. The parts of VLC for streams, for creating files and for formats that
+    OrbisPro does not open stay out, which halves its size.
+  -->
+  <ItemGroup>
+    <VlcWindowsX64IncludeFiles Include="libvlc.dll;libvlccore.dll;hrtfs\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\access\libattachment_plugin.dll;plugins\access\libfilesystem_plugin.dll" />
+    <VlcWindowsX64IncludeFiles Include="plugins\audio_filter\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\audio_mixer\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\audio_output\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\codec\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\d3d11\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\d3d9\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\demux\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\meta_engine\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\misc\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\packetizer\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\spu\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\stream_extractor\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\stream_filter\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\text_renderer\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\video_chroma\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\video_filter\%2A%2A" />
+    <VlcWindowsX64IncludeFiles Include="plugins\video_output\%2A%2A" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\codec\libaom_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\codec\libfluidsynth_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\codec\libqsv_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\codec\libx26410b_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\demux\libadaptive_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\demux\libgme_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\demux\libmod_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\misc\libgnutls_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\spu\libremoteosd_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\video_output\libcaca_plugin.dll" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LibOrbisPkg\LibOrbisPkg.csproj" />
+  </ItemGroup>
+
+</Project>

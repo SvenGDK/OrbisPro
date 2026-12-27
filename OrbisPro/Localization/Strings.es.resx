@@ -1,0 +1,1626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddGames.Found" xml:space="preserve">
+    <value>Juegos encontrados: {0}</value>
+  </data>
+  <data name="AddGames.Reading" xml:space="preserve">
+    <value>Leyendo juego {0} de {1}</value>
+  </data>
+  <data name="AddGames.Result" xml:space="preserve">
+    <value>Juegos añadidos a la biblioteca: {0} de {1}</value>
+  </data>
+  <data name="App.FileBrowser" xml:space="preserve">
+    <value>Explorador de archivos</value>
+  </data>
+  <data name="App.Gallery" xml:space="preserve">
+    <value>Galería</value>
+  </data>
+  <data name="App.Library" xml:space="preserve">
+    <value>Biblioteca</value>
+  </data>
+  <data name="App.Settings" xml:space="preserve">
+    <value>Ajustes</value>
+  </data>
+  <data name="App.Update" xml:space="preserve">
+    <value>Actualizar OrbisPro</value>
+  </data>
+  <data name="App.WebBrowser" xml:space="preserve">
+    <value>Navegador web</value>
+  </data>
+  <data name="Bluetooth.ComparePin" xml:space="preserve">
+    <value>¿El dispositivo muestra el número {0}?</value>
+  </data>
+  <data name="Bluetooth.ConnectFailed" xml:space="preserve">
+    <value>No se ha podido conectar el dispositivo. Enciéndelo o, si es un mando, pulsa el botón PS o Xbox.</value>
+  </data>
+  <data name="Bluetooth.Connected" xml:space="preserve">
+    <value>Conectado</value>
+  </data>
+  <data name="Bluetooth.DisconnectFailed" xml:space="preserve">
+    <value>No se ha podido desconectar el dispositivo.</value>
+  </data>
+  <data name="Bluetooth.EnterPin" xml:space="preserve">
+    <value>PIN para {0}</value>
+  </data>
+  <data name="Bluetooth.New" xml:space="preserve">
+    <value>Dispositivo nuevo</value>
+  </data>
+  <data name="Bluetooth.NoAdapter" xml:space="preserve">
+    <value>Este PC no tiene adaptador Bluetooth.</value>
+  </data>
+  <data name="Bluetooth.NoDevices" xml:space="preserve">
+    <value>No se han encontrado dispositivos. Activa el modo de emparejamiento en tu dispositivo.</value>
+  </data>
+  <data name="Bluetooth.Off" xml:space="preserve">
+    <value>El Bluetooth está desactivado.</value>
+  </data>
+  <data name="Bluetooth.Pair" xml:space="preserve">
+    <value>Emparejar</value>
+  </data>
+  <data name="Bluetooth.Paired" xml:space="preserve">
+    <value>Emparejado</value>
+  </data>
+  <data name="Bluetooth.PairingBusy" xml:space="preserve">
+    <value>Windows sigue ocupado con este dispositivo. Desactiva el Bluetooth, vuelve a activarlo e inténtalo de nuevo.</value>
+  </data>
+  <data name="Bluetooth.PairingFailed" xml:space="preserve">
+    <value>No se ha podido emparejar el dispositivo. Acércalo al PC e inténtalo de nuevo.</value>
+  </data>
+  <data name="Bluetooth.RadioFailed" xml:space="preserve">
+    <value>Windows no ha permitido que OrbisPro active o desactive el Bluetooth.</value>
+  </data>
+  <data name="Bluetooth.Remove" xml:space="preserve">
+    <value>Quitar dispositivo</value>
+  </data>
+  <data name="Bluetooth.RemoveFailed" xml:space="preserve">
+    <value>No se ha podido quitar el dispositivo.</value>
+  </data>
+  <data name="Bluetooth.RemoveText" xml:space="preserve">
+    <value>¿Quitar {0}? Para volver a usar el dispositivo, tendrás que emparejarlo de nuevo.</value>
+  </data>
+  <data name="Bluetooth.TypePin" xml:space="preserve">
+    <value>Introduce este PIN en el dispositivo y confírmalo allí: {0}</value>
+  </data>
+  <data name="Browser.Address" xml:space="preserve">
+    <value>Dirección o búsqueda</value>
+  </data>
+  <data name="Browser.Click" xml:space="preserve">
+    <value>Hacer clic</value>
+  </data>
+  <data name="Browser.Close" xml:space="preserve">
+    <value>Cerrar navegador</value>
+  </data>
+  <data name="Browser.DownloadFailed" xml:space="preserve">
+    <value>La descarga ha fallado</value>
+  </data>
+  <data name="Browser.DownloadStarted" xml:space="preserve">
+    <value>Descarga iniciada</value>
+  </data>
+  <data name="Browser.Forward" xml:space="preserve">
+    <value>Avanzar</value>
+  </data>
+  <data name="Browser.Reload" xml:space="preserve">
+    <value>Recargar</value>
+  </data>
+  <data name="Browser.RuntimeMissing" xml:space="preserve">
+    <value>El navegador web necesita WebView2 Runtime de Microsoft. Puedes descargarlo aquí:
+{0}</value>
+  </data>
+  <data name="Browser.SetStartPage" xml:space="preserve">
+    <value>Usar como página de inicio</value>
+  </data>
+  <data name="Browser.StartPage" xml:space="preserve">
+    <value>Página de inicio</value>
+  </data>
+  <data name="Browser.Type" xml:space="preserve">
+    <value>Introducir texto</value>
+  </data>
+  <data name="Browser.ZoomIn" xml:space="preserve">
+    <value>Ampliar</value>
+  </data>
+  <data name="Browser.ZoomOut" xml:space="preserve">
+    <value>Reducir</value>
+  </data>
+  <data name="Button.Circle" xml:space="preserve">
+    <value>Círculo</value>
+  </data>
+  <data name="Button.Cross" xml:space="preserve">
+    <value>Equis</value>
+  </data>
+  <data name="Button.Down" xml:space="preserve">
+    <value>Abajo</value>
+  </data>
+  <data name="Button.Left" xml:space="preserve">
+    <value>Izquierda</value>
+  </data>
+  <data name="Button.Right" xml:space="preserve">
+    <value>Derecha</value>
+  </data>
+  <data name="Button.Square" xml:space="preserve">
+    <value>Cuadrado</value>
+  </data>
+  <data name="Button.TouchPad" xml:space="preserve">
+    <value>Panel táctil</value>
+  </data>
+  <data name="Button.Triangle" xml:space="preserve">
+    <value>Triángulo</value>
+  </data>
+  <data name="Button.Up" xml:space="preserve">
+    <value>Arriba</value>
+  </data>
+  <data name="Choice.Auto" xml:space="preserve">
+    <value>Automático</value>
+  </data>
+  <data name="Choice.AutoScaling" xml:space="preserve">
+    <value>Rellenar la pantalla</value>
+  </data>
+  <data name="Choice.BlueBokehDust" xml:space="preserve">
+    <value>Polvo bokeh azul</value>
+  </data>
+  <data name="Choice.BlueBubbles" xml:space="preserve">
+    <value>Burbujas azules</value>
+  </data>
+  <data name="Choice.Boots" xml:space="preserve">
+    <value>solo arranca</value>
+  </data>
+  <data name="Choice.Custom" xml:space="preserve">
+    <value>Fondo personalizado</value>
+  </data>
+  <data name="Choice.GoldenDust" xml:space="preserve">
+    <value>Polvo dorado</value>
+  </data>
+  <data name="Choice.Ingame" xml:space="preserve">
+    <value>arranca, pero no se puede completar</value>
+  </data>
+  <data name="Choice.Menus" xml:space="preserve">
+    <value>solo llega al menú</value>
+  </data>
+  <data name="Choice.None" xml:space="preserve">
+    <value>Ninguno (negro)</value>
+  </data>
+  <data name="Choice.Nothing" xml:space="preserve">
+    <value>no arranca</value>
+  </data>
+  <data name="Choice.Off" xml:space="preserve">
+    <value>Desactivado</value>
+  </data>
+  <data name="Choice.OrangeRedGradientWaves" xml:space="preserve">
+    <value>Ondas naranjas y rojas</value>
+  </data>
+  <data name="Choice.PS2Dots" xml:space="preserve">
+    <value>Puntos de PS2</value>
+  </data>
+  <data name="Choice.Playable" xml:space="preserve">
+    <value>jugable</value>
+  </data>
+  <data name="Choice.Reached" xml:space="preserve">
+    <value>entra en el juego</value>
+  </data>
+  <data name="Copy.Entries" xml:space="preserve">
+    <value>{0} elementos</value>
+  </data>
+  <data name="Copy.Exists" xml:space="preserve">
+    <value>{0} ya existe</value>
+  </data>
+  <data name="Copy.FromTo" xml:space="preserve">
+    <value>Origen: {0}
+Destino: {1}</value>
+  </data>
+  <data name="Copy.IntoItself" xml:space="preserve">
+    <value>La carpeta «{0}» no se puede copiar dentro de sí misma.</value>
+  </data>
+  <data name="Copy.KeepBoth" xml:space="preserve">
+    <value>Conservar ambos</value>
+  </data>
+  <data name="Copy.Replace" xml:space="preserve">
+    <value>Reemplazar</value>
+  </data>
+  <data name="Copy.Title" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Customize.Finish" xml:space="preserve">
+    <value>Finalizar configuración</value>
+  </data>
+  <data name="Customize.Title" xml:space="preserve">
+    <value>Personalizar OrbisPro</value>
+  </data>
+  <data name="Disc.Copy" xml:space="preserve">
+    <value>Copiar disco</value>
+  </data>
+  <data name="Disc.CopyText" xml:space="preserve">
+    <value>El emulador de {0} no puede leer este disco directamente desde la unidad. OrbisPro lo copia primero en tu PC y añade el juego a la biblioteca. Después ya no necesitas el disco.
+
+Carpeta: {1}</value>
+  </data>
+  <data name="Disc.CopyTitle" xml:space="preserve">
+    <value>Copiar disco</value>
+  </data>
+  <data name="Disc.Eject" xml:space="preserve">
+    <value>Expulsar disco</value>
+  </data>
+  <data name="Disc.EjectFailed" xml:space="preserve">
+    <value>El disco de la unidad {0} está en uso y no se puede expulsar.</value>
+  </data>
+  <data name="Disc.Inserted" xml:space="preserve">
+    <value>Disco en la unidad {0}</value>
+  </data>
+  <data name="Disc.NotReadable" xml:space="preserve">
+    <value>No se puede leer el disco de la unidad {0}.</value>
+  </data>
+  <data name="Disc.NotSupported" xml:space="preserve">
+    <value>Ningún emulador puede leer discos originales de esta consola en una unidad de PC: {0}
+
+Usa una imagen de disco en su lugar.</value>
+  </data>
+  <data name="Disc.Unknown" xml:space="preserve">
+    <value>No se ha encontrado ningún juego compatible</value>
+  </data>
+  <data name="Downloads.Empty" xml:space="preserve">
+    <value>No hay descargas.</value>
+  </data>
+  <data name="Downloads.Remove" xml:space="preserve">
+    <value>Cancelar y quitar</value>
+  </data>
+  <data name="Downloads.Title" xml:space="preserve">
+    <value>Descargas</value>
+  </data>
+  <data name="Drive.Ready" xml:space="preserve">
+    <value>Lista para usar</value>
+  </data>
+  <data name="Drive.Removed" xml:space="preserve">
+    <value>Desconectada</value>
+  </data>
+  <data name="Drive.Usb" xml:space="preserve">
+    <value>Unidad {0}</value>
+  </data>
+  <data name="Drives.Space" xml:space="preserve">
+    <value>{0} disponibles de {1}</value>
+  </data>
+  <data name="Drives.Text" xml:space="preserve">
+    <value>Selecciona las unidades en las que OrbisPro buscará juegos.</value>
+  </data>
+  <data name="Drives.Title" xml:space="preserve">
+    <value>Unidades</value>
+  </data>
+  <data name="Emulators.GitHubLimit" xml:space="preserve">
+    <value>GitHub solo responde a 60 solicitudes por hora. Inténtalo de nuevo más tarde.</value>
+  </data>
+  <data name="Emulators.InUse" xml:space="preserve">
+    <value>{0} sigue en ejecución. Cierra el emulador e inténtalo de nuevo.</value>
+  </data>
+  <data name="Emulators.InstallNewest" xml:space="preserve">
+    <value>Instalar la última versión</value>
+  </data>
+  <data name="Emulators.InstallText" xml:space="preserve">
+    <value>OrbisPro descarga la última versión desde la fuente oficial y la instala. Sitio web del emulador: {0}</value>
+  </data>
+  <data name="Emulators.Installing" xml:space="preserve">
+    <value>Instalar emulador</value>
+  </data>
+  <data name="Emulators.KeepText" xml:space="preserve">
+    <value>Se conservan los ajustes, las partidas guardadas y los archivos de BIOS.</value>
+  </data>
+  <data name="Emulators.Missing" xml:space="preserve">
+    <value>{0} no está instalado.</value>
+  </data>
+  <data name="Emulators.NoBios" xml:space="preserve">
+    <value>Falta la BIOS</value>
+  </data>
+  <data name="Emulators.NoDownload" xml:space="preserve">
+    <value>No se ha encontrado la última versión. Descarga el emulador desde su sitio web: {0}</value>
+  </data>
+  <data name="Emulators.NoFirmware" xml:space="preserve">
+    <value>Falta el software del sistema</value>
+  </data>
+  <data name="Emulators.NoFonts" xml:space="preserve">
+    <value>Falta el paquete de fuentes</value>
+  </data>
+  <data name="Emulators.NoUpdates" xml:space="preserve">
+    <value>Todos los emuladores están actualizados.</value>
+  </data>
+  <data name="Emulators.NoVisualCpp" xml:space="preserve">
+    <value>Falta Visual C++</value>
+  </data>
+  <data name="Emulators.NoteMednafen" xml:space="preserve">
+    <value>La versión 0.9 pasa a ser la versión 1. Tus ajustes de Mednafen se restablecen. OrbisPro copia los discos de PC Engine en el PC antes de iniciarlos.</value>
+  </data>
+  <data name="Emulators.NotePcsx2" xml:space="preserve">
+    <value>La versión 1.6 pasa a ser la versión 2. Las Memory Cards se conservan, pero tus ajustes de PCSX2 se restablecen y los guardados rápidos de la versión 1.6 dejan de funcionar.</value>
+  </data>
+  <data name="Emulators.NoteXenia" xml:space="preserve">
+    <value>La versión más reciente es Xenia Canary. Tiene sus propios ajustes y partidas guardadas. Los de la versión antigua se quedan en su carpeta.</value>
+  </data>
+  <data name="Emulators.Ready" xml:space="preserve">
+    <value>Listo</value>
+  </data>
+  <data name="Emulators.ReadyText" xml:space="preserve">
+    <value>{0} está listo.
+
+Archivos compatibles: {1}</value>
+  </data>
+  <data name="Emulators.ReadyVersion" xml:space="preserve">
+    <value>Listo, versión {0}</value>
+  </data>
+  <data name="Emulators.Search" xml:space="preserve">
+    <value>Buscar actualizaciones</value>
+  </data>
+  <data name="Emulators.SearchFailed" xml:space="preserve">
+    <value>No se ha encontrado la última versión de estos emuladores:
+
+{0}</value>
+  </data>
+  <data name="Emulators.Searching" xml:space="preserve">
+    <value>Buscando la última versión</value>
+  </data>
+  <data name="Emulators.Setup" xml:space="preserve">
+    <value>Configurar</value>
+  </data>
+  <data name="Emulators.Unpacking" xml:space="preserve">
+    <value>Descomprimiendo {0}</value>
+  </data>
+  <data name="Emulators.Update" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="Emulators.UpdateAll" xml:space="preserve">
+    <value>Instalar todas las actualizaciones ({0})</value>
+  </data>
+  <data name="Emulators.UpdateAvailable" xml:space="preserve">
+    <value>Actualización disponible: {0}</value>
+  </data>
+  <data name="Emulators.UpdateTo" xml:space="preserve">
+    <value>Actualizar a {0}</value>
+  </data>
+  <data name="Emulators.UpdatesFound" xml:space="preserve">
+    <value>Actualizaciones encontradas: {0}</value>
+  </data>
+  <data name="Emulators.WrongFile" xml:space="preserve">
+    <value>El archivo descargado {0} no contiene el emulador.</value>
+  </data>
+  <data name="Error.Fatal" xml:space="preserve">
+    <value>OrbisPro tiene que cerrarse debido a un error.
+
+{0}
+
+Detalles: {1}</value>
+  </data>
+  <data name="Error.Text" xml:space="preserve">
+    <value>{0}
+
+OrbisPro sigue funcionando. Los detalles están en este archivo:
+{1}</value>
+  </data>
+  <data name="Error.Title" xml:space="preserve">
+    <value>Se ha producido un error</value>
+  </data>
+  <data name="Explorer.AddApp" xml:space="preserve">
+    <value>Añadir a las aplicaciones</value>
+  </data>
+  <data name="Explorer.AddFolder" xml:space="preserve">
+    <value>Añadir todos los juegos de esta carpeta</value>
+  </data>
+  <data name="Explorer.AddGame" xml:space="preserve">
+    <value>Añadir a la biblioteca</value>
+  </data>
+  <data name="Explorer.Added" xml:space="preserve">
+    <value>Se ha añadido a la biblioteca</value>
+  </data>
+  <data name="Explorer.AlreadyAdded" xml:space="preserve">
+    <value>Ya está en la biblioteca</value>
+  </data>
+  <data name="Explorer.ClearClipboard" xml:space="preserve">
+    <value>Vaciar lista de copia</value>
+  </data>
+  <data name="Explorer.Copy" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Explorer.DeleteText" xml:space="preserve">
+    <value>¿Mover esto a la Papelera de reciclaje?
+
+{0}</value>
+  </data>
+  <data name="Explorer.Empty" xml:space="preserve">
+    <value>Esta carpeta está vacía.</value>
+  </data>
+  <data name="Explorer.Move" xml:space="preserve">
+    <value>Mover</value>
+  </data>
+  <data name="Explorer.NewFolder" xml:space="preserve">
+    <value>Nueva carpeta</value>
+  </data>
+  <data name="Explorer.NoAccess" xml:space="preserve">
+    <value>Windows no permite el acceso a esta carpeta.</value>
+  </data>
+  <data name="Explorer.NoEmulator" xml:space="preserve">
+    <value>Ningún emulador instalado puede abrir este archivo.</value>
+  </data>
+  <data name="Explorer.NotReady" xml:space="preserve">
+    <value>La unidad no está lista.</value>
+  </data>
+  <data name="Explorer.OpenFolder" xml:space="preserve">
+    <value>Abrir carpeta</value>
+  </data>
+  <data name="Explorer.OpenInWindows" xml:space="preserve">
+    <value>Abrir en Windows</value>
+  </data>
+  <data name="Explorer.Paste" xml:space="preserve">
+    <value>Pegar</value>
+  </data>
+  <data name="Explorer.PickThis" xml:space="preserve">
+    <value>Usar esta carpeta</value>
+  </data>
+  <data name="Explorer.Play" xml:space="preserve">
+    <value>Reproducir</value>
+  </data>
+  <data name="Explorer.ReadyToCopy" xml:space="preserve">
+    <value>Abre la carpeta de destino y elige «Pegar». Seleccionados: {0}</value>
+  </data>
+  <data name="Explorer.ReadyToMove" xml:space="preserve">
+    <value>Abre la carpeta de destino y elige «Pegar» para mover. Seleccionados: {0}</value>
+  </data>
+  <data name="Explorer.ShowPicture" xml:space="preserve">
+    <value>Ver imagen</value>
+  </data>
+  <data name="Explorer.StartWith" xml:space="preserve">
+    <value>Iniciar con</value>
+  </data>
+  <data name="Explorer.UnknownType" xml:space="preserve">
+    <value>OrbisPro no puede abrir archivos de este tipo. Puedes abrir el archivo en Windows desde el menú de opciones.</value>
+  </data>
+  <data name="Firmware.Download" xml:space="preserve">
+    <value>Descargar software del sistema</value>
+  </data>
+  <data name="Firmware.DownloadFirst" xml:space="preserve">
+    <value>Descarga primero el archivo.</value>
+  </data>
+  <data name="Firmware.DownloadFonts" xml:space="preserve">
+    <value>Descargar paquete de fuentes</value>
+  </data>
+  <data name="Firmware.DownloadText" xml:space="preserve">
+    <value>Descarga la última versión desde el servidor oficial de PlayStation.</value>
+  </data>
+  <data name="Firmware.Downloaded" xml:space="preserve">
+    <value>Descargado</value>
+  </data>
+  <data name="Firmware.Failed" xml:space="preserve">
+    <value>No se ha podido instalar el archivo. Descárgalo de nuevo.</value>
+  </data>
+  <data name="Firmware.Fonts" xml:space="preserve">
+    <value>Paquete de fuentes de PS Vita</value>
+  </data>
+  <data name="Firmware.Games" xml:space="preserve">
+    <value>Seleccionar juegos</value>
+  </data>
+  <data name="Firmware.GamesText" xml:space="preserve">
+    <value>Copia tus juegos en la carpeta {0} y añádelos a la biblioteca.</value>
+  </data>
+  <data name="Firmware.Install" xml:space="preserve">
+    <value>Instalar software del sistema</value>
+  </data>
+  <data name="Firmware.InstallFonts" xml:space="preserve">
+    <value>Instalar paquete de fuentes</value>
+  </data>
+  <data name="Firmware.InstallInfo" xml:space="preserve">
+    <value>{0} instala el archivo descargado.</value>
+  </data>
+  <data name="Firmware.InstallNow" xml:space="preserve">
+    <value>Instalar</value>
+  </data>
+  <data name="Firmware.InstallText" xml:space="preserve">
+    <value>{0} se abre e instala el archivo. Confirma el mensaje con el ratón o el teclado y cierra {0} cuando termine la instalación.</value>
+  </data>
+  <data name="Firmware.Installed" xml:space="preserve">
+    <value>Instalado</value>
+  </data>
+  <data name="Firmware.ListFailed" xml:space="preserve">
+    <value>El servidor de PlayStation no responde.
+
+{0}</value>
+  </data>
+  <data name="Firmware.NotDownloaded" xml:space="preserve">
+    <value>No descargado</value>
+  </data>
+  <data name="Firmware.NotInstalled" xml:space="preserve">
+    <value>No instalado</value>
+  </data>
+  <data name="Firmware.OpensInfo" xml:space="preserve">
+    <value>{0} se abre e instala el archivo.</value>
+  </data>
+  <data name="Firmware.Requirements" xml:space="preserve">
+    <value>Requisitos</value>
+  </data>
+  <data name="Firmware.RequirementsPs3" xml:space="preserve">
+    <value>Procesador: 6 núcleos con 12 hilos o más, con AVX2
+Tarjeta gráfica: Vulkan 1.2, por ejemplo NVIDIA GTX 900, AMD Radeon RX 400 o posterior
+Memoria RAM: 8 GB en modo de doble canal, mejor 16 GB
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.RequirementsText" xml:space="preserve">
+    <value>Muestra lo que necesita tu PC.</value>
+  </data>
+  <data name="Firmware.RequirementsVita" xml:space="preserve">
+    <value>Procesador: 4 núcleos o más, con AVX
+Tarjeta gráfica: Vulkan 1.0 u OpenGL 4.4 con shader interlock
+Memoria RAM: 8 GB
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.Title" xml:space="preserve">
+    <value>Configurar {0}</value>
+  </data>
+  <data name="Folder.Add" xml:space="preserve">
+    <value>Añadir a una carpeta</value>
+  </data>
+  <data name="Folder.Added" xml:space="preserve">
+    <value>Se ha añadido a {0}</value>
+  </data>
+  <data name="Folder.Content" xml:space="preserve">
+    <value>Contenido</value>
+  </data>
+  <data name="Folder.Count" xml:space="preserve">
+    <value>Número de elementos</value>
+  </data>
+  <data name="Folder.Delete" xml:space="preserve">
+    <value>Eliminar carpeta</value>
+  </data>
+  <data name="Folder.DeleteText" xml:space="preserve">
+    <value>¿Eliminar la carpeta «{0}»? Sus juegos y aplicaciones volverán a la pantalla de inicio.</value>
+  </data>
+  <data name="Folder.Edit" xml:space="preserve">
+    <value>Editar carpeta</value>
+  </data>
+  <data name="Folder.Empty" xml:space="preserve">
+    <value>Selecciona al menos un juego o una aplicación.</value>
+  </data>
+  <data name="Folder.EnterName" xml:space="preserve">
+    <value>Introduce un nombre</value>
+  </data>
+  <data name="Folder.Exists" xml:space="preserve">
+    <value>Ya hay una carpeta con el nombre «{0}».</value>
+  </data>
+  <data name="Folder.Name" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Folder.New" xml:space="preserve">
+    <value>Nueva carpeta</value>
+  </data>
+  <data name="Folder.Select" xml:space="preserve">
+    <value>Seleccionar</value>
+  </data>
+  <data name="Folder.SelectTitle" xml:space="preserve">
+    <value>Seleccionar juegos y aplicaciones</value>
+  </data>
+  <data name="Folder.Selected" xml:space="preserve">
+    <value>Seleccionados: {0}</value>
+  </data>
+  <data name="Format.List" xml:space="preserve">
+    <value>{0}, {1}</value>
+  </data>
+  <data name="Format.Pair" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Gallery.NoPictures" xml:space="preserve">
+    <value>No hay imágenes en tu carpeta de imágenes.</value>
+  </data>
+  <data name="Gallery.NoVideos" xml:space="preserve">
+    <value>No hay vídeos en tu carpeta de vídeos.</value>
+  </data>
+  <data name="Gallery.Pictures" xml:space="preserve">
+    <value>Imágenes</value>
+  </data>
+  <data name="Gallery.Videos" xml:space="preserve">
+    <value>Vídeos</value>
+  </data>
+  <data name="Gamepad.Connected" xml:space="preserve">
+    <value>Mando {0} conectado</value>
+  </data>
+  <data name="Gamepad.Disconnected" xml:space="preserve">
+    <value>Mando {0} desconectado</value>
+  </data>
+  <data name="Gamepad.DriverMissing" xml:space="preserve">
+    <value>Necesita el controlador DsHidMini en Windows.</value>
+  </data>
+  <data name="Hint.Back" xml:space="preserve">
+    <value>Atrás</value>
+  </data>
+  <data name="Hint.Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Hint.Check" xml:space="preserve">
+    <value>Seleccionar</value>
+  </data>
+  <data name="Hint.CheckAll" xml:space="preserve">
+    <value>Seleccionar todo</value>
+  </data>
+  <data name="Hint.Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="Hint.Confirm" xml:space="preserve">
+    <value>Confirmar</value>
+  </data>
+  <data name="Hint.Continue" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="Hint.Delete" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="Hint.DeleteCharacter" xml:space="preserve">
+    <value>Borrar</value>
+  </data>
+  <data name="Hint.Done" xml:space="preserve">
+    <value>Listo</value>
+  </data>
+  <data name="Hint.Information" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="Hint.Ok" xml:space="preserve">
+    <value>Aceptar</value>
+  </data>
+  <data name="Hint.Open" xml:space="preserve">
+    <value>Abrir</value>
+  </data>
+  <data name="Hint.Options" xml:space="preserve">
+    <value>Opciones</value>
+  </data>
+  <data name="Hint.Remove" xml:space="preserve">
+    <value>Quitar</value>
+  </data>
+  <data name="Hint.Select" xml:space="preserve">
+    <value>Seleccionar</value>
+  </data>
+  <data name="Hint.Shift" xml:space="preserve">
+    <value>Mayús</value>
+  </data>
+  <data name="Hint.ShowPassword" xml:space="preserve">
+    <value>Mostrar contraseña</value>
+  </data>
+  <data name="Hint.Skip" xml:space="preserve">
+    <value>Omitir</value>
+  </data>
+  <data name="Hint.Space" xml:space="preserve">
+    <value>Espacio</value>
+  </data>
+  <data name="Hint.Start" xml:space="preserve">
+    <value>Iniciar</value>
+  </data>
+  <data name="Home.Continue" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="Home.Empty" xml:space="preserve">
+    <value>Tu pantalla de inicio está vacía. Pulsa Arriba y abre los ajustes para restaurar las aplicaciones de OrbisPro.</value>
+  </data>
+  <data name="Home.Functions" xml:space="preserve">
+    <value>Funciones</value>
+  </data>
+  <data name="Home.OpenApps" xml:space="preserve">
+    <value>Aplicaciones abiertas</value>
+  </data>
+  <data name="Home.OpenFolder" xml:space="preserve">
+    <value>Abrir carpeta</value>
+  </data>
+  <data name="Home.Power" xml:space="preserve">
+    <value>Alimentación</value>
+  </data>
+  <data name="Info.Application" xml:space="preserve">
+    <value>Aplicación</value>
+  </data>
+  <data name="Info.Compatibility" xml:space="preserve">
+    <value>Compatibilidad</value>
+  </data>
+  <data name="Info.Counting" xml:space="preserve">
+    <value>Calculando</value>
+  </data>
+  <data name="Info.Emulator" xml:space="preserve">
+    <value>Emulador</value>
+  </data>
+  <data name="Info.Folder" xml:space="preserve">
+    <value>Carpeta</value>
+  </data>
+  <data name="Info.FolderSize" xml:space="preserve">
+    <value>{0}, archivos: {1}</value>
+  </data>
+  <data name="Info.Game" xml:space="preserve">
+    <value>Juego</value>
+  </data>
+  <data name="Info.Location" xml:space="preserve">
+    <value>Ubicación</value>
+  </data>
+  <data name="Info.Missing" xml:space="preserve">
+    <value>El archivo ya no existe</value>
+  </data>
+  <data name="Info.Modified" xml:space="preserve">
+    <value>Modificado</value>
+  </data>
+  <data name="Info.Platform" xml:space="preserve">
+    <value>Plataforma</value>
+  </data>
+  <data name="Info.Publisher" xml:space="preserve">
+    <value>Editor</value>
+  </data>
+  <data name="Info.Size" xml:space="preserve">
+    <value>Tamaño</value>
+  </data>
+  <data name="Info.Status" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="Info.TitleId" xml:space="preserve">
+    <value>ID del título</value>
+  </data>
+  <data name="Info.Type" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="Info.Version" xml:space="preserve">
+    <value>Versión</value>
+  </data>
+  <data name="Item.AddToFolder" xml:space="preserve">
+    <value>Añadir a una carpeta</value>
+  </data>
+  <data name="Item.Close" xml:space="preserve">
+    <value>Cerrar aplicación</value>
+  </data>
+  <data name="Item.DeleteFilesText" xml:space="preserve">
+    <value>¿Mover los archivos de {0} a la Papelera de reciclaje?
+
+{1}</value>
+  </data>
+  <data name="Item.Emulator" xml:space="preserve">
+    <value>Elegir emulador</value>
+  </data>
+  <data name="Item.EmulatorAuto" xml:space="preserve">
+    <value>Automático ({0})</value>
+  </data>
+  <data name="Item.NoUninstaller" xml:space="preserve">
+    <value>Windows no tiene ningún desinstalador para {0}. Si quieres eliminar los archivos, usa el Explorador de archivos de OrbisPro:
+
+{1}</value>
+  </data>
+  <data name="Item.Remove" xml:space="preserve">
+    <value>Quitar de la biblioteca</value>
+  </data>
+  <data name="Item.RemoveFromFolder" xml:space="preserve">
+    <value>Quitar de la carpeta</value>
+  </data>
+  <data name="Item.RemoveText" xml:space="preserve">
+    <value>¿Quitar {0} de la biblioteca? Los archivos se conservan en tu PC.</value>
+  </data>
+  <data name="Item.StillRunning" xml:space="preserve">
+    <value>{0} está en ejecución. Cierra primero la aplicación.</value>
+  </data>
+  <data name="Item.Uninstall" xml:space="preserve">
+    <value>Desinstalar</value>
+  </data>
+  <data name="Item.UninstallText" xml:space="preserve">
+    <value>¿Iniciar el desinstalador de {0}?</value>
+  </data>
+  <data name="Library.AddFolder" xml:space="preserve">
+    <value>Añadir carpeta de copias</value>
+  </data>
+  <data name="Library.AllPlatforms" xml:space="preserve">
+    <value>Todas las plataformas</value>
+  </data>
+  <data name="Library.Backups" xml:space="preserve">
+    <value>Copias de juegos</value>
+  </data>
+  <data name="Library.Count" xml:space="preserve">
+    <value>Elementos: {0}</value>
+  </data>
+  <data name="Library.Empty" xml:space="preserve">
+    <value>Tu biblioteca está vacía. Abre las opciones para buscar juegos en este PC.</value>
+  </data>
+  <data name="Library.Filter" xml:space="preserve">
+    <value>Filtrar por plataforma</value>
+  </data>
+  <data name="Library.FindApps" xml:space="preserve">
+    <value>Buscar aplicaciones</value>
+  </data>
+  <data name="Library.FindGames" xml:space="preserve">
+    <value>Buscar juegos</value>
+  </data>
+  <data name="Library.Installed" xml:space="preserve">
+    <value>Biblioteca</value>
+  </data>
+  <data name="Library.ItemOptions" xml:space="preserve">
+    <value>Opciones de este elemento</value>
+  </data>
+  <data name="Library.NoBackups" xml:space="preserve">
+    <value>No se han encontrado juegos. Añade otra carpeta en las opciones o copia tus juegos en esta carpeta:
+{0}</value>
+  </data>
+  <data name="Library.RemoveFolder" xml:space="preserve">
+    <value>Quitar carpeta de copias</value>
+  </data>
+  <data name="Library.SearchAgain" xml:space="preserve">
+    <value>Buscar de nuevo</value>
+  </data>
+  <data name="Network.Address" xml:space="preserve">
+    <value>Dirección IP</value>
+  </data>
+  <data name="Network.AddressV6" xml:space="preserve">
+    <value>Dirección IPv6</value>
+  </data>
+  <data name="Network.Dns" xml:space="preserve">
+    <value>Servidor DNS</value>
+  </data>
+  <data name="Network.Failed" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Network.Gateway" xml:space="preserve">
+    <value>Router</value>
+  </data>
+  <data name="Network.Internet" xml:space="preserve">
+    <value>Conexión a Internet</value>
+  </data>
+  <data name="Network.Mac" xml:space="preserve">
+    <value>Dirección MAC</value>
+  </data>
+  <data name="Network.NoAdapter" xml:space="preserve">
+    <value>No hay ningún adaptador de red conectado.</value>
+  </data>
+  <data name="Network.ResponseTime" xml:space="preserve">
+    <value>Tiempo de respuesta</value>
+  </data>
+  <data name="Network.Speed" xml:space="preserve">
+    <value>Velocidad de descarga</value>
+  </data>
+  <data name="Network.Testing" xml:space="preserve">
+    <value>Comprobando</value>
+  </data>
+  <data name="Network.Wifi" xml:space="preserve">
+    <value>Red Wi-Fi</value>
+  </data>
+  <data name="Network.Works" xml:space="preserve">
+    <value>Correcta</value>
+  </data>
+  <data name="Notifications.Clear" xml:space="preserve">
+    <value>Vaciar lista</value>
+  </data>
+  <data name="Notifications.Empty" xml:space="preserve">
+    <value>No hay notificaciones.</value>
+  </data>
+  <data name="Notifications.Title" xml:space="preserve">
+    <value>Notificaciones</value>
+  </data>
+  <data name="Pkg.AddOn" xml:space="preserve">
+    <value>Complemento</value>
+  </data>
+  <data name="Pkg.Compatibility" xml:space="preserve">
+    <value>Compatibilidad: {0}</value>
+  </data>
+  <data name="Pkg.Damaged" xml:space="preserve">
+    <value>El paquete está dañado.</value>
+  </data>
+  <data name="Pkg.Details" xml:space="preserve">
+    <value>{0}, {1}, versión {2}, {3}</value>
+  </data>
+  <data name="Pkg.Game" xml:space="preserve">
+    <value>Juego</value>
+  </data>
+  <data name="Pkg.GameMissing" xml:space="preserve">
+    <value>Instala primero el juego ({0}). Este paquete solo incluye contenido adicional para ese juego.</value>
+  </data>
+  <data name="Pkg.InUse" xml:space="preserve">
+    <value>{0} está en uso. Cierra el juego y {1} e inténtalo de nuevo.</value>
+  </data>
+  <data name="Pkg.Install" xml:space="preserve">
+    <value>Instalar</value>
+  </data>
+  <data name="Pkg.Locked" xml:space="preserve">
+    <value>Este paquete está cifrado para una consola {0} y no se puede instalar en un PC.</value>
+  </data>
+  <data name="Pkg.NotSupported" xml:space="preserve">
+    <value>Este paquete no contiene un juego de PS4 o PS5. Los paquetes de otras consolas se instalan en sus emuladores.</value>
+  </data>
+  <data name="Pkg.Part" xml:space="preserve">
+    <value>Este archivo es solo una parte de un paquete. Primero une todas las partes en un solo archivo.</value>
+  </data>
+  <data name="Pkg.Replace" xml:space="preserve">
+    <value>{0} ya está instalado. ¿Quieres reemplazarlo?</value>
+  </data>
+  <data name="Pkg.Searching" xml:space="preserve">
+    <value>buscando</value>
+  </data>
+  <data name="Pkg.Title" xml:space="preserve">
+    <value>Instalador de PKG</value>
+  </data>
+  <data name="Pkg.Unknown" xml:space="preserve">
+    <value>desconocida</value>
+  </data>
+  <data name="Pkg.Update" xml:space="preserve">
+    <value>Actualización</value>
+  </data>
+  <data name="Player.Aspect" xml:space="preserve">
+    <value>Relación de aspecto</value>
+  </data>
+  <data name="Player.AudioTrack" xml:space="preserve">
+    <value>Pista de audio</value>
+  </data>
+  <data name="Player.Back" xml:space="preserve">
+    <value>-10 segundos</value>
+  </data>
+  <data name="Player.Failed" xml:space="preserve">
+    <value>No se puede reproducir {0}.</value>
+  </data>
+  <data name="Player.Forward" xml:space="preserve">
+    <value>+10 segundos</value>
+  </data>
+  <data name="Player.NoSubtitles" xml:space="preserve">
+    <value>Este vídeo no tiene subtítulos.</value>
+  </data>
+  <data name="Player.NotInstalled" xml:space="preserve">
+    <value>El reproductor multimedia está incompleto. Vuelve a instalar OrbisPro.</value>
+  </data>
+  <data name="Player.Pause" xml:space="preserve">
+    <value>Pausar</value>
+  </data>
+  <data name="Player.Play" xml:space="preserve">
+    <value>Reproducir</value>
+  </data>
+  <data name="Player.Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="Player.Subtitles" xml:space="preserve">
+    <value>Subtítulos</value>
+  </data>
+  <data name="Player.Title" xml:space="preserve">
+    <value>Reproductor multimedia</value>
+  </data>
+  <data name="Player.Volume" xml:space="preserve">
+    <value>Volumen</value>
+  </data>
+  <data name="Player.VolumeValue" xml:space="preserve">
+    <value>Volumen {0}</value>
+  </data>
+  <data name="Power.EndText" xml:space="preserve">
+    <value>Se cerrarán OrbisPro y todos los demás programas.</value>
+  </data>
+  <data name="Power.Exit" xml:space="preserve">
+    <value>Salir de OrbisPro</value>
+  </data>
+  <data name="Power.Restart" xml:space="preserve">
+    <value>Reiniciar el PC</value>
+  </data>
+  <data name="Power.ShutDown" xml:space="preserve">
+    <value>Apagar el PC</value>
+  </data>
+  <data name="Power.Sleep" xml:space="preserve">
+    <value>Suspender el PC</value>
+  </data>
+  <data name="Power.SleepText" xml:space="preserve">
+    <value>¿Quieres suspender el PC?</value>
+  </data>
+  <data name="Scan.AppsFound" xml:space="preserve">
+    <value>Aplicaciones encontradas: {0}. Selecciona las que quieras añadir.</value>
+  </data>
+  <data name="Scan.AppsRunning" xml:space="preserve">
+    <value>Buscando aplicaciones instaladas</value>
+  </data>
+  <data name="Scan.AppsTitle" xml:space="preserve">
+    <value>Aplicaciones</value>
+  </data>
+  <data name="Scan.Folder" xml:space="preserve">
+    <value>Buscando en: {0}</value>
+  </data>
+  <data name="Scan.GamesFound" xml:space="preserve">
+    <value>Juegos encontrados: {0}. Los juegos seleccionados se añadirán a tu biblioteca.</value>
+  </data>
+  <data name="Scan.GamesRunning" xml:space="preserve">
+    <value>Buscando juegos instalados</value>
+  </data>
+  <data name="Scan.GamesTitle" xml:space="preserve">
+    <value>Juegos</value>
+  </data>
+  <data name="Scan.NoApps" xml:space="preserve">
+    <value>No se han encontrado aplicaciones nuevas.</value>
+  </data>
+  <data name="Scan.NoGames" xml:space="preserve">
+    <value>No se han encontrado juegos nuevos.</value>
+  </data>
+  <data name="Settings.AppsRestored" xml:space="preserve">
+    <value>Aplicaciones restauradas: {0}</value>
+  </data>
+  <data name="Settings.Audio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="Settings.AudioLanguage" xml:space="preserve">
+    <value>Idioma de la pista de audio</value>
+  </data>
+  <data name="Settings.Background" xml:space="preserve">
+    <value>Fondo</value>
+  </data>
+  <data name="Settings.BackgroundAnimation" xml:space="preserve">
+    <value>Fondo animado</value>
+  </data>
+  <data name="Settings.BackgroundMusic" xml:space="preserve">
+    <value>Música de fondo</value>
+  </data>
+  <data name="Settings.BackgroundPage" xml:space="preserve">
+    <value>Fondo</value>
+  </data>
+  <data name="Settings.Bluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="Settings.ButtonLayout" xml:space="preserve">
+    <value>Iconos de los botones</value>
+  </data>
+  <data name="Settings.ButtonLayoutText" xml:space="preserve">
+    <value>El modo automático muestra los botones del mando que usas.</value>
+  </data>
+  <data name="Settings.Change" xml:space="preserve">
+    <value>Cambiar</value>
+  </data>
+  <data name="Settings.CustomBackground" xml:space="preserve">
+    <value>Fondo personalizado</value>
+  </data>
+  <data name="Settings.CustomBackgroundText" xml:space="preserve">
+    <value>Selecciona un vídeo o una imagen.</value>
+  </data>
+  <data name="Settings.Display" xml:space="preserve">
+    <value>Pantalla</value>
+  </data>
+  <data name="Settings.DownloadFolder" xml:space="preserve">
+    <value>Carpeta de descargas</value>
+  </data>
+  <data name="Settings.DownloadFolderText" xml:space="preserve">
+    <value>Carpeta para el software del sistema y los archivos del navegador web.</value>
+  </data>
+  <data name="Settings.EmulatorRunning" xml:space="preserve">
+    <value>{0} está en ejecución. Cierra el emulador antes de cambiar sus ajustes.</value>
+  </data>
+  <data name="Settings.EmulatorTitle" xml:space="preserve">
+    <value>Emulador de {0} ({1})</value>
+  </data>
+  <data name="Settings.Emulators" xml:space="preserve">
+    <value>Emuladores</value>
+  </data>
+  <data name="Settings.FileDamaged" xml:space="preserve">
+    <value>El archivo de ajustes de {0} está dañado. ¿Quieres empezar con ajustes nuevos? El archivo antiguo se conserva como {1}.</value>
+  </data>
+  <data name="Settings.GameBackgrounds" xml:space="preserve">
+    <value>Fondos de los juegos</value>
+  </data>
+  <data name="Settings.GameBackgroundsText" xml:space="preserve">
+    <value>Muestra en la pantalla de inicio el fondo del juego seleccionado.</value>
+  </data>
+  <data name="Settings.GamepadTester" xml:space="preserve">
+    <value>Probar mando</value>
+  </data>
+  <data name="Settings.GamepadTesterText" xml:space="preserve">
+    <value>Muestra todos los botones, joysticks y gatillos.</value>
+  </data>
+  <data name="Settings.Gamepads" xml:space="preserve">
+    <value>Mandos</value>
+  </data>
+  <data name="Settings.HardwareDecoding" xml:space="preserve">
+    <value>Decodificar vídeos con la tarjeta gráfica</value>
+  </data>
+  <data name="Settings.HardwareDecodingText" xml:space="preserve">
+    <value>Desactiva esta opción si los vídeos se ven con errores.</value>
+  </data>
+  <data name="Settings.Internet" xml:space="preserve">
+    <value>Conexión de red</value>
+  </data>
+  <data name="Settings.InternetFailed" xml:space="preserve">
+    <value>Windows no ha cambiado el estado de los adaptadores de red.</value>
+  </data>
+  <data name="Settings.InternetOff" xml:space="preserve">
+    <value>¿Desactivar todos los adaptadores de red? Las descargas y los juegos online se interrumpirán.</value>
+  </data>
+  <data name="Settings.InternetText" xml:space="preserve">
+    <value>Activa o desactiva los adaptadores de red del PC.</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="Settings.LanguageAuto" xml:space="preserve">
+    <value>Automático (Windows)</value>
+  </data>
+  <data name="Settings.Mute" xml:space="preserve">
+    <value>Silenciar</value>
+  </data>
+  <data name="Settings.NavigationSounds" xml:space="preserve">
+    <value>Sonidos de navegación</value>
+  </data>
+  <data name="Settings.NavigationSoundsText" xml:space="preserve">
+    <value>Sonidos de la interfaz.</value>
+  </data>
+  <data name="Settings.Network" xml:space="preserve">
+    <value>Red</value>
+  </data>
+  <data name="Settings.NetworkStatus" xml:space="preserve">
+    <value>Estado de la conexión</value>
+  </data>
+  <data name="Settings.NetworkTest" xml:space="preserve">
+    <value>Probar conexión a Internet</value>
+  </data>
+  <data name="Settings.NoFile" xml:space="preserve">
+    <value>Aún no hay ajustes</value>
+  </data>
+  <data name="Settings.NoFileText" xml:space="preserve">
+    <value>Abre {0} una vez para que el emulador cree sus ajustes.</value>
+  </data>
+  <data name="Settings.NotInstalled" xml:space="preserve">
+    <value>No instalado</value>
+  </data>
+  <data name="Settings.NotSaved" xml:space="preserve">
+    <value>No se han podido guardar los ajustes.
+
+{0}</value>
+  </data>
+  <data name="Settings.NotificationTime" xml:space="preserve">
+    <value>Duración de las notificaciones</value>
+  </data>
+  <data name="Settings.NotificationTimeText" xml:space="preserve">
+    <value>Tiempo hasta que desaparece una notificación.</value>
+  </data>
+  <data name="Settings.Notifications" xml:space="preserve">
+    <value>Notificaciones</value>
+  </data>
+  <data name="Settings.NotificationsOff" xml:space="preserve">
+    <value>Desactivar notificaciones</value>
+  </data>
+  <data name="Settings.NumberRange" xml:space="preserve">
+    <value>Introduce un número entre {0} y {1}.</value>
+  </data>
+  <data name="Settings.OpenEmulator" xml:space="preserve">
+    <value>Abrir {0}</value>
+  </data>
+  <data name="Settings.OpenEmulatorText" xml:space="preserve">
+    <value>Abre la ventana del emulador, por ejemplo para configurar los mandos.</value>
+  </data>
+  <data name="Settings.PlayNext" xml:space="preserve">
+    <value>Reproducir el siguiente vídeo</value>
+  </data>
+  <data name="Settings.PlayNextText" xml:space="preserve">
+    <value>Continúa con el siguiente vídeo de la carpeta.</value>
+  </data>
+  <data name="Settings.PollingInterval" xml:space="preserve">
+    <value>Intervalo de lectura del mando {0}</value>
+  </data>
+  <data name="Settings.PollingIntervalText" xml:space="preserve">
+    <value>Tiempo entre dos lecturas. Con valores más bajos, el mando responde más rápido.</value>
+  </data>
+  <data name="Settings.PreferredEmulators" xml:space="preserve">
+    <value>Emuladores preferidos</value>
+  </data>
+  <data name="Settings.PreferredEmulatorsText" xml:space="preserve">
+    <value>Decide qué emulador inicia un juego cuando varios pueden ejecutarlo.</value>
+  </data>
+  <data name="Settings.PreferredNone" xml:space="preserve">
+    <value>Solo hay un emulador instalado para cada consola.</value>
+  </data>
+  <data name="Settings.Resolution" xml:space="preserve">
+    <value>Resolución de OrbisPro</value>
+  </data>
+  <data name="Settings.ResolutionText" xml:space="preserve">
+    <value>Con una resolución fija, OrbisPro se muestra en una ventana en el centro de la pantalla.</value>
+  </data>
+  <data name="Settings.RestoreApps" xml:space="preserve">
+    <value>Restaurar aplicaciones de OrbisPro</value>
+  </data>
+  <data name="Settings.RestoreAppsText" xml:space="preserve">
+    <value>Recupera las aplicaciones que has quitado de la pantalla de inicio, como el navegador web.</value>
+  </data>
+  <data name="Settings.RetroConsoles" xml:space="preserve">
+    <value>consolas retro</value>
+  </data>
+  <data name="Settings.SetupEmulators" xml:space="preserve">
+    <value>Configurar emuladores</value>
+  </data>
+  <data name="Settings.SetupEmulatorsText" xml:space="preserve">
+    <value>Instala emuladores y sus actualizaciones, y muestra qué archivos de BIOS y qué software del sistema faltan.</value>
+  </data>
+  <data name="Settings.SubtitleLanguage" xml:space="preserve">
+    <value>Idioma de los subtítulos</value>
+  </data>
+  <data name="Settings.System" xml:space="preserve">
+    <value>Sistema</value>
+  </data>
+  <data name="Settings.Toggle" xml:space="preserve">
+    <value>Activar o desactivar</value>
+  </data>
+  <data name="Settings.Update" xml:space="preserve">
+    <value>Buscar actualizaciones</value>
+  </data>
+  <data name="Settings.User" xml:space="preserve">
+    <value>Usuario</value>
+  </data>
+  <data name="Settings.Username" xml:space="preserve">
+    <value>Nombre de usuario</value>
+  </data>
+  <data name="Settings.UsernameText" xml:space="preserve">
+    <value>El nombre en la pantalla de inicio.</value>
+  </data>
+  <data name="Settings.Version" xml:space="preserve">
+    <value>Versión instalada: {0}</value>
+  </data>
+  <data name="Settings.Video" xml:space="preserve">
+    <value>Vídeo</value>
+  </data>
+  <data name="Settings.Volume" xml:space="preserve">
+    <value>Volumen del sistema</value>
+  </data>
+  <data name="Settings.VolumeText" xml:space="preserve">
+    <value>Cambia el volumen de Windows con Izquierda y Derecha.</value>
+  </data>
+  <data name="Settings.Wifi" xml:space="preserve">
+    <value>Red Wi-Fi</value>
+  </data>
+  <data name="Setup.Begin" xml:space="preserve">
+    <value>Vamos a configurar OrbisPro:</value>
+  </data>
+  <data name="Setup.Controls" xml:space="preserve">
+    <value>Teclado: teclas de flecha, Intro (seleccionar), Esc (atrás), F2 (opciones)
+Mando: cruceta, equis / A (seleccionar), círculo / B (atrás)
+Ratón: botón izquierdo (seleccionar), botón derecho (atrás)</value>
+  </data>
+  <data name="Setup.Language" xml:space="preserve">
+    <value>¿Qué idioma quieres usar?</value>
+  </data>
+  <data name="Setup.StepApps" xml:space="preserve">
+    <value>Añadir aplicaciones instaladas</value>
+  </data>
+  <data name="Setup.StepCustomize" xml:space="preserve">
+    <value>Personalizar OrbisPro</value>
+  </data>
+  <data name="Setup.StepGames" xml:space="preserve">
+    <value>Añadir juegos instalados</value>
+  </data>
+  <data name="Setup.StepUpdate" xml:space="preserve">
+    <value>Buscar actualizaciones</value>
+  </data>
+  <data name="Setup.Welcome" xml:space="preserve">
+    <value>Te damos la bienvenida a OrbisPro</value>
+  </data>
+  <data name="Start.BiosMissing" xml:space="preserve">
+    <value>{0} necesita un archivo de BIOS, por ejemplo {1}. Cópialo en esta carpeta:
+
+{2}</value>
+  </data>
+  <data name="Start.ChoosePlatform" xml:space="preserve">
+    <value>¿Para qué consola es este juego?</value>
+  </data>
+  <data name="Start.CloseText" xml:space="preserve">
+    <value>{0} sigue en ejecución. ¿Cerrar la aplicación e iniciar {1}? Se perderá el progreso que no hayas guardado.</value>
+  </data>
+  <data name="Start.CloseTitle" xml:space="preserve">
+    <value>Cerrar {0}</value>
+  </data>
+  <data name="Start.ClosedQuickly" xml:space="preserve">
+    <value>Se ha cerrado justo después de iniciarse</value>
+  </data>
+  <data name="Start.EmulatorMissing" xml:space="preserve">
+    <value>{0} no está instalado. Copia el emulador en esta carpeta:
+
+{1}
+
+Descarga: {2}</value>
+  </data>
+  <data name="Start.EmulatorStopped" xml:space="preserve">
+    <value>{0} se ha cerrado debido a un error.</value>
+  </data>
+  <data name="Start.EmulatorStoppedOther" xml:space="preserve">
+    <value>{0} se ha cerrado debido a un error. Puedes elegir otro emulador en las opciones del juego.</value>
+  </data>
+  <data name="Start.Failed" xml:space="preserve">
+    <value>Windows no ha podido iniciar el programa.
+
+{0}</value>
+  </data>
+  <data name="Start.FileMissing" xml:space="preserve">
+    <value>El archivo ya no existe:
+
+{0}
+
+Abre las opciones para quitar el elemento de la biblioteca.</value>
+  </data>
+  <data name="Start.FilesMissing" xml:space="preserve">
+    <value>{0} necesita estos archivos: {1}
+
+Cópialos en esta carpeta:
+{2}</value>
+  </data>
+  <data name="Start.FirmwareMissing" xml:space="preserve">
+    <value>{1} necesita el software del sistema de {0}. Instálalo en los ajustes: Emuladores &gt; Configurar emuladores &gt; {1}</value>
+  </data>
+  <data name="Start.FolderLocked" xml:space="preserve">
+    <value>OrbisPro no puede escribir en su carpeta:
+{0}
+
+{1}</value>
+  </data>
+  <data name="Start.Installing" xml:space="preserve">
+    <value>El juego se está instalando. Solo es necesario una vez y puede tardar unos minutos.</value>
+  </data>
+  <data name="Start.MegaCdBiosMissing" xml:space="preserve">
+    <value>{0} necesita una BIOS de Mega CD. Abre {0} en los ajustes de los emuladores y selecciona los archivos de BIOS en Options &gt; Set Config &gt; Sega CD.</value>
+  </data>
+  <data name="Start.MemoryLow" xml:space="preserve">
+    <value>{0} necesita {1} de memoria libre, pero solo hay {2}. Cierra otros programas o amplía el archivo de paginación de Windows.</value>
+  </data>
+  <data name="Start.Ps3DiscKeyMissing" xml:space="preserve">
+    <value>Los discos de PS3 están cifrados y RPCS3 necesita la clave de este disco. Copia el archivo .dkey o .key del disco en esta carpeta:
+
+{0}</value>
+  </data>
+  <data name="Start.Ps3KeyMissing" xml:space="preserve">
+    <value>Esta copia de un disco de PS3 está cifrada y RPCS3 necesita su clave. Copia el archivo «{0}.dkey» junto a la imagen de disco o en esta carpeta:
+
+{1}</value>
+  </data>
+  <data name="Start.RenameFile" xml:space="preserve">
+    <value>El emulador no entiende todos los caracteres del nombre de archivo «{0}». Cambia el nombre del archivo.</value>
+  </data>
+  <data name="Start.SaturnVersion" xml:space="preserve">
+    <value>Los juegos de Saturn necesitan Mednafen 1.21 o posterior. Reemplaza la versión antigua en esta carpeta:
+
+{0}
+
+Descarga: {1}</value>
+  </data>
+  <data name="Start.UnknownPlatform" xml:space="preserve">
+    <value>No hay ningún emulador para {0}.</value>
+  </data>
+  <data name="Start.VisualCppMissing" xml:space="preserve">
+    <value>{0} necesita el entorno de ejecución de Visual C++ de Microsoft. Descarga este archivo e instálalo:
+
+{1}</value>
+  </data>
+  <data name="Switcher.CloseText" xml:space="preserve">
+    <value>¿Cerrar {0}? Se perderán los datos que no hayas guardado.</value>
+  </data>
+  <data name="Switcher.Empty" xml:space="preserve">
+    <value>No hay otros programas abiertos.</value>
+  </data>
+  <data name="Switcher.Protected" xml:space="preserve">
+    <value>Protegido por Windows</value>
+  </data>
+  <data name="Switcher.Switch" xml:space="preserve">
+    <value>Ir a la aplicación</value>
+  </data>
+  <data name="Switcher.Title" xml:space="preserve">
+    <value>Aplicaciones abiertas</value>
+  </data>
+  <data name="Task.CancelText" xml:space="preserve">
+    <value>¿Cancelar «{0}»?</value>
+  </data>
+  <data name="Task.Cancelled" xml:space="preserve">
+    <value>Cancelado</value>
+  </data>
+  <data name="Task.Completed" xml:space="preserve">
+    <value>Completado</value>
+  </data>
+  <data name="Task.Continue" xml:space="preserve">
+    <value>No cancelar</value>
+  </data>
+  <data name="Task.DriveFull" xml:space="preserve">
+    <value>No hay espacio suficiente en la unidad {0}. Necesario: {1}. Disponible: {2}.</value>
+  </data>
+  <data name="Task.EndAll" xml:space="preserve">
+    <value>Cancelar y cerrar</value>
+  </data>
+  <data name="Task.EndAllText" xml:space="preserve">
+    <value>Todavía hay copias, descargas o instalaciones en curso. ¿Quieres cancelarlas?</value>
+  </data>
+  <data name="Task.Failed" xml:space="preserve">
+    <value>Error: {0}</value>
+  </data>
+  <data name="Task.Hide" xml:space="preserve">
+    <value>Continuar en segundo plano</value>
+  </data>
+  <data name="Task.NoAnswer" xml:space="preserve">
+    <value>El servidor no responde.</value>
+  </data>
+  <data name="Task.NoConnection" xml:space="preserve">
+    <value>Se ha perdido la conexión con el servidor. Comprueba tu conexión a Internet.</value>
+  </data>
+  <data name="Task.Preparing" xml:space="preserve">
+    <value>Preparando</value>
+  </data>
+  <data name="Task.Progress" xml:space="preserve">
+    <value>{0} de {1}</value>
+  </data>
+  <data name="Task.Reconnecting" xml:space="preserve">
+    <value>Conexión perdida, reintentando</value>
+  </data>
+  <data name="Task.Remaining" xml:space="preserve">
+    <value>quedan {0}</value>
+  </data>
+  <data name="Task.ServerError" xml:space="preserve">
+    <value>El servidor ha devuelto el error {0}.</value>
+  </data>
+  <data name="Task.WrongSize" xml:space="preserve">
+    <value>El archivo está incompleto: {0} en lugar de {1} bytes.</value>
+  </data>
+  <data name="Tester.Battery" xml:space="preserve">
+    <value>Batería: {0}</value>
+  </data>
+  <data name="Tester.Charging" xml:space="preserve">
+    <value>Batería: {0}, cargando</value>
+  </data>
+  <data name="Tester.Close" xml:space="preserve">
+    <value>Mantén pulsados círculo y cuadrado (B y X) durante un segundo para cerrar esta página.</value>
+  </data>
+  <data name="Tester.NoGamepad" xml:space="preserve">
+    <value>Conecta un mando con un cable USB o por Bluetooth.</value>
+  </data>
+  <data name="Unit.B" xml:space="preserve">
+    <value>{0} B</value>
+  </data>
+  <data name="Unit.GB" xml:space="preserve">
+    <value>{0} GB</value>
+  </data>
+  <data name="Unit.Hz" xml:space="preserve">
+    <value>{0} Hz</value>
+  </data>
+  <data name="Unit.KB" xml:space="preserve">
+    <value>{0} KB</value>
+  </data>
+  <data name="Unit.MB" xml:space="preserve">
+    <value>{0} MB</value>
+  </data>
+  <data name="Unit.MHz" xml:space="preserve">
+    <value>{0} MHz</value>
+  </data>
+  <data name="Unit.Mbit" xml:space="preserve">
+    <value>{0} Mbps</value>
+  </data>
+  <data name="Unit.PerSecond" xml:space="preserve">
+    <value>{0}/s</value>
+  </data>
+  <data name="Unit.Percent" xml:space="preserve">
+    <value>{0} %</value>
+  </data>
+  <data name="Unit.TB" xml:space="preserve">
+    <value>{0} TB</value>
+  </data>
+  <data name="Unit.ms" xml:space="preserve">
+    <value>{0} ms</value>
+  </data>
+  <data name="Unit.px" xml:space="preserve">
+    <value>{0} px</value>
+  </data>
+  <data name="Unit.s" xml:space="preserve">
+    <value>{0} s</value>
+  </data>
+  <data name="Update.Available" xml:space="preserve">
+    <value>OrbisPro {0} está disponible</value>
+  </data>
+  <data name="Update.CheckAgain" xml:space="preserve">
+    <value>Buscar de nuevo</value>
+  </data>
+  <data name="Update.Checking" xml:space="preserve">
+    <value>Buscando actualizaciones</value>
+  </data>
+  <data name="Update.Damaged" xml:space="preserve">
+    <value>La descarga está dañada. Inténtalo de nuevo.</value>
+  </data>
+  <data name="Update.Downloading" xml:space="preserve">
+    <value>Instalando OrbisPro {0}. Después, OrbisPro se reiniciará.</value>
+  </data>
+  <data name="Update.Failed" xml:space="preserve">
+    <value>No se ha podido instalar la actualización.
+
+{0}</value>
+  </data>
+  <data name="Update.InUse" xml:space="preserve">
+    <value>Todavía se están usando archivos de la última actualización. Reinicia OrbisPro e inténtalo de nuevo.</value>
+  </data>
+  <data name="Update.Incomplete" xml:space="preserve">
+    <value>Otro programa bloquea algunos archivos y no se ha podido restaurar por completo la versión anterior. Cierra OrbisPro e inicia OrbisProUpdate.exe en su carpeta.</value>
+  </data>
+  <data name="Update.Install" xml:space="preserve">
+    <value>Instalar actualización</value>
+  </data>
+  <data name="Update.NotReady" xml:space="preserve">
+    <value>La nueva versión se está publicando en este momento. Inténtalo de nuevo dentro de unos minutos.</value>
+  </data>
+  <data name="Update.NotStarted" xml:space="preserve">
+    <value>OrbisPro se ha actualizado, pero no se ha podido reiniciar. Ábrelo manualmente.</value>
+  </data>
+  <data name="Update.Offline" xml:space="preserve">
+    <value>No se puede acceder al servidor de actualizaciones. Comprueba tu conexión a Internet.</value>
+  </data>
+  <data name="Update.Runtime" xml:space="preserve">
+    <value>Instalando .NET Desktop Runtime {0} de Microsoft. Después, OrbisPro se reiniciará.</value>
+  </data>
+  <data name="Update.RuntimeFailed" xml:space="preserve">
+    <value>No se ha podido instalar .NET Desktop Runtime (error {0}).</value>
+  </data>
+  <data name="Update.UpToDate" xml:space="preserve">
+    <value>OrbisPro {0} está actualizado.</value>
+  </data>
+  <data name="Update.UpdaterRunning" xml:space="preserve">
+    <value>OrbisProUpdate.exe está en ejecución. Espera a que termine.</value>
+  </data>
+  <data name="Viewer.Failed" xml:space="preserve">
+    <value>Windows no puede mostrar esta imagen.</value>
+  </data>
+  <data name="Viewer.HideBars" xml:space="preserve">
+    <value>Ocultar barras</value>
+  </data>
+  <data name="Viewer.Rotate" xml:space="preserve">
+    <value>Girar</value>
+  </data>
+  <data name="Viewer.ZoomIn" xml:space="preserve">
+    <value>Ampliar</value>
+  </data>
+  <data name="Viewer.ZoomOut" xml:space="preserve">
+    <value>Reducir</value>
+  </data>
+  <data name="Wifi.Blocked" xml:space="preserve">
+    <value>Windows solo muestra las redes Wi-Fi a los programas que pueden usar la ubicación. Activa «Servicios de ubicación» y «Permitir que las aplicaciones de escritorio accedan a tu ubicación» en la Configuración de Windows y busca de nuevo.</value>
+  </data>
+  <data name="Wifi.Connect" xml:space="preserve">
+    <value>Conectar</value>
+  </data>
+  <data name="Wifi.Connected" xml:space="preserve">
+    <value>Conectada</value>
+  </data>
+  <data name="Wifi.Disconnect" xml:space="preserve">
+    <value>Desconectar</value>
+  </data>
+  <data name="Wifi.DisconnectText" xml:space="preserve">
+    <value>¿Quieres desconectarte de {0}?</value>
+  </data>
+  <data name="Wifi.Failed" xml:space="preserve">
+    <value>No se ha podido establecer la conexión.</value>
+  </data>
+  <data name="Wifi.Forget" xml:space="preserve">
+    <value>Olvidar red</value>
+  </data>
+  <data name="Wifi.ForgetText" xml:space="preserve">
+    <value>¿Eliminar la contraseña guardada de {0}?</value>
+  </data>
+  <data name="Wifi.NoAdapter" xml:space="preserve">
+    <value>Este PC no tiene adaptador Wi-Fi.</value>
+  </data>
+  <data name="Wifi.NoNetworks" xml:space="preserve">
+    <value>No se han encontrado redes.</value>
+  </data>
+  <data name="Wifi.NotSupported" xml:space="preserve">
+    <value>Esta red necesita algo más que una contraseña. Conéctate a ella una vez desde la Configuración de Windows.</value>
+  </data>
+  <data name="Wifi.Off" xml:space="preserve">
+    <value>El Wi-Fi está desactivado.</value>
+  </data>
+  <data name="Wifi.Open" xml:space="preserve">
+    <value>Red abierta</value>
+  </data>
+  <data name="Wifi.OpenLocation" xml:space="preserve">
+    <value>Abrir Configuración de Windows</value>
+  </data>
+  <data name="Wifi.Password" xml:space="preserve">
+    <value>Contraseña de {0}</value>
+  </data>
+  <data name="Wifi.RadioFailed" xml:space="preserve">
+    <value>No se ha podido activar o desactivar el Wi-Fi. Comprueba el interruptor físico o el modo avión.</value>
+  </data>
+  <data name="Wifi.Saved" xml:space="preserve">
+    <value>Guardada</value>
+  </data>
+  <data name="Wifi.Search" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="Wifi.Secured" xml:space="preserve">
+    <value>Protegida</value>
+  </data>
+  <data name="Wifi.TurnOff" xml:space="preserve">
+    <value>Desactivar</value>
+  </data>
+  <data name="Wifi.TurnOn" xml:space="preserve">
+    <value>Activar</value>
+  </data>
+  <data name="Wifi.WrongPassword" xml:space="preserve">
+    <value>No se ha podido establecer la conexión. Comprueba la contraseña.</value>
+  </data>
+</root>

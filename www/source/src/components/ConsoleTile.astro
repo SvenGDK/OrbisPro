@@ -1,0 +1,17 @@
+---
+import type { GameConsole } from '../data/consoles.ts';
+import { consolePicture } from '../lib/pictures.ts';
+
+/** Blue tile with the picture of a console. */
+interface Props {
+  entry: GameConsole;
+  href: string;
+}
+
+const { entry, href } = Astro.props;
+---
+
+<a class="console-tile" href={href}>
+  <span class="console-picture selectable"><img src={consolePicture(entry.id)} width="96" height="96" alt="" loading="lazy" decoding="async" /></span>
+  {entry.name}
+</a>

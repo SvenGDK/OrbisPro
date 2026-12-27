@@ -1,0 +1,75 @@
+{
+  "format": "yaml",
+  "on": "true",
+  "off": "false",
+  "complete": true,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "", "key": "sys-lang", "type": "choice", "title": "Console language", "text": "Also selects the language of many games.", "choices": [{"value": "0", "title": "Japanese"}, {"value": "1", "title": "English (US)"}, {"value": "2", "title": "French"}, {"value": "3", "title": "Spanish"}, {"value": "4", "title": "German"}, {"value": "5", "title": "Italian"}, {"value": "6", "title": "Dutch"}, {"value": "7", "title": "Portuguese"}, {"value": "8", "title": "Russian"}, {"value": "9", "title": "Korean"}, {"value": "10", "title": "Chinese (Traditional)"}, {"value": "11", "title": "Chinese (Simplified)"}, {"value": "12", "title": "Finnish"}, {"value": "13", "title": "Swedish"}, {"value": "14", "title": "Danish"}, {"value": "15", "title": "Norwegian"}, {"value": "16", "title": "Polish"}, {"value": "17", "title": "Portuguese (Brazil)"}, {"value": "18", "title": "English (UK)"}, {"value": "19", "title": "Turkish"}]},
+        {"section": "", "key": "sys-button", "type": "choice", "title": "Confirm button", "choices": [{"value": "1", "title": "Cross"}, {"value": "0", "title": "Circle"}]},
+        {"section": "", "key": "sys-date-format", "type": "choice", "title": "Date format", "choices": [{"value": "0", "title": "YYYY/MM/DD"}, {"value": "1", "title": "DD/MM/YYYY"}, {"value": "2", "title": "MM/DD/YYYY"}]},
+        {"section": "", "key": "sys-time-format", "type": "choice", "title": "Time format", "choices": [{"value": "0", "title": "12 hours"}, {"value": "1", "title": "24 hours"}]},
+        {"section": "", "key": "pstv-mode", "type": "bool", "title": "PS TV mode"},
+        {"section": "", "key": "show-mode", "type": "bool", "title": "Show mode"},
+        {"section": "", "key": "demo-mode", "type": "bool", "title": "Demo mode"},
+        {"section": "", "key": "boot-apps-full-screen", "type": "bool", "title": "Fullscreen"},
+        {"section": "", "key": "display-system-apps", "type": "bool", "title": "Show system applications"},
+        {"section": "", "key": "show-live-area-screen", "type": "bool", "title": "Show LiveArea"},
+        {"section": "", "key": "show-touchpad-cursor", "type": "bool", "title": "Show touchpad pointer"},
+        {"section": "", "key": "display-info-message", "type": "bool", "title": "Show messages"},
+        {"section": "", "key": "asia-font-support", "type": "bool", "title": "Asian characters"},
+        {"section": "", "key": "http-enable", "type": "bool", "title": "Internet access for games"},
+        {"section": "", "key": "delay-background", "type": "number", "title": "Waiting time for the background", "min": 0, "max": 60, "step": 1, "unit": "s"},
+        {"section": "", "key": "delay-start", "type": "number", "title": "Waiting time for the start screen", "min": 0, "max": 60, "step": 1, "unit": "s"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "", "key": "backend-renderer", "type": "choice", "title": "Renderer", "choices": [{"value": "Vulkan"}, {"value": "OpenGL"}]},
+        {"section": "", "key": "resolution-multiplier", "type": "number", "title": "Resolution", "min": 0.5, "max": 8, "step": 0.25, "unit": "x", "decimals": 2},
+        {"section": "", "key": "screen-filter", "type": "choice", "title": "Filter for the picture", "text": "OpenGL only supports Bilinear and FXAA.", "choices": [{"value": "Nearest"}, {"value": "Bilinear"}, {"value": "Bicubic"}, {"value": "FXAA"}, {"value": "FSR"}]},
+        {"section": "", "key": "anisotropic-filtering", "type": "choice", "title": "Anisotropic filtering", "choices": [{"value": "1", "title": "Off"}, {"value": "2", "title": "2x"}, {"value": "4", "title": "4x"}, {"value": "8", "title": "8x"}, {"value": "16", "title": "16x"}]},
+        {"section": "", "key": "v-sync", "type": "bool", "title": "VSync"},
+        {"section": "", "key": "high-accuracy", "type": "bool", "title": "High accuracy (Vulkan)"},
+        {"section": "", "key": "disable-surface-sync", "type": "bool", "title": "Disable surface sync"},
+        {"section": "", "key": "stretch_the_display_area", "type": "bool", "title": "Stretch to the screen"},
+        {"section": "", "key": "fps-hack", "type": "bool", "title": "60 frames per second (hack)"},
+        {"section": "", "key": "texture-cache", "type": "bool", "title": "Texture cache"},
+        {"section": "", "key": "hashless-texture-cache", "type": "bool", "title": "Texture cache without check"},
+        {"section": "", "key": "shader-cache", "type": "bool", "title": "Shader cache"},
+        {"section": "", "key": "spirv-shader", "type": "bool", "title": "SPIR-V shaders (OpenGL)"},
+        {"section": "", "key": "async-pipeline-compilation", "type": "bool", "title": "Prepare shaders in the background"},
+        {"section": "", "key": "show-compile-shaders", "type": "bool", "title": "Show preparation of shaders"},
+        {"section": "", "key": "import-textures", "type": "bool", "title": "Load own textures"},
+        {"section": "", "key": "export-textures", "type": "bool", "title": "Save textures of the game"},
+        {"section": "", "key": "export-as-png", "type": "bool", "title": "Save textures as PNG"},
+        {"section": "", "key": "performance-overlay", "type": "bool", "title": "Performance overlay"},
+        {"section": "", "key": "perfomance-overlay-detail", "type": "choice", "title": "Details of the overlay", "choices": [{"value": "0", "title": "Minimal|details"}, {"value": "1", "title": "Low|details"}, {"value": "2", "title": "Medium|details"}, {"value": "3", "title": "Full|details"}]},
+        {"section": "", "key": "perfomance-overlay-position", "type": "choice", "title": "Position of the overlay", "choices": [{"value": "0", "title": "Top left"}, {"value": "1", "title": "Top center"}, {"value": "2", "title": "Top right"}, {"value": "3", "title": "Bottom left"}, {"value": "4", "title": "Bottom center"}, {"value": "5", "title": "Bottom right"}]},
+        {"section": "", "key": "performance-overlay-detail", "type": "choice", "title": "Details of the overlay", "choices": [{"value": "0", "title": "Minimal|details"}, {"value": "1", "title": "Low|details"}, {"value": "2", "title": "Medium|details"}, {"value": "3", "title": "Full|details"}]},
+        {"section": "", "key": "performance-overlay-position", "type": "choice", "title": "Position of the overlay", "choices": [{"value": "0", "title": "Top left"}, {"value": "1", "title": "Top center"}, {"value": "2", "title": "Top right"}, {"value": "3", "title": "Bottom left"}, {"value": "4", "title": "Bottom center"}, {"value": "5", "title": "Bottom right"}]},
+        {"section": "", "key": "validation-layer", "type": "bool", "title": "Vulkan check for developers"}
+      ]
+    },
+    {
+      "title": "Audio",
+      "items": [
+        {"section": "", "key": "audio-backend", "type": "choice", "title": "Audio output", "choices": [{"value": "SDL"}, {"value": "Cubeb"}]},
+        {"section": "", "key": "audio-volume", "type": "number", "title": "Volume", "min": 0, "max": 100, "step": 5, "unit": "%"},
+        {"section": "", "key": "ngs-enable", "type": "bool", "title": "Audio effects (NGS)"}
+      ]
+    },
+    {
+      "title": "Processor",
+      "items": [
+        {"section": "", "key": "modules-mode", "type": "choice", "title": "Modules", "choices": [{"value": "0", "title": "Auto"}, {"value": "1", "title": "Auto and manual"}, {"value": "2", "title": "Manual"}]},
+        {"section": "", "key": "cpu-backend", "type": "choice", "title": "Processor core", "choices": [{"value": "Dynarmic"}, {"value": "Unicorn"}]},
+        {"section": "", "key": "cpu-opt", "type": "bool", "title": "Optimize processor"},
+        {"section": "", "key": "cpu-pool-size", "type": "number", "title": "Number of prepared cores", "min": 1, "max": 100, "step": 1}
+      ]
+    }
+  ]
+}

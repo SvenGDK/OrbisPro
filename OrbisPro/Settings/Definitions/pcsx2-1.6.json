@@ -1,0 +1,76 @@
+{
+  "format": "ini",
+  "file": "PCSX2_ui.ini",
+  "on": "enabled",
+  "off": "disabled",
+  "complete": true,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "Filenames", "key": "BIOS", "type": "files", "title": "BIOS", "text": "File in the BIOS folder of PCSX2.", "folder": "bios", "pattern": "*"},
+        {"section": "", "key": "EnablePresets", "type": "bool", "title": "Use preset", "text": "While a preset is active, it replaces speed hacks, game fixes and processor settings."},
+        {"section": "", "key": "PresetIndex", "type": "choice", "title": "Preset", "choices": [{"value": "0", "title": "Safest"}, {"value": "1", "title": "Safe|preset"}, {"value": "2", "title": "Balanced|preset"}, {"value": "3", "title": "Aggressive|preset"}, {"value": "4", "title": "Very aggressive"}, {"value": "5", "title": "Mostly harmful"}]},
+        {"section": "", "key": "EnableSpeedHacks", "type": "bool", "title": "Speed hacks"},
+        {"section": "", "key": "EnableGameFixes", "type": "bool", "title": "Game fixes"},
+        {"section": "EmuCore", "key": "EnablePatches", "type": "bool", "title": "Game patches", "file": "PCSX2_vm.ini"},
+        {"section": "EmuCore", "key": "EnableCheats", "type": "bool", "title": "Enable cheats", "file": "PCSX2_vm.ini"},
+        {"section": "EmuCore", "key": "EnableWideScreenPatches", "type": "bool", "title": "Widescreen patches", "file": "PCSX2_vm.ini"},
+        {"section": "MemoryCards", "key": "Slot1_Enable", "type": "bool", "title": "Memory Card 1"},
+        {"section": "MemoryCards", "key": "Slot2_Enable", "type": "bool", "title": "Memory Card 2"},
+        {"section": "", "key": "McdCompressNTFS", "type": "bool", "title": "Compress memory cards (NTFS)"},
+        {"section": "MIXING", "key": "FinalVolume", "type": "number", "title": "Volume", "min": 0, "max": 100, "step": 5, "unit": "%", "file": "SPU2-X.ini"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "Settings", "key": "Renderer", "type": "choice", "title": "Renderer", "choices": [{"value": "-1", "title": "Auto"}, {"value": "3", "title": "Direct3D 11"}, {"value": "4", "title": "Direct3D 11 (Software)"}, {"value": "12", "title": "OpenGL"}, {"value": "13", "title": "OpenGL (Software)"}, {"value": "11", "title": "None|renderer"}], "file": "GSdx.ini"},
+        {"section": "Settings", "key": "upscale_multiplier", "type": "choice", "title": "Resolution", "choices": [{"value": "1", "title": "1x (original)"}, {"value": "2", "title": "2x"}, {"value": "3", "title": "3x"}, {"value": "4", "title": "4x"}, {"value": "5", "title": "5x"}, {"value": "6", "title": "6x"}, {"value": "7", "title": "7x"}, {"value": "8", "title": "8x"}], "file": "GSdx.ini"},
+        {"section": "GSWindow", "key": "AspectRatio", "type": "choice", "title": "Aspect ratio", "choices": [{"value": "Stretch", "title": "Stretch"}, {"value": "4:3"}, {"value": "16:9"}]},
+        {"section": "GSWindow", "key": "FMVAspectRatioSwitch", "type": "choice", "title": "Aspect ratio of videos", "choices": [{"value": "Off", "title": "Off"}, {"value": "4:3"}, {"value": "16:9"}]},
+        {"section": "EmuCore/GS", "key": "VsyncEnable", "type": "choice", "title": "VSync", "choices": [{"value": "0", "title": "Off"}, {"value": "1", "title": "On"}, {"value": "2", "title": "Adaptive"}], "file": "PCSX2_vm.ini"},
+        {"section": "EmuCore/GS", "key": "FrameLimitEnable", "type": "bool", "title": "Limit frame rate", "file": "PCSX2_vm.ini"},
+        {"section": "EmuCore/GS", "key": "FrameSkipEnable", "type": "bool", "title": "Skip frames", "file": "PCSX2_vm.ini"},
+        {"section": "GSWindow", "key": "Zoom", "type": "number", "title": "Zoom", "text": "100 is the normal size, 0 fits the picture to the window.", "min": 0, "max": 200, "step": 5, "unit": "%", "decimals": 2},
+        {"section": "GSWindow", "key": "DefaultToFullscreen", "type": "bool", "title": "Fullscreen"},
+        {"section": "GSWindow", "key": "AlwaysHideMouse", "type": "bool", "title": "Hide mouse pointer"},
+        {"section": "GSWindow", "key": "DisableResizeBorders", "type": "bool", "title": "Hide window border"},
+        {"section": "GSWindow", "key": "DisableScreenSaver", "type": "bool", "title": "Disable screen saver"}
+      ]
+    },
+    {
+      "title": "Speed",
+      "items": [
+        {"section": "Framerate", "key": "NominalScalar", "type": "number", "title": "Normal speed", "min": 0.05, "max": 10, "step": 0.05, "unit": "x", "decimals": 2},
+        {"section": "Framerate", "key": "TurboScalar", "type": "number", "title": "Turbo speed", "min": 0.05, "max": 10, "step": 0.05, "unit": "x", "decimals": 2},
+        {"section": "Framerate", "key": "SlomoScalar", "type": "number", "title": "Slow motion speed", "min": 0.05, "max": 10, "step": 0.05, "unit": "x", "decimals": 2},
+        {"section": "Framerate", "key": "SkipOnLimit", "type": "bool", "title": "Skip frames at normal speed"},
+        {"section": "Framerate", "key": "SkipOnTurbo", "type": "bool", "title": "Skip frames at turbo speed"}
+      ]
+    },
+    {
+      "title": "Folders",
+      "items": [
+        {"section": "Folders", "key": "UseDefaultBios", "type": "bool", "title": "Default folder: BIOS"},
+        {"section": "Folders", "key": "UseDefaultSnapshots", "type": "bool", "title": "Default folder: Screenshots"},
+        {"section": "Folders", "key": "UseDefaultSavestates", "type": "bool", "title": "Default folder: Save states"},
+        {"section": "Folders", "key": "UseDefaultMemoryCards", "type": "bool", "title": "Default folder: Memory cards"},
+        {"section": "Folders", "key": "UseDefaultLogs", "type": "bool", "title": "Default folder: Logs"},
+        {"section": "Folders", "key": "UseDefaultLangs", "type": "bool", "title": "Default folder: Languages"},
+        {"section": "Folders", "key": "UseDefaultPluginsFolder", "type": "bool", "title": "Default folder: Plugins"},
+        {"section": "Folders", "key": "UseDefaultCheats", "type": "bool", "title": "Default folder: Cheats"},
+        {"section": "Folders", "key": "UseDefaultCheatsWS", "type": "bool", "title": "Default folder: Widescreen patches"},
+        {"section": "Folders", "key": "Bios", "type": "folder", "title": "Own folder: BIOS", "text": "Only applies while the default folder is switched off."},
+        {"section": "Folders", "key": "Snapshots", "type": "folder", "title": "Own folder: Screenshots", "text": "Only applies while the default folder is switched off."},
+        {"section": "Folders", "key": "Savestates", "type": "folder", "title": "Own folder: Save states", "text": "Only applies while the default folder is switched off."},
+        {"section": "Folders", "key": "MemoryCards", "type": "folder", "title": "Own folder: Memory cards", "text": "Only applies while the default folder is switched off."},
+        {"section": "Folders", "key": "Logs", "type": "folder", "title": "Own folder: Logs", "text": "Only applies while the default folder is switched off."},
+        {"section": "Folders", "key": "Langs", "type": "folder", "title": "Own folder: Languages", "text": "Only applies while the default folder is switched off."},
+        {"section": "Folders", "key": "PluginsFolder", "type": "folder", "title": "Own folder: Plugins", "text": "Only applies while the default folder is switched off."},
+        {"section": "Folders", "key": "Cheats", "type": "folder", "title": "Own folder: Cheats", "text": "Only applies while the default folder is switched off."},
+        {"section": "Folders", "key": "CheatsWS", "type": "folder", "title": "Own folder: Widescreen patches", "text": "Only applies while the default folder is switched off."}
+      ]
+    }
+  ]
+}

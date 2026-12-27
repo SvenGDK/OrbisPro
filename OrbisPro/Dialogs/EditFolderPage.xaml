@@ -1,0 +1,52 @@
+<s:OrbisPage x:Class="OrbisPro.Dialogs.EditFolderPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             xmlns:l="clr-namespace:OrbisPro.Localization"
+             x:ClassModifier="internal">
+    <c:PageFrame x:Name="Frame" Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}">
+        <Grid Margin="260,60,260,30">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="380" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="100" />
+                <RowDefinition Height="80" />
+                <RowDefinition Height="100" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="100" />
+            </Grid.RowDefinitions>
+
+            <TextBlock Style="{StaticResource Text}" Text="{l:Text Folder.Name}" VerticalAlignment="Center" />
+            <c:OrbisButton x:Name="NameButton" Grid.Column="1" HorizontalContentAlignment="Left" VerticalAlignment="Center" />
+
+            <TextBlock Grid.Row="1" Style="{StaticResource Text}" Text="{l:Text Folder.Count}" VerticalAlignment="Center" />
+            <TextBlock x:Name="CountText" Grid.Row="1" Grid.Column="1" Style="{StaticResource Text}" Margin="25,0,0,0" VerticalAlignment="Center" />
+
+            <TextBlock Grid.Row="2" Style="{StaticResource Text}" Text="{l:Text Folder.Content}" VerticalAlignment="Center" />
+            <c:OrbisButton x:Name="ContentButton" Grid.Row="2" Grid.Column="1" Content="{l:Text Folder.Select}" HorizontalContentAlignment="Left" VerticalAlignment="Center" />
+
+            <ItemsControl x:Name="Pictures" Grid.Row="3" Grid.ColumnSpan="2" Margin="0,30,0,20" ClipToBounds="True" Focusable="False">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel />
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Width="128" Height="128" Margin="6" Background="{StaticResource PanelLightBrush}">
+                            <Image Source="{Binding Icon}" />
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+            <StackPanel Grid.Row="4" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center">
+                <c:OrbisButton x:Name="CancelButton" Content="{l:Text Hint.Cancel}" Width="380" Margin="20,0" />
+                <c:OrbisButton x:Name="OkButton" Content="{l:Text Hint.Ok}" Width="380" Margin="20,0" />
+            </StackPanel>
+        </Grid>
+    </c:PageFrame>
+</s:OrbisPage>

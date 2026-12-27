@@ -1,0 +1,35 @@
+{
+  "format": "toml",
+  "on": "true",
+  "off": "false",
+  "complete": true,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "Display", "key": "fullscreen", "type": "bool", "title": "Fullscreen"},
+        {"section": "Content", "key": "license_mask", "type": "choice", "title": "Licences of downloaded games", "choices": [{"value": "0", "title": "Trial versions"}, {"value": "1", "title": "First licence"}, {"value": "-1", "title": "All licences"}]},
+        {"section": "XConfig", "key": "user_language", "type": "choice", "title": "Console language", "text": "Also selects the language of many games.", "choices": [{"value": "1", "title": "English (US)"}, {"value": "2", "title": "Japanese"}, {"value": "3", "title": "German"}, {"value": "4", "title": "French"}, {"value": "5", "title": "Spanish"}, {"value": "6", "title": "Italian"}, {"value": "7", "title": "Korean"}, {"value": "8", "title": "Chinese (Traditional)"}, {"value": "9", "title": "Portuguese"}, {"value": "11", "title": "Polish"}, {"value": "12", "title": "Russian"}, {"value": "13", "title": "Swedish"}, {"value": "14", "title": "Turkish"}, {"value": "15", "title": "Norwegian"}, {"value": "16", "title": "Dutch"}, {"value": "17", "title": "Chinese (Simplified)"}]},
+        {"section": "HID", "key": "hid", "type": "choice", "title": "Controller input", "choices": [{"value": "any", "title": "Auto"}, {"value": "xinput"}, {"value": "sdl"}, {"value": "keyboard", "title": "Keyboard"}]},
+        {"section": "Storage", "key": "mount_cache", "type": "bool", "title": "Cache for games"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "GPU", "key": "gpu", "type": "choice", "title": "Renderer", "choices": [{"value": "any", "title": "Auto"}, {"value": "d3d12", "title": "Direct3D 12"}, {"value": "vulkan", "title": "Vulkan"}, {"value": "null", "title": "None|renderer"}]},
+        {"section": "GPU", "key": "draw_resolution_scale_x", "type": "choice", "title": "Resolution, horizontal", "choices": [{"value": "1", "title": "1x (original)"}, {"value": "2", "title": "2x"}, {"value": "3", "title": "3x"}, {"value": "4", "title": "4x"}, {"value": "5", "title": "5x"}, {"value": "6", "title": "6x"}, {"value": "7", "title": "7x"}]},
+        {"section": "GPU", "key": "draw_resolution_scale_y", "type": "choice", "title": "Resolution, vertical", "choices": [{"value": "1", "title": "1x (original)"}, {"value": "2", "title": "2x"}, {"value": "3", "title": "3x"}, {"value": "4", "title": "4x"}, {"value": "5", "title": "5x"}, {"value": "6", "title": "6x"}, {"value": "7", "title": "7x"}]},
+        {"section": "GPU", "key": "vsync", "type": "bool", "title": "VSync"},
+        {"section": "GPU", "key": "framerate_limit", "type": "number", "title": "Frame limit", "text": "0 means no limit.", "min": 0, "max": 360, "step": 10}
+      ]
+    },
+    {
+      "title": "Audio",
+      "items": [
+        {"section": "APU", "key": "apu", "type": "choice", "title": "Audio output", "choices": [{"value": "any", "title": "Auto"}, {"value": "xaudio2", "title": "XAudio2"}, {"value": "sdl", "title": "SDL"}, {"value": "nop", "title": "None|audio output"}]},
+        {"section": "APU", "key": "mute", "type": "bool", "title": "Mute"}
+      ]
+    }
+  ]
+}

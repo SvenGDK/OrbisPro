@@ -1,0 +1,11 @@
+---
+import { filled, icons, type IconName } from '../lib/icons.ts';
+
+interface Props {
+  name: IconName;
+}
+
+const { name } = Astro.props;
+---
+
+<svg class:list={['icon', { filled: filled.has(name), arrow: name === 'left' || name === 'right' }]} viewBox="0 0 24 24" aria-hidden="true" set:html={icons[name]} />

@@ -1,0 +1,1953 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-1 keeps the normal volume." xml:space="preserve">
+    <value>-1 mantiene el volumen normal.</value>
+  </data>
+  <data name="0 is off. Values such as 200 can help games with a low frame rate." xml:space="preserve">
+    <value>0 desactiva la opción. Valores como 200 pueden ayudar si la tasa de cuadros es baja.</value>
+  </data>
+  <data name="0 means no limit." xml:space="preserve">
+    <value>0 significa sin límite.</value>
+  </data>
+  <data name="0 uses the speed selected by the game." xml:space="preserve">
+    <value>Con 0 se usa la velocidad elegida por el juego.</value>
+  </data>
+  <data name="100 is the normal size, 0 fits the picture to the window." xml:space="preserve">
+    <value>100 es el tamaño normal; 0 ajusta la imagen a la ventana.</value>
+  </data>
+  <data name="12 hours" xml:space="preserve">
+    <value>12 horas</value>
+  </data>
+  <data name="1x (original)" xml:space="preserve">
+    <value>1x (original)</value>
+  </data>
+  <data name="24 hours" xml:space="preserve">
+    <value>24 horas</value>
+  </data>
+  <data name="3D audio" xml:space="preserve">
+    <value>Audio 3D</value>
+  </data>
+  <data name="60 frames per second (hack)" xml:space="preserve">
+    <value>60 cuadros por segundo (hack)</value>
+  </data>
+  <data name="60 is the normal value. Many games run at another speed when you change it." xml:space="preserve">
+    <value>60 es el valor normal. Con otros valores, muchos juegos funcionan a otra velocidad.</value>
+  </data>
+  <data name="Accurate" xml:space="preserve">
+    <value>Exacta</value>
+  </data>
+  <data name="Adaptive" xml:space="preserve">
+    <value>Adaptativo</value>
+  </data>
+  <data name="Address of the server" xml:space="preserve">
+    <value>Dirección del servidor</value>
+  </data>
+  <data name="Aggressive|preset" xml:space="preserve">
+    <value>Agresivo</value>
+  </data>
+  <data name="Aggressive|strength" xml:space="preserve">
+    <value>Agresivo</value>
+  </data>
+  <data name="All licences" xml:space="preserve">
+    <value>Todas las licencias</value>
+  </data>
+  <data name="Allow homebrew programs" xml:space="preserve">
+    <value>Permitir programas homebrew</value>
+  </data>
+  <data name="Also selects the language of many games." xml:space="preserve">
+    <value>También determina el idioma de muchos juegos.</value>
+  </data>
+  <data name="Alternative timing" xml:space="preserve">
+    <value>Temporización alternativa</value>
+  </data>
+  <data name="Always" xml:space="preserve">
+    <value>Siempre</value>
+  </data>
+  <data name="America (NTSC-U)" xml:space="preserve">
+    <value>América (NTSC-U)</value>
+  </data>
+  <data name="America (SCEA)" xml:space="preserve">
+    <value>América (SCEA)</value>
+  </data>
+  <data name="Anisotropic filtering" xml:space="preserve">
+    <value>Filtrado anisotrópico</value>
+  </data>
+  <data name="Anti-aliasing" xml:space="preserve">
+    <value>Antialiasing</value>
+  </data>
+  <data name="Anti-aliasing (MSAA)" xml:space="preserve">
+    <value>Antialiasing (MSAA)</value>
+  </data>
+  <data name="Anti-aliasing (MSAA, Vulkan)" xml:space="preserve">
+    <value>Antialiasing (MSAA, Vulkan)</value>
+  </data>
+  <data name="Anti-aliasing of the whole picture (SSAA)" xml:space="preserve">
+    <value>Antialiasing de toda la imagen (SSAA)</value>
+  </data>
+  <data name="Any language for any region" xml:space="preserve">
+    <value>Cualquier idioma en cualquier región</value>
+  </data>
+  <data name="Approximate" xml:space="preserve">
+    <value>Aproximada</value>
+  </data>
+  <data name="Arabic" xml:space="preserve">
+    <value>Árabe</value>
+  </data>
+  <data name="Arcade stick" xml:space="preserve">
+    <value>Stick arcade</value>
+  </data>
+  <data name="As shown" xml:space="preserve">
+    <value>Tal como se ve</value>
+  </data>
+  <data name="Asia (SCEH)" xml:space="preserve">
+    <value>Asia (SCEH)</value>
+  </data>
+  <data name="Asian characters" xml:space="preserve">
+    <value>Caracteres asiáticos</value>
+  </data>
+  <data name="Ask before closing a game" xml:space="preserve">
+    <value>Preguntar antes de cerrar un juego</value>
+  </data>
+  <data name="Aspect ratio" xml:space="preserve">
+    <value>Relación de aspecto</value>
+  </data>
+  <data name="Aspect ratio of NTSC televisions" xml:space="preserve">
+    <value>Relación de aspecto de televisores NTSC</value>
+  </data>
+  <data name="Aspect ratio of videos" xml:space="preserve">
+    <value>Relación de aspecto de los videos</value>
+  </data>
+  <data name="At most 16 characters, or fewer with letters outside the English alphabet." xml:space="preserve">
+    <value>Como máximo, 16 caracteres; menos si lleva tildes.</value>
+  </data>
+  <data name="Atomic" xml:space="preserve">
+    <value>Atómica</value>
+  </data>
+  <data name="Audio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="Audio and controllers" xml:space="preserve">
+    <value>Audio y controles</value>
+  </data>
+  <data name="Audio delay" xml:space="preserve">
+    <value>Retraso del audio</value>
+  </data>
+  <data name="Audio effects (NGS)" xml:space="preserve">
+    <value>Efectos de audio (NGS)</value>
+  </data>
+  <data name="Audio filter" xml:space="preserve">
+    <value>Filtro de audio</value>
+  </data>
+  <data name="Audio format" xml:space="preserve">
+    <value>Formato de audio</value>
+  </data>
+  <data name="Audio in its own thread" xml:space="preserve">
+    <value>Audio en su propio hilo</value>
+  </data>
+  <data name="Audio output" xml:space="preserve">
+    <value>Salida de audio</value>
+  </data>
+  <data name="Audio provider" xml:space="preserve">
+    <value>Fuente de audio</value>
+  </data>
+  <data name="Auto" xml:space="preserve">
+    <value>Automático</value>
+  </data>
+  <data name="Auto (4:3 / 3:2)" xml:space="preserve">
+    <value>Automático (4:3 / 3:2)</value>
+  </data>
+  <data name="Auto and manual" xml:space="preserve">
+    <value>Automático y manual</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Automático</value>
+  </data>
+  <data name="AV receiver (7.1)" xml:space="preserve">
+    <value>Receptor AV (7.1)</value>
+  </data>
+  <data name="Avoids short pauses when a game shows something again." xml:space="preserve">
+    <value>Evita pausas breves cuando un juego vuelve a mostrar algo.</value>
+  </data>
+  <data name="Balanced|preset" xml:space="preserve">
+    <value>Equilibrado</value>
+  </data>
+  <data name="Balanced|strength" xml:space="preserve">
+    <value>Equilibrado</value>
+  </data>
+  <data name="Best quality" xml:space="preserve">
+    <value>Máxima calidad</value>
+  </data>
+  <data name="Bicubic" xml:space="preserve">
+    <value>Bicúbico</value>
+  </data>
+  <data name="Bink videos" xml:space="preserve">
+    <value>Videos Bink</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>Abajo</value>
+  </data>
+  <data name="Bottom center" xml:space="preserve">
+    <value>Abajo en el centro</value>
+  </data>
+  <data name="Bottom left" xml:space="preserve">
+    <value>Abajo a la izquierda</value>
+  </data>
+  <data name="Bottom right" xml:space="preserve">
+    <value>Abajo a la derecha</value>
+  </data>
+  <data name="Brighter picture" xml:space="preserve">
+    <value>Imagen más brillante</value>
+  </data>
+  <data name="Buffer duration" xml:space="preserve">
+    <value>Duración del búfer</value>
+  </data>
+  <data name="Buffered frames" xml:space="preserve">
+    <value>Cuadros en búfer</value>
+  </data>
+  <data name="Buffering" xml:space="preserve">
+    <value>Almacenamiento en búfer</value>
+  </data>
+  <data name="Built-in BIOS (HLE)" xml:space="preserve">
+    <value>BIOS integrado (HLE)</value>
+  </data>
+  <data name="Cable" xml:space="preserve">
+    <value>Cable</value>
+  </data>
+  <data name="Cache for games" xml:space="preserve">
+    <value>Caché para juegos</value>
+  </data>
+  <data name="Can fix missing or wrong pictures. Costs some speed." xml:space="preserve">
+    <value>Puede corregir imágenes que faltan o son incorrectas. Reduce algo la velocidad.</value>
+  </data>
+  <data name="Can fix missing textures and wrong transparency, for example in Resident Evil 2." xml:space="preserve">
+    <value>Puede corregir texturas que faltan y transparencias incorrectas, por ejemplo en Resident Evil 2.</value>
+  </data>
+  <data name="Can help games that crash or are too slow. Light and reflections can be missing." xml:space="preserve">
+    <value>Puede ayudar con juegos que se cierran o son demasiado lentos. Pueden faltar luces y reflejos.</value>
+  </data>
+  <data name="Can help games that crash while loading." xml:space="preserve">
+    <value>Puede ayudar con juegos que se cierran al cargar.</value>
+  </data>
+  <data name="Center" xml:space="preserve">
+    <value>Centro</value>
+  </data>
+  <data name="Change discs automatically" xml:space="preserve">
+    <value>Cambiar discos automáticamente</value>
+  </data>
+  <data name="Chat" xml:space="preserve">
+    <value>Chat</value>
+  </data>
+  <data name="China (SCH)" xml:space="preserve">
+    <value>China (SCH)</value>
+  </data>
+  <data name="Chinese (Simplified)" xml:space="preserve">
+    <value>Chino (simplificado)</value>
+  </data>
+  <data name="Chinese (Traditional)" xml:space="preserve">
+    <value>Chino (tradicional)</value>
+  </data>
+  <data name="Choose a higher value when the sound crackles." xml:space="preserve">
+    <value>Elige un valor más alto si se escuchan chasquidos.</value>
+  </data>
+  <data name="Circle" xml:space="preserve">
+    <value>Círculo</value>
+  </data>
+  <data name="Clock of the PS5 processor" xml:space="preserve">
+    <value>Reloj del procesador de PS5</value>
+  </data>
+  <data name="Clock speed" xml:space="preserve">
+    <value>Velocidad de reloj</value>
+  </data>
+  <data name="Close with the game" xml:space="preserve">
+    <value>Cerrar el emulador con el juego</value>
+  </data>
+  <data name="Color of the light bar" xml:space="preserve">
+    <value>Color de la barra luminosa</value>
+  </data>
+  <data name="Compatibility" xml:space="preserve">
+    <value>Compatibilidad</value>
+  </data>
+  <data name="Compatibility with Intel processors" xml:space="preserve">
+    <value>Compatibilidad con procesadores Intel</value>
+  </data>
+  <data name="Compiles the shaders of earlier starts in advance." xml:space="preserve">
+    <value>Compila por adelantado los shaders de inicios anteriores.</value>
+  </data>
+  <data name="Compress memory cards (NTFS)" xml:space="preserve">
+    <value>Comprimir Memory Cards (NTFS)</value>
+  </data>
+  <data name="Confirm button" xml:space="preserve">
+    <value>Botón para confirmar</value>
+  </data>
+  <data name="Confirm with circle" xml:space="preserve">
+    <value>Confirmar con círculo</value>
+  </data>
+  <data name="Console" xml:space="preserve">
+    <value>Consola</value>
+  </data>
+  <data name="Console language" xml:space="preserve">
+    <value>Idioma de la consola</value>
+  </data>
+  <data name="Console model" xml:space="preserve">
+    <value>Modelo de consola</value>
+  </data>
+  <data name="Constant performance" xml:space="preserve">
+    <value>Rendimiento constante</value>
+  </data>
+  <data name="Content of screenshots" xml:space="preserve">
+    <value>Contenido de las capturas de pantalla</value>
+  </data>
+  <data name="Content of the log" xml:space="preserve">
+    <value>Contenido del registro</value>
+  </data>
+  <data name="Continue at the last position" xml:space="preserve">
+    <value>Continuar desde la última posición</value>
+  </data>
+  <data name="Controller" xml:space="preserve">
+    <value>Control</value>
+  </data>
+  <data name="Controller in the background" xml:space="preserve">
+    <value>Control en segundo plano</value>
+  </data>
+  <data name="Controller input" xml:space="preserve">
+    <value>Entrada del control</value>
+  </data>
+  <data name="Convert to 16 bit" xml:space="preserve">
+    <value>Convertir a 16 bits</value>
+  </data>
+  <data name="Copy graphics buffers" xml:space="preserve">
+    <value>Copiar búferes gráficos</value>
+  </data>
+  <data name="Copy to texture" xml:space="preserve">
+    <value>Copiar a una textura</value>
+  </data>
+  <data name="Corrected" xml:space="preserve">
+    <value>Corregido</value>
+  </data>
+  <data name="Creates the file _kyty.txt in the folder of KytyPS5. Games run slower." xml:space="preserve">
+    <value>Crea el archivo _kyty.txt en la carpeta de KytyPS5. Los juegos funcionan más lento.</value>
+  </data>
+  <data name="Cross" xml:space="preserve">
+    <value>Equis</value>
+  </data>
+  <data name="Czech" xml:space="preserve">
+    <value>Checo</value>
+  </data>
+  <data name="Dance mat" xml:space="preserve">
+    <value>Tapete de baile</value>
+  </data>
+  <data name="Danish" xml:space="preserve">
+    <value>Danés</value>
+  </data>
+  <data name="Date format" xml:space="preserve">
+    <value>Formato de fecha</value>
+  </data>
+  <data name="Daylight saving time" xml:space="preserve">
+    <value>Horario de verano</value>
+  </data>
+  <data name="DD/MM/YYYY" xml:space="preserve">
+    <value>DD/MM/AAAA</value>
+  </data>
+  <data name="Decoder of the game" xml:space="preserve">
+    <value>Decodificador del juego</value>
+  </data>
+  <data name="Default folder: BIOS" xml:space="preserve">
+    <value>Carpeta estándar: BIOS</value>
+  </data>
+  <data name="Default folder: Cheats" xml:space="preserve">
+    <value>Carpeta estándar: Trucos</value>
+  </data>
+  <data name="Default folder: Languages" xml:space="preserve">
+    <value>Carpeta estándar: Idiomas</value>
+  </data>
+  <data name="Default folder: Logs" xml:space="preserve">
+    <value>Carpeta estándar: Registros</value>
+  </data>
+  <data name="Default folder: Memory cards" xml:space="preserve">
+    <value>Carpeta estándar: Memory Cards</value>
+  </data>
+  <data name="Default folder: Plugins" xml:space="preserve">
+    <value>Carpeta estándar: Plugins</value>
+  </data>
+  <data name="Default folder: Save states" xml:space="preserve">
+    <value>Carpeta estándar: Estados guardados</value>
+  </data>
+  <data name="Default folder: Screenshots" xml:space="preserve">
+    <value>Carpeta estándar: Capturas de pantalla</value>
+  </data>
+  <data name="Default folder: Widescreen patches" xml:space="preserve">
+    <value>Carpeta estándar: Parches de imagen panorámica</value>
+  </data>
+  <data name="Deinterlacing" xml:space="preserve">
+    <value>Desentrelazado</value>
+  </data>
+  <data name="Demo mode" xml:space="preserve">
+    <value>Modo de demostración</value>
+  </data>
+  <data name="Details of the overlay" xml:space="preserve">
+    <value>Nivel de detalle del indicador</value>
+  </data>
+  <data name="Detect region automatically" xml:space="preserve">
+    <value>Detectar región automáticamente</value>
+  </data>
+  <data name="Detect SPU loops" xml:space="preserve">
+    <value>Detectar bucles de SPU</value>
+  </data>
+  <data name="Direct3D 11 (exact transparency)" xml:space="preserve">
+    <value>Direct3D 11 (transparencia exacta)</value>
+  </data>
+  <data name="Disable culling" xml:space="preserve">
+    <value>Desactivar culling</value>
+  </data>
+  <data name="Disable screen saver" xml:space="preserve">
+    <value>Desactivar protector de pantalla</value>
+  </data>
+  <data name="Disable shortcuts" xml:space="preserve">
+    <value>Desactivar atajos de teclado</value>
+  </data>
+  <data name="Disable surface sync" xml:space="preserve">
+    <value>Desactivar sincronización de superficies</value>
+  </data>
+  <data name="DJ turntable" xml:space="preserve">
+    <value>Tornamesa de DJ</value>
+  </data>
+  <data name="DLAA (full resolution)" xml:space="preserve">
+    <value>DLAA (resolución completa)</value>
+  </data>
+  <data name="DLSS needs an NVIDIA RTX graphics card. DLSS and FSR need their files in the folders below." xml:space="preserve">
+    <value>DLSS necesita una tarjeta gráfica NVIDIA RTX. DLSS y FSR necesitan sus archivos en las carpetas de abajo.</value>
+  </data>
+  <data name="Do not end games that seem to hang" xml:space="preserve">
+    <value>No cerrar juegos que parezcan congelados</value>
+  </data>
+  <data name="Double" xml:space="preserve">
+    <value>Doble</value>
+  </data>
+  <data name="Double volume" xml:space="preserve">
+    <value>Volumen doble</value>
+  </data>
+  <data name="Drawing commands per step" xml:space="preserve">
+    <value>Comandos de dibujo por paso</value>
+  </data>
+  <data name="Drums" xml:space="preserve">
+    <value>Batería</value>
+  </data>
+  <data name="Duration of trophy messages" xml:space="preserve">
+    <value>Duración de los mensajes de trofeos</value>
+  </data>
+  <data name="Dutch" xml:space="preserve">
+    <value>Holandés</value>
+  </data>
+  <data name="Effects need 60 frames per second" xml:space="preserve">
+    <value>Los efectos necesitan 60 cuadros por segundo</value>
+  </data>
+  <data name="Enable cheats" xml:space="preserve">
+    <value>Activar trucos</value>
+  </data>
+  <data name="Encrypt saved games" xml:space="preserve">
+    <value>Cifrar partidas guardadas</value>
+  </data>
+  <data name="English (UK)" xml:space="preserve">
+    <value>Inglés (Reino Unido)</value>
+  </data>
+  <data name="English (US)" xml:space="preserve">
+    <value>Inglés (Estados Unidos)</value>
+  </data>
+  <data name="Errors and warnings" xml:space="preserve">
+    <value>Errores y advertencias</value>
+  </data>
+  <data name="Europe" xml:space="preserve">
+    <value>Europa</value>
+  </data>
+  <data name="Europe (PAL)" xml:space="preserve">
+    <value>Europa (PAL)</value>
+  </data>
+  <data name="Europe (SCEE)" xml:space="preserve">
+    <value>Europa (SCEE)</value>
+  </data>
+  <data name="Europe, Japan, USA" xml:space="preserve">
+    <value>Europa, Japón, Estados Unidos</value>
+  </data>
+  <data name="Europe, USA, Japan" xml:space="preserve">
+    <value>Europa, Estados Unidos, Japón</value>
+  </data>
+  <data name="Even multiples" xml:space="preserve">
+    <value>Múltiplos pares</value>
+  </data>
+  <data name="Everything" xml:space="preserve">
+    <value>Todo</value>
+  </data>
+  <data name="Exact audio calculation" xml:space="preserve">
+    <value>Cálculo exacto del audio</value>
+  </data>
+  <data name="Exact synchronization of textures" xml:space="preserve">
+    <value>Sincronización exacta de texturas</value>
+  </data>
+  <data name="Exclusive fullscreen" xml:space="preserve">
+    <value>Pantalla completa exclusiva</value>
+  </data>
+  <data name="Experimental." xml:space="preserve">
+    <value>Experimental.</value>
+  </data>
+  <data name="Experimental. Helps games that run too fast." xml:space="preserve">
+    <value>Experimental. Ayuda con juegos que funcionan demasiado rápido.</value>
+  </data>
+  <data name="Experimental. Only helps some games." xml:space="preserve">
+    <value>Experimental. Solo ayuda en algunos juegos.</value>
+  </data>
+  <data name="Experimental. Replaces instructions that only AMD processors know." xml:space="preserve">
+    <value>Experimental. Reemplaza instrucciones que solo entienden los procesadores AMD.</value>
+  </data>
+  <data name="Experimental. Some games crash with it." xml:space="preserve">
+    <value>Experimental. Algunos juegos se cierran con esta opción.</value>
+  </data>
+  <data name="Fast calculation" xml:space="preserve">
+    <value>Cálculo rápido</value>
+  </data>
+  <data name="Fast memory access" xml:space="preserve">
+    <value>Acceso rápido a la memoria</value>
+  </data>
+  <data name="Fast shader calculation" xml:space="preserve">
+    <value>Cálculo rápido de shaders</value>
+  </data>
+  <data name="Fast software rendering (JIT)" xml:space="preserve">
+    <value>Renderizado rápido por software (JIT)</value>
+  </data>
+  <data name="Faster, but some games lose graphics." xml:space="preserve">
+    <value>Más rápido, pero en algunos juegos faltan gráficos.</value>
+  </data>
+  <data name="Faster, but the picture can contain errors." xml:space="preserve">
+    <value>Más rápido, pero la imagen puede contener errores.</value>
+  </data>
+  <data name="Fast|accuracy" xml:space="preserve">
+    <value>Rápida</value>
+  </data>
+  <data name="Fast|speed" xml:space="preserve">
+    <value>Rápida</value>
+  </data>
+  <data name="File in the BIOS folder of PCSX2." xml:space="preserve">
+    <value>Archivo de la carpeta de BIOS de PCSX2.</value>
+  </data>
+  <data name='Files in the folder "bios" of ePSXe. Original BIOS files run more games than the built-in one.' xml:space="preserve">
+    <value>Archivos de la carpeta “bios” de ePSXe. Con un BIOS original funcionan más juegos que con el integrado.</value>
+  </data>
+  <data name="Fill screen" xml:space="preserve">
+    <value>Llenar la pantalla</value>
+  </data>
+  <data name="Fill the screen, cuts off edges" xml:space="preserve">
+    <value>Llenar la pantalla (recorta los bordes)</value>
+  </data>
+  <data name="Filter for the picture" xml:space="preserve">
+    <value>Filtro de imagen</value>
+  </data>
+  <data name="Finnish" xml:space="preserve">
+    <value>Finlandés</value>
+  </data>
+  <data name="Firmware version" xml:space="preserve">
+    <value>Versión del firmware</value>
+  </data>
+  <data name="First licence" xml:space="preserve">
+    <value>Primera licencia</value>
+  </data>
+  <data name="Fix graphics errors" xml:space="preserve">
+    <value>Corregir errores gráficos</value>
+  </data>
+  <data name="Fixes missing effects in some games." xml:space="preserve">
+    <value>Corrige efectos que faltan en algunos juegos.</value>
+  </data>
+  <data name="Flight stick" xml:space="preserve">
+    <value>Joystick de vuelo</value>
+  </data>
+  <data name="Folder with the files of DLSS" xml:space="preserve">
+    <value>Carpeta con los archivos de DLSS</value>
+  </data>
+  <data name="Folder with the files of FSR" xml:space="preserve">
+    <value>Carpeta con los archivos de FSR</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Carpetas</value>
+  </data>
+  <data name="Follow the sound" xml:space="preserve">
+    <value>Según el sonido</value>
+  </data>
+  <data name="For example #0000FF for blue. Without a color, the game decides." xml:space="preserve">
+    <value>Por ejemplo, #0000FF para el azul. Si no indicas un color, decide el juego.</value>
+  </data>
+  <data name="For example 660 for version 6.60." xml:space="preserve">
+    <value>Por ejemplo, 660 para la versión 6.60.</value>
+  </data>
+  <data name="Force the first connection" xml:space="preserve">
+    <value>Forzar la primera conexión</value>
+  </data>
+  <data name="Format of screenshots" xml:space="preserve">
+    <value>Formato de las capturas de pantalla</value>
+  </data>
+  <data name="Frame divider" xml:space="preserve">
+    <value>Divisor de cuadros</value>
+  </data>
+  <data name="Frame limit" xml:space="preserve">
+    <value>Límite de cuadros</value>
+  </data>
+  <data name="Frame rate, processor, graphics card and memory. F2 shows and hides them." xml:space="preserve">
+    <value>Tasa de cuadros, procesador, tarjeta gráfica y memoria. F2 los muestra y los oculta.</value>
+  </data>
+  <data name="French" xml:space="preserve">
+    <value>Francés</value>
+  </data>
+  <data name="French (Canada)" xml:space="preserve">
+    <value>Francés (Canadá)</value>
+  </data>
+  <data name="Fullscreen" xml:space="preserve">
+    <value>Pantalla completa</value>
+  </data>
+  <data name="Fullscreen without border" xml:space="preserve">
+    <value>Pantalla completa sin bordes</value>
+  </data>
+  <data name="Full|details" xml:space="preserve">
+    <value>Completo</value>
+  </data>
+  <data name="Game fixes" xml:space="preserve">
+    <value>Correcciones de juegos</value>
+  </data>
+  <data name="Game patches" xml:space="preserve">
+    <value>Parches de juegos</value>
+  </data>
+  <data name="Games can run too fast." xml:space="preserve">
+    <value>Los juegos pueden acelerarse demasiado.</value>
+  </data>
+  <data name="Games can use the network of the PC." xml:space="preserve">
+    <value>Los juegos pueden usar la red de la PC.</value>
+  </data>
+  <data name="Games may write into their folder" xml:space="preserve">
+    <value>Los juegos pueden escribir en su carpeta</value>
+  </data>
+  <data name="Games offer high resolutions and widescreen only with HDTV." xml:space="preserve">
+    <value>Los juegos solo ofrecen altas resoluciones e imagen panorámica con HDTV.</value>
+  </data>
+  <data name="Games start faster from the second time on and stutter less." xml:space="preserve">
+    <value>A partir de la segunda vez, los juegos se inician más rápido y se traban menos.</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="Geometry shader" xml:space="preserve">
+    <value>Shader de geometría</value>
+  </data>
+  <data name="German" xml:space="preserve">
+    <value>Alemán</value>
+  </data>
+  <data name="Graphics" xml:space="preserve">
+    <value>Gráficos</value>
+  </data>
+  <data name="Graphics card" xml:space="preserve">
+    <value>Tarjeta gráfica</value>
+  </data>
+  <data name="Graphics in several threads" xml:space="preserve">
+    <value>Gráficos en varios hilos</value>
+  </data>
+  <data name="Greek" xml:space="preserve">
+    <value>Griego</value>
+  </data>
+  <data name="Guitar" xml:space="preserve">
+    <value>Guitarra</value>
+  </data>
+  <data name="Gun" xml:space="preserve">
+    <value>Pistola</value>
+  </data>
+  <data name="Hardware tessellation" xml:space="preserve">
+    <value>Teselado por hardware</value>
+  </data>
+  <data name="Hardware transform" xml:space="preserve">
+    <value>Transformación por hardware</value>
+  </data>
+  <data name="HDR" xml:space="preserve">
+    <value>HDR</value>
+  </data>
+  <data name="HDR must also be turned on in Windows." xml:space="preserve">
+    <value>El HDR también debe estar activado en Windows.</value>
+  </data>
+  <data name="Headphones" xml:space="preserve">
+    <value>Auriculares</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Alto</value>
+  </data>
+  <data name="Height of the console picture" xml:space="preserve">
+    <value>Alto de la imagen de la consola</value>
+  </data>
+  <data name="Height of the window" xml:space="preserve">
+    <value>Alto de la ventana</value>
+  </data>
+  <data name="Helps against crackling with Bluetooth headphones." xml:space="preserve">
+    <value>Ayuda a evitar chasquidos con auriculares Bluetooth.</value>
+  </data>
+  <data name="Helps games that ask for an account. Online functions still do not work." xml:space="preserve">
+    <value>Ayuda con juegos que piden una cuenta. Las funciones en línea siguen sin funcionar.</value>
+  </data>
+  <data name="Helps games that wait for a steering wheel without end." xml:space="preserve">
+    <value>Ayuda con juegos que esperan un volante indefinidamente.</value>
+  </data>
+  <data name="Hide Bluetooth devices from games" xml:space="preserve">
+    <value>Ocultar dispositivos Bluetooth a los juegos</value>
+  </data>
+  <data name="Hide covered objects" xml:space="preserve">
+    <value>Ocultar objetos tapados</value>
+  </data>
+  <data name="Hide mouse pointer" xml:space="preserve">
+    <value>Ocultar puntero del mouse</value>
+  </data>
+  <data name="Hide trophy messages" xml:space="preserve">
+    <value>Ocultar mensajes de trofeos</value>
+  </data>
+  <data name="Hide warnings about save states" xml:space="preserve">
+    <value>Ocultar advertencias de estados guardados</value>
+  </data>
+  <data name="Hide warnings about slow settings" xml:space="preserve">
+    <value>Ocultar advertencias de opciones lentas</value>
+  </data>
+  <data name="Hide window border" xml:space="preserve">
+    <value>Ocultar borde de la ventana</value>
+  </data>
+  <data name="Hides lights and objects that lie behind others. Costs some speed." xml:space="preserve">
+    <value>Oculta las luces y los objetos que están detrás de otros. Reduce algo la velocidad.</value>
+  </data>
+  <data name="High accuracy (Vulkan)" xml:space="preserve">
+    <value>Alta precisión (Vulkan)</value>
+  </data>
+  <data name="High quality depth" xml:space="preserve">
+    <value>Profundidad de alta calidad</value>
+  </data>
+  <data name="Higher values raise the frame rate of games that have no limit of their own, but can speed them up." xml:space="preserve">
+    <value>Con valores altos, los juegos sin límite propio muestran más cuadros, pero pueden acelerarse.</value>
+  </data>
+  <data name="Highest frame rate" xml:space="preserve">
+    <value>Tasa de cuadros máxima</value>
+  </data>
+  <data name="High|details" xml:space="preserve">
+    <value>Alto</value>
+  </data>
+  <data name="High|precision" xml:space="preserve">
+    <value>Alta</value>
+  </data>
+  <data name="High|priority" xml:space="preserve">
+    <value>Alta</value>
+  </data>
+  <data name="High|quality" xml:space="preserve">
+    <value>Alta</value>
+  </data>
+  <data name="Hungarian" xml:space="preserve">
+    <value>Húngaro</value>
+  </data>
+  <data name="Hybrid" xml:space="preserve">
+    <value>Híbrido</value>
+  </data>
+  <data name="Hybrid and bicubic" xml:space="preserve">
+    <value>Híbrido y bicúbico</value>
+  </data>
+  <data name="Ignore errors of the game" xml:space="preserve">
+    <value>Ignorar errores del juego</value>
+  </data>
+  <data name="Ignore names of texture files" xml:space="preserve">
+    <value>Ignorar nombres de archivos de texturas</value>
+  </data>
+  <data name="Ignore Windows effects" xml:space="preserve">
+    <value>Ignorar efectos de Windows</value>
+  </data>
+  <data name="Ignore wrong memory access" xml:space="preserve">
+    <value>Ignorar accesos incorrectos a la memoria</value>
+  </data>
+  <data name="Immediate" xml:space="preserve">
+    <value>Inmediata</value>
+  </data>
+  <data name="Immersive mode" xml:space="preserve">
+    <value>Modo inmersivo</value>
+  </data>
+  <data name="In the title bar" xml:space="preserve">
+    <value>En la barra de título</value>
+  </data>
+  <data name="Inaccurate" xml:space="preserve">
+    <value>Imprecisa</value>
+  </data>
+  <data name="Indonesian" xml:space="preserve">
+    <value>Indonesio</value>
+  </data>
+  <data name="Internet access for games" xml:space="preserve">
+    <value>Acceso a Internet para los juegos</value>
+  </data>
+  <data name="Interpreter" xml:space="preserve">
+    <value>Intérprete</value>
+  </data>
+  <data name="Interpreter only" xml:space="preserve">
+    <value>Solo intérprete</value>
+  </data>
+  <data name="IR interpreter" xml:space="preserve">
+    <value>Intérprete de IR</value>
+  </data>
+  <data name="Italian" xml:space="preserve">
+    <value>Italiano</value>
+  </data>
+  <data name="Japan" xml:space="preserve">
+    <value>Japón</value>
+  </data>
+  <data name="Japan (NTSC-J)" xml:space="preserve">
+    <value>Japón (NTSC-J)</value>
+  </data>
+  <data name="Japan (SCEJ)" xml:space="preserve">
+    <value>Japón (SCEJ)</value>
+  </data>
+  <data name="Japan, Europe, USA" xml:space="preserve">
+    <value>Japón, Europa, Estados Unidos</value>
+  </data>
+  <data name="Japan, USA, Europe" xml:space="preserve">
+    <value>Japón, Estados Unidos, Europa</value>
+  </data>
+  <data name="Japanese" xml:space="preserve">
+    <value>Japonés</value>
+  </data>
+  <data name="JIT (recommended)" xml:space="preserve">
+    <value>JIT (recomendado)</value>
+  </data>
+  <data name="JIT with IR" xml:space="preserve">
+    <value>JIT con IR</value>
+  </data>
+  <data name="Keep aspect ratio" xml:space="preserve">
+    <value>Mantener relación de aspecto</value>
+  </data>
+  <data name="Keep shaders" xml:space="preserve">
+    <value>Conservar shaders</value>
+  </data>
+  <data name="Keep the display on" xml:space="preserve">
+    <value>Mantener la pantalla encendida</value>
+  </data>
+  <data name="Keep updates in their own folder" xml:space="preserve">
+    <value>Actualizaciones en su propia carpeta</value>
+  </data>
+  <data name="Keyboard" xml:space="preserve">
+    <value>Teclado</value>
+  </data>
+  <data name="Korea (NTSC-K)" xml:space="preserve">
+    <value>Corea (NTSC-K)</value>
+  </data>
+  <data name="Korea (SCEK)" xml:space="preserve">
+    <value>Corea (SCEK)</value>
+  </data>
+  <data name="Korean" xml:space="preserve">
+    <value>Coreano</value>
+  </data>
+  <data name="Language of shadPS4" xml:space="preserve">
+    <value>Idioma de shadPS4</value>
+  </data>
+  <data name="Language of the games" xml:space="preserve">
+    <value>Idioma de los juegos</value>
+  </data>
+  <data name="Larger audio buffer" xml:space="preserve">
+    <value>Búfer de audio más grande</value>
+  </data>
+  <data name="Lazy texture cache" xml:space="preserve">
+    <value>Caché de texturas diferida</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>Izquierda</value>
+  </data>
+  <data name="Licences of downloaded games" xml:space="preserve">
+    <value>Licencias de los juegos descargados</value>
+  </data>
+  <data name="Like a slow UMD" xml:space="preserve">
+    <value>Igual que un UMD lento</value>
+  </data>
+  <data name="Like the console" xml:space="preserve">
+    <value>Igual que la consola</value>
+  </data>
+  <data name="Like the display" xml:space="preserve">
+    <value>Igual que la pantalla</value>
+  </data>
+  <data name="Like the PC" xml:space="preserve">
+    <value>Igual que la PC</value>
+  </data>
+  <data name="Like the UMD" xml:space="preserve">
+    <value>Igual que el UMD</value>
+  </data>
+  <data name="Like the window" xml:space="preserve">
+    <value>Igual que la ventana</value>
+  </data>
+  <data name="Limit frame rate" xml:space="preserve">
+    <value>Limitar tasa de cuadros</value>
+  </data>
+  <data name="Load disc images into memory" xml:space="preserve">
+    <value>Cargar imágenes de disco en la memoria</value>
+  </data>
+  <data name="Load own textures" xml:space="preserve">
+    <value>Cargar texturas personalizadas</value>
+  </data>
+  <data name="Load PPF patches automatically" xml:space="preserve">
+    <value>Cargar parches PPF automáticamente</value>
+  </data>
+  <data name="Loading speed" xml:space="preserve">
+    <value>Velocidad de carga</value>
+  </data>
+  <data name="Log lost frames" xml:space="preserve">
+    <value>Registrar cuadros perdidos</value>
+  </data>
+  <data name="Logs|page" xml:space="preserve">
+    <value>Registros</value>
+  </data>
+  <data name="Louder noise channel" xml:space="preserve">
+    <value>Canal de ruido más fuerte</value>
+  </data>
+  <data name="Low|details" xml:space="preserve">
+    <value>Bajo</value>
+  </data>
+  <data name="Low|precision" xml:space="preserve">
+    <value>Baja</value>
+  </data>
+  <data name="Low|quality" xml:space="preserve">
+    <value>Baja</value>
+  </data>
+  <data name="MAC address" xml:space="preserve">
+    <value>Dirección MAC</value>
+  </data>
+  <data name="Mailbox (fast)" xml:space="preserve">
+    <value>Mailbox (rápida)</value>
+  </data>
+  <data name="Manual" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="Measure graphics performance" xml:space="preserve">
+    <value>Medir rendimiento gráfico</value>
+  </data>
+  <data name="Medium|details" xml:space="preserve">
+    <value>Medio</value>
+  </data>
+  <data name="Medium|quality" xml:space="preserve">
+    <value>Media</value>
+  </data>
+  <data name="Memory Card 1" xml:space="preserve">
+    <value>Memory Card 1</value>
+  </data>
+  <data name="Memory Card 2" xml:space="preserve">
+    <value>Memory Card 2</value>
+  </data>
+  <data name="Memory Stick inserted" xml:space="preserve">
+    <value>Memory Stick insertado</value>
+  </data>
+  <data name="Minimal|details" xml:space="preserve">
+    <value>Mínimo</value>
+  </data>
+  <data name="Mipmapping" xml:space="preserve">
+    <value>Mipmapping</value>
+  </data>
+  <data name="MM/DD/YYYY" xml:space="preserve">
+    <value>MM/DD/AAAA</value>
+  </data>
+  <data name="Model" xml:space="preserve">
+    <value>Modelo</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Módulos</value>
+  </data>
+  <data name="Most games only support 1280x720. Use the resolution scale for a sharper picture." xml:space="preserve">
+    <value>La mayoría de los juegos solo admiten 1280x720. Para una imagen más nítida, usa la escala de resolución.</value>
+  </data>
+  <data name="Mostly harmful" xml:space="preserve">
+    <value>Casi siempre dañino</value>
+  </data>
+  <data name="Motion sensor" xml:space="preserve">
+    <value>Sensor de movimiento</value>
+  </data>
+  <data name="Much faster. Only a few games have problems with it." xml:space="preserve">
+    <value>Mucho más rápido. Solo da problemas en unos pocos juegos.</value>
+  </data>
+  <data name="Multithreaded graphics" xml:space="preserve">
+    <value>Gráficos en varios hilos</value>
+  </data>
+  <data name="Mute" xml:space="preserve">
+    <value>Silenciar</value>
+  </data>
+  <data name="Navigation controller" xml:space="preserve">
+    <value>Control de navegación</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>Red</value>
+  </data>
+  <data name="Network connection" xml:space="preserve">
+    <value>Conexión de red</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nunca</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="No buffer" xml:space="preserve">
+    <value>Sin búfer</value>
+  </data>
+  <data name="No graphics output" xml:space="preserve">
+    <value>Sin salida de gráficos</value>
+  </data>
+  <data name="No limit by the screen" xml:space="preserve">
+    <value>Ignorar límite de la pantalla</value>
+  </data>
+  <data name="No static without a game" xml:space="preserve">
+    <value>Sin estática cuando no hay juego</value>
+  </data>
+  <data name="No VSync in the window" xml:space="preserve">
+    <value>Sin VSync en modo de ventana</value>
+  </data>
+  <data name="None|audio output" xml:space="preserve">
+    <value>Ninguna</value>
+  </data>
+  <data name="None|audio source" xml:space="preserve">
+    <value>Ninguna</value>
+  </data>
+  <data name="None|details" xml:space="preserve">
+    <value>Ninguno</value>
+  </data>
+  <data name="None|filter" xml:space="preserve">
+    <value>Ninguno</value>
+  </data>
+  <data name="None|renderer" xml:space="preserve">
+    <value>Ninguno</value>
+  </data>
+  <data name="None|side" xml:space="preserve">
+    <value>Ninguna</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Normal speed" xml:space="preserve">
+    <value>Velocidad normal</value>
+  </data>
+  <data name="Norwegian" xml:space="preserve">
+    <value>Noruego</value>
+  </data>
+  <data name="Number of frames" xml:space="preserve">
+    <value>Cantidad de cuadros</value>
+  </data>
+  <data name="Number of prepared cores" xml:space="preserve">
+    <value>Cantidad de núcleos preparados</value>
+  </data>
+  <data name="Number of the plugin" xml:space="preserve">
+    <value>Número del plugin</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Desactivado</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Activado</value>
+  </data>
+  <data name="Only applies while the default folder is switched off." xml:space="preserve">
+    <value>Solo se aplica si la carpeta estándar está desactivada.</value>
+  </data>
+  <data name="Only changes games that support the PS5 Pro." xml:space="preserve">
+    <value>Solo afecta a los juegos compatibles con PS5 Pro.</value>
+  </data>
+  <data name="Only counts after you have left the fullscreen mode with F11." xml:space="preserve">
+    <value>Solo se aplica después de salir de la pantalla completa con F11.</value>
+  </data>
+  <data name="Only errors" xml:space="preserve">
+    <value>Solo errores</value>
+  </data>
+  <data name="Only whole multiples of the size" xml:space="preserve">
+    <value>Solo múltiplos enteros del tamaño</value>
+  </data>
+  <data name="Only works in some games." xml:space="preserve">
+    <value>Solo funciona en algunos juegos.</value>
+  </data>
+  <data name="Only works in some games. On a PS5 Pro, the game decides." xml:space="preserve">
+    <value>Solo funciona en algunos juegos. En una PS5 Pro, decide el juego.</value>
+  </data>
+  <data name="Open ports automatically (UPnP)" xml:space="preserve">
+    <value>Abrir puertos automáticamente (UPnP)</value>
+  </data>
+  <data name="OpenGL (exact transparency)" xml:space="preserve">
+    <value>OpenGL (transparencia exacta)</value>
+  </data>
+  <data name="OpenGL only supports Bilinear and FXAA." xml:space="preserve">
+    <value>OpenGL solo admite Bilinear y FXAA.</value>
+  </data>
+  <data name="Optimize normal video" xml:space="preserve">
+    <value>Optimizar video normal</value>
+  </data>
+  <data name="Optimize processor" xml:space="preserve">
+    <value>Optimizar procesador</value>
+  </data>
+  <data name="Order for the detection" xml:space="preserve">
+    <value>Orden de detección</value>
+  </data>
+  <data name="Original pixels" xml:space="preserve">
+    <value>Píxeles originales</value>
+  </data>
+  <data name="Original size" xml:space="preserve">
+    <value>Tamaño original</value>
+  </data>
+  <data name="Other|region" xml:space="preserve">
+    <value>Otra</value>
+  </data>
+  <data name="Other|settings" xml:space="preserve">
+    <value>Otros</value>
+  </data>
+  <data name="Output at 60 Hz" xml:space="preserve">
+    <value>Salida a 60 Hz</value>
+  </data>
+  <data name="Output of frames" xml:space="preserve">
+    <value>Salida de cuadros</value>
+  </data>
+  <data name="Own folder: BIOS" xml:space="preserve">
+    <value>Carpeta propia: BIOS</value>
+  </data>
+  <data name="Own folder: Cheats" xml:space="preserve">
+    <value>Carpeta propia: Trucos</value>
+  </data>
+  <data name="Own folder: Languages" xml:space="preserve">
+    <value>Carpeta propia: Idiomas</value>
+  </data>
+  <data name="Own folder: Logs" xml:space="preserve">
+    <value>Carpeta propia: Registros</value>
+  </data>
+  <data name="Own folder: Memory cards" xml:space="preserve">
+    <value>Carpeta propia: Memory Cards</value>
+  </data>
+  <data name="Own folder: Plugins" xml:space="preserve">
+    <value>Carpeta propia: Plugins</value>
+  </data>
+  <data name="Own folder: Save states" xml:space="preserve">
+    <value>Carpeta propia: Estados guardados</value>
+  </data>
+  <data name="Own folder: Screenshots" xml:space="preserve">
+    <value>Carpeta propia: Capturas de pantalla</value>
+  </data>
+  <data name="Own folder: Widescreen patches" xml:space="preserve">
+    <value>Carpeta propia: Parches de imagen panorámica</value>
+  </data>
+  <data name="Patch shaders" xml:space="preserve">
+    <value>Aplicar parches a los shaders</value>
+  </data>
+  <data name="Patches against interlacing" xml:space="preserve">
+    <value>Parches contra el entrelazado</value>
+  </data>
+  <data name="Pause in the background" xml:space="preserve">
+    <value>Pausar en segundo plano</value>
+  </data>
+  <data name="Percent of the frame rate" xml:space="preserve">
+    <value>Porcentaje de la tasa de cuadros</value>
+  </data>
+  <data name="Performance overlay" xml:space="preserve">
+    <value>Indicador de rendimiento</value>
+  </data>
+  <data name="Picture mode" xml:space="preserve">
+    <value>Modo de imagen</value>
+  </data>
+  <data name="Picture mode (compatible video)" xml:space="preserve">
+    <value>Modo de imagen (video compatible)</value>
+  </data>
+  <data name="Picture size" xml:space="preserve">
+    <value>Tamaño de la imagen</value>
+  </data>
+  <data name="Play music in the game list" xml:space="preserve">
+    <value>Música en la lista de juegos</value>
+  </data>
+  <data name="Player 1" xml:space="preserve">
+    <value>Jugador 1</value>
+  </data>
+  <data name="Player 1, together with the gamepad" xml:space="preserve">
+    <value>Jugador 1, junto con el control</value>
+  </data>
+  <data name="Player 2" xml:space="preserve">
+    <value>Jugador 2</value>
+  </data>
+  <data name="Player 3" xml:space="preserve">
+    <value>Jugador 3</value>
+  </data>
+  <data name="Player 4" xml:space="preserve">
+    <value>Jugador 4</value>
+  </data>
+  <data name="Plugin" xml:space="preserve">
+    <value>Plugin</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Plugins</value>
+  </data>
+  <data name="Pointer for light guns" xml:space="preserve">
+    <value>Puntero para pistolas de luz</value>
+  </data>
+  <data name="Polish" xml:space="preserve">
+    <value>Polaco</value>
+  </data>
+  <data name="Port offset" xml:space="preserve">
+    <value>Desplazamiento de puertos</value>
+  </data>
+  <data name="Portuguese" xml:space="preserve">
+    <value>Portugués</value>
+  </data>
+  <data name="Portuguese (Brazil)" xml:space="preserve">
+    <value>Portugués (Brasil)</value>
+  </data>
+  <data name="Position of the overlay" xml:space="preserve">
+    <value>Posición del indicador</value>
+  </data>
+  <data name="Position of trophy messages" xml:space="preserve">
+    <value>Posición de los mensajes de trofeos</value>
+  </data>
+  <data name="PPU decoder" xml:space="preserve">
+    <value>Decodificador de PPU</value>
+  </data>
+  <data name="Prepare functions in advance" xml:space="preserve">
+    <value>Preparar funciones por adelantado</value>
+  </data>
+  <data name="Prepare shaders at the start" xml:space="preserve">
+    <value>Preparar shaders al iniciar</value>
+  </data>
+  <data name="Prepare shaders in the background" xml:space="preserve">
+    <value>Preparar shaders en segundo plano</value>
+  </data>
+  <data name="Preset" xml:space="preserve">
+    <value>Preajuste</value>
+  </data>
+  <data name="Pretend to be signed in to PSN" xml:space="preserve">
+    <value>Simular inicio de sesión en PSN</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Prioridad</value>
+  </data>
+  <data name="Processor" xml:space="preserve">
+    <value>Procesador</value>
+  </data>
+  <data name="Processor core" xml:space="preserve">
+    <value>Núcleo del procesador</value>
+  </data>
+  <data name="Protection against crashes" xml:space="preserve">
+    <value>Protección contra cierres inesperados</value>
+  </data>
+  <data name="PS TV mode" xml:space="preserve">
+    <value>Modo PS TV</value>
+  </data>
+  <data name="PS4 Pro mode" xml:space="preserve">
+    <value>Modo PS4 Pro</value>
+  </data>
+  <data name="PS5 Pro mode" xml:space="preserve">
+    <value>Modo PS5 Pro</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>Calidad</value>
+  </data>
+  <data name="Quality of curves" xml:space="preserve">
+    <value>Calidad de las curvas</value>
+  </data>
+  <data name="Quick chat" xml:space="preserve">
+    <value>Chat rápido</value>
+  </data>
+  <data name="Ray tracing on the graphics card" xml:space="preserve">
+    <value>Trazado de rayos en la tarjeta gráfica</value>
+  </data>
+  <data name="Read back images from shaders" xml:space="preserve">
+    <value>Lectura inversa de imágenes de shaders</value>
+  </data>
+  <data name="Read back linear images" xml:space="preserve">
+    <value>Lectura inversa de imágenes lineales</value>
+  </data>
+  <data name="Read back pictures from the graphics card" xml:space="preserve">
+    <value>Lectura inversa desde la tarjeta gráfica</value>
+  </data>
+  <data name="Read back small tiled images" xml:space="preserve">
+    <value>Lectura inversa de mosaicos pequeños</value>
+  </data>
+  <data name="Real time" xml:space="preserve">
+    <value>Tiempo real</value>
+  </data>
+  <data name="Recompiler and interpreter" xml:space="preserve">
+    <value>Recompilador e intérprete</value>
+  </data>
+  <data name="Recompiler in the background" xml:space="preserve">
+    <value>Recompilador en segundo plano</value>
+  </data>
+  <data name="Recompiler, one thread" xml:space="preserve">
+    <value>Recompilador, un hilo</value>
+  </data>
+  <data name="Record videos without loss (FFV1)" xml:space="preserve">
+    <value>Grabar videos sin pérdida (FFV1)</value>
+  </data>
+  <data name="Reduce bloom effects" xml:space="preserve">
+    <value>Reducir resplandor (bloom)</value>
+  </data>
+  <data name="Reduces crackling when a game runs too slowly." xml:space="preserve">
+    <value>Reduce los chasquidos cuando un juego funciona demasiado lento.</value>
+  </data>
+  <data name="Refresh rate" xml:space="preserve">
+    <value>Frecuencia de actualización</value>
+  </data>
+  <data name="Refresh rate of the console" xml:space="preserve">
+    <value>Frecuencia de actualización de la consola</value>
+  </data>
+  <data name="Region" xml:space="preserve">
+    <value>Región</value>
+  </data>
+  <data name="Region for unknown games" xml:space="preserve">
+    <value>Región para juegos desconocidos</value>
+  </data>
+  <data name="Region of the console" xml:space="preserve">
+    <value>Región de la consola</value>
+  </data>
+  <data name="Relaxed" xml:space="preserve">
+    <value>Relajada</value>
+  </data>
+  <data name="Renderer" xml:space="preserve">
+    <value>Renderizador</value>
+  </data>
+  <data name="Replace slow functions" xml:space="preserve">
+    <value>Reemplazar funciones lentas</value>
+  </data>
+  <data name="Resolution" xml:space="preserve">
+    <value>Resolución</value>
+  </data>
+  <data name="Resolution of the console" xml:space="preserve">
+    <value>Resolución de la consola</value>
+  </data>
+  <data name="Resolution scale" xml:space="preserve">
+    <value>Escala de resolución</value>
+  </data>
+  <data name="Resolution, horizontal" xml:space="preserve">
+    <value>Resolución horizontal</value>
+  </data>
+  <data name="Resolution, vertical" xml:space="preserve">
+    <value>Resolución vertical</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>Derecha</value>
+  </data>
+  <data name="Romanian" xml:space="preserve">
+    <value>Rumano</value>
+  </data>
+  <data name="RSX accuracy" xml:space="preserve">
+    <value>Precisión de RSX</value>
+  </data>
+  <data name="Russian" xml:space="preserve">
+    <value>Ruso</value>
+  </data>
+  <data name="Safest" xml:space="preserve">
+    <value>El más seguro</value>
+  </data>
+  <data name="Safe|preset" xml:space="preserve">
+    <value>Seguro</value>
+  </data>
+  <data name="Safe|size" xml:space="preserve">
+    <value>Seguro</value>
+  </data>
+  <data name="Safe|strength" xml:space="preserve">
+    <value>Seguro</value>
+  </data>
+  <data name="Same controls for all games" xml:space="preserve">
+    <value>Misma configuración para todos los juegos</value>
+  </data>
+  <data name="Sample rate" xml:space="preserve">
+    <value>Frecuencia de muestreo</value>
+  </data>
+  <data name="Save compiled shaders" xml:space="preserve">
+    <value>Guardar shaders compilados</value>
+  </data>
+  <data name="Save graphics pipelines" xml:space="preserve">
+    <value>Guardar pipelines gráficos</value>
+  </data>
+  <data name="Save position when closing" xml:space="preserve">
+    <value>Guardar posición al cerrar</value>
+  </data>
+  <data name="Save power" xml:space="preserve">
+    <value>Ahorrar energía</value>
+  </data>
+  <data name="Save screenshots as PNG" xml:space="preserve">
+    <value>Guardar capturas de pantalla como PNG</value>
+  </data>
+  <data name="Save shaders to files" xml:space="preserve">
+    <value>Guardar shaders en archivos</value>
+  </data>
+  <data name="Save textures as PNG" xml:space="preserve">
+    <value>Guardar texturas como PNG</value>
+  </data>
+  <data name="Save textures of the game" xml:space="preserve">
+    <value>Guardar texturas del juego</value>
+  </data>
+  <data name="Scale textures with the graphics card" xml:space="preserve">
+    <value>Escalar texturas con la tarjeta gráfica</value>
+  </data>
+  <data name="Scaling filter" xml:space="preserve">
+    <value>Filtro de escalado</value>
+  </data>
+  <data name="Scaling of the picture" xml:space="preserve">
+    <value>Escalado de la imagen</value>
+  </data>
+  <data name="Scanlines" xml:space="preserve">
+    <value>Scanlines</value>
+  </data>
+  <data name="Screen" xml:space="preserve">
+    <value>Pantalla</value>
+  </data>
+  <data name="Search for updates at the start" xml:space="preserve">
+    <value>Buscar actualizaciones al iniciar</value>
+  </data>
+  <data name="Shader" xml:space="preserve">
+    <value>Shader</value>
+  </data>
+  <data name="Shader cache" xml:space="preserve">
+    <value>Caché de shaders</value>
+  </data>
+  <data name="Shader mode" xml:space="preserve">
+    <value>Modo de shaders</value>
+  </data>
+  <data name="Shader precision" xml:space="preserve">
+    <value>Precisión de shaders</value>
+  </data>
+  <data name="Sharp" xml:space="preserve">
+    <value>Nítido</value>
+  </data>
+  <data name="Sharp (nearest)" xml:space="preserve">
+    <value>Nítido (nearest)</value>
+  </data>
+  <data name="Sharp|filter" xml:space="preserve">
+    <value>Nítido</value>
+  </data>
+  <data name="Shortcuts only in the foreground" xml:space="preserve">
+    <value>Atajos de teclado solo en primer plano</value>
+  </data>
+  <data name="Shortens later starts and needs space on the drive." xml:space="preserve">
+    <value>Acorta los inicios posteriores y ocupa espacio en la unidad.</value>
+  </data>
+  <data name="Shortest waiting time" xml:space="preserve">
+    <value>Tiempo de espera mínimo</value>
+  </data>
+  <data name="Show compatibility" xml:space="preserve">
+    <value>Mostrar compatibilidad</value>
+  </data>
+  <data name="Show frame rate" xml:space="preserve">
+    <value>Mostrar tasa de cuadros</value>
+  </data>
+  <data name="Show game in Discord" xml:space="preserve">
+    <value>Mostrar juego en Discord</value>
+  </data>
+  <data name="Show game in MSN Messenger" xml:space="preserve">
+    <value>Mostrar juego en MSN Messenger</value>
+  </data>
+  <data name="Show LiveArea" xml:space="preserve">
+    <value>Mostrar LiveArea</value>
+  </data>
+  <data name="Show messages" xml:space="preserve">
+    <value>Mostrar mensajes</value>
+  </data>
+  <data name="Show messages in the game" xml:space="preserve">
+    <value>Mostrar mensajes en el juego</value>
+  </data>
+  <data name="Show mode" xml:space="preserve">
+    <value>Modo de exhibición</value>
+  </data>
+  <data name="Show performance values" xml:space="preserve">
+    <value>Mostrar datos de rendimiento</value>
+  </data>
+  <data name="Show preparation of shaders" xml:space="preserve">
+    <value>Mostrar preparación de shaders</value>
+  </data>
+  <data name="Show start picture" xml:space="preserve">
+    <value>Mostrar imagen de inicio</value>
+  </data>
+  <data name="Show system applications" xml:space="preserve">
+    <value>Mostrar aplicaciones del sistema</value>
+  </data>
+  <data name="Show touchpad pointer" xml:space="preserve">
+    <value>Mostrar puntero del touch pad</value>
+  </data>
+  <data name="Show trophies" xml:space="preserve">
+    <value>Mostrar trofeos</value>
+  </data>
+  <data name="Simple" xml:space="preserve">
+    <value>Simple</value>
+  </data>
+  <data name="Size of the Memory Stick" xml:space="preserve">
+    <value>Tamaño del Memory Stick</value>
+  </data>
+  <data name="Size of the picture" xml:space="preserve">
+    <value>Tamaño de la imagen</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Omitir</value>
+  </data>
+  <data name="Skip buffer effects" xml:space="preserve">
+    <value>Omitir efectos del búfer</value>
+  </data>
+  <data name="Skip frames" xml:space="preserve">
+    <value>Omitir cuadros</value>
+  </data>
+  <data name="Skip frames at normal speed" xml:space="preserve">
+    <value>Omitir cuadros a velocidad normal</value>
+  </data>
+  <data name="Skip frames at turbo speed" xml:space="preserve">
+    <value>Omitir cuadros a velocidad turbo</value>
+  </data>
+  <data name="Skip frames automatically" xml:space="preserve">
+    <value>Omitir cuadros automáticamente</value>
+  </data>
+  <data name="Skip GameCube start screen" xml:space="preserve">
+    <value>Omitir pantalla inicial de GameCube</value>
+  </data>
+  <data name="Skip logos at the start" xml:space="preserve">
+    <value>Omitir logos al iniciar</value>
+  </data>
+  <data name="Skip PS2 logo" xml:space="preserve">
+    <value>Omitir logo de PS2</value>
+  </data>
+  <data name="Skip ray tracing" xml:space="preserve">
+    <value>Omitir trazado de rayos</value>
+  </data>
+  <data name="Skip reading back graphics" xml:space="preserve">
+    <value>Omitir lectura inversa de gráficos</value>
+  </data>
+  <data name="Skip start animation" xml:space="preserve">
+    <value>Omitir animación de inicio</value>
+  </data>
+  <data name="Slow motion speed" xml:space="preserve">
+    <value>Velocidad de cámara lenta</value>
+  </data>
+  <data name="Smart filter for 2D pictures" xml:space="preserve">
+    <value>Filtro inteligente para imágenes 2D</value>
+  </data>
+  <data name="Smooth" xml:space="preserve">
+    <value>Suave</value>
+  </data>
+  <data name="Smooth (linear)" xml:space="preserve">
+    <value>Suave (lineal)</value>
+  </data>
+  <data name="Smooth color steps" xml:space="preserve">
+    <value>Suavizar transiciones de color</value>
+  </data>
+  <data name="Smooth horizontally" xml:space="preserve">
+    <value>Suave en horizontal</value>
+  </data>
+  <data name="Smooth picture" xml:space="preserve">
+    <value>Suavizar imagen</value>
+  </data>
+  <data name="Smooth vertically" xml:space="preserve">
+    <value>Suave en vertical</value>
+  </data>
+  <data name="Smoothing" xml:space="preserve">
+    <value>Suavizado</value>
+  </data>
+  <data name="Smooth|filter" xml:space="preserve">
+    <value>Suave</value>
+  </data>
+  <data name="Software audio buffer" xml:space="preserve">
+    <value>Búfer de audio por software</value>
+  </data>
+  <data name="Software rendering" xml:space="preserve">
+    <value>Renderizado por software</value>
+  </data>
+  <data name="Software skinning" xml:space="preserve">
+    <value>Skinning por software</value>
+  </data>
+  <data name="Software|renderer" xml:space="preserve">
+    <value>Software</value>
+  </data>
+  <data name="Some copies need this. Turn it off to protect the files of your games." xml:space="preserve">
+    <value>Algunas copias lo necesitan. Desactiva esta opción para proteger los archivos de tus juegos.</value>
+  </data>
+  <data name="Some games need it for effects. It needs a fast processor." xml:space="preserve">
+    <value>Algunos juegos lo necesitan para los efectos. Requiere un procesador rápido.</value>
+  </data>
+  <data name="Some games run faster without it, others then show errors." xml:space="preserve">
+    <value>Sin esta opción, algunos juegos funcionan más rápido y otros muestran errores.</value>
+  </data>
+  <data name="Sound" xml:space="preserve">
+    <value>Sonido</value>
+  </data>
+  <data name="Sound bar (5.1)" xml:space="preserve">
+    <value>Barra de sonido (5.1)</value>
+  </data>
+  <data name="Sound for trophies" xml:space="preserve">
+    <value>Sonido de los trofeos</value>
+  </data>
+  <data name="Spanish" xml:space="preserve">
+    <value>Español</value>
+  </data>
+  <data name="Spanish (Latin America)" xml:space="preserve">
+    <value>Español (Latinoamérica)</value>
+  </data>
+  <data name="Speakers" xml:space="preserve">
+    <value>Altavoces</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="Speed hacks" xml:space="preserve">
+    <value>Hacks de velocidad</value>
+  </data>
+  <data name="Speed of videos" xml:space="preserve">
+    <value>Velocidad de los videos</value>
+  </data>
+  <data name="SPIR-V shaders (OpenGL)" xml:space="preserve">
+    <value>Shaders SPIR-V (OpenGL)</value>
+  </data>
+  <data name="SPU accuracy" xml:space="preserve">
+    <value>Precisión de SPU</value>
+  </data>
+  <data name="SPU block size" xml:space="preserve">
+    <value>Tamaño de bloque de SPU</value>
+  </data>
+  <data name="SPU cache" xml:space="preserve">
+    <value>Caché de SPU</value>
+  </data>
+  <data name="SPU decoder" xml:space="preserve">
+    <value>Decodificador de SPU</value>
+  </data>
+  <data name="SPU threads" xml:space="preserve">
+    <value>Hilos de SPU</value>
+  </data>
+  <data name="Stable versions" xml:space="preserve">
+    <value>Versiones estables</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Estándar</value>
+  </data>
+  <data name="Start Mega CD from the cartridge" xml:space="preserve">
+    <value>Iniciar Mega CD desde el cartucho</value>
+  </data>
+  <data name="Start own server" xml:space="preserve">
+    <value>Iniciar servidor propio</value>
+  </data>
+  <data name="Steering wheel" xml:space="preserve">
+    <value>Volante</value>
+  </data>
+  <data name="Stereo" xml:space="preserve">
+    <value>Estéreo</value>
+  </data>
+  <data name="Stop at graphics errors" xml:space="preserve">
+    <value>Detener si hay errores gráficos</value>
+  </data>
+  <data name="Stretch" xml:space="preserve">
+    <value>Estirar</value>
+  </data>
+  <data name="Stretch picture to the screen" xml:space="preserve">
+    <value>Estirar imagen a toda la pantalla</value>
+  </data>
+  <data name="Stretch to the screen" xml:space="preserve">
+    <value>Estirar a toda la pantalla</value>
+  </data>
+  <data name="Strict rendering" xml:space="preserve">
+    <value>Renderizado estricto</value>
+  </data>
+  <data name="Surround sound for headphones" xml:space="preserve">
+    <value>Sonido envolvente para auriculares</value>
+  </data>
+  <data name="Swedish" xml:space="preserve">
+    <value>Sueco</value>
+  </data>
+  <data name="Switch to new audio devices" xml:space="preserve">
+    <value>Cambiar a nuevos dispositivos de audio</value>
+  </data>
+  <data name="Television" xml:space="preserve">
+    <value>Televisor</value>
+  </data>
+  <data name="Television (antenna)" xml:space="preserve">
+    <value>Televisor (antena)</value>
+  </data>
+  <data name="Television (composite)" xml:space="preserve">
+    <value>Televisor (video compuesto)</value>
+  </data>
+  <data name="Tells games which device is connected." xml:space="preserve">
+    <value>Indica a los juegos qué dispositivo está conectado.</value>
+  </data>
+  <data name="Tessellation" xml:space="preserve">
+    <value>Teselado</value>
+  </data>
+  <data name="Test versions" xml:space="preserve">
+    <value>Versiones de prueba</value>
+  </data>
+  <data name="Texture cache" xml:space="preserve">
+    <value>Caché de texturas</value>
+  </data>
+  <data name="Texture cache without check" xml:space="preserve">
+    <value>Caché de texturas sin verificación</value>
+  </data>
+  <data name="Texture filter" xml:space="preserve">
+    <value>Filtro de texturas</value>
+  </data>
+  <data name="Texture scaling" xml:space="preserve">
+    <value>Escalado de texturas</value>
+  </data>
+  <data name="TGA, compressed" xml:space="preserve">
+    <value>TGA, comprimido</value>
+  </data>
+  <data name="Thai" xml:space="preserve">
+    <value>Tailandés</value>
+  </data>
+  <data name="The files for DLSS, FSR and XeSS are installed in the window of SharpEmu." xml:space="preserve">
+    <value>Los archivos de DLSS, FSR y XeSS se instalan en la ventana de SharpEmu.</value>
+  </data>
+  <data name="The files lie in the folder user\logs of SharpEmu." xml:space="preserve">
+    <value>Los archivos están en la carpeta user\logs de SharpEmu.</value>
+  </data>
+  <data name="The start takes longer, but the game stutters less." xml:space="preserve">
+    <value>El inicio tarda más, pero el juego se traba menos.</value>
+  </data>
+  <data name="The title bar is not visible in fullscreen mode." xml:space="preserve">
+    <value>La barra de título no se ve en pantalla completa.</value>
+  </data>
+  <data name="Thread scheduler" xml:space="preserve">
+    <value>Planificador de hilos</value>
+  </data>
+  <data name="Threshold for time stretching" xml:space="preserve">
+    <value>Umbral del estiramiento temporal</value>
+  </data>
+  <data name="Time format" xml:space="preserve">
+    <value>Formato de hora</value>
+  </data>
+  <data name="Time stretching" xml:space="preserve">
+    <value>Estiramiento temporal</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>Arriba</value>
+  </data>
+  <data name="Top center" xml:space="preserve">
+    <value>Arriba en el centro</value>
+  </data>
+  <data name="Top left" xml:space="preserve">
+    <value>Arriba a la izquierda</value>
+  </data>
+  <data name="Top right" xml:space="preserve">
+    <value>Arriba a la derecha</value>
+  </data>
+  <data name="Touchpad area of the Share button" xml:space="preserve">
+    <value>Zona del touch pad para Share</value>
+  </data>
+  <data name="Trial versions" xml:space="preserve">
+    <value>Versiones de prueba</value>
+  </data>
+  <data name="Try another value when a game stops at a video." xml:space="preserve">
+    <value>Prueba otro valor si un juego se detiene en un video.</value>
+  </data>
+  <data name="Turbo speed" xml:space="preserve">
+    <value>Velocidad turbo</value>
+  </data>
+  <data name="Turkish" xml:space="preserve">
+    <value>Turco</value>
+  </data>
+  <data name="Turn it off if a game shows errors." xml:space="preserve">
+    <value>Desactiva esta opción si un juego muestra errores.</value>
+  </data>
+  <data name="Turn it off when surfaces look wrong." xml:space="preserve">
+    <value>Desactiva esta opción si las superficies se ven mal.</value>
+  </data>
+  <data name="TV" xml:space="preserve">
+    <value>TV</value>
+  </data>
+  <data name="TV composite" xml:space="preserve">
+    <value>TV (video compuesto)</value>
+  </data>
+  <data name="Two processor cores" xml:space="preserve">
+    <value>Usar dos núcleos del procesador</value>
+  </data>
+  <data name="Type of special controller" xml:space="preserve">
+    <value>Tipo de control especial</value>
+  </data>
+  <data name="Type of texture scaling" xml:space="preserve">
+    <value>Tipo de escalado de texturas</value>
+  </data>
+  <data name="Type with the PC keyboard" xml:space="preserve">
+    <value>Escribir con el teclado de la PC</value>
+  </data>
+  <data name="Uber shader (fragment)" xml:space="preserve">
+    <value>Ubershader (fragmentos)</value>
+  </data>
+  <data name="Uber shader (vertex)" xml:space="preserve">
+    <value>Ubershader (vértices)</value>
+  </data>
+  <data name="Ukrainian" xml:space="preserve">
+    <value>Ucraniano</value>
+  </data>
+  <data name="Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Unit for skipping" xml:space="preserve">
+    <value>Unidad de omisión de cuadros</value>
+  </data>
+  <data name="Unlimited" xml:space="preserve">
+    <value>Sin límite</value>
+  </data>
+  <data name="Up to 1 frame" xml:space="preserve">
+    <value>Hasta 1 cuadro</value>
+  </data>
+  <data name="Up to 2 frames" xml:space="preserve">
+    <value>Hasta 2 cuadros</value>
+  </data>
+  <data name="Update compatibility at the start" xml:space="preserve">
+    <value>Actualizar compatibilidad al iniciar</value>
+  </data>
+  <data name="Update format of saved games" xml:space="preserve">
+    <value>Actualizar formato de partidas guardadas</value>
+  </data>
+  <data name="Updates of shadPS4" xml:space="preserve">
+    <value>Actualizaciones de shadPS4</value>
+  </data>
+  <data name="Upscaler" xml:space="preserve">
+    <value>Método de reescalado</value>
+  </data>
+  <data name="Upscaling" xml:space="preserve">
+    <value>Reescalado</value>
+  </data>
+  <data name="Upscaling in the PS5 mode" xml:space="preserve">
+    <value>Reescalado en modo PS5</value>
+  </data>
+  <data name="USA" xml:space="preserve">
+    <value>Estados Unidos</value>
+  </data>
+  <data name="USA, Europe, Japan" xml:space="preserve">
+    <value>Estados Unidos, Europa, Japón</value>
+  </data>
+  <data name="USA, Japan, Europe" xml:space="preserve">
+    <value>Estados Unidos, Japón, Europa</value>
+  </data>
+  <data name="Use connected controllers" xml:space="preserve">
+    <value>Usar controles conectados</value>
+  </data>
+  <data name="Use for this console" xml:space="preserve">
+    <value>Usar para esta consola</value>
+  </data>
+  <data name="Use original ports with UPnP" xml:space="preserve">
+    <value>Usar puertos originales con UPnP</value>
+  </data>
+  <data name="Use preset" xml:space="preserve">
+    <value>Usar preajuste</value>
+  </data>
+  <data name="Use special controller" xml:space="preserve">
+    <value>Usar control especial</value>
+  </data>
+  <data name="Use the whole screen" xml:space="preserve">
+    <value>Usar toda la pantalla</value>
+  </data>
+  <data name="User name" xml:space="preserve">
+    <value>Nombre de usuario</value>
+  </data>
+  <data name="Very aggressive" xml:space="preserve">
+    <value>Muy agresivo</value>
+  </data>
+  <data name="Vibration of the DualSense" xml:space="preserve">
+    <value>Vibración del DualSense</value>
+  </data>
+  <data name="Vietnamese" xml:space="preserve">
+    <value>Vietnamita</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Volumen</value>
+  </data>
+  <data name="Volume in fast forward" xml:space="preserve">
+    <value>Volumen en avance rápido</value>
+  </data>
+  <data name="Volume of achievements" xml:space="preserve">
+    <value>Volumen de los logros</value>
+  </data>
+  <data name="Volume of the DualSense speaker" xml:space="preserve">
+    <value>Volumen del altavoz del DualSense</value>
+  </data>
+  <data name="Volume of the music" xml:space="preserve">
+    <value>Volumen de la música</value>
+  </data>
+  <data name="Volume of the reverb" xml:space="preserve">
+    <value>Volumen de la reverberación</value>
+  </data>
+  <data name="VSync" xml:space="preserve">
+    <value>VSync</value>
+  </data>
+  <data name="Vulkan (exact transparency)" xml:space="preserve">
+    <value>Vulkan (transparencia exacta)</value>
+  </data>
+  <data name="Vulkan check for developers" xml:space="preserve">
+    <value>Validación de Vulkan para desarrolladores</value>
+  </data>
+  <data name="Wait until the shaders are ready" xml:space="preserve">
+    <value>Esperar a que los shaders estén listos</value>
+  </data>
+  <data name="Waiting time for the background" xml:space="preserve">
+    <value>Tiempo de espera del fondo</value>
+  </data>
+  <data name="Waiting time for the start screen" xml:space="preserve">
+    <value>Tiempo de espera de la pantalla inicial</value>
+  </data>
+  <data name="WASAPI (exclusive)" xml:space="preserve">
+    <value>WASAPI (exclusivo)</value>
+  </data>
+  <data name="WASAPI (shared)" xml:space="preserve">
+    <value>WASAPI (compartido)</value>
+  </data>
+  <data name="When idle" xml:space="preserve">
+    <value>Cuando esté inactivo</value>
+  </data>
+  <data name="While a preset is active, it replaces speed hacks, game fixes and processor settings." xml:space="preserve">
+    <value>Mientras está activo, el preajuste reemplaza los hacks de velocidad, las correcciones de juegos y la configuración del procesador.</value>
+  </data>
+  <data name="Whole multiples" xml:space="preserve">
+    <value>Múltiplos enteros</value>
+  </data>
+  <data name="Widescreen" xml:space="preserve">
+    <value>Imagen panorámica</value>
+  </data>
+  <data name="Widescreen cheats" xml:space="preserve">
+    <value>Trucos de imagen panorámica</value>
+  </data>
+  <data name="Widescreen for all games" xml:space="preserve">
+    <value>Imagen panorámica en todos los juegos</value>
+  </data>
+  <data name="Widescreen patches" xml:space="preserve">
+    <value>Parches de imagen panorámica</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Ancho</value>
+  </data>
+  <data name="Width of the console picture" xml:space="preserve">
+    <value>Ancho de la imagen de la consola</value>
+  </data>
+  <data name="Width of the window" xml:space="preserve">
+    <value>Ancho de la ventana</value>
+  </data>
+  <data name="Window" xml:space="preserve">
+    <value>Ventana</value>
+  </data>
+  <data name="Window mode" xml:space="preserve">
+    <value>Modo de ventana</value>
+  </data>
+  <data name="Window size" xml:space="preserve">
+    <value>Tamaño de la ventana</value>
+  </data>
+  <data name="Windows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="Wireless network" xml:space="preserve">
+    <value>Red Wi-Fi</value>
+  </data>
+  <data name="Without it, the game continues with missing or wrong pictures." xml:space="preserve">
+    <value>Sin esta opción, el juego sigue aunque falten imágenes o sean incorrectas.</value>
+  </data>
+  <data name="Write color buffers" xml:space="preserve">
+    <value>Escribir búferes de color</value>
+  </data>
+  <data name="Write log" xml:space="preserve">
+    <value>Guardar archivo de registro</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Sí</value>
+  </data>
+  <data name="YYYY/MM/DD" xml:space="preserve">
+    <value>AAAA/MM/DD</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>Zoom</value>
+  </data>
+  <data name="Zoom to fill the screen" xml:space="preserve">
+    <value>Ampliar hasta llenar la pantalla</value>
+  </data>
+</root>

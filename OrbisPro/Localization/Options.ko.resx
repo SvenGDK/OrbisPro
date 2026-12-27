@@ -1,0 +1,1953 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-1 keeps the normal volume." xml:space="preserve">
+    <value>-1이면 일반 볼륨을 유지합니다.</value>
+  </data>
+  <data name="0 is off. Values such as 200 can help games with a low frame rate." xml:space="preserve">
+    <value>0이면 꺼집니다. 200과 같은 값은 프레임 속도가 낮은 게임에 도움이 될 수 있습니다.</value>
+  </data>
+  <data name="0 means no limit." xml:space="preserve">
+    <value>0이면 제한하지 않습니다.</value>
+  </data>
+  <data name="0 uses the speed selected by the game." xml:space="preserve">
+    <value>0이면 게임이 정한 속도를 사용합니다.</value>
+  </data>
+  <data name="100 is the normal size, 0 fits the picture to the window." xml:space="preserve">
+    <value>100은 일반 크기입니다. 0으로 설정하면 화면이 창에 맞춰집니다.</value>
+  </data>
+  <data name="12 hours" xml:space="preserve">
+    <value>12시간제</value>
+  </data>
+  <data name="1x (original)" xml:space="preserve">
+    <value>1x(원본)</value>
+  </data>
+  <data name="24 hours" xml:space="preserve">
+    <value>24시간제</value>
+  </data>
+  <data name="3D audio" xml:space="preserve">
+    <value>3D 오디오</value>
+  </data>
+  <data name="60 frames per second (hack)" xml:space="preserve">
+    <value>초당 60프레임(핵)</value>
+  </data>
+  <data name="60 is the normal value. Many games run at another speed when you change it." xml:space="preserve">
+    <value>기본값은 60입니다. 값을 변경하면 많은 게임의 실행 속도가 달라집니다.</value>
+  </data>
+  <data name="Accurate" xml:space="preserve">
+    <value>정확</value>
+  </data>
+  <data name="Adaptive" xml:space="preserve">
+    <value>적응형</value>
+  </data>
+  <data name="Address of the server" xml:space="preserve">
+    <value>서버 주소</value>
+  </data>
+  <data name="Aggressive|preset" xml:space="preserve">
+    <value>공격적</value>
+  </data>
+  <data name="Aggressive|strength" xml:space="preserve">
+    <value>공격적</value>
+  </data>
+  <data name="All licences" xml:space="preserve">
+    <value>모든 라이선스</value>
+  </data>
+  <data name="Allow homebrew programs" xml:space="preserve">
+    <value>홈브루 프로그램 허용</value>
+  </data>
+  <data name="Also selects the language of many games." xml:space="preserve">
+    <value>많은 게임의 언어도 이 설정에 따라 정해집니다.</value>
+  </data>
+  <data name="Alternative timing" xml:space="preserve">
+    <value>대체 타이밍</value>
+  </data>
+  <data name="Always" xml:space="preserve">
+    <value>항상</value>
+  </data>
+  <data name="America (NTSC-U)" xml:space="preserve">
+    <value>북미(NTSC-U)</value>
+  </data>
+  <data name="America (SCEA)" xml:space="preserve">
+    <value>북미(SCEA)</value>
+  </data>
+  <data name="Anisotropic filtering" xml:space="preserve">
+    <value>비등방성 필터링</value>
+  </data>
+  <data name="Anti-aliasing" xml:space="preserve">
+    <value>안티앨리어싱</value>
+  </data>
+  <data name="Anti-aliasing (MSAA)" xml:space="preserve">
+    <value>안티앨리어싱(MSAA)</value>
+  </data>
+  <data name="Anti-aliasing (MSAA, Vulkan)" xml:space="preserve">
+    <value>안티앨리어싱(MSAA, Vulkan)</value>
+  </data>
+  <data name="Anti-aliasing of the whole picture (SSAA)" xml:space="preserve">
+    <value>화면 전체 안티앨리어싱(SSAA)</value>
+  </data>
+  <data name="Any language for any region" xml:space="preserve">
+    <value>지역과 관계없이 모든 언어 사용</value>
+  </data>
+  <data name="Approximate" xml:space="preserve">
+    <value>근사</value>
+  </data>
+  <data name="Arabic" xml:space="preserve">
+    <value>아랍어</value>
+  </data>
+  <data name="Arcade stick" xml:space="preserve">
+    <value>아케이드 스틱</value>
+  </data>
+  <data name="As shown" xml:space="preserve">
+    <value>화면에 보이는 대로</value>
+  </data>
+  <data name="Asia (SCEH)" xml:space="preserve">
+    <value>아시아(SCEH)</value>
+  </data>
+  <data name="Asian characters" xml:space="preserve">
+    <value>아시아 문자 지원</value>
+  </data>
+  <data name="Ask before closing a game" xml:space="preserve">
+    <value>게임 종료 전 확인</value>
+  </data>
+  <data name="Aspect ratio" xml:space="preserve">
+    <value>화면 비율</value>
+  </data>
+  <data name="Aspect ratio of NTSC televisions" xml:space="preserve">
+    <value>NTSC TV 화면 비율</value>
+  </data>
+  <data name="Aspect ratio of videos" xml:space="preserve">
+    <value>동영상 화면 비율</value>
+  </data>
+  <data name="At most 16 characters, or fewer with letters outside the English alphabet." xml:space="preserve">
+    <value>영문은 최대 16자, 한글은 최대 5자입니다.</value>
+  </data>
+  <data name="Atomic" xml:space="preserve">
+    <value>원자적</value>
+  </data>
+  <data name="Audio" xml:space="preserve">
+    <value>오디오</value>
+  </data>
+  <data name="Audio and controllers" xml:space="preserve">
+    <value>오디오 및 컨트롤러</value>
+  </data>
+  <data name="Audio delay" xml:space="preserve">
+    <value>오디오 지연 시간</value>
+  </data>
+  <data name="Audio effects (NGS)" xml:space="preserve">
+    <value>오디오 효과(NGS)</value>
+  </data>
+  <data name="Audio filter" xml:space="preserve">
+    <value>오디오 필터</value>
+  </data>
+  <data name="Audio format" xml:space="preserve">
+    <value>오디오 형식</value>
+  </data>
+  <data name="Audio in its own thread" xml:space="preserve">
+    <value>별도 스레드에서 오디오 처리</value>
+  </data>
+  <data name="Audio output" xml:space="preserve">
+    <value>오디오 출력</value>
+  </data>
+  <data name="Audio provider" xml:space="preserve">
+    <value>오디오 소스</value>
+  </data>
+  <data name="Auto" xml:space="preserve">
+    <value>자동</value>
+  </data>
+  <data name="Auto (4:3 / 3:2)" xml:space="preserve">
+    <value>자동(4:3 / 3:2)</value>
+  </data>
+  <data name="Auto and manual" xml:space="preserve">
+    <value>자동 및 수동</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>자동</value>
+  </data>
+  <data name="AV receiver (7.1)" xml:space="preserve">
+    <value>AV 리시버(7.1)</value>
+  </data>
+  <data name="Avoids short pauses when a game shows something again." xml:space="preserve">
+    <value>게임이 같은 장면을 다시 표시할 때 잠깐 멈추는 현상을 방지합니다.</value>
+  </data>
+  <data name="Balanced|preset" xml:space="preserve">
+    <value>균형</value>
+  </data>
+  <data name="Balanced|strength" xml:space="preserve">
+    <value>균형</value>
+  </data>
+  <data name="Best quality" xml:space="preserve">
+    <value>최고 품질</value>
+  </data>
+  <data name="Bicubic" xml:space="preserve">
+    <value>바이큐빅</value>
+  </data>
+  <data name="Bink videos" xml:space="preserve">
+    <value>Bink 동영상</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>아래쪽</value>
+  </data>
+  <data name="Bottom center" xml:space="preserve">
+    <value>가운데 아래</value>
+  </data>
+  <data name="Bottom left" xml:space="preserve">
+    <value>왼쪽 아래</value>
+  </data>
+  <data name="Bottom right" xml:space="preserve">
+    <value>오른쪽 아래</value>
+  </data>
+  <data name="Brighter picture" xml:space="preserve">
+    <value>더 밝은 화면</value>
+  </data>
+  <data name="Buffer duration" xml:space="preserve">
+    <value>버퍼 시간</value>
+  </data>
+  <data name="Buffered frames" xml:space="preserve">
+    <value>버퍼링할 프레임 수</value>
+  </data>
+  <data name="Buffering" xml:space="preserve">
+    <value>버퍼링</value>
+  </data>
+  <data name="Built-in BIOS (HLE)" xml:space="preserve">
+    <value>내장 BIOS(HLE)</value>
+  </data>
+  <data name="Cable" xml:space="preserve">
+    <value>케이블</value>
+  </data>
+  <data name="Cache for games" xml:space="preserve">
+    <value>게임 캐시</value>
+  </data>
+  <data name="Can fix missing or wrong pictures. Costs some speed." xml:space="preserve">
+    <value>누락되거나 잘못된 이미지를 고칠 수 있습니다. 속도가 조금 느려집니다.</value>
+  </data>
+  <data name="Can fix missing textures and wrong transparency, for example in Resident Evil 2." xml:space="preserve">
+    <value>누락된 텍스처와 잘못된 투명도를 고칠 수 있습니다(예: Resident Evil 2).</value>
+  </data>
+  <data name="Can help games that crash or are too slow. Light and reflections can be missing." xml:space="preserve">
+    <value>비정상 종료되거나 너무 느린 게임에 도움이 될 수 있습니다. 빛과 반사가 표시되지 않을 수 있습니다.</value>
+  </data>
+  <data name="Can help games that crash while loading." xml:space="preserve">
+    <value>로딩 중에 비정상 종료되는 게임에 도움이 될 수 있습니다.</value>
+  </data>
+  <data name="Center" xml:space="preserve">
+    <value>가운데</value>
+  </data>
+  <data name="Change discs automatically" xml:space="preserve">
+    <value>디스크 자동 교체</value>
+  </data>
+  <data name="Chat" xml:space="preserve">
+    <value>채팅</value>
+  </data>
+  <data name="China (SCH)" xml:space="preserve">
+    <value>중국(SCH)</value>
+  </data>
+  <data name="Chinese (Simplified)" xml:space="preserve">
+    <value>중국어(간체)</value>
+  </data>
+  <data name="Chinese (Traditional)" xml:space="preserve">
+    <value>중국어(번체)</value>
+  </data>
+  <data name="Choose a higher value when the sound crackles." xml:space="preserve">
+    <value>소리가 지직거리면 더 높은 값을 선택하세요.</value>
+  </data>
+  <data name="Circle" xml:space="preserve">
+    <value>○버튼</value>
+  </data>
+  <data name="Clock of the PS5 processor" xml:space="preserve">
+    <value>PS5 프로세서 클럭</value>
+  </data>
+  <data name="Clock speed" xml:space="preserve">
+    <value>클럭 속도</value>
+  </data>
+  <data name="Close with the game" xml:space="preserve">
+    <value>게임과 함께 종료</value>
+  </data>
+  <data name="Color of the light bar" xml:space="preserve">
+    <value>라이트 바 색상</value>
+  </data>
+  <data name="Compatibility" xml:space="preserve">
+    <value>호환성</value>
+  </data>
+  <data name="Compatibility with Intel processors" xml:space="preserve">
+    <value>Intel 프로세서 호환성</value>
+  </data>
+  <data name="Compiles the shaders of earlier starts in advance." xml:space="preserve">
+    <value>이전에 실행할 때 사용한 셰이더를 미리 컴파일합니다.</value>
+  </data>
+  <data name="Compress memory cards (NTFS)" xml:space="preserve">
+    <value>메모리 카드 압축(NTFS)</value>
+  </data>
+  <data name="Confirm button" xml:space="preserve">
+    <value>확인 버튼</value>
+  </data>
+  <data name="Confirm with circle" xml:space="preserve">
+    <value>○버튼으로 확인</value>
+  </data>
+  <data name="Console" xml:space="preserve">
+    <value>콘솔</value>
+  </data>
+  <data name="Console language" xml:space="preserve">
+    <value>콘솔 언어</value>
+  </data>
+  <data name="Console model" xml:space="preserve">
+    <value>콘솔 모델</value>
+  </data>
+  <data name="Constant performance" xml:space="preserve">
+    <value>일정한 성능 유지</value>
+  </data>
+  <data name="Content of screenshots" xml:space="preserve">
+    <value>스크린샷 내용</value>
+  </data>
+  <data name="Content of the log" xml:space="preserve">
+    <value>로그 내용</value>
+  </data>
+  <data name="Continue at the last position" xml:space="preserve">
+    <value>마지막 위치에서 계속</value>
+  </data>
+  <data name="Controller" xml:space="preserve">
+    <value>컨트롤러</value>
+  </data>
+  <data name="Controller in the background" xml:space="preserve">
+    <value>백그라운드에서 컨트롤러 사용</value>
+  </data>
+  <data name="Controller input" xml:space="preserve">
+    <value>컨트롤러 입력</value>
+  </data>
+  <data name="Convert to 16 bit" xml:space="preserve">
+    <value>16비트로 변환</value>
+  </data>
+  <data name="Copy graphics buffers" xml:space="preserve">
+    <value>그래픽 버퍼 복사</value>
+  </data>
+  <data name="Copy to texture" xml:space="preserve">
+    <value>텍스처로 복사</value>
+  </data>
+  <data name="Corrected" xml:space="preserve">
+    <value>보정</value>
+  </data>
+  <data name="Creates the file _kyty.txt in the folder of KytyPS5. Games run slower." xml:space="preserve">
+    <value>KytyPS5 폴더에 _kyty.txt 파일을 만듭니다. 게임이 더 느리게 실행됩니다.</value>
+  </data>
+  <data name="Cross" xml:space="preserve">
+    <value>×버튼</value>
+  </data>
+  <data name="Czech" xml:space="preserve">
+    <value>체코어</value>
+  </data>
+  <data name="Dance mat" xml:space="preserve">
+    <value>댄스 매트</value>
+  </data>
+  <data name="Danish" xml:space="preserve">
+    <value>덴마크어</value>
+  </data>
+  <data name="Date format" xml:space="preserve">
+    <value>날짜 형식</value>
+  </data>
+  <data name="Daylight saving time" xml:space="preserve">
+    <value>서머타임</value>
+  </data>
+  <data name="DD/MM/YYYY" xml:space="preserve">
+    <value>일/월/연</value>
+  </data>
+  <data name="Decoder of the game" xml:space="preserve">
+    <value>게임의 디코더</value>
+  </data>
+  <data name="Default folder: BIOS" xml:space="preserve">
+    <value>기본 폴더: BIOS</value>
+  </data>
+  <data name="Default folder: Cheats" xml:space="preserve">
+    <value>기본 폴더: 치트</value>
+  </data>
+  <data name="Default folder: Languages" xml:space="preserve">
+    <value>기본 폴더: 언어</value>
+  </data>
+  <data name="Default folder: Logs" xml:space="preserve">
+    <value>기본 폴더: 로그</value>
+  </data>
+  <data name="Default folder: Memory cards" xml:space="preserve">
+    <value>기본 폴더: 메모리 카드</value>
+  </data>
+  <data name="Default folder: Plugins" xml:space="preserve">
+    <value>기본 폴더: 플러그인</value>
+  </data>
+  <data name="Default folder: Save states" xml:space="preserve">
+    <value>기본 폴더: 상태 저장</value>
+  </data>
+  <data name="Default folder: Screenshots" xml:space="preserve">
+    <value>기본 폴더: 스크린샷</value>
+  </data>
+  <data name="Default folder: Widescreen patches" xml:space="preserve">
+    <value>기본 폴더: 와이드스크린 패치</value>
+  </data>
+  <data name="Deinterlacing" xml:space="preserve">
+    <value>인터레이스 제거</value>
+  </data>
+  <data name="Demo mode" xml:space="preserve">
+    <value>데모 모드</value>
+  </data>
+  <data name="Details of the overlay" xml:space="preserve">
+    <value>오버레이 정보량</value>
+  </data>
+  <data name="Detect region automatically" xml:space="preserve">
+    <value>지역 자동 감지</value>
+  </data>
+  <data name="Detect SPU loops" xml:space="preserve">
+    <value>SPU 루프 감지</value>
+  </data>
+  <data name="Direct3D 11 (exact transparency)" xml:space="preserve">
+    <value>Direct3D 11(정확한 투명도)</value>
+  </data>
+  <data name="Disable culling" xml:space="preserve">
+    <value>컬링 사용 안 함</value>
+  </data>
+  <data name="Disable screen saver" xml:space="preserve">
+    <value>화면 보호기 사용 안 함</value>
+  </data>
+  <data name="Disable shortcuts" xml:space="preserve">
+    <value>단축키 사용 안 함</value>
+  </data>
+  <data name="Disable surface sync" xml:space="preserve">
+    <value>서피스 동기화 사용 안 함</value>
+  </data>
+  <data name="DJ turntable" xml:space="preserve">
+    <value>DJ 턴테이블</value>
+  </data>
+  <data name="DLAA (full resolution)" xml:space="preserve">
+    <value>DLAA(전체 해상도)</value>
+  </data>
+  <data name="DLSS needs an NVIDIA RTX graphics card. DLSS and FSR need their files in the folders below." xml:space="preserve">
+    <value>DLSS를 사용하려면 NVIDIA RTX 그래픽 카드가 필요합니다. DLSS와 FSR은 아래 폴더에 해당 파일이 있어야 합니다.</value>
+  </data>
+  <data name="Do not end games that seem to hang" xml:space="preserve">
+    <value>멈춘 것처럼 보이는 게임을 종료하지 않음</value>
+  </data>
+  <data name="Double" xml:space="preserve">
+    <value>2배</value>
+  </data>
+  <data name="Double volume" xml:space="preserve">
+    <value>볼륨 2배</value>
+  </data>
+  <data name="Drawing commands per step" xml:space="preserve">
+    <value>단계당 그리기 명령 수</value>
+  </data>
+  <data name="Drums" xml:space="preserve">
+    <value>드럼</value>
+  </data>
+  <data name="Duration of trophy messages" xml:space="preserve">
+    <value>트로피 알림 표시 시간</value>
+  </data>
+  <data name="Dutch" xml:space="preserve">
+    <value>네덜란드어</value>
+  </data>
+  <data name="Effects need 60 frames per second" xml:space="preserve">
+    <value>효과에 초당 60프레임 필요</value>
+  </data>
+  <data name="Enable cheats" xml:space="preserve">
+    <value>치트 사용</value>
+  </data>
+  <data name="Encrypt saved games" xml:space="preserve">
+    <value>저장 데이터 암호화</value>
+  </data>
+  <data name="English (UK)" xml:space="preserve">
+    <value>영어(영국)</value>
+  </data>
+  <data name="English (US)" xml:space="preserve">
+    <value>영어(미국)</value>
+  </data>
+  <data name="Errors and warnings" xml:space="preserve">
+    <value>오류 및 경고</value>
+  </data>
+  <data name="Europe" xml:space="preserve">
+    <value>유럽</value>
+  </data>
+  <data name="Europe (PAL)" xml:space="preserve">
+    <value>유럽(PAL)</value>
+  </data>
+  <data name="Europe (SCEE)" xml:space="preserve">
+    <value>유럽(SCEE)</value>
+  </data>
+  <data name="Europe, Japan, USA" xml:space="preserve">
+    <value>유럽, 일본, 미국</value>
+  </data>
+  <data name="Europe, USA, Japan" xml:space="preserve">
+    <value>유럽, 미국, 일본</value>
+  </data>
+  <data name="Even multiples" xml:space="preserve">
+    <value>짝수배</value>
+  </data>
+  <data name="Everything" xml:space="preserve">
+    <value>모두</value>
+  </data>
+  <data name="Exact audio calculation" xml:space="preserve">
+    <value>정확한 오디오 연산</value>
+  </data>
+  <data name="Exact synchronization of textures" xml:space="preserve">
+    <value>정확한 텍스처 동기화</value>
+  </data>
+  <data name="Exclusive fullscreen" xml:space="preserve">
+    <value>독점 전체 화면</value>
+  </data>
+  <data name="Experimental." xml:space="preserve">
+    <value>실험적 기능입니다.</value>
+  </data>
+  <data name="Experimental. Helps games that run too fast." xml:space="preserve">
+    <value>실험적 기능입니다. 너무 빠르게 실행되는 게임에 도움이 됩니다.</value>
+  </data>
+  <data name="Experimental. Only helps some games." xml:space="preserve">
+    <value>실험적 기능입니다. 일부 게임에만 도움이 됩니다.</value>
+  </data>
+  <data name="Experimental. Replaces instructions that only AMD processors know." xml:space="preserve">
+    <value>실험적 기능입니다. AMD 프로세서에서만 지원하는 명령어를 대체합니다.</value>
+  </data>
+  <data name="Experimental. Some games crash with it." xml:space="preserve">
+    <value>실험적 기능입니다. 켜면 일부 게임이 비정상 종료됩니다.</value>
+  </data>
+  <data name="Fast calculation" xml:space="preserve">
+    <value>빠른 연산</value>
+  </data>
+  <data name="Fast memory access" xml:space="preserve">
+    <value>빠른 메모리 액세스</value>
+  </data>
+  <data name="Fast shader calculation" xml:space="preserve">
+    <value>빠른 셰이더 연산</value>
+  </data>
+  <data name="Fast software rendering (JIT)" xml:space="preserve">
+    <value>빠른 소프트웨어 렌더링(JIT)</value>
+  </data>
+  <data name="Faster, but some games lose graphics." xml:space="preserve">
+    <value>더 빨라지지만 일부 게임에서는 그래픽이 누락됩니다.</value>
+  </data>
+  <data name="Faster, but the picture can contain errors." xml:space="preserve">
+    <value>더 빨라지지만 화면에 오류가 나타날 수 있습니다.</value>
+  </data>
+  <data name="Fast|accuracy" xml:space="preserve">
+    <value>빠름</value>
+  </data>
+  <data name="Fast|speed" xml:space="preserve">
+    <value>빠름</value>
+  </data>
+  <data name="File in the BIOS folder of PCSX2." xml:space="preserve">
+    <value>PCSX2의 BIOS 폴더에 있는 파일입니다.</value>
+  </data>
+  <data name='Files in the folder "bios" of ePSXe. Original BIOS files run more games than the built-in one.' xml:space="preserve">
+    <value>ePSXe의 “bios” 폴더에 있는 파일입니다. 원본 BIOS 파일을 사용하면 내장 BIOS보다 더 많은 게임을 실행할 수 있습니다.</value>
+  </data>
+  <data name="Fill screen" xml:space="preserve">
+    <value>화면 채우기</value>
+  </data>
+  <data name="Fill the screen, cuts off edges" xml:space="preserve">
+    <value>화면 채우기(가장자리 잘림)</value>
+  </data>
+  <data name="Filter for the picture" xml:space="preserve">
+    <value>화면 필터</value>
+  </data>
+  <data name="Finnish" xml:space="preserve">
+    <value>핀란드어</value>
+  </data>
+  <data name="Firmware version" xml:space="preserve">
+    <value>펌웨어 버전</value>
+  </data>
+  <data name="First licence" xml:space="preserve">
+    <value>첫 번째 라이선스</value>
+  </data>
+  <data name="Fix graphics errors" xml:space="preserve">
+    <value>그래픽 오류 수정</value>
+  </data>
+  <data name="Fixes missing effects in some games." xml:space="preserve">
+    <value>일부 게임에서 효과가 누락되는 문제를 해결합니다.</value>
+  </data>
+  <data name="Flight stick" xml:space="preserve">
+    <value>플라이트 스틱</value>
+  </data>
+  <data name="Folder with the files of DLSS" xml:space="preserve">
+    <value>DLSS 파일 폴더</value>
+  </data>
+  <data name="Folder with the files of FSR" xml:space="preserve">
+    <value>FSR 파일 폴더</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>폴더</value>
+  </data>
+  <data name="Follow the sound" xml:space="preserve">
+    <value>소리에 맞춤</value>
+  </data>
+  <data name="For example #0000FF for blue. Without a color, the game decides." xml:space="preserve">
+    <value>예를 들어 파란색은 #0000FF입니다. 색상을 입력하지 않으면 게임이 정합니다.</value>
+  </data>
+  <data name="For example 660 for version 6.60." xml:space="preserve">
+    <value>예를 들어 버전 6.60은 660으로 입력합니다.</value>
+  </data>
+  <data name="Force the first connection" xml:space="preserve">
+    <value>첫 연결 강제</value>
+  </data>
+  <data name="Format of screenshots" xml:space="preserve">
+    <value>스크린샷 형식</value>
+  </data>
+  <data name="Frame divider" xml:space="preserve">
+    <value>프레임 배율</value>
+  </data>
+  <data name="Frame limit" xml:space="preserve">
+    <value>프레임 제한</value>
+  </data>
+  <data name="Frame rate, processor, graphics card and memory. F2 shows and hides them." xml:space="preserve">
+    <value>프레임 속도, 프로세서, 그래픽 카드, 메모리 정보입니다. F2 키로 표시하거나 숨깁니다.</value>
+  </data>
+  <data name="French" xml:space="preserve">
+    <value>프랑스어</value>
+  </data>
+  <data name="French (Canada)" xml:space="preserve">
+    <value>프랑스어(캐나다)</value>
+  </data>
+  <data name="Fullscreen" xml:space="preserve">
+    <value>전체 화면</value>
+  </data>
+  <data name="Fullscreen without border" xml:space="preserve">
+    <value>테두리 없는 전체 화면</value>
+  </data>
+  <data name="Full|details" xml:space="preserve">
+    <value>전체</value>
+  </data>
+  <data name="Game fixes" xml:space="preserve">
+    <value>게임 픽스</value>
+  </data>
+  <data name="Game patches" xml:space="preserve">
+    <value>게임 패치</value>
+  </data>
+  <data name="Games can run too fast." xml:space="preserve">
+    <value>게임이 너무 빠르게 실행될 수 있습니다.</value>
+  </data>
+  <data name="Games can use the network of the PC." xml:space="preserve">
+    <value>게임이 PC의 네트워크를 사용할 수 있습니다.</value>
+  </data>
+  <data name="Games may write into their folder" xml:space="preserve">
+    <value>게임 폴더에 쓰기 허용</value>
+  </data>
+  <data name="Games offer high resolutions and widescreen only with HDTV." xml:space="preserve">
+    <value>HDTV를 선택한 경우에만 게임에서 고해상도와 와이드스크린을 사용할 수 있습니다.</value>
+  </data>
+  <data name="Games start faster from the second time on and stutter less." xml:space="preserve">
+    <value>두 번째 실행부터 게임이 더 빨리 시작되고 덜 끊깁니다.</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="Geometry shader" xml:space="preserve">
+    <value>지오메트리 셰이더</value>
+  </data>
+  <data name="German" xml:space="preserve">
+    <value>독일어</value>
+  </data>
+  <data name="Graphics" xml:space="preserve">
+    <value>그래픽</value>
+  </data>
+  <data name="Graphics card" xml:space="preserve">
+    <value>그래픽 카드</value>
+  </data>
+  <data name="Graphics in several threads" xml:space="preserve">
+    <value>멀티스레드 그래픽</value>
+  </data>
+  <data name="Greek" xml:space="preserve">
+    <value>그리스어</value>
+  </data>
+  <data name="Guitar" xml:space="preserve">
+    <value>기타(악기)</value>
+  </data>
+  <data name="Gun" xml:space="preserve">
+    <value>건 컨트롤러</value>
+  </data>
+  <data name="Hardware tessellation" xml:space="preserve">
+    <value>하드웨어 테셀레이션</value>
+  </data>
+  <data name="Hardware transform" xml:space="preserve">
+    <value>하드웨어 변환</value>
+  </data>
+  <data name="HDR" xml:space="preserve">
+    <value>HDR</value>
+  </data>
+  <data name="HDR must also be turned on in Windows." xml:space="preserve">
+    <value>Windows에서도 HDR을 켜야 합니다.</value>
+  </data>
+  <data name="Headphones" xml:space="preserve">
+    <value>헤드폰</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>높이</value>
+  </data>
+  <data name="Height of the console picture" xml:space="preserve">
+    <value>콘솔 화면 높이</value>
+  </data>
+  <data name="Height of the window" xml:space="preserve">
+    <value>창 높이</value>
+  </data>
+  <data name="Helps against crackling with Bluetooth headphones." xml:space="preserve">
+    <value>Bluetooth 헤드폰에서 소리가 지직거릴 때 도움이 됩니다.</value>
+  </data>
+  <data name="Helps games that ask for an account. Online functions still do not work." xml:space="preserve">
+    <value>계정을 요구하는 게임에 도움이 됩니다. 온라인 기능은 여전히 작동하지 않습니다.</value>
+  </data>
+  <data name="Helps games that wait for a steering wheel without end." xml:space="preserve">
+    <value>레이싱 휠을 끝없이 기다리는 게임에 도움이 됩니다.</value>
+  </data>
+  <data name="Hide Bluetooth devices from games" xml:space="preserve">
+    <value>게임에서 Bluetooth 장치 숨기기</value>
+  </data>
+  <data name="Hide covered objects" xml:space="preserve">
+    <value>가려진 물체 숨기기</value>
+  </data>
+  <data name="Hide mouse pointer" xml:space="preserve">
+    <value>마우스 포인터 숨기기</value>
+  </data>
+  <data name="Hide trophy messages" xml:space="preserve">
+    <value>트로피 알림 숨기기</value>
+  </data>
+  <data name="Hide warnings about save states" xml:space="preserve">
+    <value>상태 저장 경고 숨기기</value>
+  </data>
+  <data name="Hide warnings about slow settings" xml:space="preserve">
+    <value>느린 설정 경고 숨기기</value>
+  </data>
+  <data name="Hide window border" xml:space="preserve">
+    <value>창 테두리 숨기기</value>
+  </data>
+  <data name="Hides lights and objects that lie behind others. Costs some speed." xml:space="preserve">
+    <value>다른 물체 뒤에 있는 빛과 물체를 숨깁니다. 속도가 조금 느려집니다.</value>
+  </data>
+  <data name="High accuracy (Vulkan)" xml:space="preserve">
+    <value>높은 정확도(Vulkan)</value>
+  </data>
+  <data name="High quality depth" xml:space="preserve">
+    <value>고품질 깊이 버퍼</value>
+  </data>
+  <data name="Higher values raise the frame rate of games that have no limit of their own, but can speed them up." xml:space="preserve">
+    <value>값을 높이면 자체 프레임 제한이 없는 게임의 프레임 속도가 올라가지만 게임이 너무 빨라질 수 있습니다.</value>
+  </data>
+  <data name="Highest frame rate" xml:space="preserve">
+    <value>최대 프레임 속도</value>
+  </data>
+  <data name="High|details" xml:space="preserve">
+    <value>많음</value>
+  </data>
+  <data name="High|precision" xml:space="preserve">
+    <value>높음</value>
+  </data>
+  <data name="High|priority" xml:space="preserve">
+    <value>높음</value>
+  </data>
+  <data name="High|quality" xml:space="preserve">
+    <value>높음</value>
+  </data>
+  <data name="Hungarian" xml:space="preserve">
+    <value>헝가리어</value>
+  </data>
+  <data name="Hybrid" xml:space="preserve">
+    <value>하이브리드</value>
+  </data>
+  <data name="Hybrid and bicubic" xml:space="preserve">
+    <value>하이브리드 및 바이큐빅</value>
+  </data>
+  <data name="Ignore errors of the game" xml:space="preserve">
+    <value>게임 오류 무시</value>
+  </data>
+  <data name="Ignore names of texture files" xml:space="preserve">
+    <value>텍스처 파일 이름 무시</value>
+  </data>
+  <data name="Ignore Windows effects" xml:space="preserve">
+    <value>Windows 효과 무시</value>
+  </data>
+  <data name="Ignore wrong memory access" xml:space="preserve">
+    <value>잘못된 메모리 액세스 무시</value>
+  </data>
+  <data name="Immediate" xml:space="preserve">
+    <value>즉시</value>
+  </data>
+  <data name="Immersive mode" xml:space="preserve">
+    <value>몰입형 모드</value>
+  </data>
+  <data name="In the title bar" xml:space="preserve">
+    <value>제목 표시줄에 표시</value>
+  </data>
+  <data name="Inaccurate" xml:space="preserve">
+    <value>부정확</value>
+  </data>
+  <data name="Indonesian" xml:space="preserve">
+    <value>인도네시아어</value>
+  </data>
+  <data name="Internet access for games" xml:space="preserve">
+    <value>게임의 인터넷 액세스</value>
+  </data>
+  <data name="Interpreter" xml:space="preserve">
+    <value>인터프리터</value>
+  </data>
+  <data name="Interpreter only" xml:space="preserve">
+    <value>인터프리터만 사용</value>
+  </data>
+  <data name="IR interpreter" xml:space="preserve">
+    <value>IR 인터프리터</value>
+  </data>
+  <data name="Italian" xml:space="preserve">
+    <value>이탈리아어</value>
+  </data>
+  <data name="Japan" xml:space="preserve">
+    <value>일본</value>
+  </data>
+  <data name="Japan (NTSC-J)" xml:space="preserve">
+    <value>일본(NTSC-J)</value>
+  </data>
+  <data name="Japan (SCEJ)" xml:space="preserve">
+    <value>일본(SCEJ)</value>
+  </data>
+  <data name="Japan, Europe, USA" xml:space="preserve">
+    <value>일본, 유럽, 미국</value>
+  </data>
+  <data name="Japan, USA, Europe" xml:space="preserve">
+    <value>일본, 미국, 유럽</value>
+  </data>
+  <data name="Japanese" xml:space="preserve">
+    <value>일본어</value>
+  </data>
+  <data name="JIT (recommended)" xml:space="preserve">
+    <value>JIT(권장)</value>
+  </data>
+  <data name="JIT with IR" xml:space="preserve">
+    <value>JIT(IR 사용)</value>
+  </data>
+  <data name="Keep aspect ratio" xml:space="preserve">
+    <value>화면 비율 유지</value>
+  </data>
+  <data name="Keep shaders" xml:space="preserve">
+    <value>셰이더 보관</value>
+  </data>
+  <data name="Keep the display on" xml:space="preserve">
+    <value>화면 꺼짐 방지</value>
+  </data>
+  <data name="Keep updates in their own folder" xml:space="preserve">
+    <value>업데이트를 별도 폴더에 보관</value>
+  </data>
+  <data name="Keyboard" xml:space="preserve">
+    <value>키보드</value>
+  </data>
+  <data name="Korea (NTSC-K)" xml:space="preserve">
+    <value>한국(NTSC-K)</value>
+  </data>
+  <data name="Korea (SCEK)" xml:space="preserve">
+    <value>한국(SCEK)</value>
+  </data>
+  <data name="Korean" xml:space="preserve">
+    <value>한국어</value>
+  </data>
+  <data name="Language of shadPS4" xml:space="preserve">
+    <value>shadPS4 언어</value>
+  </data>
+  <data name="Language of the games" xml:space="preserve">
+    <value>게임 언어</value>
+  </data>
+  <data name="Larger audio buffer" xml:space="preserve">
+    <value>오디오 버퍼 늘리기</value>
+  </data>
+  <data name="Lazy texture cache" xml:space="preserve">
+    <value>느슨한 텍스처 캐시</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>왼쪽</value>
+  </data>
+  <data name="Licences of downloaded games" xml:space="preserve">
+    <value>다운로드한 게임의 라이선스</value>
+  </data>
+  <data name="Like a slow UMD" xml:space="preserve">
+    <value>느린 UMD와 동일</value>
+  </data>
+  <data name="Like the console" xml:space="preserve">
+    <value>콘솔과 동일</value>
+  </data>
+  <data name="Like the display" xml:space="preserve">
+    <value>화면 주사율</value>
+  </data>
+  <data name="Like the PC" xml:space="preserve">
+    <value>PC와 동일</value>
+  </data>
+  <data name="Like the UMD" xml:space="preserve">
+    <value>UMD와 동일</value>
+  </data>
+  <data name="Like the window" xml:space="preserve">
+    <value>창 크기와 동일</value>
+  </data>
+  <data name="Limit frame rate" xml:space="preserve">
+    <value>프레임 속도 제한</value>
+  </data>
+  <data name="Load disc images into memory" xml:space="preserve">
+    <value>디스크 이미지를 메모리에 불러오기</value>
+  </data>
+  <data name="Load own textures" xml:space="preserve">
+    <value>사용자 지정 텍스처 불러오기</value>
+  </data>
+  <data name="Load PPF patches automatically" xml:space="preserve">
+    <value>PPF 패치 자동 불러오기</value>
+  </data>
+  <data name="Loading speed" xml:space="preserve">
+    <value>로딩 속도</value>
+  </data>
+  <data name="Log lost frames" xml:space="preserve">
+    <value>손실된 프레임을 로그에 기록</value>
+  </data>
+  <data name="Logs|page" xml:space="preserve">
+    <value>로그</value>
+  </data>
+  <data name="Louder noise channel" xml:space="preserve">
+    <value>노이즈 채널 볼륨 높이기</value>
+  </data>
+  <data name="Low|details" xml:space="preserve">
+    <value>적음</value>
+  </data>
+  <data name="Low|precision" xml:space="preserve">
+    <value>낮음</value>
+  </data>
+  <data name="Low|quality" xml:space="preserve">
+    <value>낮음</value>
+  </data>
+  <data name="MAC address" xml:space="preserve">
+    <value>MAC 주소</value>
+  </data>
+  <data name="Mailbox (fast)" xml:space="preserve">
+    <value>Mailbox(빠름)</value>
+  </data>
+  <data name="Manual" xml:space="preserve">
+    <value>수동</value>
+  </data>
+  <data name="Measure graphics performance" xml:space="preserve">
+    <value>그래픽 성능 측정</value>
+  </data>
+  <data name="Medium|details" xml:space="preserve">
+    <value>보통</value>
+  </data>
+  <data name="Medium|quality" xml:space="preserve">
+    <value>보통</value>
+  </data>
+  <data name="Memory Card 1" xml:space="preserve">
+    <value>메모리 카드 1</value>
+  </data>
+  <data name="Memory Card 2" xml:space="preserve">
+    <value>메모리 카드 2</value>
+  </data>
+  <data name="Memory Stick inserted" xml:space="preserve">
+    <value>메모리 스틱 삽입</value>
+  </data>
+  <data name="Minimal|details" xml:space="preserve">
+    <value>최소</value>
+  </data>
+  <data name="Mipmapping" xml:space="preserve">
+    <value>밉매핑</value>
+  </data>
+  <data name="MM/DD/YYYY" xml:space="preserve">
+    <value>월/일/연</value>
+  </data>
+  <data name="Model" xml:space="preserve">
+    <value>모델</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>모듈</value>
+  </data>
+  <data name="Most games only support 1280x720. Use the resolution scale for a sharper picture." xml:space="preserve">
+    <value>대부분의 게임은 1280x720만 지원합니다. 더 선명한 화면을 원하면 해상도 배율을 사용하세요.</value>
+  </data>
+  <data name="Mostly harmful" xml:space="preserve">
+    <value>대체로 해로움</value>
+  </data>
+  <data name="Motion sensor" xml:space="preserve">
+    <value>모션 센서</value>
+  </data>
+  <data name="Much faster. Only a few games have problems with it." xml:space="preserve">
+    <value>훨씬 빠릅니다. 소수의 게임에서만 문제가 발생합니다.</value>
+  </data>
+  <data name="Multithreaded graphics" xml:space="preserve">
+    <value>멀티스레드 그래픽</value>
+  </data>
+  <data name="Mute" xml:space="preserve">
+    <value>음소거</value>
+  </data>
+  <data name="Navigation controller" xml:space="preserve">
+    <value>내비게이션 컨트롤러</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>네트워크</value>
+  </data>
+  <data name="Network connection" xml:space="preserve">
+    <value>네트워크 연결</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>안 함</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>아니요</value>
+  </data>
+  <data name="No buffer" xml:space="preserve">
+    <value>버퍼 없음</value>
+  </data>
+  <data name="No graphics output" xml:space="preserve">
+    <value>그래픽 출력 안 함</value>
+  </data>
+  <data name="No limit by the screen" xml:space="preserve">
+    <value>화면 주사율로 제한하지 않음</value>
+  </data>
+  <data name="No static without a game" xml:space="preserve">
+    <value>게임이 없을 때 노이즈 화면 끄기</value>
+  </data>
+  <data name="No VSync in the window" xml:space="preserve">
+    <value>창 모드에서 VSync 사용 안 함</value>
+  </data>
+  <data name="None|audio output" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="None|audio source" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="None|details" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="None|filter" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="None|renderer" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="None|side" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="Normal speed" xml:space="preserve">
+    <value>일반 속도</value>
+  </data>
+  <data name="Norwegian" xml:space="preserve">
+    <value>노르웨이어</value>
+  </data>
+  <data name="Number of frames" xml:space="preserve">
+    <value>프레임 수</value>
+  </data>
+  <data name="Number of prepared cores" xml:space="preserve">
+    <value>준비할 코어 수</value>
+  </data>
+  <data name="Number of the plugin" xml:space="preserve">
+    <value>플러그인 번호</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>끔</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>켬</value>
+  </data>
+  <data name="Only applies while the default folder is switched off." xml:space="preserve">
+    <value>기본 폴더를 끈 경우에만 적용됩니다.</value>
+  </data>
+  <data name="Only changes games that support the PS5 Pro." xml:space="preserve">
+    <value>PS5 Pro를 지원하는 게임에만 적용됩니다.</value>
+  </data>
+  <data name="Only counts after you have left the fullscreen mode with F11." xml:space="preserve">
+    <value>F11 키로 전체 화면 모드를 끝낸 후에만 적용됩니다.</value>
+  </data>
+  <data name="Only errors" xml:space="preserve">
+    <value>오류만</value>
+  </data>
+  <data name="Only whole multiples of the size" xml:space="preserve">
+    <value>정수배 크기만 사용</value>
+  </data>
+  <data name="Only works in some games." xml:space="preserve">
+    <value>일부 게임에서만 작동합니다.</value>
+  </data>
+  <data name="Only works in some games. On a PS5 Pro, the game decides." xml:space="preserve">
+    <value>일부 게임에서만 작동합니다. PS5 Pro에서는 게임이 정합니다.</value>
+  </data>
+  <data name="Open ports automatically (UPnP)" xml:space="preserve">
+    <value>포트 자동 열기(UPnP)</value>
+  </data>
+  <data name="OpenGL (exact transparency)" xml:space="preserve">
+    <value>OpenGL(정확한 투명도)</value>
+  </data>
+  <data name="OpenGL only supports Bilinear and FXAA." xml:space="preserve">
+    <value>OpenGL은 Bilinear와 FXAA만 지원합니다.</value>
+  </data>
+  <data name="Optimize normal video" xml:space="preserve">
+    <value>일반 비디오 최적화</value>
+  </data>
+  <data name="Optimize processor" xml:space="preserve">
+    <value>프로세서 최적화</value>
+  </data>
+  <data name="Order for the detection" xml:space="preserve">
+    <value>감지 순서</value>
+  </data>
+  <data name="Original pixels" xml:space="preserve">
+    <value>원본 픽셀</value>
+  </data>
+  <data name="Original size" xml:space="preserve">
+    <value>원본 크기</value>
+  </data>
+  <data name="Other|region" xml:space="preserve">
+    <value>기타</value>
+  </data>
+  <data name="Other|settings" xml:space="preserve">
+    <value>기타</value>
+  </data>
+  <data name="Output at 60 Hz" xml:space="preserve">
+    <value>60 Hz로 출력</value>
+  </data>
+  <data name="Output of frames" xml:space="preserve">
+    <value>프레임 출력 방식</value>
+  </data>
+  <data name="Own folder: BIOS" xml:space="preserve">
+    <value>사용자 지정 폴더: BIOS</value>
+  </data>
+  <data name="Own folder: Cheats" xml:space="preserve">
+    <value>사용자 지정 폴더: 치트</value>
+  </data>
+  <data name="Own folder: Languages" xml:space="preserve">
+    <value>사용자 지정 폴더: 언어</value>
+  </data>
+  <data name="Own folder: Logs" xml:space="preserve">
+    <value>사용자 지정 폴더: 로그</value>
+  </data>
+  <data name="Own folder: Memory cards" xml:space="preserve">
+    <value>사용자 지정 폴더: 메모리 카드</value>
+  </data>
+  <data name="Own folder: Plugins" xml:space="preserve">
+    <value>사용자 지정 폴더: 플러그인</value>
+  </data>
+  <data name="Own folder: Save states" xml:space="preserve">
+    <value>사용자 지정 폴더: 상태 저장</value>
+  </data>
+  <data name="Own folder: Screenshots" xml:space="preserve">
+    <value>사용자 지정 폴더: 스크린샷</value>
+  </data>
+  <data name="Own folder: Widescreen patches" xml:space="preserve">
+    <value>사용자 지정 폴더: 와이드스크린 패치</value>
+  </data>
+  <data name="Patch shaders" xml:space="preserve">
+    <value>셰이더 패치</value>
+  </data>
+  <data name="Patches against interlacing" xml:space="preserve">
+    <value>인터레이스 제거 패치</value>
+  </data>
+  <data name="Pause in the background" xml:space="preserve">
+    <value>백그라운드에서 일시 정지</value>
+  </data>
+  <data name="Percent of the frame rate" xml:space="preserve">
+    <value>프레임 속도 비율(%)</value>
+  </data>
+  <data name="Performance overlay" xml:space="preserve">
+    <value>성능 오버레이</value>
+  </data>
+  <data name="Picture mode" xml:space="preserve">
+    <value>영상 모드</value>
+  </data>
+  <data name="Picture mode (compatible video)" xml:space="preserve">
+    <value>영상 모드(호환 비디오)</value>
+  </data>
+  <data name="Picture size" xml:space="preserve">
+    <value>화면 크기</value>
+  </data>
+  <data name="Play music in the game list" xml:space="preserve">
+    <value>게임 목록에서 음악 재생</value>
+  </data>
+  <data name="Player 1" xml:space="preserve">
+    <value>플레이어 1</value>
+  </data>
+  <data name="Player 1, together with the gamepad" xml:space="preserve">
+    <value>플레이어 1(컨트롤러와 함께)</value>
+  </data>
+  <data name="Player 2" xml:space="preserve">
+    <value>플레이어 2</value>
+  </data>
+  <data name="Player 3" xml:space="preserve">
+    <value>플레이어 3</value>
+  </data>
+  <data name="Player 4" xml:space="preserve">
+    <value>플레이어 4</value>
+  </data>
+  <data name="Plugin" xml:space="preserve">
+    <value>플러그인</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>플러그인</value>
+  </data>
+  <data name="Pointer for light guns" xml:space="preserve">
+    <value>라이트 건 포인터</value>
+  </data>
+  <data name="Polish" xml:space="preserve">
+    <value>폴란드어</value>
+  </data>
+  <data name="Port offset" xml:space="preserve">
+    <value>포트 오프셋</value>
+  </data>
+  <data name="Portuguese" xml:space="preserve">
+    <value>포르투갈어</value>
+  </data>
+  <data name="Portuguese (Brazil)" xml:space="preserve">
+    <value>포르투갈어(브라질)</value>
+  </data>
+  <data name="Position of the overlay" xml:space="preserve">
+    <value>오버레이 위치</value>
+  </data>
+  <data name="Position of trophy messages" xml:space="preserve">
+    <value>트로피 알림 위치</value>
+  </data>
+  <data name="PPU decoder" xml:space="preserve">
+    <value>PPU 디코더</value>
+  </data>
+  <data name="Prepare functions in advance" xml:space="preserve">
+    <value>함수 미리 준비</value>
+  </data>
+  <data name="Prepare shaders at the start" xml:space="preserve">
+    <value>시작할 때 셰이더 준비</value>
+  </data>
+  <data name="Prepare shaders in the background" xml:space="preserve">
+    <value>백그라운드에서 셰이더 준비</value>
+  </data>
+  <data name="Preset" xml:space="preserve">
+    <value>프리셋</value>
+  </data>
+  <data name="Pretend to be signed in to PSN" xml:space="preserve">
+    <value>PSN에 로그인한 것처럼 동작</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>우선순위</value>
+  </data>
+  <data name="Processor" xml:space="preserve">
+    <value>프로세서</value>
+  </data>
+  <data name="Processor core" xml:space="preserve">
+    <value>프로세서 코어</value>
+  </data>
+  <data name="Protection against crashes" xml:space="preserve">
+    <value>비정상 종료 방지</value>
+  </data>
+  <data name="PS TV mode" xml:space="preserve">
+    <value>PS TV 모드</value>
+  </data>
+  <data name="PS4 Pro mode" xml:space="preserve">
+    <value>PS4 Pro 모드</value>
+  </data>
+  <data name="PS5 Pro mode" xml:space="preserve">
+    <value>PS5 Pro 모드</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>품질</value>
+  </data>
+  <data name="Quality of curves" xml:space="preserve">
+    <value>곡선 품질</value>
+  </data>
+  <data name="Quick chat" xml:space="preserve">
+    <value>빠른 채팅</value>
+  </data>
+  <data name="Ray tracing on the graphics card" xml:space="preserve">
+    <value>그래픽 카드로 레이 트레이싱 처리</value>
+  </data>
+  <data name="Read back images from shaders" xml:space="preserve">
+    <value>셰이더의 이미지 다시 읽기</value>
+  </data>
+  <data name="Read back linear images" xml:space="preserve">
+    <value>선형 이미지 다시 읽기</value>
+  </data>
+  <data name="Read back pictures from the graphics card" xml:space="preserve">
+    <value>그래픽 카드에서 이미지 다시 읽기</value>
+  </data>
+  <data name="Read back small tiled images" xml:space="preserve">
+    <value>작은 타일 이미지 다시 읽기</value>
+  </data>
+  <data name="Real time" xml:space="preserve">
+    <value>실시간</value>
+  </data>
+  <data name="Recompiler and interpreter" xml:space="preserve">
+    <value>리컴파일러 및 인터프리터</value>
+  </data>
+  <data name="Recompiler in the background" xml:space="preserve">
+    <value>리컴파일러(백그라운드)</value>
+  </data>
+  <data name="Recompiler, one thread" xml:space="preserve">
+    <value>리컴파일러(단일 스레드)</value>
+  </data>
+  <data name="Record videos without loss (FFV1)" xml:space="preserve">
+    <value>무손실 동영상 녹화(FFV1)</value>
+  </data>
+  <data name="Reduce bloom effects" xml:space="preserve">
+    <value>블룸 효과 줄이기</value>
+  </data>
+  <data name="Reduces crackling when a game runs too slowly." xml:space="preserve">
+    <value>게임이 너무 느리게 실행될 때 소리가 지직거리는 현상을 줄입니다.</value>
+  </data>
+  <data name="Refresh rate" xml:space="preserve">
+    <value>주사율</value>
+  </data>
+  <data name="Refresh rate of the console" xml:space="preserve">
+    <value>콘솔 주사율</value>
+  </data>
+  <data name="Region" xml:space="preserve">
+    <value>지역</value>
+  </data>
+  <data name="Region for unknown games" xml:space="preserve">
+    <value>알 수 없는 게임의 지역</value>
+  </data>
+  <data name="Region of the console" xml:space="preserve">
+    <value>콘솔 지역</value>
+  </data>
+  <data name="Relaxed" xml:space="preserve">
+    <value>완화</value>
+  </data>
+  <data name="Renderer" xml:space="preserve">
+    <value>렌더러</value>
+  </data>
+  <data name="Replace slow functions" xml:space="preserve">
+    <value>느린 함수 대체</value>
+  </data>
+  <data name="Resolution" xml:space="preserve">
+    <value>해상도</value>
+  </data>
+  <data name="Resolution of the console" xml:space="preserve">
+    <value>콘솔 해상도</value>
+  </data>
+  <data name="Resolution scale" xml:space="preserve">
+    <value>해상도 배율</value>
+  </data>
+  <data name="Resolution, horizontal" xml:space="preserve">
+    <value>해상도(가로)</value>
+  </data>
+  <data name="Resolution, vertical" xml:space="preserve">
+    <value>해상도(세로)</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>오른쪽</value>
+  </data>
+  <data name="Romanian" xml:space="preserve">
+    <value>루마니아어</value>
+  </data>
+  <data name="RSX accuracy" xml:space="preserve">
+    <value>RSX 정확도</value>
+  </data>
+  <data name="Russian" xml:space="preserve">
+    <value>러시아어</value>
+  </data>
+  <data name="Safest" xml:space="preserve">
+    <value>가장 안전</value>
+  </data>
+  <data name="Safe|preset" xml:space="preserve">
+    <value>안전</value>
+  </data>
+  <data name="Safe|size" xml:space="preserve">
+    <value>안전</value>
+  </data>
+  <data name="Safe|strength" xml:space="preserve">
+    <value>안전</value>
+  </data>
+  <data name="Same controls for all games" xml:space="preserve">
+    <value>모든 게임에 같은 조작 설정 사용</value>
+  </data>
+  <data name="Sample rate" xml:space="preserve">
+    <value>샘플 속도</value>
+  </data>
+  <data name="Save compiled shaders" xml:space="preserve">
+    <value>컴파일된 셰이더 저장</value>
+  </data>
+  <data name="Save graphics pipelines" xml:space="preserve">
+    <value>그래픽 파이프라인 저장</value>
+  </data>
+  <data name="Save position when closing" xml:space="preserve">
+    <value>종료할 때 위치 저장</value>
+  </data>
+  <data name="Save power" xml:space="preserve">
+    <value>전력 절약</value>
+  </data>
+  <data name="Save screenshots as PNG" xml:space="preserve">
+    <value>스크린샷을 PNG로 저장</value>
+  </data>
+  <data name="Save shaders to files" xml:space="preserve">
+    <value>셰이더를 파일로 저장</value>
+  </data>
+  <data name="Save textures as PNG" xml:space="preserve">
+    <value>텍스처를 PNG로 저장</value>
+  </data>
+  <data name="Save textures of the game" xml:space="preserve">
+    <value>게임 텍스처 저장</value>
+  </data>
+  <data name="Scale textures with the graphics card" xml:space="preserve">
+    <value>그래픽 카드로 텍스처 스케일링</value>
+  </data>
+  <data name="Scaling filter" xml:space="preserve">
+    <value>스케일링 필터</value>
+  </data>
+  <data name="Scaling of the picture" xml:space="preserve">
+    <value>화면 스케일링</value>
+  </data>
+  <data name="Scanlines" xml:space="preserve">
+    <value>스캔라인</value>
+  </data>
+  <data name="Screen" xml:space="preserve">
+    <value>디스플레이</value>
+  </data>
+  <data name="Search for updates at the start" xml:space="preserve">
+    <value>시작할 때 업데이트 확인</value>
+  </data>
+  <data name="Shader" xml:space="preserve">
+    <value>셰이더</value>
+  </data>
+  <data name="Shader cache" xml:space="preserve">
+    <value>셰이더 캐시</value>
+  </data>
+  <data name="Shader mode" xml:space="preserve">
+    <value>셰이더 모드</value>
+  </data>
+  <data name="Shader precision" xml:space="preserve">
+    <value>셰이더 정밀도</value>
+  </data>
+  <data name="Sharp" xml:space="preserve">
+    <value>선명하게</value>
+  </data>
+  <data name="Sharp (nearest)" xml:space="preserve">
+    <value>선명하게(최근접)</value>
+  </data>
+  <data name="Sharp|filter" xml:space="preserve">
+    <value>선명하게</value>
+  </data>
+  <data name="Shortcuts only in the foreground" xml:space="preserve">
+    <value>활성 창에서만 단축키 사용</value>
+  </data>
+  <data name="Shortens later starts and needs space on the drive." xml:space="preserve">
+    <value>다음 실행부터 시작 시간이 짧아지며 드라이브 공간이 필요합니다.</value>
+  </data>
+  <data name="Shortest waiting time" xml:space="preserve">
+    <value>최소 대기 시간</value>
+  </data>
+  <data name="Show compatibility" xml:space="preserve">
+    <value>호환성 표시</value>
+  </data>
+  <data name="Show frame rate" xml:space="preserve">
+    <value>프레임 속도 표시</value>
+  </data>
+  <data name="Show game in Discord" xml:space="preserve">
+    <value>Discord에 게임 표시</value>
+  </data>
+  <data name="Show game in MSN Messenger" xml:space="preserve">
+    <value>MSN Messenger에 게임 표시</value>
+  </data>
+  <data name="Show LiveArea" xml:space="preserve">
+    <value>LiveArea 표시</value>
+  </data>
+  <data name="Show messages" xml:space="preserve">
+    <value>메시지 표시</value>
+  </data>
+  <data name="Show messages in the game" xml:space="preserve">
+    <value>게임 중 메시지 표시</value>
+  </data>
+  <data name="Show mode" xml:space="preserve">
+    <value>전시 모드</value>
+  </data>
+  <data name="Show performance values" xml:space="preserve">
+    <value>성능 수치 표시</value>
+  </data>
+  <data name="Show preparation of shaders" xml:space="preserve">
+    <value>셰이더 준비 과정 표시</value>
+  </data>
+  <data name="Show start picture" xml:space="preserve">
+    <value>시작 이미지 표시</value>
+  </data>
+  <data name="Show system applications" xml:space="preserve">
+    <value>시스템 앱 표시</value>
+  </data>
+  <data name="Show touchpad pointer" xml:space="preserve">
+    <value>터치패드 포인터 표시</value>
+  </data>
+  <data name="Show trophies" xml:space="preserve">
+    <value>트로피 표시</value>
+  </data>
+  <data name="Simple" xml:space="preserve">
+    <value>단순</value>
+  </data>
+  <data name="Size of the Memory Stick" xml:space="preserve">
+    <value>메모리 스틱 용량</value>
+  </data>
+  <data name="Size of the picture" xml:space="preserve">
+    <value>화면 크기</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>건너뛰기</value>
+  </data>
+  <data name="Skip buffer effects" xml:space="preserve">
+    <value>버퍼 효과 건너뛰기</value>
+  </data>
+  <data name="Skip frames" xml:space="preserve">
+    <value>프레임 건너뛰기</value>
+  </data>
+  <data name="Skip frames at normal speed" xml:space="preserve">
+    <value>일반 속도에서 프레임 건너뛰기</value>
+  </data>
+  <data name="Skip frames at turbo speed" xml:space="preserve">
+    <value>터보 속도에서 프레임 건너뛰기</value>
+  </data>
+  <data name="Skip frames automatically" xml:space="preserve">
+    <value>프레임 자동 건너뛰기</value>
+  </data>
+  <data name="Skip GameCube start screen" xml:space="preserve">
+    <value>GameCube 시작 화면 건너뛰기</value>
+  </data>
+  <data name="Skip logos at the start" xml:space="preserve">
+    <value>시작 로고 건너뛰기</value>
+  </data>
+  <data name="Skip PS2 logo" xml:space="preserve">
+    <value>PS2 로고 건너뛰기</value>
+  </data>
+  <data name="Skip ray tracing" xml:space="preserve">
+    <value>레이 트레이싱 건너뛰기</value>
+  </data>
+  <data name="Skip reading back graphics" xml:space="preserve">
+    <value>그래픽 다시 읽기 건너뛰기</value>
+  </data>
+  <data name="Skip start animation" xml:space="preserve">
+    <value>시작 애니메이션 건너뛰기</value>
+  </data>
+  <data name="Slow motion speed" xml:space="preserve">
+    <value>슬로 모션 속도</value>
+  </data>
+  <data name="Smart filter for 2D pictures" xml:space="preserve">
+    <value>2D 이미지용 스마트 필터</value>
+  </data>
+  <data name="Smooth" xml:space="preserve">
+    <value>부드럽게</value>
+  </data>
+  <data name="Smooth (linear)" xml:space="preserve">
+    <value>부드럽게(선형)</value>
+  </data>
+  <data name="Smooth color steps" xml:space="preserve">
+    <value>색 띠 현상 완화</value>
+  </data>
+  <data name="Smooth horizontally" xml:space="preserve">
+    <value>가로로 부드럽게</value>
+  </data>
+  <data name="Smooth picture" xml:space="preserve">
+    <value>부드러운 화면</value>
+  </data>
+  <data name="Smooth vertically" xml:space="preserve">
+    <value>세로로 부드럽게</value>
+  </data>
+  <data name="Smoothing" xml:space="preserve">
+    <value>스무딩</value>
+  </data>
+  <data name="Smooth|filter" xml:space="preserve">
+    <value>부드럽게</value>
+  </data>
+  <data name="Software audio buffer" xml:space="preserve">
+    <value>소프트웨어 오디오 버퍼</value>
+  </data>
+  <data name="Software rendering" xml:space="preserve">
+    <value>소프트웨어 렌더링</value>
+  </data>
+  <data name="Software skinning" xml:space="preserve">
+    <value>소프트웨어 스키닝</value>
+  </data>
+  <data name="Software|renderer" xml:space="preserve">
+    <value>소프트웨어</value>
+  </data>
+  <data name="Some copies need this. Turn it off to protect the files of your games." xml:space="preserve">
+    <value>일부 게임 복사본에 필요합니다. 게임 파일을 보호하려면 끄세요.</value>
+  </data>
+  <data name="Some games need it for effects. It needs a fast processor." xml:space="preserve">
+    <value>일부 게임의 음향 효과에 필요합니다. 빠른 프로세서가 있어야 합니다.</value>
+  </data>
+  <data name="Some games run faster without it, others then show errors." xml:space="preserve">
+    <value>끄면 더 빨라지는 게임도 있지만 오류가 나타나는 게임도 있습니다.</value>
+  </data>
+  <data name="Sound" xml:space="preserve">
+    <value>사운드</value>
+  </data>
+  <data name="Sound bar (5.1)" xml:space="preserve">
+    <value>사운드바(5.1)</value>
+  </data>
+  <data name="Sound for trophies" xml:space="preserve">
+    <value>트로피 알림음</value>
+  </data>
+  <data name="Spanish" xml:space="preserve">
+    <value>스페인어</value>
+  </data>
+  <data name="Spanish (Latin America)" xml:space="preserve">
+    <value>스페인어(라틴 아메리카)</value>
+  </data>
+  <data name="Speakers" xml:space="preserve">
+    <value>스피커</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>속도</value>
+  </data>
+  <data name="Speed hacks" xml:space="preserve">
+    <value>스피드핵</value>
+  </data>
+  <data name="Speed of videos" xml:space="preserve">
+    <value>동영상 속도</value>
+  </data>
+  <data name="SPIR-V shaders (OpenGL)" xml:space="preserve">
+    <value>SPIR-V 셰이더(OpenGL)</value>
+  </data>
+  <data name="SPU accuracy" xml:space="preserve">
+    <value>SPU 정확도</value>
+  </data>
+  <data name="SPU block size" xml:space="preserve">
+    <value>SPU 블록 크기</value>
+  </data>
+  <data name="SPU cache" xml:space="preserve">
+    <value>SPU 캐시</value>
+  </data>
+  <data name="SPU decoder" xml:space="preserve">
+    <value>SPU 디코더</value>
+  </data>
+  <data name="SPU threads" xml:space="preserve">
+    <value>SPU 스레드</value>
+  </data>
+  <data name="Stable versions" xml:space="preserve">
+    <value>안정 버전</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>표준</value>
+  </data>
+  <data name="Start Mega CD from the cartridge" xml:space="preserve">
+    <value>카트리지에서 Mega CD 시작</value>
+  </data>
+  <data name="Start own server" xml:space="preserve">
+    <value>자체 서버 시작</value>
+  </data>
+  <data name="Steering wheel" xml:space="preserve">
+    <value>레이싱 휠</value>
+  </data>
+  <data name="Stereo" xml:space="preserve">
+    <value>스테레오</value>
+  </data>
+  <data name="Stop at graphics errors" xml:space="preserve">
+    <value>그래픽 오류 시 중지</value>
+  </data>
+  <data name="Stretch" xml:space="preserve">
+    <value>늘이기</value>
+  </data>
+  <data name="Stretch picture to the screen" xml:space="preserve">
+    <value>화면에 맞게 늘이기</value>
+  </data>
+  <data name="Stretch to the screen" xml:space="preserve">
+    <value>화면에 맞게 늘이기</value>
+  </data>
+  <data name="Strict rendering" xml:space="preserve">
+    <value>엄격한 렌더링</value>
+  </data>
+  <data name="Surround sound for headphones" xml:space="preserve">
+    <value>헤드폰용 서라운드 사운드</value>
+  </data>
+  <data name="Swedish" xml:space="preserve">
+    <value>스웨덴어</value>
+  </data>
+  <data name="Switch to new audio devices" xml:space="preserve">
+    <value>새 오디오 장치로 전환</value>
+  </data>
+  <data name="Television" xml:space="preserve">
+    <value>TV</value>
+  </data>
+  <data name="Television (antenna)" xml:space="preserve">
+    <value>TV(안테나)</value>
+  </data>
+  <data name="Television (composite)" xml:space="preserve">
+    <value>TV(컴포지트)</value>
+  </data>
+  <data name="Tells games which device is connected." xml:space="preserve">
+    <value>어떤 장치가 연결되어 있는지 게임에 알립니다.</value>
+  </data>
+  <data name="Tessellation" xml:space="preserve">
+    <value>테셀레이션</value>
+  </data>
+  <data name="Test versions" xml:space="preserve">
+    <value>테스트 버전</value>
+  </data>
+  <data name="Texture cache" xml:space="preserve">
+    <value>텍스처 캐시</value>
+  </data>
+  <data name="Texture cache without check" xml:space="preserve">
+    <value>검사 없는 텍스처 캐시</value>
+  </data>
+  <data name="Texture filter" xml:space="preserve">
+    <value>텍스처 필터</value>
+  </data>
+  <data name="Texture scaling" xml:space="preserve">
+    <value>텍스처 스케일링</value>
+  </data>
+  <data name="TGA, compressed" xml:space="preserve">
+    <value>TGA(압축)</value>
+  </data>
+  <data name="Thai" xml:space="preserve">
+    <value>태국어</value>
+  </data>
+  <data name="The files for DLSS, FSR and XeSS are installed in the window of SharpEmu." xml:space="preserve">
+    <value>DLSS, FSR, XeSS 파일은 SharpEmu 창에서 설치합니다.</value>
+  </data>
+  <data name="The files lie in the folder user\logs of SharpEmu." xml:space="preserve">
+    <value>파일은 SharpEmu의 user\logs 폴더에 있습니다.</value>
+  </data>
+  <data name="The start takes longer, but the game stutters less." xml:space="preserve">
+    <value>시작하는 데 시간이 더 걸리지만 게임이 덜 끊깁니다.</value>
+  </data>
+  <data name="The title bar is not visible in fullscreen mode." xml:space="preserve">
+    <value>전체 화면 모드에서는 제목 표시줄이 보이지 않습니다.</value>
+  </data>
+  <data name="Thread scheduler" xml:space="preserve">
+    <value>스레드 스케줄러</value>
+  </data>
+  <data name="Threshold for time stretching" xml:space="preserve">
+    <value>타임 스트레칭 임계값</value>
+  </data>
+  <data name="Time format" xml:space="preserve">
+    <value>시간 형식</value>
+  </data>
+  <data name="Time stretching" xml:space="preserve">
+    <value>타임 스트레칭</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>위쪽</value>
+  </data>
+  <data name="Top center" xml:space="preserve">
+    <value>가운데 위</value>
+  </data>
+  <data name="Top left" xml:space="preserve">
+    <value>왼쪽 위</value>
+  </data>
+  <data name="Top right" xml:space="preserve">
+    <value>오른쪽 위</value>
+  </data>
+  <data name="Touchpad area of the Share button" xml:space="preserve">
+    <value>SHARE 버튼의 터치패드 위치</value>
+  </data>
+  <data name="Trial versions" xml:space="preserve">
+    <value>체험판</value>
+  </data>
+  <data name="Try another value when a game stops at a video." xml:space="preserve">
+    <value>게임이 동영상에서 멈추면 다른 값을 선택해 보세요.</value>
+  </data>
+  <data name="Turbo speed" xml:space="preserve">
+    <value>터보 속도</value>
+  </data>
+  <data name="Turkish" xml:space="preserve">
+    <value>튀르키예어</value>
+  </data>
+  <data name="Turn it off if a game shows errors." xml:space="preserve">
+    <value>게임에 오류가 나타나면 끄세요.</value>
+  </data>
+  <data name="Turn it off when surfaces look wrong." xml:space="preserve">
+    <value>표면이 이상하게 보이면 끄세요.</value>
+  </data>
+  <data name="TV" xml:space="preserve">
+    <value>TV</value>
+  </data>
+  <data name="TV composite" xml:space="preserve">
+    <value>TV(컴포지트)</value>
+  </data>
+  <data name="Two processor cores" xml:space="preserve">
+    <value>프로세서 코어 2개 사용</value>
+  </data>
+  <data name="Type of special controller" xml:space="preserve">
+    <value>특수 컨트롤러 종류</value>
+  </data>
+  <data name="Type of texture scaling" xml:space="preserve">
+    <value>텍스처 스케일링 방식</value>
+  </data>
+  <data name="Type with the PC keyboard" xml:space="preserve">
+    <value>PC 키보드로 입력</value>
+  </data>
+  <data name="Uber shader (fragment)" xml:space="preserve">
+    <value>우버 셰이더(프래그먼트)</value>
+  </data>
+  <data name="Uber shader (vertex)" xml:space="preserve">
+    <value>우버 셰이더(버텍스)</value>
+  </data>
+  <data name="Ukrainian" xml:space="preserve">
+    <value>우크라이나어</value>
+  </data>
+  <data name="Ultra" xml:space="preserve">
+    <value>울트라</value>
+  </data>
+  <data name="Unit for skipping" xml:space="preserve">
+    <value>건너뛰기 단위</value>
+  </data>
+  <data name="Unlimited" xml:space="preserve">
+    <value>무제한</value>
+  </data>
+  <data name="Up to 1 frame" xml:space="preserve">
+    <value>최대 1프레임</value>
+  </data>
+  <data name="Up to 2 frames" xml:space="preserve">
+    <value>최대 2프레임</value>
+  </data>
+  <data name="Update compatibility at the start" xml:space="preserve">
+    <value>시작할 때 호환성 정보 업데이트</value>
+  </data>
+  <data name="Update format of saved games" xml:space="preserve">
+    <value>저장 데이터 형식 업데이트</value>
+  </data>
+  <data name="Updates of shadPS4" xml:space="preserve">
+    <value>shadPS4 업데이트</value>
+  </data>
+  <data name="Upscaler" xml:space="preserve">
+    <value>업스케일러</value>
+  </data>
+  <data name="Upscaling" xml:space="preserve">
+    <value>업스케일링</value>
+  </data>
+  <data name="Upscaling in the PS5 mode" xml:space="preserve">
+    <value>PS5 모드에서 업스케일링</value>
+  </data>
+  <data name="USA" xml:space="preserve">
+    <value>미국</value>
+  </data>
+  <data name="USA, Europe, Japan" xml:space="preserve">
+    <value>미국, 유럽, 일본</value>
+  </data>
+  <data name="USA, Japan, Europe" xml:space="preserve">
+    <value>미국, 일본, 유럽</value>
+  </data>
+  <data name="Use connected controllers" xml:space="preserve">
+    <value>연결된 컨트롤러 사용</value>
+  </data>
+  <data name="Use for this console" xml:space="preserve">
+    <value>이 콘솔에 사용</value>
+  </data>
+  <data name="Use original ports with UPnP" xml:space="preserve">
+    <value>UPnP에서 원래 포트 사용</value>
+  </data>
+  <data name="Use preset" xml:space="preserve">
+    <value>프리셋 사용</value>
+  </data>
+  <data name="Use special controller" xml:space="preserve">
+    <value>특수 컨트롤러 사용</value>
+  </data>
+  <data name="Use the whole screen" xml:space="preserve">
+    <value>화면 전체 사용</value>
+  </data>
+  <data name="User name" xml:space="preserve">
+    <value>사용자 이름</value>
+  </data>
+  <data name="Very aggressive" xml:space="preserve">
+    <value>매우 공격적</value>
+  </data>
+  <data name="Vibration of the DualSense" xml:space="preserve">
+    <value>DualSense 진동</value>
+  </data>
+  <data name="Vietnamese" xml:space="preserve">
+    <value>베트남어</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>볼륨</value>
+  </data>
+  <data name="Volume in fast forward" xml:space="preserve">
+    <value>빨리 감기 볼륨</value>
+  </data>
+  <data name="Volume of achievements" xml:space="preserve">
+    <value>도전 과제 볼륨</value>
+  </data>
+  <data name="Volume of the DualSense speaker" xml:space="preserve">
+    <value>DualSense 스피커 볼륨</value>
+  </data>
+  <data name="Volume of the music" xml:space="preserve">
+    <value>음악 볼륨</value>
+  </data>
+  <data name="Volume of the reverb" xml:space="preserve">
+    <value>리버브 볼륨</value>
+  </data>
+  <data name="VSync" xml:space="preserve">
+    <value>VSync</value>
+  </data>
+  <data name="Vulkan (exact transparency)" xml:space="preserve">
+    <value>Vulkan(정확한 투명도)</value>
+  </data>
+  <data name="Vulkan check for developers" xml:space="preserve">
+    <value>개발자용 Vulkan 검사</value>
+  </data>
+  <data name="Wait until the shaders are ready" xml:space="preserve">
+    <value>셰이더가 준비될 때까지 대기</value>
+  </data>
+  <data name="Waiting time for the background" xml:space="preserve">
+    <value>배경 전환 대기 시간</value>
+  </data>
+  <data name="Waiting time for the start screen" xml:space="preserve">
+    <value>시작 화면 전환 대기 시간</value>
+  </data>
+  <data name="WASAPI (exclusive)" xml:space="preserve">
+    <value>WASAPI(독점)</value>
+  </data>
+  <data name="WASAPI (shared)" xml:space="preserve">
+    <value>WASAPI(공유)</value>
+  </data>
+  <data name="When idle" xml:space="preserve">
+    <value>사용하지 않을 때</value>
+  </data>
+  <data name="While a preset is active, it replaces speed hacks, game fixes and processor settings." xml:space="preserve">
+    <value>프리셋을 사용하는 동안에는 스피드핵, 게임 픽스, 프로세서 설정 대신 프리셋이 적용됩니다.</value>
+  </data>
+  <data name="Whole multiples" xml:space="preserve">
+    <value>정수배</value>
+  </data>
+  <data name="Widescreen" xml:space="preserve">
+    <value>와이드스크린</value>
+  </data>
+  <data name="Widescreen cheats" xml:space="preserve">
+    <value>와이드스크린 치트</value>
+  </data>
+  <data name="Widescreen for all games" xml:space="preserve">
+    <value>모든 게임에 와이드스크린 적용</value>
+  </data>
+  <data name="Widescreen patches" xml:space="preserve">
+    <value>와이드스크린 패치</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>너비</value>
+  </data>
+  <data name="Width of the console picture" xml:space="preserve">
+    <value>콘솔 화면 너비</value>
+  </data>
+  <data name="Width of the window" xml:space="preserve">
+    <value>창 너비</value>
+  </data>
+  <data name="Window" xml:space="preserve">
+    <value>창 모드</value>
+  </data>
+  <data name="Window mode" xml:space="preserve">
+    <value>화면 모드</value>
+  </data>
+  <data name="Window size" xml:space="preserve">
+    <value>창 크기</value>
+  </data>
+  <data name="Windows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="Wireless network" xml:space="preserve">
+    <value>무선 네트워크</value>
+  </data>
+  <data name="Without it, the game continues with missing or wrong pictures." xml:space="preserve">
+    <value>끄면 이미지가 누락되거나 잘못 표시되어도 게임이 계속됩니다.</value>
+  </data>
+  <data name="Write color buffers" xml:space="preserve">
+    <value>컬러 버퍼 쓰기</value>
+  </data>
+  <data name="Write log" xml:space="preserve">
+    <value>로그 기록</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>예</value>
+  </data>
+  <data name="YYYY/MM/DD" xml:space="preserve">
+    <value>연/월/일</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>확대/축소</value>
+  </data>
+  <data name="Zoom to fill the screen" xml:space="preserve">
+    <value>화면을 채우도록 확대</value>
+  </data>
+</root>

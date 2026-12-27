@@ -1,0 +1,1626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddGames.Found" xml:space="preserve">
+    <value>{0} oyun bulundu</value>
+  </data>
+  <data name="AddGames.Reading" xml:space="preserve">
+    <value>Oyun okunuyor: {0} / {1}</value>
+  </data>
+  <data name="AddGames.Result" xml:space="preserve">
+    <value>{0} / {1} oyun kitaplığa eklendi</value>
+  </data>
+  <data name="App.FileBrowser" xml:space="preserve">
+    <value>Dosya Yöneticisi</value>
+  </data>
+  <data name="App.Gallery" xml:space="preserve">
+    <value>Galeri</value>
+  </data>
+  <data name="App.Library" xml:space="preserve">
+    <value>Kitaplık</value>
+  </data>
+  <data name="App.Settings" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="App.Update" xml:space="preserve">
+    <value>OrbisPro Güncelleme</value>
+  </data>
+  <data name="App.WebBrowser" xml:space="preserve">
+    <value>Web Tarayıcısı</value>
+  </data>
+  <data name="Bluetooth.ComparePin" xml:space="preserve">
+    <value>Cihazda {0} sayısı görünüyor mu?</value>
+  </data>
+  <data name="Bluetooth.ConnectFailed" xml:space="preserve">
+    <value>Cihaza bağlanılamadı. Cihazı açın veya oyun kumandasındaki PS ya da Xbox düğmesine basın.</value>
+  </data>
+  <data name="Bluetooth.Connected" xml:space="preserve">
+    <value>Bağlandı</value>
+  </data>
+  <data name="Bluetooth.DisconnectFailed" xml:space="preserve">
+    <value>Cihazın bağlantısı kesilemedi.</value>
+  </data>
+  <data name="Bluetooth.EnterPin" xml:space="preserve">
+    <value>{0} için PIN</value>
+  </data>
+  <data name="Bluetooth.New" xml:space="preserve">
+    <value>Yeni cihaz</value>
+  </data>
+  <data name="Bluetooth.NoAdapter" xml:space="preserve">
+    <value>Bu bilgisayarda Bluetooth bağdaştırıcısı yok.</value>
+  </data>
+  <data name="Bluetooth.NoDevices" xml:space="preserve">
+    <value>Cihaz bulunamadı. Cihazınızın eşleştirme modunu açın.</value>
+  </data>
+  <data name="Bluetooth.Off" xml:space="preserve">
+    <value>Bluetooth kapalı.</value>
+  </data>
+  <data name="Bluetooth.Pair" xml:space="preserve">
+    <value>Eşleştir</value>
+  </data>
+  <data name="Bluetooth.Paired" xml:space="preserve">
+    <value>Eşleştirildi</value>
+  </data>
+  <data name="Bluetooth.PairingBusy" xml:space="preserve">
+    <value>Windows hâlâ bu cihazla meşgul. Bluetooth’u kapatıp yeniden açın ve işlemi tekrarlayın.</value>
+  </data>
+  <data name="Bluetooth.PairingFailed" xml:space="preserve">
+    <value>Cihaz eşleştirilemedi. Cihazı bilgisayara yakın tutun ve yeniden deneyin.</value>
+  </data>
+  <data name="Bluetooth.RadioFailed" xml:space="preserve">
+    <value>Windows, OrbisPro’nun Bluetooth’u açıp kapatmasına izin vermedi.</value>
+  </data>
+  <data name="Bluetooth.Remove" xml:space="preserve">
+    <value>Cihazı kaldır</value>
+  </data>
+  <data name="Bluetooth.RemoveFailed" xml:space="preserve">
+    <value>Cihaz kaldırılamadı.</value>
+  </data>
+  <data name="Bluetooth.RemoveText" xml:space="preserve">
+    <value>{0} kaldırılsın mı? Cihazı tekrar kullanmak için yeniden eşleştirmeniz gerekir.</value>
+  </data>
+  <data name="Bluetooth.TypePin" xml:space="preserve">
+    <value>Bu PIN’i cihazda girin ve orada onaylayın: {0}</value>
+  </data>
+  <data name="Browser.Address" xml:space="preserve">
+    <value>Adres veya arama</value>
+  </data>
+  <data name="Browser.Click" xml:space="preserve">
+    <value>Tıkla</value>
+  </data>
+  <data name="Browser.Close" xml:space="preserve">
+    <value>Tarayıcıyı kapat</value>
+  </data>
+  <data name="Browser.DownloadFailed" xml:space="preserve">
+    <value>İndirme başarısız oldu</value>
+  </data>
+  <data name="Browser.DownloadStarted" xml:space="preserve">
+    <value>İndirme başladı</value>
+  </data>
+  <data name="Browser.Forward" xml:space="preserve">
+    <value>İleri</value>
+  </data>
+  <data name="Browser.Reload" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+  <data name="Browser.RuntimeMissing" xml:space="preserve">
+    <value>Web tarayıcısı için Microsoft WebView2 Runtime gerekiyor. Buradan indirebilirsiniz:
+{0}</value>
+  </data>
+  <data name="Browser.SetStartPage" xml:space="preserve">
+    <value>Başlangıç sayfası olarak kullan</value>
+  </data>
+  <data name="Browser.StartPage" xml:space="preserve">
+    <value>Başlangıç sayfası</value>
+  </data>
+  <data name="Browser.Type" xml:space="preserve">
+    <value>Metin girin</value>
+  </data>
+  <data name="Browser.ZoomIn" xml:space="preserve">
+    <value>Büyüt</value>
+  </data>
+  <data name="Browser.ZoomOut" xml:space="preserve">
+    <value>Küçült</value>
+  </data>
+  <data name="Button.Circle" xml:space="preserve">
+    <value>Daire</value>
+  </data>
+  <data name="Button.Cross" xml:space="preserve">
+    <value>Çarpı</value>
+  </data>
+  <data name="Button.Down" xml:space="preserve">
+    <value>Aşağı</value>
+  </data>
+  <data name="Button.Left" xml:space="preserve">
+    <value>Sol</value>
+  </data>
+  <data name="Button.Right" xml:space="preserve">
+    <value>Sağ</value>
+  </data>
+  <data name="Button.Square" xml:space="preserve">
+    <value>Kare</value>
+  </data>
+  <data name="Button.TouchPad" xml:space="preserve">
+    <value>Dokunmatik yüzey</value>
+  </data>
+  <data name="Button.Triangle" xml:space="preserve">
+    <value>Üçgen</value>
+  </data>
+  <data name="Button.Up" xml:space="preserve">
+    <value>Yukarı</value>
+  </data>
+  <data name="Choice.Auto" xml:space="preserve">
+    <value>Otomatik</value>
+  </data>
+  <data name="Choice.AutoScaling" xml:space="preserve">
+    <value>Ekranı doldur</value>
+  </data>
+  <data name="Choice.BlueBokehDust" xml:space="preserve">
+    <value>Mavi Bokeh Tozu</value>
+  </data>
+  <data name="Choice.BlueBubbles" xml:space="preserve">
+    <value>Mavi Kabarcıklar</value>
+  </data>
+  <data name="Choice.Boots" xml:space="preserve">
+    <value>yalnızca açılıyor</value>
+  </data>
+  <data name="Choice.Custom" xml:space="preserve">
+    <value>Özel arka plan</value>
+  </data>
+  <data name="Choice.GoldenDust" xml:space="preserve">
+    <value>Altın Tozu</value>
+  </data>
+  <data name="Choice.Ingame" xml:space="preserve">
+    <value>başlıyor ancak bitirilemiyor</value>
+  </data>
+  <data name="Choice.Menus" xml:space="preserve">
+    <value>yalnızca menüye ulaşıyor</value>
+  </data>
+  <data name="Choice.None" xml:space="preserve">
+    <value>Yok (siyah)</value>
+  </data>
+  <data name="Choice.Nothing" xml:space="preserve">
+    <value>başlamıyor</value>
+  </data>
+  <data name="Choice.Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Choice.OrangeRedGradientWaves" xml:space="preserve">
+    <value>Turuncu-Kırmızı Dalgalar</value>
+  </data>
+  <data name="Choice.PS2Dots" xml:space="preserve">
+    <value>PS2 Noktaları</value>
+  </data>
+  <data name="Choice.Playable" xml:space="preserve">
+    <value>oynanabilir</value>
+  </data>
+  <data name="Choice.Reached" xml:space="preserve">
+    <value>oyuna ulaşıyor</value>
+  </data>
+  <data name="Copy.Entries" xml:space="preserve">
+    <value>{0} öğe</value>
+  </data>
+  <data name="Copy.Exists" xml:space="preserve">
+    <value>{0} zaten var</value>
+  </data>
+  <data name="Copy.FromTo" xml:space="preserve">
+    <value>Kaynak: {0}
+Hedef: {1}</value>
+  </data>
+  <data name="Copy.IntoItself" xml:space="preserve">
+    <value>“{0}” kendi içine kopyalanamaz.</value>
+  </data>
+  <data name="Copy.KeepBoth" xml:space="preserve">
+    <value>İkisini de sakla</value>
+  </data>
+  <data name="Copy.Replace" xml:space="preserve">
+    <value>Üzerine yaz</value>
+  </data>
+  <data name="Copy.Title" xml:space="preserve">
+    <value>Kopyalama</value>
+  </data>
+  <data name="Customize.Finish" xml:space="preserve">
+    <value>Kurulumu tamamla</value>
+  </data>
+  <data name="Customize.Title" xml:space="preserve">
+    <value>OrbisPro’yu özelleştir</value>
+  </data>
+  <data name="Disc.Copy" xml:space="preserve">
+    <value>Diski kopyala</value>
+  </data>
+  <data name="Disc.CopyText" xml:space="preserve">
+    <value>{0} emülatörü bu diski sürücüden okuyamıyor. OrbisPro önce diski bilgisayarınıza kopyalar ve oyunu kitaplığınıza ekler. Sonrasında diske gerek kalmaz.
+
+Klasör: {1}</value>
+  </data>
+  <data name="Disc.CopyTitle" xml:space="preserve">
+    <value>Disk kopyalama</value>
+  </data>
+  <data name="Disc.Eject" xml:space="preserve">
+    <value>Diski çıkar</value>
+  </data>
+  <data name="Disc.EjectFailed" xml:space="preserve">
+    <value>{0} sürücüsündeki disk kullanımda olduğu için çıkarılamıyor.</value>
+  </data>
+  <data name="Disc.Inserted" xml:space="preserve">
+    <value>{0} sürücüsündeki disk</value>
+  </data>
+  <data name="Disc.NotReadable" xml:space="preserve">
+    <value>{0} sürücüsündeki disk okunamıyor.</value>
+  </data>
+  <data name="Disc.NotSupported" xml:space="preserve">
+    <value>Hiçbir emülatör bu konsolun orijinal disklerini bilgisayar sürücüsünden okuyamıyor: {0}
+
+Bunun yerine disk görüntüsü kullanın.</value>
+  </data>
+  <data name="Disc.Unknown" xml:space="preserve">
+    <value>Desteklenen oyun bulunamadı</value>
+  </data>
+  <data name="Downloads.Empty" xml:space="preserve">
+    <value>İndirme yok.</value>
+  </data>
+  <data name="Downloads.Remove" xml:space="preserve">
+    <value>İptal et ve kaldır</value>
+  </data>
+  <data name="Downloads.Title" xml:space="preserve">
+    <value>İndirmeler</value>
+  </data>
+  <data name="Drive.Ready" xml:space="preserve">
+    <value>Kullanıma hazır</value>
+  </data>
+  <data name="Drive.Removed" xml:space="preserve">
+    <value>Çıkarıldı</value>
+  </data>
+  <data name="Drive.Usb" xml:space="preserve">
+    <value>{0} sürücüsü</value>
+  </data>
+  <data name="Drives.Space" xml:space="preserve">
+    <value>{0} boş, toplam {1}</value>
+  </data>
+  <data name="Drives.Text" xml:space="preserve">
+    <value>OrbisPro’nun oyun arayacağı sürücüleri seçin.</value>
+  </data>
+  <data name="Drives.Title" xml:space="preserve">
+    <value>Sürücüler</value>
+  </data>
+  <data name="Emulators.GitHubLimit" xml:space="preserve">
+    <value>GitHub saatte yalnızca 60 isteği yanıtlar. Daha sonra yeniden deneyin.</value>
+  </data>
+  <data name="Emulators.InUse" xml:space="preserve">
+    <value>{0} hâlâ çalışıyor. Kapatıp yeniden deneyin.</value>
+  </data>
+  <data name="Emulators.InstallNewest" xml:space="preserve">
+    <value>En son sürümü yükle</value>
+  </data>
+  <data name="Emulators.InstallText" xml:space="preserve">
+    <value>OrbisPro, en son sürümü resmî kaynaktan indirip yükler. Emülatörün web sitesi: {0}</value>
+  </data>
+  <data name="Emulators.Installing" xml:space="preserve">
+    <value>Emülatör yükleme</value>
+  </data>
+  <data name="Emulators.KeepText" xml:space="preserve">
+    <value>Ayarlar, oyun kayıtları ve BIOS dosyaları korunur.</value>
+  </data>
+  <data name="Emulators.Missing" xml:space="preserve">
+    <value>{0} yüklü değil.</value>
+  </data>
+  <data name="Emulators.NoBios" xml:space="preserve">
+    <value>BIOS eksik</value>
+  </data>
+  <data name="Emulators.NoDownload" xml:space="preserve">
+    <value>En son sürüm bulunamadı. Emülatörü web sitesinden indirin: {0}</value>
+  </data>
+  <data name="Emulators.NoFirmware" xml:space="preserve">
+    <value>Sistem yazılımı eksik</value>
+  </data>
+  <data name="Emulators.NoFonts" xml:space="preserve">
+    <value>Yazı tipi paketi eksik</value>
+  </data>
+  <data name="Emulators.NoUpdates" xml:space="preserve">
+    <value>Tüm emülatörler güncel.</value>
+  </data>
+  <data name="Emulators.NoVisualCpp" xml:space="preserve">
+    <value>Visual C++ eksik</value>
+  </data>
+  <data name="Emulators.NoteMednafen" xml:space="preserve">
+    <value>Sürüm 0.9’dan sürüm 1’e geçilir. Mednafen ayarlarınız sıfırlanır. OrbisPro, PC Engine disklerini başlatmadan önce bilgisayara kopyalar.</value>
+  </data>
+  <data name="Emulators.NotePcsx2" xml:space="preserve">
+    <value>Sürüm 1.6’dan sürüm 2’ye geçilir. Hafıza kartları korunur ancak PCSX2 ayarlarınız sıfırlanır ve 1.6 sürümünün durum kayıtları artık çalışmaz.</value>
+  </data>
+  <data name="Emulators.NoteXenia" xml:space="preserve">
+    <value>En yeni sürüm Xenia Canary’dir. Kendi ayarları ve oyun kayıtları vardır. Eski sürümün dosyaları kendi klasöründe kalır.</value>
+  </data>
+  <data name="Emulators.Ready" xml:space="preserve">
+    <value>Hazır</value>
+  </data>
+  <data name="Emulators.ReadyText" xml:space="preserve">
+    <value>{0} hazır.
+
+Desteklenen dosyalar: {1}</value>
+  </data>
+  <data name="Emulators.ReadyVersion" xml:space="preserve">
+    <value>Hazır, sürüm {0}</value>
+  </data>
+  <data name="Emulators.Search" xml:space="preserve">
+    <value>Güncellemeleri kontrol et</value>
+  </data>
+  <data name="Emulators.SearchFailed" xml:space="preserve">
+    <value>Bu emülatörlerin en son sürümü bulunamadı:
+
+{0}</value>
+  </data>
+  <data name="Emulators.Searching" xml:space="preserve">
+    <value>En son sürüm aranıyor</value>
+  </data>
+  <data name="Emulators.Setup" xml:space="preserve">
+    <value>Kurulum</value>
+  </data>
+  <data name="Emulators.Unpacking" xml:space="preserve">
+    <value>{0} ayıklanıyor</value>
+  </data>
+  <data name="Emulators.Update" xml:space="preserve">
+    <value>Güncelle</value>
+  </data>
+  <data name="Emulators.UpdateAll" xml:space="preserve">
+    <value>Tüm güncellemeleri yükle ({0})</value>
+  </data>
+  <data name="Emulators.UpdateAvailable" xml:space="preserve">
+    <value>Güncelleme mevcut: {0}</value>
+  </data>
+  <data name="Emulators.UpdateTo" xml:space="preserve">
+    <value>{0} sürümüne güncelle</value>
+  </data>
+  <data name="Emulators.UpdatesFound" xml:space="preserve">
+    <value>{0} güncelleme bulundu</value>
+  </data>
+  <data name="Emulators.WrongFile" xml:space="preserve">
+    <value>İndirilen {0} dosyası emülatörü içermiyor.</value>
+  </data>
+  <data name="Error.Fatal" xml:space="preserve">
+    <value>Bir hata nedeniyle OrbisPro’nun kapanması gerekiyor.
+
+{0}
+
+Ayrıntılar: {1}</value>
+  </data>
+  <data name="Error.Text" xml:space="preserve">
+    <value>{0}
+
+OrbisPro çalışmaya devam ediyor. Ayrıntılar bu dosyada:
+{1}</value>
+  </data>
+  <data name="Error.Title" xml:space="preserve">
+    <value>Bir sorun oluştu</value>
+  </data>
+  <data name="Explorer.AddApp" xml:space="preserve">
+    <value>Uygulamalara ekle</value>
+  </data>
+  <data name="Explorer.AddFolder" xml:space="preserve">
+    <value>Bu klasördeki tüm oyunları ekle</value>
+  </data>
+  <data name="Explorer.AddGame" xml:space="preserve">
+    <value>Kitaplığa ekle</value>
+  </data>
+  <data name="Explorer.Added" xml:space="preserve">
+    <value>Kitaplığa eklendi</value>
+  </data>
+  <data name="Explorer.AlreadyAdded" xml:space="preserve">
+    <value>Zaten kitaplıkta</value>
+  </data>
+  <data name="Explorer.ClearClipboard" xml:space="preserve">
+    <value>Kopyalama listesini temizle</value>
+  </data>
+  <data name="Explorer.Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="Explorer.DeleteText" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu’na taşınsın mı?
+
+{0}</value>
+  </data>
+  <data name="Explorer.Empty" xml:space="preserve">
+    <value>Bu klasör boş.</value>
+  </data>
+  <data name="Explorer.Move" xml:space="preserve">
+    <value>Taşı</value>
+  </data>
+  <data name="Explorer.NewFolder" xml:space="preserve">
+    <value>Yeni klasör</value>
+  </data>
+  <data name="Explorer.NoAccess" xml:space="preserve">
+    <value>Windows bu klasöre erişime izin vermiyor.</value>
+  </data>
+  <data name="Explorer.NoEmulator" xml:space="preserve">
+    <value>Yüklü emülatörlerin hiçbiri bu dosyayı açamıyor.</value>
+  </data>
+  <data name="Explorer.NotReady" xml:space="preserve">
+    <value>Sürücü hazır değil.</value>
+  </data>
+  <data name="Explorer.OpenFolder" xml:space="preserve">
+    <value>Klasörü aç</value>
+  </data>
+  <data name="Explorer.OpenInWindows" xml:space="preserve">
+    <value>Windows’ta aç</value>
+  </data>
+  <data name="Explorer.Paste" xml:space="preserve">
+    <value>Yapıştır</value>
+  </data>
+  <data name="Explorer.PickThis" xml:space="preserve">
+    <value>Bu klasörü kullan</value>
+  </data>
+  <data name="Explorer.Play" xml:space="preserve">
+    <value>Oynat</value>
+  </data>
+  <data name="Explorer.ReadyToCopy" xml:space="preserve">
+    <value>Hedef klasörü açıp yapıştırın. Seçilen öğe sayısı: {0}</value>
+  </data>
+  <data name="Explorer.ReadyToMove" xml:space="preserve">
+    <value>Taşımak için hedef klasörü açıp yapıştırın. Seçilen öğe sayısı: {0}</value>
+  </data>
+  <data name="Explorer.ShowPicture" xml:space="preserve">
+    <value>Resmi göster</value>
+  </data>
+  <data name="Explorer.StartWith" xml:space="preserve">
+    <value>Şununla başlat</value>
+  </data>
+  <data name="Explorer.UnknownType" xml:space="preserve">
+    <value>OrbisPro bu türdeki dosyaları açamaz. Dosyayı seçenekler menüsünden Windows’ta açabilirsiniz.</value>
+  </data>
+  <data name="Firmware.Download" xml:space="preserve">
+    <value>Sistem yazılımını indir</value>
+  </data>
+  <data name="Firmware.DownloadFirst" xml:space="preserve">
+    <value>Önce dosyayı indirin.</value>
+  </data>
+  <data name="Firmware.DownloadFonts" xml:space="preserve">
+    <value>Yazı tipi paketini indir</value>
+  </data>
+  <data name="Firmware.DownloadText" xml:space="preserve">
+    <value>En son sürümü resmî PlayStation sunucusundan indirir.</value>
+  </data>
+  <data name="Firmware.Downloaded" xml:space="preserve">
+    <value>İndirildi</value>
+  </data>
+  <data name="Firmware.Failed" xml:space="preserve">
+    <value>Dosya yüklenemedi. Dosyayı yeniden indirin.</value>
+  </data>
+  <data name="Firmware.Fonts" xml:space="preserve">
+    <value>PS Vita yazı tipi paketi</value>
+  </data>
+  <data name="Firmware.Games" xml:space="preserve">
+    <value>Oyunları seç</value>
+  </data>
+  <data name="Firmware.GamesText" xml:space="preserve">
+    <value>Oyunlarınızı bu klasöre kopyalayın ve kitaplığa ekleyin: {0}</value>
+  </data>
+  <data name="Firmware.Install" xml:space="preserve">
+    <value>Sistem yazılımını yükle</value>
+  </data>
+  <data name="Firmware.InstallFonts" xml:space="preserve">
+    <value>Yazı tipi paketini yükle</value>
+  </data>
+  <data name="Firmware.InstallInfo" xml:space="preserve">
+    <value>İndirilen dosyayı {0} yükler.</value>
+  </data>
+  <data name="Firmware.InstallNow" xml:space="preserve">
+    <value>Yükle</value>
+  </data>
+  <data name="Firmware.InstallText" xml:space="preserve">
+    <value>{0} açılır ve dosyayı yükler. Programın sorusunu fare veya klavyeyle onaylayın. Yükleme bitince {0} programını kapatın.</value>
+  </data>
+  <data name="Firmware.Installed" xml:space="preserve">
+    <value>Yüklü</value>
+  </data>
+  <data name="Firmware.ListFailed" xml:space="preserve">
+    <value>PlayStation sunucusu yanıt vermiyor.
+
+{0}</value>
+  </data>
+  <data name="Firmware.NotDownloaded" xml:space="preserve">
+    <value>İndirilmedi</value>
+  </data>
+  <data name="Firmware.NotInstalled" xml:space="preserve">
+    <value>Yüklü değil</value>
+  </data>
+  <data name="Firmware.OpensInfo" xml:space="preserve">
+    <value>{0} açılır ve dosyayı yükler.</value>
+  </data>
+  <data name="Firmware.Requirements" xml:space="preserve">
+    <value>Gereksinimler</value>
+  </data>
+  <data name="Firmware.RequirementsPs3" xml:space="preserve">
+    <value>İşlemci: AVX2 destekli, en az 6 çekirdek ve 12 iş parçacığı
+Ekran kartı: Vulkan 1.2, örneğin NVIDIA GTX 900, AMD Radeon RX 400 veya daha yenisi
+Bellek: Çift kanallı modda 8 GB, tercihen 16 GB
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.RequirementsText" xml:space="preserve">
+    <value>Bilgisayarınızda nelerin gerekli olduğunu gösterir.</value>
+  </data>
+  <data name="Firmware.RequirementsVita" xml:space="preserve">
+    <value>İşlemci: AVX destekli, en az 4 çekirdek
+Ekran kartı: Vulkan 1.0 veya shader interlock destekli OpenGL 4.4
+Bellek: 8 GB
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.Title" xml:space="preserve">
+    <value>{0} kurulumu</value>
+  </data>
+  <data name="Folder.Add" xml:space="preserve">
+    <value>Klasöre ekle</value>
+  </data>
+  <data name="Folder.Added" xml:space="preserve">
+    <value>{0} klasörüne eklendi</value>
+  </data>
+  <data name="Folder.Content" xml:space="preserve">
+    <value>İçerik</value>
+  </data>
+  <data name="Folder.Count" xml:space="preserve">
+    <value>Öğe sayısı</value>
+  </data>
+  <data name="Folder.Delete" xml:space="preserve">
+    <value>Klasörü sil</value>
+  </data>
+  <data name="Folder.DeleteText" xml:space="preserve">
+    <value>“{0}” klasörü silinsin mi? İçindeki oyunlar ve uygulamalar ana ekrana geri döner.</value>
+  </data>
+  <data name="Folder.Edit" xml:space="preserve">
+    <value>Klasörü düzenle</value>
+  </data>
+  <data name="Folder.Empty" xml:space="preserve">
+    <value>En az bir oyun veya uygulama seçin.</value>
+  </data>
+  <data name="Folder.EnterName" xml:space="preserve">
+    <value>Ad girin</value>
+  </data>
+  <data name="Folder.Exists" xml:space="preserve">
+    <value>“{0}” adlı bir klasör zaten var.</value>
+  </data>
+  <data name="Folder.Name" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="Folder.New" xml:space="preserve">
+    <value>Yeni klasör</value>
+  </data>
+  <data name="Folder.Select" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="Folder.SelectTitle" xml:space="preserve">
+    <value>Oyun ve uygulama seçin</value>
+  </data>
+  <data name="Folder.Selected" xml:space="preserve">
+    <value>{0} öğe seçildi</value>
+  </data>
+  <data name="Format.List" xml:space="preserve">
+    <value>{0}, {1}</value>
+  </data>
+  <data name="Format.Pair" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Gallery.NoPictures" xml:space="preserve">
+    <value>Resimler klasörünüzde resim yok.</value>
+  </data>
+  <data name="Gallery.NoVideos" xml:space="preserve">
+    <value>Videolar klasörünüzde video yok.</value>
+  </data>
+  <data name="Gallery.Pictures" xml:space="preserve">
+    <value>Resimler</value>
+  </data>
+  <data name="Gallery.Videos" xml:space="preserve">
+    <value>Videolar</value>
+  </data>
+  <data name="Gamepad.Connected" xml:space="preserve">
+    <value>{0}. oyun kumandası bağlandı</value>
+  </data>
+  <data name="Gamepad.Disconnected" xml:space="preserve">
+    <value>{0}. oyun kumandasının bağlantısı kesildi</value>
+  </data>
+  <data name="Gamepad.DriverMissing" xml:space="preserve">
+    <value>Windows’ta DsHidMini sürücüsü gerekiyor.</value>
+  </data>
+  <data name="Hint.Back" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="Hint.Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="Hint.Check" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="Hint.CheckAll" xml:space="preserve">
+    <value>Tümünü seç</value>
+  </data>
+  <data name="Hint.Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="Hint.Confirm" xml:space="preserve">
+    <value>Onayla</value>
+  </data>
+  <data name="Hint.Continue" xml:space="preserve">
+    <value>Devam et</value>
+  </data>
+  <data name="Hint.Delete" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="Hint.DeleteCharacter" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="Hint.Done" xml:space="preserve">
+    <value>Bitti</value>
+  </data>
+  <data name="Hint.Information" xml:space="preserve">
+    <value>Bilgi</value>
+  </data>
+  <data name="Hint.Ok" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="Hint.Open" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="Hint.Options" xml:space="preserve">
+    <value>Seçenekler</value>
+  </data>
+  <data name="Hint.Remove" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="Hint.Select" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="Hint.Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Hint.ShowPassword" xml:space="preserve">
+    <value>Parolayı göster</value>
+  </data>
+  <data name="Hint.Skip" xml:space="preserve">
+    <value>Atla</value>
+  </data>
+  <data name="Hint.Space" xml:space="preserve">
+    <value>Boşluk</value>
+  </data>
+  <data name="Hint.Start" xml:space="preserve">
+    <value>Başlat</value>
+  </data>
+  <data name="Home.Continue" xml:space="preserve">
+    <value>Devam et</value>
+  </data>
+  <data name="Home.Empty" xml:space="preserve">
+    <value>Ana ekranınız boş. OrbisPro uygulamalarını geri yüklemek için yukarı düğmesine basın ve ayarları açın.</value>
+  </data>
+  <data name="Home.Functions" xml:space="preserve">
+    <value>İşlevler</value>
+  </data>
+  <data name="Home.OpenApps" xml:space="preserve">
+    <value>Açık uygulamalar</value>
+  </data>
+  <data name="Home.OpenFolder" xml:space="preserve">
+    <value>Klasörü aç</value>
+  </data>
+  <data name="Home.Power" xml:space="preserve">
+    <value>Güç</value>
+  </data>
+  <data name="Info.Application" xml:space="preserve">
+    <value>Uygulama</value>
+  </data>
+  <data name="Info.Compatibility" xml:space="preserve">
+    <value>Uyumluluk</value>
+  </data>
+  <data name="Info.Counting" xml:space="preserve">
+    <value>Hesaplanıyor</value>
+  </data>
+  <data name="Info.Emulator" xml:space="preserve">
+    <value>Emülatör</value>
+  </data>
+  <data name="Info.Folder" xml:space="preserve">
+    <value>Klasör</value>
+  </data>
+  <data name="Info.FolderSize" xml:space="preserve">
+    <value>{0}, {1} dosya</value>
+  </data>
+  <data name="Info.Game" xml:space="preserve">
+    <value>Oyun</value>
+  </data>
+  <data name="Info.Location" xml:space="preserve">
+    <value>Konum</value>
+  </data>
+  <data name="Info.Missing" xml:space="preserve">
+    <value>Dosya artık mevcut değil</value>
+  </data>
+  <data name="Info.Modified" xml:space="preserve">
+    <value>Değiştirilme tarihi</value>
+  </data>
+  <data name="Info.Platform" xml:space="preserve">
+    <value>Platform</value>
+  </data>
+  <data name="Info.Publisher" xml:space="preserve">
+    <value>Yayıncı</value>
+  </data>
+  <data name="Info.Size" xml:space="preserve">
+    <value>Boyut</value>
+  </data>
+  <data name="Info.Status" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="Info.TitleId" xml:space="preserve">
+    <value>Oyun kimliği</value>
+  </data>
+  <data name="Info.Type" xml:space="preserve">
+    <value>Tür</value>
+  </data>
+  <data name="Info.Version" xml:space="preserve">
+    <value>Sürüm</value>
+  </data>
+  <data name="Item.AddToFolder" xml:space="preserve">
+    <value>Klasöre ekle</value>
+  </data>
+  <data name="Item.Close" xml:space="preserve">
+    <value>Uygulamayı kapat</value>
+  </data>
+  <data name="Item.DeleteFilesText" xml:space="preserve">
+    <value>{0} dosyaları Geri Dönüşüm Kutusu’na taşınsın mı?
+
+{1}</value>
+  </data>
+  <data name="Item.Emulator" xml:space="preserve">
+    <value>Emülatör seç</value>
+  </data>
+  <data name="Item.EmulatorAuto" xml:space="preserve">
+    <value>Otomatik ({0})</value>
+  </data>
+  <data name="Item.NoUninstaller" xml:space="preserve">
+    <value>Windows’ta {0} için kaldırma programı yok. Dosyaları silmek istiyorsanız Dosya Yöneticisi’ni kullanın:
+
+{1}</value>
+  </data>
+  <data name="Item.Remove" xml:space="preserve">
+    <value>Kitaplıktan kaldır</value>
+  </data>
+  <data name="Item.RemoveFromFolder" xml:space="preserve">
+    <value>Klasörden kaldır</value>
+  </data>
+  <data name="Item.RemoveText" xml:space="preserve">
+    <value>{0} kitaplıktan kaldırılsın mı? Dosyalar bilgisayarınızda kalır.</value>
+  </data>
+  <data name="Item.StillRunning" xml:space="preserve">
+    <value>{0} çalışıyor. Önce kapatın.</value>
+  </data>
+  <data name="Item.Uninstall" xml:space="preserve">
+    <value>Bilgisayardan kaldır</value>
+  </data>
+  <data name="Item.UninstallText" xml:space="preserve">
+    <value>{0} için kaldırma programı başlatılsın mı?</value>
+  </data>
+  <data name="Library.AddFolder" xml:space="preserve">
+    <value>Yedek klasörü ekle</value>
+  </data>
+  <data name="Library.AllPlatforms" xml:space="preserve">
+    <value>Tüm platformlar</value>
+  </data>
+  <data name="Library.Backups" xml:space="preserve">
+    <value>Yedekler</value>
+  </data>
+  <data name="Library.Count" xml:space="preserve">
+    <value>{0} öğe</value>
+  </data>
+  <data name="Library.Empty" xml:space="preserve">
+    <value>Kitaplığınız boş. Bu bilgisayarda oyun aramak için seçenekleri açın.</value>
+  </data>
+  <data name="Library.Filter" xml:space="preserve">
+    <value>Platforma göre filtrele</value>
+  </data>
+  <data name="Library.FindApps" xml:space="preserve">
+    <value>Bilgisayarda uygulama ara</value>
+  </data>
+  <data name="Library.FindGames" xml:space="preserve">
+    <value>Bilgisayarda oyun ara</value>
+  </data>
+  <data name="Library.Installed" xml:space="preserve">
+    <value>Kitaplık</value>
+  </data>
+  <data name="Library.ItemOptions" xml:space="preserve">
+    <value>Bu öğenin seçenekleri</value>
+  </data>
+  <data name="Library.NoBackups" xml:space="preserve">
+    <value>Oyun bulunamadı. Oyunlarınızı bu klasöre kopyalayın veya seçeneklerden başka bir klasör ekleyin:
+{0}</value>
+  </data>
+  <data name="Library.RemoveFolder" xml:space="preserve">
+    <value>Yedek klasörünü kaldır</value>
+  </data>
+  <data name="Library.SearchAgain" xml:space="preserve">
+    <value>Yeniden ara</value>
+  </data>
+  <data name="Network.Address" xml:space="preserve">
+    <value>IP adresi</value>
+  </data>
+  <data name="Network.AddressV6" xml:space="preserve">
+    <value>IPv6 adresi</value>
+  </data>
+  <data name="Network.Dns" xml:space="preserve">
+    <value>DNS sunucusu</value>
+  </data>
+  <data name="Network.Failed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
+  <data name="Network.Gateway" xml:space="preserve">
+    <value>Yönlendirici</value>
+  </data>
+  <data name="Network.Internet" xml:space="preserve">
+    <value>İnternet bağlantısı</value>
+  </data>
+  <data name="Network.Mac" xml:space="preserve">
+    <value>MAC adresi</value>
+  </data>
+  <data name="Network.NoAdapter" xml:space="preserve">
+    <value>Bağlı ağ bağdaştırıcısı yok.</value>
+  </data>
+  <data name="Network.ResponseTime" xml:space="preserve">
+    <value>Yanıt süresi</value>
+  </data>
+  <data name="Network.Speed" xml:space="preserve">
+    <value>İndirme hızı</value>
+  </data>
+  <data name="Network.Testing" xml:space="preserve">
+    <value>Test ediliyor</value>
+  </data>
+  <data name="Network.Wifi" xml:space="preserve">
+    <value>Kablosuz ağ</value>
+  </data>
+  <data name="Network.Works" xml:space="preserve">
+    <value>Başarılı</value>
+  </data>
+  <data name="Notifications.Clear" xml:space="preserve">
+    <value>Listeyi temizle</value>
+  </data>
+  <data name="Notifications.Empty" xml:space="preserve">
+    <value>Bildirim yok.</value>
+  </data>
+  <data name="Notifications.Title" xml:space="preserve">
+    <value>Bildirimler</value>
+  </data>
+  <data name="Pkg.AddOn" xml:space="preserve">
+    <value>Ek içerik</value>
+  </data>
+  <data name="Pkg.Compatibility" xml:space="preserve">
+    <value>Uyumluluk: {0}</value>
+  </data>
+  <data name="Pkg.Damaged" xml:space="preserve">
+    <value>Paket bozuk.</value>
+  </data>
+  <data name="Pkg.Details" xml:space="preserve">
+    <value>{0}, {1}, sürüm {2}, {3}</value>
+  </data>
+  <data name="Pkg.Game" xml:space="preserve">
+    <value>Oyun</value>
+  </data>
+  <data name="Pkg.GameMissing" xml:space="preserve">
+    <value>Önce oyunun kendisini yükleyin ({0}). Bu paket yalnızca oyunun bir ekini içeriyor.</value>
+  </data>
+  <data name="Pkg.InUse" xml:space="preserve">
+    <value>{0} kullanımda. Oyunu ve {1} emülatörünü kapatıp yeniden deneyin.</value>
+  </data>
+  <data name="Pkg.Install" xml:space="preserve">
+    <value>Yükle</value>
+  </data>
+  <data name="Pkg.Locked" xml:space="preserve">
+    <value>Bu paket bir {0} konsolu için şifrelendiğinden bilgisayara yüklenemez.</value>
+  </data>
+  <data name="Pkg.NotSupported" xml:space="preserve">
+    <value>Bu paket PS4 veya PS5 oyunu içermiyor. Diğer konsolların paketleri kendi emülatörlerinde yüklenir.</value>
+  </data>
+  <data name="Pkg.Part" xml:space="preserve">
+    <value>Bu dosya bir paketin yalnızca bir parçası. Önce tüm parçaları tek bir dosyada birleştirin.</value>
+  </data>
+  <data name="Pkg.Replace" xml:space="preserve">
+    <value>{0} zaten yüklü. Üzerine yazılsın mı?</value>
+  </data>
+  <data name="Pkg.Searching" xml:space="preserve">
+    <value>aranıyor</value>
+  </data>
+  <data name="Pkg.Title" xml:space="preserve">
+    <value>PKG Yükleyici</value>
+  </data>
+  <data name="Pkg.Unknown" xml:space="preserve">
+    <value>bilinmiyor</value>
+  </data>
+  <data name="Pkg.Update" xml:space="preserve">
+    <value>Güncelleme</value>
+  </data>
+  <data name="Player.Aspect" xml:space="preserve">
+    <value>En boy oranı</value>
+  </data>
+  <data name="Player.AudioTrack" xml:space="preserve">
+    <value>Ses parçası</value>
+  </data>
+  <data name="Player.Back" xml:space="preserve">
+    <value>-10 saniye</value>
+  </data>
+  <data name="Player.Failed" xml:space="preserve">
+    <value>{0} oynatılamıyor.</value>
+  </data>
+  <data name="Player.Forward" xml:space="preserve">
+    <value>+10 saniye</value>
+  </data>
+  <data name="Player.NoSubtitles" xml:space="preserve">
+    <value>Bu videoda altyazı yok.</value>
+  </data>
+  <data name="Player.NotInstalled" xml:space="preserve">
+    <value>Medya oynatıcının dosyaları eksik. OrbisPro’yu yeniden yükleyin.</value>
+  </data>
+  <data name="Player.Pause" xml:space="preserve">
+    <value>Duraklat</value>
+  </data>
+  <data name="Player.Play" xml:space="preserve">
+    <value>Oynat</value>
+  </data>
+  <data name="Player.Speed" xml:space="preserve">
+    <value>Hız</value>
+  </data>
+  <data name="Player.Subtitles" xml:space="preserve">
+    <value>Altyazılar</value>
+  </data>
+  <data name="Player.Title" xml:space="preserve">
+    <value>Medya oynatıcı</value>
+  </data>
+  <data name="Player.Volume" xml:space="preserve">
+    <value>Ses düzeyi</value>
+  </data>
+  <data name="Player.VolumeValue" xml:space="preserve">
+    <value>Ses düzeyi: {0}</value>
+  </data>
+  <data name="Power.EndText" xml:space="preserve">
+    <value>OrbisPro ve diğer tüm programlar kapatılacak.</value>
+  </data>
+  <data name="Power.Exit" xml:space="preserve">
+    <value>OrbisPro’dan çık</value>
+  </data>
+  <data name="Power.Restart" xml:space="preserve">
+    <value>Bilgisayarı yeniden başlat</value>
+  </data>
+  <data name="Power.ShutDown" xml:space="preserve">
+    <value>Bilgisayarı kapat</value>
+  </data>
+  <data name="Power.Sleep" xml:space="preserve">
+    <value>Uyku moduna geç</value>
+  </data>
+  <data name="Power.SleepText" xml:space="preserve">
+    <value>Bilgisayar uyku moduna alınsın mı?</value>
+  </data>
+  <data name="Scan.AppsFound" xml:space="preserve">
+    <value>{0} uygulama bulundu. Eklemek istediklerinizi seçin.</value>
+  </data>
+  <data name="Scan.AppsRunning" xml:space="preserve">
+    <value>Yüklü uygulamalar aranıyor</value>
+  </data>
+  <data name="Scan.AppsTitle" xml:space="preserve">
+    <value>Uygulamalar</value>
+  </data>
+  <data name="Scan.Folder" xml:space="preserve">
+    <value>Taranıyor: {0}</value>
+  </data>
+  <data name="Scan.GamesFound" xml:space="preserve">
+    <value>{0} oyun bulundu. Seçilen oyunlar kitaplığınıza eklenir.</value>
+  </data>
+  <data name="Scan.GamesRunning" xml:space="preserve">
+    <value>Yüklü oyunlar aranıyor</value>
+  </data>
+  <data name="Scan.GamesTitle" xml:space="preserve">
+    <value>Oyunlar</value>
+  </data>
+  <data name="Scan.NoApps" xml:space="preserve">
+    <value>Yeni uygulama bulunamadı.</value>
+  </data>
+  <data name="Scan.NoGames" xml:space="preserve">
+    <value>Yeni oyun bulunamadı.</value>
+  </data>
+  <data name="Settings.AppsRestored" xml:space="preserve">
+    <value>{0} uygulama geri yüklendi</value>
+  </data>
+  <data name="Settings.Audio" xml:space="preserve">
+    <value>Ses</value>
+  </data>
+  <data name="Settings.AudioLanguage" xml:space="preserve">
+    <value>Ses dili</value>
+  </data>
+  <data name="Settings.Background" xml:space="preserve">
+    <value>Arka plan</value>
+  </data>
+  <data name="Settings.BackgroundAnimation" xml:space="preserve">
+    <value>Hareketli arka plan</value>
+  </data>
+  <data name="Settings.BackgroundMusic" xml:space="preserve">
+    <value>Arka plan müziği</value>
+  </data>
+  <data name="Settings.BackgroundPage" xml:space="preserve">
+    <value>Arka plan</value>
+  </data>
+  <data name="Settings.Bluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="Settings.ButtonLayout" xml:space="preserve">
+    <value>Düğme simgeleri</value>
+  </data>
+  <data name="Settings.ButtonLayoutText" xml:space="preserve">
+    <value>“Otomatik”, kullanılan oyun kumandasının düğmelerini gösterir.</value>
+  </data>
+  <data name="Settings.Change" xml:space="preserve">
+    <value>Değiştir</value>
+  </data>
+  <data name="Settings.CustomBackground" xml:space="preserve">
+    <value>Özel arka plan</value>
+  </data>
+  <data name="Settings.CustomBackgroundText" xml:space="preserve">
+    <value>Bir video veya resim seçin.</value>
+  </data>
+  <data name="Settings.Display" xml:space="preserve">
+    <value>Ekran</value>
+  </data>
+  <data name="Settings.DownloadFolder" xml:space="preserve">
+    <value>İndirme klasörü</value>
+  </data>
+  <data name="Settings.DownloadFolderText" xml:space="preserve">
+    <value>Sistem yazılımı ve web tarayıcısı indirmeleri için klasör.</value>
+  </data>
+  <data name="Settings.EmulatorRunning" xml:space="preserve">
+    <value>{0} çalışıyor. Ayarlarını değiştirmeden önce kapatın.</value>
+  </data>
+  <data name="Settings.EmulatorTitle" xml:space="preserve">
+    <value>{0} emülatörü ({1})</value>
+  </data>
+  <data name="Settings.Emulators" xml:space="preserve">
+    <value>Emülatörler</value>
+  </data>
+  <data name="Settings.FileDamaged" xml:space="preserve">
+    <value>{0} ayar dosyası bozuk. Yeni ayarlarla başlansın mı? Eski dosya {1} adıyla kalır.</value>
+  </data>
+  <data name="Settings.GameBackgrounds" xml:space="preserve">
+    <value>Oyun arka planları</value>
+  </data>
+  <data name="Settings.GameBackgroundsText" xml:space="preserve">
+    <value>Seçili oyunun arka planını ana ekranda gösterir.</value>
+  </data>
+  <data name="Settings.GamepadTester" xml:space="preserve">
+    <value>Oyun kumandasını test et</value>
+  </data>
+  <data name="Settings.GamepadTesterText" xml:space="preserve">
+    <value>Tüm düğmeleri, çubukları ve tetikleri gösterir.</value>
+  </data>
+  <data name="Settings.Gamepads" xml:space="preserve">
+    <value>Oyun kumandası ayarları</value>
+  </data>
+  <data name="Settings.HardwareDecoding" xml:space="preserve">
+    <value>Videoların kodunu ekran kartıyla çöz</value>
+  </data>
+  <data name="Settings.HardwareDecodingText" xml:space="preserve">
+    <value>Videolarda görüntü hataları varsa bunu kapatın.</value>
+  </data>
+  <data name="Settings.Internet" xml:space="preserve">
+    <value>Ağ bağlantısı</value>
+  </data>
+  <data name="Settings.InternetFailed" xml:space="preserve">
+    <value>Windows, ağ bağdaştırıcılarının durumunu değiştirmedi.</value>
+  </data>
+  <data name="Settings.InternetOff" xml:space="preserve">
+    <value>Tüm ağ bağdaştırıcıları kapatılsın mı? İndirmeler ve çevrimiçi oyunlar kesintiye uğrar.</value>
+  </data>
+  <data name="Settings.InternetText" xml:space="preserve">
+    <value>Bilgisayarın ağ bağdaştırıcılarını açar veya kapatır.</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="Settings.LanguageAuto" xml:space="preserve">
+    <value>Otomatik (Windows)</value>
+  </data>
+  <data name="Settings.Mute" xml:space="preserve">
+    <value>Sesi kapat</value>
+  </data>
+  <data name="Settings.NavigationSounds" xml:space="preserve">
+    <value>Gezinme sesleri</value>
+  </data>
+  <data name="Settings.NavigationSoundsText" xml:space="preserve">
+    <value>Arayüzde çalan sesler.</value>
+  </data>
+  <data name="Settings.Network" xml:space="preserve">
+    <value>Ağ</value>
+  </data>
+  <data name="Settings.NetworkStatus" xml:space="preserve">
+    <value>Bağlantı durumu</value>
+  </data>
+  <data name="Settings.NetworkTest" xml:space="preserve">
+    <value>İnternet bağlantısını test et</value>
+  </data>
+  <data name="Settings.NoFile" xml:space="preserve">
+    <value>Henüz ayar yok</value>
+  </data>
+  <data name="Settings.NoFileText" xml:space="preserve">
+    <value>{0} emülatörünü bir kez açın. Emülatör bu sırada ayarlarını oluşturur.</value>
+  </data>
+  <data name="Settings.NotInstalled" xml:space="preserve">
+    <value>Yüklü değil</value>
+  </data>
+  <data name="Settings.NotSaved" xml:space="preserve">
+    <value>Ayarlar kaydedilemedi.
+
+{0}</value>
+  </data>
+  <data name="Settings.NotificationTime" xml:space="preserve">
+    <value>Bildirim süresi</value>
+  </data>
+  <data name="Settings.NotificationTimeText" xml:space="preserve">
+    <value>Bir bildirimin ekranda kalma süresi.</value>
+  </data>
+  <data name="Settings.Notifications" xml:space="preserve">
+    <value>Bildirimler</value>
+  </data>
+  <data name="Settings.NotificationsOff" xml:space="preserve">
+    <value>Bildirimleri kapat</value>
+  </data>
+  <data name="Settings.NumberRange" xml:space="preserve">
+    <value>{0} ile {1} arasında bir sayı girin.</value>
+  </data>
+  <data name="Settings.OpenEmulator" xml:space="preserve">
+    <value>{0} emülatörünü aç</value>
+  </data>
+  <data name="Settings.OpenEmulatorText" xml:space="preserve">
+    <value>Emülatörün penceresini açar, örneğin oyun kumandalarını ayarlamak için.</value>
+  </data>
+  <data name="Settings.PlayNext" xml:space="preserve">
+    <value>Sonraki videoyu oynat</value>
+  </data>
+  <data name="Settings.PlayNextText" xml:space="preserve">
+    <value>Klasördeki sonraki videoyla devam eder.</value>
+  </data>
+  <data name="Settings.PollingInterval" xml:space="preserve">
+    <value>{0}. oyun kumandasının yoklama aralığı</value>
+  </data>
+  <data name="Settings.PollingIntervalText" xml:space="preserve">
+    <value>İki okuma arasındaki süre. Düşük değerlerde tepki daha hızlıdır.</value>
+  </data>
+  <data name="Settings.PreferredEmulators" xml:space="preserve">
+    <value>Tercih edilen emülatörler</value>
+  </data>
+  <data name="Settings.PreferredEmulatorsText" xml:space="preserve">
+    <value>Birden fazla emülatör uygunsa oyunu hangisinin başlatacağını belirler.</value>
+  </data>
+  <data name="Settings.PreferredNone" xml:space="preserve">
+    <value>Her konsol için yalnızca bir emülatör yüklü.</value>
+  </data>
+  <data name="Settings.Resolution" xml:space="preserve">
+    <value>OrbisPro çözünürlüğü</value>
+  </data>
+  <data name="Settings.ResolutionText" xml:space="preserve">
+    <value>Sabit çözünürlükte OrbisPro, ekranın ortasındaki bir pencerede gösterilir.</value>
+  </data>
+  <data name="Settings.RestoreApps" xml:space="preserve">
+    <value>OrbisPro uygulamalarını geri yükle</value>
+  </data>
+  <data name="Settings.RestoreAppsText" xml:space="preserve">
+    <value>Web tarayıcısı gibi ana ekrandan kaldırdığınız uygulamaları geri getirir.</value>
+  </data>
+  <data name="Settings.RetroConsoles" xml:space="preserve">
+    <value>Retro</value>
+  </data>
+  <data name="Settings.SetupEmulators" xml:space="preserve">
+    <value>Emülatör kurulumu</value>
+  </data>
+  <data name="Settings.SetupEmulatorsText" xml:space="preserve">
+    <value>Emülatörleri ve güncellemelerini yükler. Hangi BIOS dosyalarının ve sistem yazılımlarının eksik olduğunu gösterir.</value>
+  </data>
+  <data name="Settings.SubtitleLanguage" xml:space="preserve">
+    <value>Altyazı dili</value>
+  </data>
+  <data name="Settings.System" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="Settings.Toggle" xml:space="preserve">
+    <value>Aç veya kapat</value>
+  </data>
+  <data name="Settings.Update" xml:space="preserve">
+    <value>Güncellemeleri kontrol et</value>
+  </data>
+  <data name="Settings.User" xml:space="preserve">
+    <value>Kullanıcı</value>
+  </data>
+  <data name="Settings.Username" xml:space="preserve">
+    <value>Kullanıcı adı</value>
+  </data>
+  <data name="Settings.UsernameText" xml:space="preserve">
+    <value>Ana ekranda görünen ad.</value>
+  </data>
+  <data name="Settings.Version" xml:space="preserve">
+    <value>Yüklü sürüm: {0}</value>
+  </data>
+  <data name="Settings.Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="Settings.Volume" xml:space="preserve">
+    <value>Sistem ses düzeyi</value>
+  </data>
+  <data name="Settings.VolumeText" xml:space="preserve">
+    <value>Windows’un ses düzeyini sol ve sağ yön düğmeleriyle değiştirin.</value>
+  </data>
+  <data name="Settings.Wifi" xml:space="preserve">
+    <value>Kablosuz ağ</value>
+  </data>
+  <data name="Setup.Begin" xml:space="preserve">
+    <value>OrbisPro’yu kullanıma hazırlayalım:</value>
+  </data>
+  <data name="Setup.Controls" xml:space="preserve">
+    <value>Klavye: ok tuşları, Enter (seç), Esc (geri), F2 (seçenekler)
+Oyun kumandası: yön düğmeleri, çarpı / A (seç), daire / B (geri)
+Fare: sol düğme (seç), sağ düğme (geri)</value>
+  </data>
+  <data name="Setup.Language" xml:space="preserve">
+    <value>Hangi dili kullanmak istiyorsunuz?</value>
+  </data>
+  <data name="Setup.StepApps" xml:space="preserve">
+    <value>Yüklü uygulamaları ekle</value>
+  </data>
+  <data name="Setup.StepCustomize" xml:space="preserve">
+    <value>OrbisPro’yu özelleştir</value>
+  </data>
+  <data name="Setup.StepGames" xml:space="preserve">
+    <value>Yüklü oyunları ekle</value>
+  </data>
+  <data name="Setup.StepUpdate" xml:space="preserve">
+    <value>Güncellemeleri kontrol et</value>
+  </data>
+  <data name="Setup.Welcome" xml:space="preserve">
+    <value>OrbisPro’ya hoş geldiniz</value>
+  </data>
+  <data name="Start.BiosMissing" xml:space="preserve">
+    <value>{0} için bir BIOS dosyası gerekiyor, örneğin {1}. Dosyayı bu klasöre kopyalayın:
+
+{2}</value>
+  </data>
+  <data name="Start.ChoosePlatform" xml:space="preserve">
+    <value>Bu oyun hangi konsol için?</value>
+  </data>
+  <data name="Start.CloseText" xml:space="preserve">
+    <value>{0} hâlâ çalışıyor. Kapatılıp {1} başlatılsın mı? Kaydedilmemiş ilerleme kaybolur.</value>
+  </data>
+  <data name="Start.CloseTitle" xml:space="preserve">
+    <value>{0} uygulamasını kapat</value>
+  </data>
+  <data name="Start.ClosedQuickly" xml:space="preserve">
+    <value>Başladıktan hemen sonra kapandı</value>
+  </data>
+  <data name="Start.EmulatorMissing" xml:space="preserve">
+    <value>{0} yüklü değil. Emülatörü bu klasöre kopyalayın:
+
+{1}
+
+İndirme adresi: {2}</value>
+  </data>
+  <data name="Start.EmulatorStopped" xml:space="preserve">
+    <value>{0} bir hata nedeniyle kapandı.</value>
+  </data>
+  <data name="Start.EmulatorStoppedOther" xml:space="preserve">
+    <value>{0} bir hata nedeniyle kapandı. Oyunun seçeneklerinden başka bir emülatör seçebilirsiniz.</value>
+  </data>
+  <data name="Start.Failed" xml:space="preserve">
+    <value>Windows, programı başlatamadı.
+
+{0}</value>
+  </data>
+  <data name="Start.FileMissing" xml:space="preserve">
+    <value>Dosya artık mevcut değil:
+
+{0}
+
+Öğeyi kitaplıktan kaldırmak için seçenekleri açın.</value>
+  </data>
+  <data name="Start.FilesMissing" xml:space="preserve">
+    <value>{0} için bu dosyalar gerekiyor: {1}
+
+Dosyaları bu klasöre kopyalayın:
+{2}</value>
+  </data>
+  <data name="Start.FirmwareMissing" xml:space="preserve">
+    <value>{1} için {0} sistem yazılımı gerekiyor. Ayarlardan yükleyin: Emülatörler &gt; Emülatör kurulumu &gt; {1}</value>
+  </data>
+  <data name="Start.FolderLocked" xml:space="preserve">
+    <value>OrbisPro kendi klasörüne yazamıyor:
+{0}
+
+{1}</value>
+  </data>
+  <data name="Start.Installing" xml:space="preserve">
+    <value>Oyun yükleniyor. Bu yalnızca bir kez gerekir ve birkaç dakika sürebilir.</value>
+  </data>
+  <data name="Start.MegaCdBiosMissing" xml:space="preserve">
+    <value>{0} için Mega CD BIOS’u gerekiyor. Emülatör ayarlarından {0} emülatörünü açın ve BIOS dosyalarını Options &gt; Set Config &gt; Sega CD altında seçin.</value>
+  </data>
+  <data name="Start.MemoryLow" xml:space="preserve">
+    <value>{0} için {1} boş bellek gerekiyor, ancak yalnızca {2} boş. Diğer programları kapatın veya Windows disk belleği dosyasını büyütün.</value>
+  </data>
+  <data name="Start.Ps3DiscKeyMissing" xml:space="preserve">
+    <value>PS3 diskleri şifrelidir ve RPCS3 için bu diskin anahtarı gerekiyor. Diskin .dkey veya .key dosyasını bu klasöre kopyalayın:
+
+{0}</value>
+  </data>
+  <data name="Start.Ps3KeyMissing" xml:space="preserve">
+    <value>Bu PS3 disk kopyası şifreli ve RPCS3 için anahtarı gerekiyor. “{0}.dkey” dosyasını disk görüntüsünün yanına veya bu klasöre kopyalayın:
+
+{1}</value>
+  </data>
+  <data name="Start.RenameFile" xml:space="preserve">
+    <value>Emülatör, “{0}” dosya adındaki bazı karakterleri tanımıyor. Dosyayı yeniden adlandırın.</value>
+  </data>
+  <data name="Start.SaturnVersion" xml:space="preserve">
+    <value>Saturn oyunları için Mednafen 1.21 veya daha yeni bir sürüm gerekiyor. Bu klasördeki eski sürümü yenisiyle değiştirin:
+
+{0}
+
+İndirme adresi: {1}</value>
+  </data>
+  <data name="Start.UnknownPlatform" xml:space="preserve">
+    <value>{0} için emülatör yok.</value>
+  </data>
+  <data name="Start.VisualCppMissing" xml:space="preserve">
+    <value>{0} için Microsoft Visual C++ çalışma zamanı gerekiyor. Bu dosyayı indirip yükleyin:
+
+{1}</value>
+  </data>
+  <data name="Switcher.CloseText" xml:space="preserve">
+    <value>{0} kapatılsın mı? Kaydedilmemiş veriler kaybolur.</value>
+  </data>
+  <data name="Switcher.Empty" xml:space="preserve">
+    <value>Başka açık program yok.</value>
+  </data>
+  <data name="Switcher.Protected" xml:space="preserve">
+    <value>Windows tarafından korunuyor</value>
+  </data>
+  <data name="Switcher.Switch" xml:space="preserve">
+    <value>Geçiş yap</value>
+  </data>
+  <data name="Switcher.Title" xml:space="preserve">
+    <value>Açık uygulamalar</value>
+  </data>
+  <data name="Task.CancelText" xml:space="preserve">
+    <value>“{0}” işlemi iptal edilsin mi?</value>
+  </data>
+  <data name="Task.Cancelled" xml:space="preserve">
+    <value>İptal edildi</value>
+  </data>
+  <data name="Task.Completed" xml:space="preserve">
+    <value>Tamamlandı</value>
+  </data>
+  <data name="Task.Continue" xml:space="preserve">
+    <value>Devam et</value>
+  </data>
+  <data name="Task.DriveFull" xml:space="preserve">
+    <value>{0} sürücüsünde yeterli alan yok: {1} gerekiyor, {2} boş.</value>
+  </data>
+  <data name="Task.EndAll" xml:space="preserve">
+    <value>İptal et ve kapat</value>
+  </data>
+  <data name="Task.EndAllText" xml:space="preserve">
+    <value>Kopyalama, indirme veya yükleme işlemleri hâlâ sürüyor. İptal edilsin mi?</value>
+  </data>
+  <data name="Task.Failed" xml:space="preserve">
+    <value>Başarısız: {0}</value>
+  </data>
+  <data name="Task.Hide" xml:space="preserve">
+    <value>Arka planda devam et</value>
+  </data>
+  <data name="Task.NoAnswer" xml:space="preserve">
+    <value>Sunucu yanıt vermiyor.</value>
+  </data>
+  <data name="Task.NoConnection" xml:space="preserve">
+    <value>Sunucu bağlantısı kesildi. İnternet bağlantınızı kontrol edin.</value>
+  </data>
+  <data name="Task.Preparing" xml:space="preserve">
+    <value>Hazırlanıyor</value>
+  </data>
+  <data name="Task.Progress" xml:space="preserve">
+    <value>{0} / {1}</value>
+  </data>
+  <data name="Task.Reconnecting" xml:space="preserve">
+    <value>Bağlantı kesildi, yeniden deneniyor</value>
+  </data>
+  <data name="Task.Remaining" xml:space="preserve">
+    <value>{0} kaldı</value>
+  </data>
+  <data name="Task.ServerError" xml:space="preserve">
+    <value>Sunucu {0} hatası bildiriyor.</value>
+  </data>
+  <data name="Task.WrongSize" xml:space="preserve">
+    <value>Dosya eksik: {1} yerine {0} bayt.</value>
+  </data>
+  <data name="Tester.Battery" xml:space="preserve">
+    <value>Pil: {0}</value>
+  </data>
+  <data name="Tester.Charging" xml:space="preserve">
+    <value>Pil: {0}, şarj oluyor</value>
+  </data>
+  <data name="Tester.Close" xml:space="preserve">
+    <value>Bu sayfayı kapatmak için daire ve kare (B ve X) düğmelerini bir saniye basılı tutun.</value>
+  </data>
+  <data name="Tester.NoGamepad" xml:space="preserve">
+    <value>USB kablosuyla veya Bluetooth ile bir oyun kumandası bağlayın.</value>
+  </data>
+  <data name="Unit.B" xml:space="preserve">
+    <value>{0} B</value>
+  </data>
+  <data name="Unit.GB" xml:space="preserve">
+    <value>{0} GB</value>
+  </data>
+  <data name="Unit.Hz" xml:space="preserve">
+    <value>{0} Hz</value>
+  </data>
+  <data name="Unit.KB" xml:space="preserve">
+    <value>{0} KB</value>
+  </data>
+  <data name="Unit.MB" xml:space="preserve">
+    <value>{0} MB</value>
+  </data>
+  <data name="Unit.MHz" xml:space="preserve">
+    <value>{0} MHz</value>
+  </data>
+  <data name="Unit.Mbit" xml:space="preserve">
+    <value>{0} Mbit/sn</value>
+  </data>
+  <data name="Unit.PerSecond" xml:space="preserve">
+    <value>{0}/sn</value>
+  </data>
+  <data name="Unit.Percent" xml:space="preserve">
+    <value>%{0}</value>
+  </data>
+  <data name="Unit.TB" xml:space="preserve">
+    <value>{0} TB</value>
+  </data>
+  <data name="Unit.ms" xml:space="preserve">
+    <value>{0} ms</value>
+  </data>
+  <data name="Unit.px" xml:space="preserve">
+    <value>{0} px</value>
+  </data>
+  <data name="Unit.s" xml:space="preserve">
+    <value>{0} sn</value>
+  </data>
+  <data name="Update.Available" xml:space="preserve">
+    <value>OrbisPro {0} sürümü mevcut</value>
+  </data>
+  <data name="Update.CheckAgain" xml:space="preserve">
+    <value>Yeniden kontrol et</value>
+  </data>
+  <data name="Update.Checking" xml:space="preserve">
+    <value>Güncellemeler kontrol ediliyor</value>
+  </data>
+  <data name="Update.Damaged" xml:space="preserve">
+    <value>İndirilen dosya bozuk. Yeniden deneyin.</value>
+  </data>
+  <data name="Update.Downloading" xml:space="preserve">
+    <value>OrbisPro {0} yükleniyor. Ardından OrbisPro yeniden başlar.</value>
+  </data>
+  <data name="Update.Failed" xml:space="preserve">
+    <value>Güncelleme yüklenemedi.
+
+{0}</value>
+  </data>
+  <data name="Update.InUse" xml:space="preserve">
+    <value>Son güncellemenin dosyaları hâlâ kullanımda. OrbisPro’yu yeniden başlatıp tekrar deneyin.</value>
+  </data>
+  <data name="Update.Incomplete" xml:space="preserve">
+    <value>Bazı dosyalar başka bir program tarafından engelleniyor ve eski sürüm tamamen geri yüklenemedi. OrbisPro’yu kapatın ve klasöründeki OrbisProUpdate.exe dosyasını başlatın.</value>
+  </data>
+  <data name="Update.Install" xml:space="preserve">
+    <value>Güncellemeyi yükle</value>
+  </data>
+  <data name="Update.NotReady" xml:space="preserve">
+    <value>Yeni sürüm şu anda yayımlanıyor. Birkaç dakika sonra yeniden deneyin.</value>
+  </data>
+  <data name="Update.NotStarted" xml:space="preserve">
+    <value>OrbisPro güncellendi ancak yeniden başlatılamadı. Programı kendiniz açın.</value>
+  </data>
+  <data name="Update.Offline" xml:space="preserve">
+    <value>Güncelleme sunucusuna ulaşılamıyor. İnternet bağlantınızı kontrol edin.</value>
+  </data>
+  <data name="Update.Runtime" xml:space="preserve">
+    <value>Microsoft .NET Desktop Runtime {0} yükleniyor. Ardından OrbisPro yeniden başlar.</value>
+  </data>
+  <data name="Update.RuntimeFailed" xml:space="preserve">
+    <value>.NET Desktop Runtime yüklenemedi (hata {0}).</value>
+  </data>
+  <data name="Update.UpToDate" xml:space="preserve">
+    <value>OrbisPro {0} güncel.</value>
+  </data>
+  <data name="Update.UpdaterRunning" xml:space="preserve">
+    <value>OrbisProUpdate.exe çalışıyor. İşlem bitene kadar bekleyin.</value>
+  </data>
+  <data name="Viewer.Failed" xml:space="preserve">
+    <value>Windows bu resmi görüntüleyemiyor.</value>
+  </data>
+  <data name="Viewer.HideBars" xml:space="preserve">
+    <value>Çubukları gizle</value>
+  </data>
+  <data name="Viewer.Rotate" xml:space="preserve">
+    <value>Döndür</value>
+  </data>
+  <data name="Viewer.ZoomIn" xml:space="preserve">
+    <value>Büyüt</value>
+  </data>
+  <data name="Viewer.ZoomOut" xml:space="preserve">
+    <value>Küçült</value>
+  </data>
+  <data name="Wifi.Blocked" xml:space="preserve">
+    <value>Windows, kablosuz ağları yalnızca konuma erişebilen programlara gösterir. Windows ayarlarında “Konum hizmetleri” ve “Masaüstü uygulamalarının konumunuza erişmesine izin verin” seçeneklerini açın, ardından yeniden arayın.</value>
+  </data>
+  <data name="Wifi.Connect" xml:space="preserve">
+    <value>Bağlan</value>
+  </data>
+  <data name="Wifi.Connected" xml:space="preserve">
+    <value>Bağlandı</value>
+  </data>
+  <data name="Wifi.Disconnect" xml:space="preserve">
+    <value>Bağlantıyı kes</value>
+  </data>
+  <data name="Wifi.DisconnectText" xml:space="preserve">
+    <value>{0} bağlantısı kesilsin mi?</value>
+  </data>
+  <data name="Wifi.Failed" xml:space="preserve">
+    <value>Bağlantı kurulamadı.</value>
+  </data>
+  <data name="Wifi.Forget" xml:space="preserve">
+    <value>Ağı unut</value>
+  </data>
+  <data name="Wifi.ForgetText" xml:space="preserve">
+    <value>{0} için kayıtlı parola silinsin mi?</value>
+  </data>
+  <data name="Wifi.NoAdapter" xml:space="preserve">
+    <value>Bu bilgisayarda Wi-Fi bağdaştırıcısı yok.</value>
+  </data>
+  <data name="Wifi.NoNetworks" xml:space="preserve">
+    <value>Ağ bulunamadı.</value>
+  </data>
+  <data name="Wifi.NotSupported" xml:space="preserve">
+    <value>Bu ağ için yalnızca parola yeterli değil. Ağa bir kez Windows ayarlarından bağlanın.</value>
+  </data>
+  <data name="Wifi.Off" xml:space="preserve">
+    <value>Wi-Fi kapalı.</value>
+  </data>
+  <data name="Wifi.Open" xml:space="preserve">
+    <value>Açık ağ</value>
+  </data>
+  <data name="Wifi.OpenLocation" xml:space="preserve">
+    <value>Windows ayarlarını aç</value>
+  </data>
+  <data name="Wifi.Password" xml:space="preserve">
+    <value>{0} için parola</value>
+  </data>
+  <data name="Wifi.RadioFailed" xml:space="preserve">
+    <value>Wi-Fi durumu değiştirilemedi. Cihazdaki kablosuz ağ anahtarını veya uçak modunu kontrol edin.</value>
+  </data>
+  <data name="Wifi.Saved" xml:space="preserve">
+    <value>Kayıtlı</value>
+  </data>
+  <data name="Wifi.Search" xml:space="preserve">
+    <value>Ara</value>
+  </data>
+  <data name="Wifi.Secured" xml:space="preserve">
+    <value>Güvenli</value>
+  </data>
+  <data name="Wifi.TurnOff" xml:space="preserve">
+    <value>Devre dışı bırak</value>
+  </data>
+  <data name="Wifi.TurnOn" xml:space="preserve">
+    <value>Etkinleştir</value>
+  </data>
+  <data name="Wifi.WrongPassword" xml:space="preserve">
+    <value>Bağlantı kurulamadı. Parolayı kontrol edin.</value>
+  </data>
+</root>

@@ -1,0 +1,28 @@
+<s:OrbisPage x:Class="OrbisPro.EmulatorSetup.EmulatorsPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             xmlns:l="clr-namespace:OrbisPro.Localization"
+             x:ClassModifier="internal">
+    <c:PageFrame Title="{l:Text Settings.SetupEmulators}" Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}">
+        <c:OrbisList x:Name="Emulators" Margin="285,14,285,6" ItemClicked="OnClicked" SelectionChanged="OnSelectionChanged">
+            <c:OrbisList.ItemTemplate>
+                <DataTemplate>
+                    <Grid Height="116" Background="Transparent">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Margin="26,0,20,0" VerticalAlignment="Center">
+                            <TextBlock Style="{StaticResource Text}" Text="{Binding Name}" />
+                            <TextBlock Style="{StaticResource SmallText}" Text="{Binding Consoles}" Margin="0,4,0,0" />
+                        </StackPanel>
+                        <TextBlock Grid.Column="1" Style="{StaticResource Text}" FontSize="28" Foreground="{StaticResource DimBrush}" Text="{Binding State}" MaxWidth="560" Margin="0,0,26,0" VerticalAlignment="Center" />
+                        <Rectangle Grid.ColumnSpan="2" Height="1.5" Fill="#30FFFFFF" VerticalAlignment="Bottom" />
+                    </Grid>
+                </DataTemplate>
+            </c:OrbisList.ItemTemplate>
+        </c:OrbisList>
+    </c:PageFrame>
+</s:OrbisPage>

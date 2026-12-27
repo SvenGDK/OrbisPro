@@ -1,0 +1,27 @@
+<s:Overlay x:Class="OrbisPro.Shell.TextInput"
+           xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+           xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+           xmlns:s="clr-namespace:OrbisPro.Shell"
+           xmlns:c="clr-namespace:OrbisPro.Controls"
+           x:ClassModifier="internal">
+    <Grid>
+        <Rectangle Fill="#E0000000" Margin="-2000" />
+        <StackPanel Width="1240" VerticalAlignment="Center" Margin="0,0,0,90">
+            <TextBlock x:Name="Heading" Style="{StaticResource Text}" FontSize="40" TextWrapping="Wrap" />
+            <Border Height="84" Background="{StaticResource FieldBrush}" BorderBrush="White" BorderThickness="3" Margin="0,22,0,34">
+                <Grid Margin="16,0" ClipToBounds="True" FlowDirection="LeftToRight">
+                    <TextBox x:Name="Field" Background="Transparent" BorderThickness="0" Foreground="White" CaretBrush="White" SelectionBrush="{StaticResource AccentBrush}"
+                             FontFamily="{DynamicResource FontRoman}" FontSize="36" VerticalContentAlignment="Center" MaxLength="1000"
+                             FocusVisualStyle="{x:Null}" ContextMenu="{x:Null}" TextChanged="OnTextChanged"
+                             SelectionChanged="OnSelectionChanged" />
+                    <Canvas IsHitTestVisible="False">
+                        <TextBlock x:Name="Mask" FontFamily="Consolas" FontSize="36" Foreground="White" />
+                    </Canvas>
+                </Grid>
+            </Border>
+            <!-- Keyboards have the same keys on the left in every language. -->
+            <Grid x:Name="KeyGrid" Height="430" FlowDirection="LeftToRight" />
+        </StackPanel>
+        <c:HintBar x:Name="HintRow" Height="60" Margin="101,0,101,62" VerticalAlignment="Bottom" />
+    </Grid>
+</s:Overlay>

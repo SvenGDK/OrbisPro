@@ -1,0 +1,81 @@
+{
+  "format": "qt",
+  "on": "true",
+  "off": "false",
+  "complete": false,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "GlobalConfiguration", "key": "console_language", "type": "choice", "title": "Console language", "text": "Also selects the language of many games.", "choices": [{"value": "0", "title": "Japanese"}, {"value": "1", "title": "English (US)"}, {"value": "2", "title": "French"}, {"value": "3", "title": "Spanish"}, {"value": "4", "title": "German"}, {"value": "5", "title": "Italian"}, {"value": "6", "title": "Dutch"}, {"value": "7", "title": "Portuguese"}, {"value": "8", "title": "Russian"}, {"value": "9", "title": "Korean"}, {"value": "10", "title": "Chinese (Traditional)"}, {"value": "11", "title": "Chinese (Simplified)"}, {"value": "12", "title": "Finnish"}, {"value": "13", "title": "Swedish"}, {"value": "14", "title": "Danish"}, {"value": "15", "title": "Norwegian"}, {"value": "16", "title": "Polish"}, {"value": "17", "title": "Portuguese (Brazil)"}, {"value": "18", "title": "English (UK)"}, {"value": "19", "title": "Turkish"}, {"value": "20", "title": "Spanish (Latin America)"}, {"value": "21", "title": "Arabic"}, {"value": "22", "title": "French (Canada)"}, {"value": "23", "title": "Czech"}, {"value": "24", "title": "Hungarian"}, {"value": "25", "title": "Greek"}, {"value": "26", "title": "Romanian"}, {"value": "27", "title": "Thai"}, {"value": "28", "title": "Vietnamese"}, {"value": "29", "title": "Indonesian"}, {"value": "30", "title": "Ukrainian"}], "default": "1"},
+        {"section": "GlobalConfiguration", "key": "user_name", "type": "text", "title": "User name", "text": "At most 16 characters, or fewer with letters outside the English alphabet.", "default": "Kyty", "maxBytes": 16},
+        {"section": "GlobalConfiguration", "key": "skip_notice_screen", "type": "bool", "title": "Skip logos at the start", "text": "Only works in some games."},
+        {"section": "GlobalConfiguration", "key": "trophy_enabled", "type": "bool", "title": "Show trophies", "default": "true"},
+        {"section": "GlobalConfiguration", "key": "trophy_duration_seconds", "type": "number", "title": "Duration of trophy messages", "min": 5, "max": 10, "step": 1, "unit": "s", "default": "6"},
+        {"section": "GlobalConfiguration", "key": "network_connected", "type": "bool", "title": "Network connection", "text": "Games can use the network of the PC."},
+        {"section": "GlobalConfiguration", "key": "psn_emulation_enabled", "type": "bool", "title": "Pretend to be signed in to PSN", "text": "Helps games that ask for an account. Online functions still do not work."}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "GlobalConfiguration", "key": "hdr_enabled", "type": "bool", "title": "HDR", "text": "HDR must also be turned on in Windows."},
+        {"section": "GlobalConfiguration", "key": "stretch_enabled", "type": "bool", "title": "Stretch picture to the screen"},
+        {"section": "GlobalConfiguration", "key": "present_mode", "type": "choice", "title": "Output of frames", "choices": [{"value": "Mailbox", "title": "Mailbox (fast)"}, {"value": "Fifo", "title": "VSync"}, {"value": "Immediate", "title": "Immediate"}], "default": "Mailbox"},
+        {"section": "GlobalConfiguration", "key": "vblank_frequency", "type": "number", "title": "Refresh rate of the console", "text": "60 is the normal value. Many games run at another speed when you change it.", "min": 30, "max": 360, "step": 10, "unit": "Hz", "default": "60"},
+        {"section": "GlobalConfiguration", "key": "gpu_index", "type": "choice", "title": "Graphics card", "choices": [{"value": "-1", "title": "Auto"}, {"value": "0", "title": "1"}, {"value": "1", "title": "2"}, {"value": "2", "title": "3"}], "default": "-1"},
+        {"section": "GlobalConfiguration", "key": "shader_cache_enabled", "type": "bool", "title": "Save compiled shaders", "text": "Games start faster from the second time on and stutter less.", "default": "true"},
+        {"section": "GlobalConfiguration", "key": "tessellation_enabled", "type": "bool", "title": "Tessellation", "text": "Experimental. Some games crash with it."},
+        {"section": "GlobalConfiguration", "key": "native_rt", "type": "bool", "title": "Ray tracing on the graphics card", "text": "Experimental."},
+        {"section": "GlobalConfiguration", "key": "relaxed_shader_float", "type": "bool", "title": "Fast shader calculation", "text": "Faster, but the picture can contain errors."},
+        {"section": "GlobalConfiguration", "key": "flush_draws", "type": "number", "title": "Drawing commands per step", "text": "0 is off. Values such as 200 can help games with a low frame rate.", "min": 0, "max": 2000, "step": 50, "default": "0"},
+        {"section": "GlobalConfiguration", "key": "screen_resolution", "type": "choice", "title": "Window size", "text": "Only counts after you have left the fullscreen mode with F11.", "choices": [{"value": "1280x720"}, {"value": "1920x1080"}, {"value": "2560x1440"}, {"value": "3840x2160"}], "default": "1920x1080"},
+        {"section": "GlobalConfiguration", "key": "perf_overlay_enabled", "type": "bool", "title": "Show performance values", "text": "Frame rate, processor, graphics card and memory. F2 shows and hides them."}
+      ]
+    },
+    {
+      "title": "Fix graphics errors",
+      "items": [
+        {"section": "GlobalConfiguration", "key": "sync_raw_image_buffers", "type": "bool", "title": "Exact synchronization of textures", "text": "Can fix missing textures and wrong transparency, for example in Resident Evil 2."},
+        {"section": "GlobalConfiguration", "key": "occlusion_queries_enabled", "type": "bool", "title": "Hide covered objects", "text": "Hides lights and objects that lie behind others. Costs some speed."},
+        {"section": "GlobalConfiguration", "key": "readback_linear_images", "type": "bool", "title": "Read back linear images", "text": "Can fix missing or wrong pictures. Costs some speed."},
+        {"section": "GlobalConfiguration", "key": "readback_tiled_images", "type": "bool", "title": "Read back small tiled images", "text": "Can fix missing or wrong pictures. Costs some speed."},
+        {"section": "GlobalConfiguration", "key": "readback_storage_images", "type": "bool", "title": "Read back images from shaders", "text": "Can fix missing or wrong pictures. Costs some speed."}
+      ]
+    },
+    {
+      "title": "PS5 Pro mode",
+      "items": [
+        {"section": "GlobalConfiguration", "key": "pro_enabled", "type": "bool", "title": "PS5 Pro mode", "text": "Only changes games that support the PS5 Pro."},
+        {"section": "GlobalConfiguration", "key": "pssr_upscaler", "type": "choice", "title": "Upscaler", "text": "DLSS needs an NVIDIA RTX graphics card. DLSS and FSR need their files in the folders below.", "choices": [{"value": "Linear", "title": "Simple"}, {"value": "DLSS"}, {"value": "FSR"}], "default": "Linear"},
+        {"section": "GlobalConfiguration", "key": "dlss_folder", "type": "folder", "title": "Folder with the files of DLSS"},
+        {"section": "GlobalConfiguration", "key": "fsr_folder", "type": "folder", "title": "Folder with the files of FSR"}
+      ]
+    },
+    {
+      "title": "Processor",
+      "items": [
+        {"section": "GlobalConfiguration", "key": "amd_cpu_enabled", "type": "bool", "title": "Compatibility with Intel processors", "text": "Experimental. Replaces instructions that only AMD processors know."},
+        {"section": "GlobalConfiguration", "key": "guest_tsc_enabled", "type": "bool", "title": "Clock of the PS5 processor", "text": "Experimental. Helps games that run too fast."},
+        {"section": "GlobalConfiguration", "key": "red_zone_protection_enabled", "type": "bool", "title": "Protection against crashes", "text": "Experimental. Only helps some games."}
+      ]
+    },
+    {
+      "title": "Audio and controllers",
+      "items": [
+        {"section": "GlobalConfiguration", "key": "audio_output", "type": "choice", "title": "Speakers", "text": "Tells games which device is connected.", "choices": [{"value": "TV", "title": "TV"}, {"value": "AVReceiver", "title": "AV receiver (7.1)"}, {"value": "SoundBar", "title": "Sound bar (5.1)"}, {"value": "Headphones", "title": "Headphones"}], "default": "TV"},
+        {"section": "GlobalConfiguration", "key": "audio_3d_enabled", "type": "bool", "title": "3D audio"},
+        {"section": "GlobalConfiguration", "key": "controller_vibration_intensity", "type": "number", "title": "Vibration of the DualSense", "min": 0, "max": 100, "step": 5, "unit": "%", "default": "100"},
+        {"section": "GlobalConfiguration", "key": "controller_speaker_volume", "type": "number", "title": "Volume of the DualSense speaker", "min": 0, "max": 100, "step": 5, "unit": "%", "default": "50"},
+        {"section": "GlobalConfiguration", "key": "controller_color", "type": "text", "title": "Color of the light bar", "text": "For example #0000FF for blue. Without a color, the game decides.", "match": "^(#[0-9A-Fa-f]{6})?$"},
+        {"section": "GlobalConfiguration", "key": "controller_keyboard_player", "type": "choice", "title": "Keyboard", "choices": [{"value": "0", "title": "Player 1, together with the gamepad"}, {"value": "1", "title": "Player 1"}, {"value": "2", "title": "Player 2"}, {"value": "3", "title": "Player 3"}, {"value": "4", "title": "Player 4"}], "default": "0"}
+      ]
+    },
+    {
+      "title": "Logs|page",
+      "items": [
+        {"section": "GlobalConfiguration", "key": "printf_direction", "type": "choice", "title": "Write log", "text": "Creates the file _kyty.txt in the folder of KytyPS5. Games run slower.", "choices": [{"value": "Silent", "title": "Off"}, {"value": "File", "title": "On"}], "default": "Silent"}
+      ]
+    }
+  ]
+}

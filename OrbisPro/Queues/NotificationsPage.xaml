@@ -1,0 +1,32 @@
+<s:OrbisPage x:Class="OrbisPro.Queues.NotificationsPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             xmlns:l="clr-namespace:OrbisPro.Localization"
+             x:ClassModifier="internal">
+    <c:PageFrame Title="{l:Text Notifications.Title}" Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}">
+        <Grid>
+            <TextBlock x:Name="EmptyText" Style="{StaticResource HeadingText}" Text="{l:Text Notifications.Empty}" VerticalAlignment="Center" />
+            <c:OrbisList x:Name="Notices" Margin="250,20,250,10">
+                <c:OrbisList.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Height="112" Background="{StaticResource PanelLightBrush}" Margin="0,4">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="116" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Image Source="{Binding Icon}" Width="68" Height="68" />
+                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                <TextBlock Style="{StaticResource Text}" FontSize="32" Text="{Binding Title}" />
+                                <TextBlock Style="{StaticResource SmallText}" FontSize="26" Text="{Binding Text}" />
+                            </StackPanel>
+                            <TextBlock Grid.Column="2" Style="{StaticResource SmallText}" Text="{Binding Time, StringFormat=t}" Margin="20,0,26,0" VerticalAlignment="Center" />
+                        </Grid>
+                    </DataTemplate>
+                </c:OrbisList.ItemTemplate>
+            </c:OrbisList>
+        </Grid>
+    </c:PageFrame>
+</s:OrbisPage>

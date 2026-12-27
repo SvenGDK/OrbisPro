@@ -1,0 +1,87 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:options="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    xmlns:l="clr-namespace:OrbisPro.Localization"
+                    mc:Ignorable="options">
+
+    <SolidColorBrush x:Key="PanelBrush" Color="#80000000" options:Freeze="True" />
+    <SolidColorBrush x:Key="PanelLightBrush" Color="#4D000000" options:Freeze="True" />
+    <SolidColorBrush x:Key="FieldBrush" Color="#33FFFFFF" options:Freeze="True" />
+    <SolidColorBrush x:Key="DimBrush" Color="#B3FFFFFF" options:Freeze="True" />
+    <SolidColorBrush x:Key="LineBrush" Color="#D9FFFFFF" options:Freeze="True" />
+    <SolidColorBrush x:Key="ThinLineBrush" Color="#59FFFFFF" options:Freeze="True" />
+    <SolidColorBrush x:Key="AccentBrush" Color="#FF00A0DC" options:Freeze="True" />
+
+    <LinearGradientBrush x:Key="MenuBrush" StartPoint="0,0" EndPoint="1,0" options:Freeze="True">
+        <GradientStop Offset="0" Color="#E6000000" />
+        <GradientStop Offset="1" Color="#E6151515" />
+    </LinearGradientBrush>
+
+    <DropShadowEffect x:Key="TextShadow" ShadowDepth="1" BlurRadius="4" options:Freeze="True" />
+
+    <!-- For texts in front of the pictures of games, which can be white. -->
+    <DropShadowEffect x:Key="PictureShadow" ShadowDepth="0" BlurRadius="28" Opacity="1" options:Freeze="True" />
+
+    <!-- The class LanguageFonts sets FontLight and FontRoman for the selected language. -->
+    <Style x:Key="Text" TargetType="TextBlock">
+        <Setter Property="l:TextDirection.Page" Value="{Binding Direction, Source={x:Static l:Loc.Instance}}" />
+        <Setter Property="l:TextDirection.Text" Value="{Binding Text, RelativeSource={RelativeSource Self}}" />
+        <Setter Property="FontFamily" Value="{DynamicResource FontLight}" />
+        <Setter Property="FontSize" Value="36" />
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+    </Style>
+
+    <Style x:Key="TitleText" TargetType="TextBlock" BasedOn="{StaticResource Text}">
+        <Setter Property="FontSize" Value="60" />
+        <Setter Property="Effect" Value="{StaticResource TextShadow}" />
+    </Style>
+
+    <Style x:Key="HeadingText" TargetType="TextBlock" BasedOn="{StaticResource Text}">
+        <Setter Property="FontSize" Value="44" />
+        <Setter Property="TextAlignment" Value="Center" />
+        <Setter Property="TextWrapping" Value="Wrap" />
+        <Setter Property="Effect" Value="{StaticResource TextShadow}" />
+    </Style>
+
+    <Style x:Key="HintText" TargetType="TextBlock" BasedOn="{StaticResource Text}">
+        <Setter Property="FontSize" Value="32" />
+        <Setter Property="Effect" Value="{StaticResource TextShadow}" />
+    </Style>
+
+    <Style x:Key="SmallText" TargetType="TextBlock" BasedOn="{StaticResource Text}">
+        <Setter Property="FontSize" Value="24" />
+        <Setter Property="Foreground" Value="{StaticResource DimBrush}" />
+    </Style>
+
+    <Style x:Key="LoadingBar" TargetType="ProgressBar">
+        <Setter Property="Height" Value="12" />
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="Background" Value="#33FFFFFF" />
+        <Setter Property="BorderBrush" Value="#66FFFFFF" />
+        <Setter Property="BorderThickness" Value="1" />
+    </Style>
+
+    <!-- Arrow above a tray, in the style of the other white symbols -->
+    <DrawingImage x:Key="DownloadPicture" options:Freeze="True">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="Transparent" Geometry="M0,0 H100 V100 H0 Z" />
+                <GeometryDrawing Brush="White" Geometry="M42,12 H58 V46 H76 L50,72 L24,46 H42 Z M12,66 H24 V82 H76 V66 H88 V94 H12 Z" />
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <!-- Check mark. It looks the same in every writing direction. -->
+    <Style x:Key="Mark" TargetType="Path">
+        <Setter Property="FlowDirection" Value="LeftToRight" />
+        <Setter Property="Stroke" Value="White" />
+    </Style>
+
+    <BooleanToVisibilityConverter x:Key="ShowWhenTrue" />
+
+    <Style TargetType="ToolTip">
+        <Setter Property="Visibility" Value="Collapsed" />
+    </Style>
+</ResourceDictionary>

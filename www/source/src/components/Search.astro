@@ -1,0 +1,34 @@
+---
+import type { Links } from '../lib/links.ts';
+import { texts, type Language } from '../i18n/index.ts';
+import Icon from './Icon.astro';
+
+/** Window for the search. A script fills it, see scripts/search.ts. */
+interface Props {
+  language: Language;
+  links: Links;
+}
+
+const { language, links } = Astro.props;
+const { search } = texts(language);
+---
+
+<dialog
+  class="search-window"
+  id="search"
+  aria-label={search.label}
+  data-index={links.to('search.json')}
+  data-root={links.to('')}
+  data-hint={search.hint}
+  data-empty={search.empty}
+  data-results={search.results}
+  data-failed={search.failed}
+>
+  <form class="search-field" method="dialog" role="search">
+    <Icon name="search" />
+    <input type="search" aria-label={search.label} placeholder={search.placeholder} autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" autofocus />
+    <button class="round" type="button" data-close aria-label={search.close}><Icon name="close" /></button>
+  </form>
+  <p class="search-state" role="status">{search.hint}</p>
+  <ul class="search-results"></ul>
+</dialog>

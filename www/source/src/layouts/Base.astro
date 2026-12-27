@@ -1,0 +1,106 @@
+---
+import '../styles/base.css';
+import '../styles/parts.css';
+import '../styles/site.css';
+import arabicFont from '../assets/fonts/noto-sans-arabic-wght-normal.woff2?url';
+import cyrillicFont from '../assets/fonts/noto-sans-cyrillic-wght-normal.woff2?url';
+import hebrewFont from '../assets/fonts/noto-sans-hebrew-wght-normal.woff2?url';
+import latinExtendedFont from '../assets/fonts/noto-sans-latin-ext-wght-normal.woff2?url';
+import latinFont from '../assets/fonts/noto-sans-latin-wght-normal.woff2?url';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import Search from '../components/Search.astro';
+import { texts, type Language } from '../i18n/index.ts';
+import { absolute, linksFor } from '../lib/links.ts';
+
+interface Props {
+  language: Language;
+  /** Title of the page. The home page uses its own complete title. */
+  title: string;
+  /** Name of the part to which the page belongs, for example the guide. */
+  part?: string;
+  description: string;
+  isHome?: boolean;
+  /** False for pages that search engines should not show. */
+  indexed?: boolean;
+  /** Descriptions for search engines, see schema.org. */
+  data?: readonly object[];
+}
+
+const { language, title, part = 'OrbisPro', description, isHome = false, indexed = true, data = [] } = Astro.props;
+const t = texts(language);
+const links = linksFor(Astro.url, language);
+const canonical = absolute(links.path);
+const name = isHome ? title : `${title} | ${part}`;
+const socialPicture = absolute(`social/orbispro-${language}.png`);
+
+/** Second font of a language, next to the Latin letters. */
+const fonts: Readonly<Partial<Record<string, string>>> = { ru: cyrillicFont, pl: latinExtendedFont, tr: latinExtendedFont, ar: arabicFont, he: hebrewFont };
+const secondFont = fonts[language];
+---
+
+<!doctype html>
+<html lang={language} dir={t.language.direction}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{name}</title>
+    <meta name="description" content={description} />
+    {
+      indexed ? (
+        <Fragment>
+          <link rel="canonical" href={canonical} />
+          {links.versions.map((version) => (
+            <link rel="alternate" hreflang={version.code} href={version.absolute} />
+          ))}
+          <link rel="alternate" hreflang="x-default" href={links.versions[0]?.absolute} />
+          <meta name="robots" content="index, follow, max-image-preview:large" />
+        </Fragment>
+      ) : (
+        <meta name="robots" content="noindex" />
+      )
+    }
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f6fc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#090b16" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content={links.page.startsWith('guide/') && links.page !== 'guide/' ? 'article' : 'website'} />
+    <meta property="og:site_name" content="OrbisPro" />
+    <meta property="og:title" content={name} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={t.language.region} />
+    {links.versions.filter(({ code }) => code !== language).map(({ code }) => <meta property="og:locale:alternate" content={texts(code).language.region} />)}
+    <meta property="og:image" content={socialPicture} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t.home.panels[0]?.title} />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href={links.file('favicon.ico')} sizes="32x32" />
+    <link rel="icon" href={links.file('favicon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={links.file('apple-touch-icon.png')} />
+    <link rel="manifest" href={links.file('site.webmanifest')} />
+    <link rel="preload" href={latinFont} as="font" type="font/woff2" crossorigin />
+    {secondFont && <link rel="preload" href={secondFont} as="font" type="font/woff2" crossorigin />}
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem('theme');
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <slot name="head" />
+    {data.map((entry) => <script is:inline type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', ...entry }).replaceAll('<', '\\u003c')} />)}
+  </head>
+  <body data-root={links.file('')} data-offline={t.site.offline}>
+    <Header language={language} links={links} onPicture={isHome} />
+    <main id="content">
+      <slot />
+    </main>
+    <Footer language={language} links={links} />
+    <Search language={language} links={links} />
+    <script>
+      import '../scripts/site.ts';
+    </script>
+  </body>
+</html>

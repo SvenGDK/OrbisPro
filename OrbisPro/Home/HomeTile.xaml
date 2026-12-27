@@ -1,0 +1,35 @@
+<UserControl x:Class="OrbisPro.Home.HomeTile"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:ClassModifier="internal"
+             Focusable="False" Cursor="Hand">
+    <Grid Background="#40000000">
+        <Image Source="{Binding Picture}" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality" />
+
+        <Grid x:Name="FolderFace" Visibility="Collapsed">
+            <Grid.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Offset="0" Color="#FF00298C" />
+                    <GradientStop Offset="1" Color="#FF001B5C" />
+                </LinearGradientBrush>
+            </Grid.Background>
+            <Image x:Name="FolderPicture" Margin="20" />
+            <Viewbox>
+                <ItemsControl ItemsSource="{Binding Preview}" Width="200" Height="200" Focusable="False">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid Rows="2" Columns="2" Margin="8" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Background="#50000000" Margin="5">
+                                <Image Source="{Binding Icon}" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality" />
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </Viewbox>
+        </Grid>
+    </Grid>
+</UserControl>

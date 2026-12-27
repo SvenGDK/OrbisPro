@@ -1,0 +1,1953 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-1 keeps the normal volume." xml:space="preserve">
+    <value>-1, normal ses düzeyini korur.</value>
+  </data>
+  <data name="0 is off. Values such as 200 can help games with a low frame rate." xml:space="preserve">
+    <value>0 kapalı demektir. 200 gibi değerler, kare hızı düşük oyunlarda işe yarayabilir.</value>
+  </data>
+  <data name="0 means no limit." xml:space="preserve">
+    <value>0, sınırsız anlamına gelir.</value>
+  </data>
+  <data name="0 uses the speed selected by the game." xml:space="preserve">
+    <value>0, oyunun seçtiği hızı kullanır.</value>
+  </data>
+  <data name="100 is the normal size, 0 fits the picture to the window." xml:space="preserve">
+    <value>100 normal boyuttur; 0, görüntüyü pencereye sığdırır.</value>
+  </data>
+  <data name="12 hours" xml:space="preserve">
+    <value>12 saat</value>
+  </data>
+  <data name="1x (original)" xml:space="preserve">
+    <value>1x (orijinal)</value>
+  </data>
+  <data name="24 hours" xml:space="preserve">
+    <value>24 saat</value>
+  </data>
+  <data name="3D audio" xml:space="preserve">
+    <value>3D ses</value>
+  </data>
+  <data name="60 frames per second (hack)" xml:space="preserve">
+    <value>Saniyede 60 kare (hile)</value>
+  </data>
+  <data name="60 is the normal value. Many games run at another speed when you change it." xml:space="preserve">
+    <value>Normal değer 60’tır. Bunu değiştirirseniz birçok oyun farklı bir hızda çalışır.</value>
+  </data>
+  <data name="Accurate" xml:space="preserve">
+    <value>Tam</value>
+  </data>
+  <data name="Adaptive" xml:space="preserve">
+    <value>Uyarlamalı</value>
+  </data>
+  <data name="Address of the server" xml:space="preserve">
+    <value>Sunucu adresi</value>
+  </data>
+  <data name="Aggressive|preset" xml:space="preserve">
+    <value>Agresif</value>
+  </data>
+  <data name="Aggressive|strength" xml:space="preserve">
+    <value>Agresif</value>
+  </data>
+  <data name="All licences" xml:space="preserve">
+    <value>Tüm lisanslar</value>
+  </data>
+  <data name="Allow homebrew programs" xml:space="preserve">
+    <value>Homebrew programlarına izin ver</value>
+  </data>
+  <data name="Also selects the language of many games." xml:space="preserve">
+    <value>Birçok oyunun dilini de belirler.</value>
+  </data>
+  <data name="Alternative timing" xml:space="preserve">
+    <value>Alternatif zamanlama</value>
+  </data>
+  <data name="Always" xml:space="preserve">
+    <value>Her zaman</value>
+  </data>
+  <data name="America (NTSC-U)" xml:space="preserve">
+    <value>Amerika (NTSC-U)</value>
+  </data>
+  <data name="America (SCEA)" xml:space="preserve">
+    <value>Amerika (SCEA)</value>
+  </data>
+  <data name="Anisotropic filtering" xml:space="preserve">
+    <value>Anizotropik filtreleme</value>
+  </data>
+  <data name="Anti-aliasing" xml:space="preserve">
+    <value>Kenar yumuşatma</value>
+  </data>
+  <data name="Anti-aliasing (MSAA)" xml:space="preserve">
+    <value>Kenar yumuşatma (MSAA)</value>
+  </data>
+  <data name="Anti-aliasing (MSAA, Vulkan)" xml:space="preserve">
+    <value>Kenar yumuşatma (MSAA, Vulkan)</value>
+  </data>
+  <data name="Anti-aliasing of the whole picture (SSAA)" xml:space="preserve">
+    <value>Tüm görüntüde kenar yumuşatma (SSAA)</value>
+  </data>
+  <data name="Any language for any region" xml:space="preserve">
+    <value>Her bölgede her dile izin ver</value>
+  </data>
+  <data name="Approximate" xml:space="preserve">
+    <value>Yaklaşık</value>
+  </data>
+  <data name="Arabic" xml:space="preserve">
+    <value>Arapça</value>
+  </data>
+  <data name="Arcade stick" xml:space="preserve">
+    <value>Arcade joystick</value>
+  </data>
+  <data name="As shown" xml:space="preserve">
+    <value>Görüntülendiği gibi</value>
+  </data>
+  <data name="Asia (SCEH)" xml:space="preserve">
+    <value>Asya (SCEH)</value>
+  </data>
+  <data name="Asian characters" xml:space="preserve">
+    <value>Asya dillerinin karakterleri</value>
+  </data>
+  <data name="Ask before closing a game" xml:space="preserve">
+    <value>Oyunu kapatmadan önce sor</value>
+  </data>
+  <data name="Aspect ratio" xml:space="preserve">
+    <value>En boy oranı</value>
+  </data>
+  <data name="Aspect ratio of NTSC televisions" xml:space="preserve">
+    <value>NTSC televizyonların en boy oranı</value>
+  </data>
+  <data name="Aspect ratio of videos" xml:space="preserve">
+    <value>Video en boy oranı</value>
+  </data>
+  <data name="At most 16 characters, or fewer with letters outside the English alphabet." xml:space="preserve">
+    <value>En fazla 16 karakter, Türkçe harflerle daha az.</value>
+  </data>
+  <data name="Atomic" xml:space="preserve">
+    <value>Atomik</value>
+  </data>
+  <data name="Audio" xml:space="preserve">
+    <value>Ses</value>
+  </data>
+  <data name="Audio and controllers" xml:space="preserve">
+    <value>Ses ve oyun kumandaları</value>
+  </data>
+  <data name="Audio delay" xml:space="preserve">
+    <value>Ses gecikmesi</value>
+  </data>
+  <data name="Audio effects (NGS)" xml:space="preserve">
+    <value>Ses efektleri (NGS)</value>
+  </data>
+  <data name="Audio filter" xml:space="preserve">
+    <value>Ses filtresi</value>
+  </data>
+  <data name="Audio format" xml:space="preserve">
+    <value>Ses biçimi</value>
+  </data>
+  <data name="Audio in its own thread" xml:space="preserve">
+    <value>Sesi ayrı iş parçacığında işle</value>
+  </data>
+  <data name="Audio output" xml:space="preserve">
+    <value>Ses çıkışı</value>
+  </data>
+  <data name="Audio provider" xml:space="preserve">
+    <value>Ses kaynağı</value>
+  </data>
+  <data name="Auto" xml:space="preserve">
+    <value>Otomatik</value>
+  </data>
+  <data name="Auto (4:3 / 3:2)" xml:space="preserve">
+    <value>Otomatik (4:3 / 3:2)</value>
+  </data>
+  <data name="Auto and manual" xml:space="preserve">
+    <value>Otomatik ve manuel</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Otomatik</value>
+  </data>
+  <data name="AV receiver (7.1)" xml:space="preserve">
+    <value>AV alıcısı (7.1)</value>
+  </data>
+  <data name="Avoids short pauses when a game shows something again." xml:space="preserve">
+    <value>Oyun bir şeyi yeniden gösterdiğinde oluşan kısa duraklamaları önler.</value>
+  </data>
+  <data name="Balanced|preset" xml:space="preserve">
+    <value>Dengeli</value>
+  </data>
+  <data name="Balanced|strength" xml:space="preserve">
+    <value>Dengeli</value>
+  </data>
+  <data name="Best quality" xml:space="preserve">
+    <value>En iyi kalite</value>
+  </data>
+  <data name="Bicubic" xml:space="preserve">
+    <value>Bikübik</value>
+  </data>
+  <data name="Bink videos" xml:space="preserve">
+    <value>Bink videoları</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Bottom center" xml:space="preserve">
+    <value>Orta alt</value>
+  </data>
+  <data name="Bottom left" xml:space="preserve">
+    <value>Sol alt</value>
+  </data>
+  <data name="Bottom right" xml:space="preserve">
+    <value>Sağ alt</value>
+  </data>
+  <data name="Brighter picture" xml:space="preserve">
+    <value>Daha parlak görüntü</value>
+  </data>
+  <data name="Buffer duration" xml:space="preserve">
+    <value>Arabellek süresi</value>
+  </data>
+  <data name="Buffered frames" xml:space="preserve">
+    <value>Arabelleğe alınan kareler</value>
+  </data>
+  <data name="Buffering" xml:space="preserve">
+    <value>Arabelleğe alma</value>
+  </data>
+  <data name="Built-in BIOS (HLE)" xml:space="preserve">
+    <value>Yerleşik BIOS (HLE)</value>
+  </data>
+  <data name="Cable" xml:space="preserve">
+    <value>Kablo</value>
+  </data>
+  <data name="Cache for games" xml:space="preserve">
+    <value>Oyunlar için önbellek</value>
+  </data>
+  <data name="Can fix missing or wrong pictures. Costs some speed." xml:space="preserve">
+    <value>Eksik veya hatalı görüntüleri düzeltebilir. Hızı biraz düşürür.</value>
+  </data>
+  <data name="Can fix missing textures and wrong transparency, for example in Resident Evil 2." xml:space="preserve">
+    <value>Eksik dokuları ve hatalı saydamlığı düzeltebilir, örneğin Resident Evil 2’de.</value>
+  </data>
+  <data name="Can help games that crash or are too slow. Light and reflections can be missing." xml:space="preserve">
+    <value>Çöken veya çok yavaş olan oyunlarda işe yarayabilir. Işık ve yansımalar eksik olabilir.</value>
+  </data>
+  <data name="Can help games that crash while loading." xml:space="preserve">
+    <value>Yüklenirken çöken oyunlarda işe yarayabilir.</value>
+  </data>
+  <data name="Center" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="Change discs automatically" xml:space="preserve">
+    <value>Diskleri otomatik değiştir</value>
+  </data>
+  <data name="Chat" xml:space="preserve">
+    <value>Sohbet</value>
+  </data>
+  <data name="China (SCH)" xml:space="preserve">
+    <value>Çin (SCH)</value>
+  </data>
+  <data name="Chinese (Simplified)" xml:space="preserve">
+    <value>Çince (Basitleştirilmiş)</value>
+  </data>
+  <data name="Chinese (Traditional)" xml:space="preserve">
+    <value>Çince (Geleneksel)</value>
+  </data>
+  <data name="Choose a higher value when the sound crackles." xml:space="preserve">
+    <value>Seste cızırtı varsa daha yüksek bir değer seçin.</value>
+  </data>
+  <data name="Circle" xml:space="preserve">
+    <value>Daire</value>
+  </data>
+  <data name="Clock of the PS5 processor" xml:space="preserve">
+    <value>PS5 işlemcisinin saat hızı</value>
+  </data>
+  <data name="Clock speed" xml:space="preserve">
+    <value>Saat hızı</value>
+  </data>
+  <data name="Close with the game" xml:space="preserve">
+    <value>Oyunla birlikte kapat</value>
+  </data>
+  <data name="Color of the light bar" xml:space="preserve">
+    <value>Işıklı çubuğun rengi</value>
+  </data>
+  <data name="Compatibility" xml:space="preserve">
+    <value>Uyumluluk</value>
+  </data>
+  <data name="Compatibility with Intel processors" xml:space="preserve">
+    <value>Intel işlemcilerle uyumluluk</value>
+  </data>
+  <data name="Compiles the shaders of earlier starts in advance." xml:space="preserve">
+    <value>Önceki açılışların gölgelendiricilerini önceden derler.</value>
+  </data>
+  <data name="Compress memory cards (NTFS)" xml:space="preserve">
+    <value>Hafıza kartlarını sıkıştır (NTFS)</value>
+  </data>
+  <data name="Confirm button" xml:space="preserve">
+    <value>Onay düğmesi</value>
+  </data>
+  <data name="Confirm with circle" xml:space="preserve">
+    <value>Daire ile onayla</value>
+  </data>
+  <data name="Console" xml:space="preserve">
+    <value>Konsol</value>
+  </data>
+  <data name="Console language" xml:space="preserve">
+    <value>Konsol dili</value>
+  </data>
+  <data name="Console model" xml:space="preserve">
+    <value>Konsol modeli</value>
+  </data>
+  <data name="Constant performance" xml:space="preserve">
+    <value>Sabit performans</value>
+  </data>
+  <data name="Content of screenshots" xml:space="preserve">
+    <value>Ekran görüntüsü içeriği</value>
+  </data>
+  <data name="Content of the log" xml:space="preserve">
+    <value>Günlük içeriği</value>
+  </data>
+  <data name="Continue at the last position" xml:space="preserve">
+    <value>Kalınan yerden devam et</value>
+  </data>
+  <data name="Controller" xml:space="preserve">
+    <value>Oyun kumandası</value>
+  </data>
+  <data name="Controller in the background" xml:space="preserve">
+    <value>Oyun kumandasını arka planda kullan</value>
+  </data>
+  <data name="Controller input" xml:space="preserve">
+    <value>Oyun kumandası girişi</value>
+  </data>
+  <data name="Convert to 16 bit" xml:space="preserve">
+    <value>16 bit biçimine dönüştür</value>
+  </data>
+  <data name="Copy graphics buffers" xml:space="preserve">
+    <value>Grafik arabelleklerini kopyala</value>
+  </data>
+  <data name="Copy to texture" xml:space="preserve">
+    <value>Dokuya kopyala</value>
+  </data>
+  <data name="Corrected" xml:space="preserve">
+    <value>Düzeltilmiş</value>
+  </data>
+  <data name="Creates the file _kyty.txt in the folder of KytyPS5. Games run slower." xml:space="preserve">
+    <value>KytyPS5 klasöründe _kyty.txt dosyasını oluşturur. Oyunlar daha yavaş çalışır.</value>
+  </data>
+  <data name="Cross" xml:space="preserve">
+    <value>Çarpı</value>
+  </data>
+  <data name="Czech" xml:space="preserve">
+    <value>Çekçe</value>
+  </data>
+  <data name="Dance mat" xml:space="preserve">
+    <value>Dans matı</value>
+  </data>
+  <data name="Danish" xml:space="preserve">
+    <value>Danca</value>
+  </data>
+  <data name="Date format" xml:space="preserve">
+    <value>Tarih biçimi</value>
+  </data>
+  <data name="Daylight saving time" xml:space="preserve">
+    <value>Yaz saati uygulaması</value>
+  </data>
+  <data name="DD/MM/YYYY" xml:space="preserve">
+    <value>GG/AA/YYYY</value>
+  </data>
+  <data name="Decoder of the game" xml:space="preserve">
+    <value>Oyunun kod çözücüsü</value>
+  </data>
+  <data name="Default folder: BIOS" xml:space="preserve">
+    <value>Varsayılan klasör: BIOS</value>
+  </data>
+  <data name="Default folder: Cheats" xml:space="preserve">
+    <value>Varsayılan klasör: Hileler</value>
+  </data>
+  <data name="Default folder: Languages" xml:space="preserve">
+    <value>Varsayılan klasör: Diller</value>
+  </data>
+  <data name="Default folder: Logs" xml:space="preserve">
+    <value>Varsayılan klasör: Günlükler</value>
+  </data>
+  <data name="Default folder: Memory cards" xml:space="preserve">
+    <value>Varsayılan klasör: Hafıza kartları</value>
+  </data>
+  <data name="Default folder: Plugins" xml:space="preserve">
+    <value>Varsayılan klasör: Eklentiler</value>
+  </data>
+  <data name="Default folder: Save states" xml:space="preserve">
+    <value>Varsayılan klasör: Durum kayıtları</value>
+  </data>
+  <data name="Default folder: Screenshots" xml:space="preserve">
+    <value>Varsayılan klasör: Ekran görüntüleri</value>
+  </data>
+  <data name="Default folder: Widescreen patches" xml:space="preserve">
+    <value>Varsayılan klasör: Geniş ekran yamaları</value>
+  </data>
+  <data name="Deinterlacing" xml:space="preserve">
+    <value>Geçmeli taramayı giderme</value>
+  </data>
+  <data name="Demo mode" xml:space="preserve">
+    <value>Demo modu</value>
+  </data>
+  <data name="Details of the overlay" xml:space="preserve">
+    <value>Gösterge ayrıntıları</value>
+  </data>
+  <data name="Detect region automatically" xml:space="preserve">
+    <value>Bölgeyi otomatik algıla</value>
+  </data>
+  <data name="Detect SPU loops" xml:space="preserve">
+    <value>SPU döngülerini algıla</value>
+  </data>
+  <data name="Direct3D 11 (exact transparency)" xml:space="preserve">
+    <value>Direct3D 11 (hassas saydamlık)</value>
+  </data>
+  <data name="Disable culling" xml:space="preserve">
+    <value>Ayıklamayı (culling) kapat</value>
+  </data>
+  <data name="Disable screen saver" xml:space="preserve">
+    <value>Ekran koruyucuyu devre dışı bırak</value>
+  </data>
+  <data name="Disable shortcuts" xml:space="preserve">
+    <value>Kısayolları devre dışı bırak</value>
+  </data>
+  <data name="Disable surface sync" xml:space="preserve">
+    <value>Yüzey eşitlemeyi devre dışı bırak</value>
+  </data>
+  <data name="DJ turntable" xml:space="preserve">
+    <value>DJ pikabı</value>
+  </data>
+  <data name="DLAA (full resolution)" xml:space="preserve">
+    <value>DLAA (tam çözünürlük)</value>
+  </data>
+  <data name="DLSS needs an NVIDIA RTX graphics card. DLSS and FSR need their files in the folders below." xml:space="preserve">
+    <value>DLSS için NVIDIA RTX ekran kartı gerekir. DLSS ve FSR dosyaları aşağıdaki klasörlerde olmalıdır.</value>
+  </data>
+  <data name="Do not end games that seem to hang" xml:space="preserve">
+    <value>Donmuş görünen oyunları açık tut</value>
+  </data>
+  <data name="Double" xml:space="preserve">
+    <value>İki kat</value>
+  </data>
+  <data name="Double volume" xml:space="preserve">
+    <value>İki kat ses düzeyi</value>
+  </data>
+  <data name="Drawing commands per step" xml:space="preserve">
+    <value>Adım başına çizim komutu</value>
+  </data>
+  <data name="Drums" xml:space="preserve">
+    <value>Bateri</value>
+  </data>
+  <data name="Duration of trophy messages" xml:space="preserve">
+    <value>Kupa bildirimlerinin süresi</value>
+  </data>
+  <data name="Dutch" xml:space="preserve">
+    <value>Felemenkçe</value>
+  </data>
+  <data name="Effects need 60 frames per second" xml:space="preserve">
+    <value>Efektler saniyede 60 kare gerektirir</value>
+  </data>
+  <data name="Enable cheats" xml:space="preserve">
+    <value>Hileleri etkinleştir</value>
+  </data>
+  <data name="Encrypt saved games" xml:space="preserve">
+    <value>Oyun kayıtlarını şifrele</value>
+  </data>
+  <data name="English (UK)" xml:space="preserve">
+    <value>İngilizce (Birleşik Krallık)</value>
+  </data>
+  <data name="English (US)" xml:space="preserve">
+    <value>İngilizce (ABD)</value>
+  </data>
+  <data name="Errors and warnings" xml:space="preserve">
+    <value>Hatalar ve uyarılar</value>
+  </data>
+  <data name="Europe" xml:space="preserve">
+    <value>Avrupa</value>
+  </data>
+  <data name="Europe (PAL)" xml:space="preserve">
+    <value>Avrupa (PAL)</value>
+  </data>
+  <data name="Europe (SCEE)" xml:space="preserve">
+    <value>Avrupa (SCEE)</value>
+  </data>
+  <data name="Europe, Japan, USA" xml:space="preserve">
+    <value>Avrupa, Japonya, ABD</value>
+  </data>
+  <data name="Europe, USA, Japan" xml:space="preserve">
+    <value>Avrupa, ABD, Japonya</value>
+  </data>
+  <data name="Even multiples" xml:space="preserve">
+    <value>Çift sayılı katlar</value>
+  </data>
+  <data name="Everything" xml:space="preserve">
+    <value>Her şey</value>
+  </data>
+  <data name="Exact audio calculation" xml:space="preserve">
+    <value>Hassas ses hesaplama</value>
+  </data>
+  <data name="Exact synchronization of textures" xml:space="preserve">
+    <value>Hassas doku eşitleme</value>
+  </data>
+  <data name="Exclusive fullscreen" xml:space="preserve">
+    <value>Özel tam ekran</value>
+  </data>
+  <data name="Experimental." xml:space="preserve">
+    <value>Deneyseldir.</value>
+  </data>
+  <data name="Experimental. Helps games that run too fast." xml:space="preserve">
+    <value>Deneyseldir. Çok hızlı çalışan oyunlarda işe yarar.</value>
+  </data>
+  <data name="Experimental. Only helps some games." xml:space="preserve">
+    <value>Deneyseldir. Yalnızca bazı oyunlarda işe yarar.</value>
+  </data>
+  <data name="Experimental. Replaces instructions that only AMD processors know." xml:space="preserve">
+    <value>Deneyseldir. Yalnızca AMD işlemcilerin tanıdığı komutları değiştirir.</value>
+  </data>
+  <data name="Experimental. Some games crash with it." xml:space="preserve">
+    <value>Deneyseldir. Bazı oyunların çökmesine neden olur.</value>
+  </data>
+  <data name="Fast calculation" xml:space="preserve">
+    <value>Hızlı hesaplama</value>
+  </data>
+  <data name="Fast memory access" xml:space="preserve">
+    <value>Hızlı bellek erişimi</value>
+  </data>
+  <data name="Fast shader calculation" xml:space="preserve">
+    <value>Hızlı gölgelendirici hesaplama</value>
+  </data>
+  <data name="Fast software rendering (JIT)" xml:space="preserve">
+    <value>Hızlı yazılımsal görüntü işleme (JIT)</value>
+  </data>
+  <data name="Faster, but some games lose graphics." xml:space="preserve">
+    <value>Daha hızlıdır ancak bazı oyunlarda grafikler eksik olur.</value>
+  </data>
+  <data name="Faster, but the picture can contain errors." xml:space="preserve">
+    <value>Daha hızlıdır ancak görüntüde hatalar olabilir.</value>
+  </data>
+  <data name="Fast|accuracy" xml:space="preserve">
+    <value>Hızlı</value>
+  </data>
+  <data name="Fast|speed" xml:space="preserve">
+    <value>Hızlı</value>
+  </data>
+  <data name="File in the BIOS folder of PCSX2." xml:space="preserve">
+    <value>PCSX2 BIOS klasöründeki dosya.</value>
+  </data>
+  <data name='Files in the folder "bios" of ePSXe. Original BIOS files run more games than the built-in one.' xml:space="preserve">
+    <value>ePSXe programının “bios” klasöründeki dosyalar. Orijinal BIOS dosyalarıyla, yerleşik BIOS’a göre daha fazla oyun çalışır.</value>
+  </data>
+  <data name="Fill screen" xml:space="preserve">
+    <value>Ekranı doldur</value>
+  </data>
+  <data name="Fill the screen, cuts off edges" xml:space="preserve">
+    <value>Ekranı doldur, kenarları kırp</value>
+  </data>
+  <data name="Filter for the picture" xml:space="preserve">
+    <value>Görüntü filtresi</value>
+  </data>
+  <data name="Finnish" xml:space="preserve">
+    <value>Fince</value>
+  </data>
+  <data name="Firmware version" xml:space="preserve">
+    <value>Sistem yazılımı sürümü</value>
+  </data>
+  <data name="First licence" xml:space="preserve">
+    <value>İlk lisans</value>
+  </data>
+  <data name="Fix graphics errors" xml:space="preserve">
+    <value>Grafik hatalarını düzelt</value>
+  </data>
+  <data name="Fixes missing effects in some games." xml:space="preserve">
+    <value>Bazı oyunlardaki eksik efektleri düzeltir.</value>
+  </data>
+  <data name="Flight stick" xml:space="preserve">
+    <value>Uçuş kolu</value>
+  </data>
+  <data name="Folder with the files of DLSS" xml:space="preserve">
+    <value>DLSS dosyalarının klasörü</value>
+  </data>
+  <data name="Folder with the files of FSR" xml:space="preserve">
+    <value>FSR dosyalarının klasörü</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Klasörler</value>
+  </data>
+  <data name="Follow the sound" xml:space="preserve">
+    <value>Sese göre</value>
+  </data>
+  <data name="For example #0000FF for blue. Without a color, the game decides." xml:space="preserve">
+    <value>Örneğin mavi için #0000FF. Renk girilmezse oyun karar verir.</value>
+  </data>
+  <data name="For example 660 for version 6.60." xml:space="preserve">
+    <value>Örneğin 6.60 sürümü için 660.</value>
+  </data>
+  <data name="Force the first connection" xml:space="preserve">
+    <value>İlk bağlantıyı zorla</value>
+  </data>
+  <data name="Format of screenshots" xml:space="preserve">
+    <value>Ekran görüntüsü biçimi</value>
+  </data>
+  <data name="Frame divider" xml:space="preserve">
+    <value>Kare bölücü</value>
+  </data>
+  <data name="Frame limit" xml:space="preserve">
+    <value>Kare hızı sınırı</value>
+  </data>
+  <data name="Frame rate, processor, graphics card and memory. F2 shows and hides them." xml:space="preserve">
+    <value>Kare hızı, işlemci, ekran kartı ve bellek. F2 ile gösterip gizleyebilirsiniz.</value>
+  </data>
+  <data name="French" xml:space="preserve">
+    <value>Fransızca</value>
+  </data>
+  <data name="French (Canada)" xml:space="preserve">
+    <value>Fransızca (Kanada)</value>
+  </data>
+  <data name="Fullscreen" xml:space="preserve">
+    <value>Tam ekran</value>
+  </data>
+  <data name="Fullscreen without border" xml:space="preserve">
+    <value>Kenarlıksız tam ekran</value>
+  </data>
+  <data name="Full|details" xml:space="preserve">
+    <value>Tam</value>
+  </data>
+  <data name="Game fixes" xml:space="preserve">
+    <value>Oyun düzeltmeleri</value>
+  </data>
+  <data name="Game patches" xml:space="preserve">
+    <value>Oyun yamaları</value>
+  </data>
+  <data name="Games can run too fast." xml:space="preserve">
+    <value>Oyunlar çok hızlı çalışabilir.</value>
+  </data>
+  <data name="Games can use the network of the PC." xml:space="preserve">
+    <value>Oyunlar bilgisayarın ağını kullanabilir.</value>
+  </data>
+  <data name="Games may write into their folder" xml:space="preserve">
+    <value>Oyunlar kendi klasörlerine yazabilir</value>
+  </data>
+  <data name="Games offer high resolutions and widescreen only with HDTV." xml:space="preserve">
+    <value>Oyunlar, yüksek çözünürlükleri ve geniş ekranı yalnızca HDTV ile sunar.</value>
+  </data>
+  <data name="Games start faster from the second time on and stutter less." xml:space="preserve">
+    <value>Oyunlar ikinci açılıştan itibaren daha hızlı başlar ve daha az takılır.</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Genel</value>
+  </data>
+  <data name="Geometry shader" xml:space="preserve">
+    <value>Geometri gölgelendiricisi</value>
+  </data>
+  <data name="German" xml:space="preserve">
+    <value>Almanca</value>
+  </data>
+  <data name="Graphics" xml:space="preserve">
+    <value>Grafik</value>
+  </data>
+  <data name="Graphics card" xml:space="preserve">
+    <value>Ekran kartı</value>
+  </data>
+  <data name="Graphics in several threads" xml:space="preserve">
+    <value>Çok iş parçacıklı grafik işleme</value>
+  </data>
+  <data name="Greek" xml:space="preserve">
+    <value>Yunanca</value>
+  </data>
+  <data name="Guitar" xml:space="preserve">
+    <value>Gitar</value>
+  </data>
+  <data name="Gun" xml:space="preserve">
+    <value>Tabanca</value>
+  </data>
+  <data name="Hardware tessellation" xml:space="preserve">
+    <value>Donanımsal tesselasyon</value>
+  </data>
+  <data name="Hardware transform" xml:space="preserve">
+    <value>Donanımsal dönüşüm</value>
+  </data>
+  <data name="HDR" xml:space="preserve">
+    <value>HDR</value>
+  </data>
+  <data name="HDR must also be turned on in Windows." xml:space="preserve">
+    <value>HDR, Windows’ta da açık olmalıdır.</value>
+  </data>
+  <data name="Headphones" xml:space="preserve">
+    <value>Kulaklık</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Yükseklik</value>
+  </data>
+  <data name="Height of the console picture" xml:space="preserve">
+    <value>Konsol görüntüsünün yüksekliği</value>
+  </data>
+  <data name="Height of the window" xml:space="preserve">
+    <value>Pencere yüksekliği</value>
+  </data>
+  <data name="Helps against crackling with Bluetooth headphones." xml:space="preserve">
+    <value>Bluetooth kulaklıklardaki cızırtıyı azaltır.</value>
+  </data>
+  <data name="Helps games that ask for an account. Online functions still do not work." xml:space="preserve">
+    <value>Hesap isteyen oyunlarda işe yarar. Çevrimiçi işlevler yine de çalışmaz.</value>
+  </data>
+  <data name="Helps games that wait for a steering wheel without end." xml:space="preserve">
+    <value>Sürekli direksiyon bekleyen oyunlarda işe yarar.</value>
+  </data>
+  <data name="Hide Bluetooth devices from games" xml:space="preserve">
+    <value>Bluetooth cihazlarını oyunlardan gizle</value>
+  </data>
+  <data name="Hide covered objects" xml:space="preserve">
+    <value>Arkada kalan nesneleri gizle</value>
+  </data>
+  <data name="Hide mouse pointer" xml:space="preserve">
+    <value>Fare imlecini gizle</value>
+  </data>
+  <data name="Hide trophy messages" xml:space="preserve">
+    <value>Kupa bildirimlerini gizle</value>
+  </data>
+  <data name="Hide warnings about save states" xml:space="preserve">
+    <value>Durum kayıtları için uyarıları gizle</value>
+  </data>
+  <data name="Hide warnings about slow settings" xml:space="preserve">
+    <value>Yavaş ayarlar için uyarıları gizle</value>
+  </data>
+  <data name="Hide window border" xml:space="preserve">
+    <value>Pencere kenarlığını gizle</value>
+  </data>
+  <data name="Hides lights and objects that lie behind others. Costs some speed." xml:space="preserve">
+    <value>Başka nesnelerin arkasında kalan ışıkları ve nesneleri gizler. Hızı biraz düşürür.</value>
+  </data>
+  <data name="High accuracy (Vulkan)" xml:space="preserve">
+    <value>Yüksek doğruluk (Vulkan)</value>
+  </data>
+  <data name="High quality depth" xml:space="preserve">
+    <value>Yüksek kaliteli derinlik</value>
+  </data>
+  <data name="Higher values raise the frame rate of games that have no limit of their own, but can speed them up." xml:space="preserve">
+    <value>Yüksek değerler, kendi kare hızı sınırı olmayan oyunlarda kare hızını artırır ancak oyunu hızlandırabilir.</value>
+  </data>
+  <data name="Highest frame rate" xml:space="preserve">
+    <value>En yüksek kare hızı</value>
+  </data>
+  <data name="High|details" xml:space="preserve">
+    <value>Çok</value>
+  </data>
+  <data name="High|precision" xml:space="preserve">
+    <value>Yüksek</value>
+  </data>
+  <data name="High|priority" xml:space="preserve">
+    <value>Yüksek</value>
+  </data>
+  <data name="High|quality" xml:space="preserve">
+    <value>Yüksek</value>
+  </data>
+  <data name="Hungarian" xml:space="preserve">
+    <value>Macarca</value>
+  </data>
+  <data name="Hybrid" xml:space="preserve">
+    <value>Hibrit</value>
+  </data>
+  <data name="Hybrid and bicubic" xml:space="preserve">
+    <value>Hibrit ve bikübik</value>
+  </data>
+  <data name="Ignore errors of the game" xml:space="preserve">
+    <value>Oyunun hatalarını yok say</value>
+  </data>
+  <data name="Ignore names of texture files" xml:space="preserve">
+    <value>Doku dosyalarının adlarını yok say</value>
+  </data>
+  <data name="Ignore Windows effects" xml:space="preserve">
+    <value>Windows efektlerini yok say</value>
+  </data>
+  <data name="Ignore wrong memory access" xml:space="preserve">
+    <value>Hatalı bellek erişimini yok say</value>
+  </data>
+  <data name="Immediate" xml:space="preserve">
+    <value>Anında</value>
+  </data>
+  <data name="Immersive mode" xml:space="preserve">
+    <value>Sürükleyici mod</value>
+  </data>
+  <data name="In the title bar" xml:space="preserve">
+    <value>Başlık çubuğunda</value>
+  </data>
+  <data name="Inaccurate" xml:space="preserve">
+    <value>Düşük</value>
+  </data>
+  <data name="Indonesian" xml:space="preserve">
+    <value>Endonezce</value>
+  </data>
+  <data name="Internet access for games" xml:space="preserve">
+    <value>Oyunlar için internet erişimi</value>
+  </data>
+  <data name="Interpreter" xml:space="preserve">
+    <value>Yorumlayıcı</value>
+  </data>
+  <data name="Interpreter only" xml:space="preserve">
+    <value>Yalnızca yorumlayıcı</value>
+  </data>
+  <data name="IR interpreter" xml:space="preserve">
+    <value>IR yorumlayıcı</value>
+  </data>
+  <data name="Italian" xml:space="preserve">
+    <value>İtalyanca</value>
+  </data>
+  <data name="Japan" xml:space="preserve">
+    <value>Japonya</value>
+  </data>
+  <data name="Japan (NTSC-J)" xml:space="preserve">
+    <value>Japonya (NTSC-J)</value>
+  </data>
+  <data name="Japan (SCEJ)" xml:space="preserve">
+    <value>Japonya (SCEJ)</value>
+  </data>
+  <data name="Japan, Europe, USA" xml:space="preserve">
+    <value>Japonya, Avrupa, ABD</value>
+  </data>
+  <data name="Japan, USA, Europe" xml:space="preserve">
+    <value>Japonya, ABD, Avrupa</value>
+  </data>
+  <data name="Japanese" xml:space="preserve">
+    <value>Japonca</value>
+  </data>
+  <data name="JIT (recommended)" xml:space="preserve">
+    <value>JIT (önerilen)</value>
+  </data>
+  <data name="JIT with IR" xml:space="preserve">
+    <value>IR ile JIT</value>
+  </data>
+  <data name="Keep aspect ratio" xml:space="preserve">
+    <value>En boy oranını koru</value>
+  </data>
+  <data name="Keep shaders" xml:space="preserve">
+    <value>Gölgelendiricileri sakla</value>
+  </data>
+  <data name="Keep the display on" xml:space="preserve">
+    <value>Ekranı açık tut</value>
+  </data>
+  <data name="Keep updates in their own folder" xml:space="preserve">
+    <value>Güncellemeleri ayrı klasörde tut</value>
+  </data>
+  <data name="Keyboard" xml:space="preserve">
+    <value>Klavye</value>
+  </data>
+  <data name="Korea (NTSC-K)" xml:space="preserve">
+    <value>Kore (NTSC-K)</value>
+  </data>
+  <data name="Korea (SCEK)" xml:space="preserve">
+    <value>Kore (SCEK)</value>
+  </data>
+  <data name="Korean" xml:space="preserve">
+    <value>Korece</value>
+  </data>
+  <data name="Language of shadPS4" xml:space="preserve">
+    <value>shadPS4 dili</value>
+  </data>
+  <data name="Language of the games" xml:space="preserve">
+    <value>Oyun dili</value>
+  </data>
+  <data name="Larger audio buffer" xml:space="preserve">
+    <value>Daha büyük ses arabelleği</value>
+  </data>
+  <data name="Lazy texture cache" xml:space="preserve">
+    <value>Tasarruflu doku önbelleği</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>Sol</value>
+  </data>
+  <data name="Licences of downloaded games" xml:space="preserve">
+    <value>İndirilen oyunların lisansları</value>
+  </data>
+  <data name="Like a slow UMD" xml:space="preserve">
+    <value>Yavaş bir UMD’deki gibi</value>
+  </data>
+  <data name="Like the console" xml:space="preserve">
+    <value>Konsoldaki gibi</value>
+  </data>
+  <data name="Like the display" xml:space="preserve">
+    <value>Ekranla aynı</value>
+  </data>
+  <data name="Like the PC" xml:space="preserve">
+    <value>Bilgisayardaki gibi</value>
+  </data>
+  <data name="Like the UMD" xml:space="preserve">
+    <value>UMD’deki gibi</value>
+  </data>
+  <data name="Like the window" xml:space="preserve">
+    <value>Pencereyle aynı</value>
+  </data>
+  <data name="Limit frame rate" xml:space="preserve">
+    <value>Kare hızını sınırla</value>
+  </data>
+  <data name="Load disc images into memory" xml:space="preserve">
+    <value>Disk görüntülerini belleğe yükle</value>
+  </data>
+  <data name="Load own textures" xml:space="preserve">
+    <value>Özel dokuları yükle</value>
+  </data>
+  <data name="Load PPF patches automatically" xml:space="preserve">
+    <value>PPF yamalarını otomatik yükle</value>
+  </data>
+  <data name="Loading speed" xml:space="preserve">
+    <value>Yükleme hızı</value>
+  </data>
+  <data name="Log lost frames" xml:space="preserve">
+    <value>Düşen kareleri günlüğe kaydet</value>
+  </data>
+  <data name="Logs|page" xml:space="preserve">
+    <value>Günlükler</value>
+  </data>
+  <data name="Louder noise channel" xml:space="preserve">
+    <value>Gürültü kanalının sesini yükselt</value>
+  </data>
+  <data name="Low|details" xml:space="preserve">
+    <value>Az</value>
+  </data>
+  <data name="Low|precision" xml:space="preserve">
+    <value>Düşük</value>
+  </data>
+  <data name="Low|quality" xml:space="preserve">
+    <value>Düşük</value>
+  </data>
+  <data name="MAC address" xml:space="preserve">
+    <value>MAC adresi</value>
+  </data>
+  <data name="Mailbox (fast)" xml:space="preserve">
+    <value>Mailbox (hızlı)</value>
+  </data>
+  <data name="Manual" xml:space="preserve">
+    <value>Manuel</value>
+  </data>
+  <data name="Measure graphics performance" xml:space="preserve">
+    <value>Grafik performansını ölç</value>
+  </data>
+  <data name="Medium|details" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="Medium|quality" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="Memory Card 1" xml:space="preserve">
+    <value>Hafıza kartı 1</value>
+  </data>
+  <data name="Memory Card 2" xml:space="preserve">
+    <value>Hafıza kartı 2</value>
+  </data>
+  <data name="Memory Stick inserted" xml:space="preserve">
+    <value>Memory Stick takılı</value>
+  </data>
+  <data name="Minimal|details" xml:space="preserve">
+    <value>En az</value>
+  </data>
+  <data name="Mipmapping" xml:space="preserve">
+    <value>Mipmapping</value>
+  </data>
+  <data name="MM/DD/YYYY" xml:space="preserve">
+    <value>AA/GG/YYYY</value>
+  </data>
+  <data name="Model" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Modüller</value>
+  </data>
+  <data name="Most games only support 1280x720. Use the resolution scale for a sharper picture." xml:space="preserve">
+    <value>Çoğu oyun yalnızca 1280x720 destekler. Daha keskin bir görüntü için çözünürlük ölçeğini kullanın.</value>
+  </data>
+  <data name="Mostly harmful" xml:space="preserve">
+    <value>Çoğunlukla zararlı</value>
+  </data>
+  <data name="Motion sensor" xml:space="preserve">
+    <value>Hareket sensörü</value>
+  </data>
+  <data name="Much faster. Only a few games have problems with it." xml:space="preserve">
+    <value>Çok daha hızlıdır. Yalnızca birkaç oyunda sorun çıkarır.</value>
+  </data>
+  <data name="Multithreaded graphics" xml:space="preserve">
+    <value>Çok iş parçacıklı grafik işleme</value>
+  </data>
+  <data name="Mute" xml:space="preserve">
+    <value>Sesi kapat</value>
+  </data>
+  <data name="Navigation controller" xml:space="preserve">
+    <value>Navigasyon kumandası</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>Ağ</value>
+  </data>
+  <data name="Network connection" xml:space="preserve">
+    <value>Ağ bağlantısı</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Hiçbir zaman</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Hayır</value>
+  </data>
+  <data name="No buffer" xml:space="preserve">
+    <value>Arabellek yok</value>
+  </data>
+  <data name="No graphics output" xml:space="preserve">
+    <value>Grafik çıkışı yok</value>
+  </data>
+  <data name="No limit by the screen" xml:space="preserve">
+    <value>Ekrandan bağımsız kare hızı</value>
+  </data>
+  <data name="No static without a game" xml:space="preserve">
+    <value>Oyun yokken paraziti kapat</value>
+  </data>
+  <data name="No VSync in the window" xml:space="preserve">
+    <value>Pencere modunda VSync’i kapat</value>
+  </data>
+  <data name="None|audio output" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="None|audio source" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="None|details" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="None|filter" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="None|renderer" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="None|side" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Normal speed" xml:space="preserve">
+    <value>Normal hız</value>
+  </data>
+  <data name="Norwegian" xml:space="preserve">
+    <value>Norveççe</value>
+  </data>
+  <data name="Number of frames" xml:space="preserve">
+    <value>Kare sayısı</value>
+  </data>
+  <data name="Number of prepared cores" xml:space="preserve">
+    <value>Hazırlanan çekirdek sayısı</value>
+  </data>
+  <data name="Number of the plugin" xml:space="preserve">
+    <value>Eklenti numarası</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="Only applies while the default folder is switched off." xml:space="preserve">
+    <value>Yalnızca varsayılan klasör kapalıyken geçerlidir.</value>
+  </data>
+  <data name="Only changes games that support the PS5 Pro." xml:space="preserve">
+    <value>Yalnızca PS5 Pro destekleyen oyunları etkiler.</value>
+  </data>
+  <data name="Only counts after you have left the fullscreen mode with F11." xml:space="preserve">
+    <value>Yalnızca F11 ile tam ekran modundan çıktıktan sonra geçerlidir.</value>
+  </data>
+  <data name="Only errors" xml:space="preserve">
+    <value>Yalnızca hatalar</value>
+  </data>
+  <data name="Only whole multiples of the size" xml:space="preserve">
+    <value>Yalnızca boyutun tam katları</value>
+  </data>
+  <data name="Only works in some games." xml:space="preserve">
+    <value>Yalnızca bazı oyunlarda çalışır.</value>
+  </data>
+  <data name="Only works in some games. On a PS5 Pro, the game decides." xml:space="preserve">
+    <value>Yalnızca bazı oyunlarda çalışır. PS5 Pro’da oyun karar verir.</value>
+  </data>
+  <data name="Open ports automatically (UPnP)" xml:space="preserve">
+    <value>Portları otomatik aç (UPnP)</value>
+  </data>
+  <data name="OpenGL (exact transparency)" xml:space="preserve">
+    <value>OpenGL (hassas saydamlık)</value>
+  </data>
+  <data name="OpenGL only supports Bilinear and FXAA." xml:space="preserve">
+    <value>OpenGL yalnızca Bilinear ve FXAA destekler.</value>
+  </data>
+  <data name="Optimize normal video" xml:space="preserve">
+    <value>Normal videoyu optimize et</value>
+  </data>
+  <data name="Optimize processor" xml:space="preserve">
+    <value>İşlemciyi optimize et</value>
+  </data>
+  <data name="Order for the detection" xml:space="preserve">
+    <value>Algılama sırası</value>
+  </data>
+  <data name="Original pixels" xml:space="preserve">
+    <value>Orijinal pikseller</value>
+  </data>
+  <data name="Original size" xml:space="preserve">
+    <value>Orijinal boyut</value>
+  </data>
+  <data name="Other|region" xml:space="preserve">
+    <value>Diğer</value>
+  </data>
+  <data name="Other|settings" xml:space="preserve">
+    <value>Diğer</value>
+  </data>
+  <data name="Output at 60 Hz" xml:space="preserve">
+    <value>60 Hz görüntü çıkışı</value>
+  </data>
+  <data name="Output of frames" xml:space="preserve">
+    <value>Kare sunum modu</value>
+  </data>
+  <data name="Own folder: BIOS" xml:space="preserve">
+    <value>Özel klasör: BIOS</value>
+  </data>
+  <data name="Own folder: Cheats" xml:space="preserve">
+    <value>Özel klasör: Hileler</value>
+  </data>
+  <data name="Own folder: Languages" xml:space="preserve">
+    <value>Özel klasör: Diller</value>
+  </data>
+  <data name="Own folder: Logs" xml:space="preserve">
+    <value>Özel klasör: Günlükler</value>
+  </data>
+  <data name="Own folder: Memory cards" xml:space="preserve">
+    <value>Özel klasör: Hafıza kartları</value>
+  </data>
+  <data name="Own folder: Plugins" xml:space="preserve">
+    <value>Özel klasör: Eklentiler</value>
+  </data>
+  <data name="Own folder: Save states" xml:space="preserve">
+    <value>Özel klasör: Durum kayıtları</value>
+  </data>
+  <data name="Own folder: Screenshots" xml:space="preserve">
+    <value>Özel klasör: Ekran görüntüleri</value>
+  </data>
+  <data name="Own folder: Widescreen patches" xml:space="preserve">
+    <value>Özel klasör: Geniş ekran yamaları</value>
+  </data>
+  <data name="Patch shaders" xml:space="preserve">
+    <value>Gölgelendiricileri yamala</value>
+  </data>
+  <data name="Patches against interlacing" xml:space="preserve">
+    <value>Geçmeli taramaya karşı yamalar</value>
+  </data>
+  <data name="Pause in the background" xml:space="preserve">
+    <value>Arka plandayken duraklat</value>
+  </data>
+  <data name="Percent of the frame rate" xml:space="preserve">
+    <value>Kare hızının yüzdesi</value>
+  </data>
+  <data name="Performance overlay" xml:space="preserve">
+    <value>Performans göstergesi</value>
+  </data>
+  <data name="Picture mode" xml:space="preserve">
+    <value>Görüntü modu</value>
+  </data>
+  <data name="Picture mode (compatible video)" xml:space="preserve">
+    <value>Görüntü modu (uyumlu video)</value>
+  </data>
+  <data name="Picture size" xml:space="preserve">
+    <value>Görüntü boyutu</value>
+  </data>
+  <data name="Play music in the game list" xml:space="preserve">
+    <value>Oyun listesinde müzik çal</value>
+  </data>
+  <data name="Player 1" xml:space="preserve">
+    <value>1. oyuncu</value>
+  </data>
+  <data name="Player 1, together with the gamepad" xml:space="preserve">
+    <value>1. oyuncu, oyun kumandasıyla birlikte</value>
+  </data>
+  <data name="Player 2" xml:space="preserve">
+    <value>2. oyuncu</value>
+  </data>
+  <data name="Player 3" xml:space="preserve">
+    <value>3. oyuncu</value>
+  </data>
+  <data name="Player 4" xml:space="preserve">
+    <value>4. oyuncu</value>
+  </data>
+  <data name="Plugin" xml:space="preserve">
+    <value>Eklenti</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Eklentiler</value>
+  </data>
+  <data name="Pointer for light guns" xml:space="preserve">
+    <value>Işık tabancası imleci</value>
+  </data>
+  <data name="Polish" xml:space="preserve">
+    <value>Lehçe</value>
+  </data>
+  <data name="Port offset" xml:space="preserve">
+    <value>Port ofseti</value>
+  </data>
+  <data name="Portuguese" xml:space="preserve">
+    <value>Portekizce</value>
+  </data>
+  <data name="Portuguese (Brazil)" xml:space="preserve">
+    <value>Portekizce (Brezilya)</value>
+  </data>
+  <data name="Position of the overlay" xml:space="preserve">
+    <value>Gösterge konumu</value>
+  </data>
+  <data name="Position of trophy messages" xml:space="preserve">
+    <value>Kupa bildirimlerinin konumu</value>
+  </data>
+  <data name="PPU decoder" xml:space="preserve">
+    <value>PPU kod çözücüsü</value>
+  </data>
+  <data name="Prepare functions in advance" xml:space="preserve">
+    <value>İşlevleri önceden hazırla</value>
+  </data>
+  <data name="Prepare shaders at the start" xml:space="preserve">
+    <value>Gölgelendiricileri açılışta hazırla</value>
+  </data>
+  <data name="Prepare shaders in the background" xml:space="preserve">
+    <value>Gölgelendiricileri arka planda hazırla</value>
+  </data>
+  <data name="Preset" xml:space="preserve">
+    <value>Ön ayar</value>
+  </data>
+  <data name="Pretend to be signed in to PSN" xml:space="preserve">
+    <value>PSN oturumu açıkmış gibi göster</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Öncelik</value>
+  </data>
+  <data name="Processor" xml:space="preserve">
+    <value>İşlemci</value>
+  </data>
+  <data name="Processor core" xml:space="preserve">
+    <value>İşlemci çekirdeği</value>
+  </data>
+  <data name="Protection against crashes" xml:space="preserve">
+    <value>Çökmelere karşı koruma</value>
+  </data>
+  <data name="PS TV mode" xml:space="preserve">
+    <value>PS TV modu</value>
+  </data>
+  <data name="PS4 Pro mode" xml:space="preserve">
+    <value>PS4 Pro modu</value>
+  </data>
+  <data name="PS5 Pro mode" xml:space="preserve">
+    <value>PS5 Pro modu</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>Kalite</value>
+  </data>
+  <data name="Quality of curves" xml:space="preserve">
+    <value>Eğri kalitesi</value>
+  </data>
+  <data name="Quick chat" xml:space="preserve">
+    <value>Hızlı sohbet</value>
+  </data>
+  <data name="Ray tracing on the graphics card" xml:space="preserve">
+    <value>Ekran kartında ışın izleme</value>
+  </data>
+  <data name="Read back images from shaders" xml:space="preserve">
+    <value>Gölgelendirici görüntülerini geri oku</value>
+  </data>
+  <data name="Read back linear images" xml:space="preserve">
+    <value>Doğrusal görüntüleri geri oku</value>
+  </data>
+  <data name="Read back pictures from the graphics card" xml:space="preserve">
+    <value>Görüntüleri ekran kartından geri oku</value>
+  </data>
+  <data name="Read back small tiled images" xml:space="preserve">
+    <value>Küçük, döşemeli görüntüleri geri oku</value>
+  </data>
+  <data name="Real time" xml:space="preserve">
+    <value>Gerçek zamanlı</value>
+  </data>
+  <data name="Recompiler and interpreter" xml:space="preserve">
+    <value>Yeniden derleyici ve yorumlayıcı</value>
+  </data>
+  <data name="Recompiler in the background" xml:space="preserve">
+    <value>Yeniden derleyici, arka planda</value>
+  </data>
+  <data name="Recompiler, one thread" xml:space="preserve">
+    <value>Yeniden derleyici, tek iş parçacığı</value>
+  </data>
+  <data name="Record videos without loss (FFV1)" xml:space="preserve">
+    <value>Videoları kayıpsız kaydet (FFV1)</value>
+  </data>
+  <data name="Reduce bloom effects" xml:space="preserve">
+    <value>Parlama efektlerini azalt</value>
+  </data>
+  <data name="Reduces crackling when a game runs too slowly." xml:space="preserve">
+    <value>Oyun çok yavaş çalıştığında sesteki cızırtıyı azaltır.</value>
+  </data>
+  <data name="Refresh rate" xml:space="preserve">
+    <value>Yenileme hızı</value>
+  </data>
+  <data name="Refresh rate of the console" xml:space="preserve">
+    <value>Konsol yenileme hızı</value>
+  </data>
+  <data name="Region" xml:space="preserve">
+    <value>Bölge</value>
+  </data>
+  <data name="Region for unknown games" xml:space="preserve">
+    <value>Bilinmeyen oyunların bölgesi</value>
+  </data>
+  <data name="Region of the console" xml:space="preserve">
+    <value>Konsol bölgesi</value>
+  </data>
+  <data name="Relaxed" xml:space="preserve">
+    <value>Esnek</value>
+  </data>
+  <data name="Renderer" xml:space="preserve">
+    <value>Görüntü işleyici</value>
+  </data>
+  <data name="Replace slow functions" xml:space="preserve">
+    <value>Yavaş işlevleri değiştir</value>
+  </data>
+  <data name="Resolution" xml:space="preserve">
+    <value>Çözünürlük</value>
+  </data>
+  <data name="Resolution of the console" xml:space="preserve">
+    <value>Konsol çözünürlüğü</value>
+  </data>
+  <data name="Resolution scale" xml:space="preserve">
+    <value>Çözünürlük ölçeği</value>
+  </data>
+  <data name="Resolution, horizontal" xml:space="preserve">
+    <value>Yatay çözünürlük</value>
+  </data>
+  <data name="Resolution, vertical" xml:space="preserve">
+    <value>Dikey çözünürlük</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>Sağ</value>
+  </data>
+  <data name="Romanian" xml:space="preserve">
+    <value>Rumence</value>
+  </data>
+  <data name="RSX accuracy" xml:space="preserve">
+    <value>RSX doğruluğu</value>
+  </data>
+  <data name="Russian" xml:space="preserve">
+    <value>Rusça</value>
+  </data>
+  <data name="Safest" xml:space="preserve">
+    <value>En güvenli</value>
+  </data>
+  <data name="Safe|preset" xml:space="preserve">
+    <value>Güvenli</value>
+  </data>
+  <data name="Safe|size" xml:space="preserve">
+    <value>Güvenli</value>
+  </data>
+  <data name="Safe|strength" xml:space="preserve">
+    <value>Güvenli</value>
+  </data>
+  <data name="Same controls for all games" xml:space="preserve">
+    <value>Tüm oyunlarda aynı kontroller</value>
+  </data>
+  <data name="Sample rate" xml:space="preserve">
+    <value>Örnekleme hızı</value>
+  </data>
+  <data name="Save compiled shaders" xml:space="preserve">
+    <value>Derlenmiş gölgelendiricileri kaydet</value>
+  </data>
+  <data name="Save graphics pipelines" xml:space="preserve">
+    <value>Grafik işlem hatlarını kaydet</value>
+  </data>
+  <data name="Save position when closing" xml:space="preserve">
+    <value>Kapatırken kalınan yeri kaydet</value>
+  </data>
+  <data name="Save power" xml:space="preserve">
+    <value>Güç tasarrufu</value>
+  </data>
+  <data name="Save screenshots as PNG" xml:space="preserve">
+    <value>Ekran görüntülerini PNG olarak kaydet</value>
+  </data>
+  <data name="Save shaders to files" xml:space="preserve">
+    <value>Gölgelendiricileri dosyalara kaydet</value>
+  </data>
+  <data name="Save textures as PNG" xml:space="preserve">
+    <value>Dokuları PNG olarak kaydet</value>
+  </data>
+  <data name="Save textures of the game" xml:space="preserve">
+    <value>Oyunun dokularını kaydet</value>
+  </data>
+  <data name="Scale textures with the graphics card" xml:space="preserve">
+    <value>Dokuları ekran kartıyla ölçeklendir</value>
+  </data>
+  <data name="Scaling filter" xml:space="preserve">
+    <value>Ölçeklendirme filtresi</value>
+  </data>
+  <data name="Scaling of the picture" xml:space="preserve">
+    <value>Görüntü ölçeklendirme</value>
+  </data>
+  <data name="Scanlines" xml:space="preserve">
+    <value>Tarama çizgileri</value>
+  </data>
+  <data name="Screen" xml:space="preserve">
+    <value>Ekran</value>
+  </data>
+  <data name="Search for updates at the start" xml:space="preserve">
+    <value>Açılışta güncellemeleri kontrol et</value>
+  </data>
+  <data name="Shader" xml:space="preserve">
+    <value>Gölgelendirici</value>
+  </data>
+  <data name="Shader cache" xml:space="preserve">
+    <value>Gölgelendirici önbelleği</value>
+  </data>
+  <data name="Shader mode" xml:space="preserve">
+    <value>Gölgelendirici modu</value>
+  </data>
+  <data name="Shader precision" xml:space="preserve">
+    <value>Gölgelendirici hassasiyeti</value>
+  </data>
+  <data name="Sharp" xml:space="preserve">
+    <value>Keskin</value>
+  </data>
+  <data name="Sharp (nearest)" xml:space="preserve">
+    <value>Keskin (en yakın)</value>
+  </data>
+  <data name="Sharp|filter" xml:space="preserve">
+    <value>Keskin</value>
+  </data>
+  <data name="Shortcuts only in the foreground" xml:space="preserve">
+    <value>Kısayollar yalnızca ön plandayken</value>
+  </data>
+  <data name="Shortens later starts and needs space on the drive." xml:space="preserve">
+    <value>Sonraki açılışları kısaltır ve sürücüde yer kaplar.</value>
+  </data>
+  <data name="Shortest waiting time" xml:space="preserve">
+    <value>En kısa bekleme süresi</value>
+  </data>
+  <data name="Show compatibility" xml:space="preserve">
+    <value>Uyumluluğu göster</value>
+  </data>
+  <data name="Show frame rate" xml:space="preserve">
+    <value>Kare hızını göster</value>
+  </data>
+  <data name="Show game in Discord" xml:space="preserve">
+    <value>Oyunu Discord’da göster</value>
+  </data>
+  <data name="Show game in MSN Messenger" xml:space="preserve">
+    <value>Oyunu MSN Messenger’da göster</value>
+  </data>
+  <data name="Show LiveArea" xml:space="preserve">
+    <value>LiveArea ekranını göster</value>
+  </data>
+  <data name="Show messages" xml:space="preserve">
+    <value>Mesajları göster</value>
+  </data>
+  <data name="Show messages in the game" xml:space="preserve">
+    <value>Oyun sırasında mesajları göster</value>
+  </data>
+  <data name="Show mode" xml:space="preserve">
+    <value>Vitrin modu</value>
+  </data>
+  <data name="Show performance values" xml:space="preserve">
+    <value>Performans değerlerini göster</value>
+  </data>
+  <data name="Show preparation of shaders" xml:space="preserve">
+    <value>Gölgelendirici hazırlığını göster</value>
+  </data>
+  <data name="Show start picture" xml:space="preserve">
+    <value>Açılış resmini göster</value>
+  </data>
+  <data name="Show system applications" xml:space="preserve">
+    <value>Sistem uygulamalarını göster</value>
+  </data>
+  <data name="Show touchpad pointer" xml:space="preserve">
+    <value>Dokunmatik yüzey imlecini göster</value>
+  </data>
+  <data name="Show trophies" xml:space="preserve">
+    <value>Kupaları göster</value>
+  </data>
+  <data name="Simple" xml:space="preserve">
+    <value>Basit</value>
+  </data>
+  <data name="Size of the Memory Stick" xml:space="preserve">
+    <value>Memory Stick boyutu</value>
+  </data>
+  <data name="Size of the picture" xml:space="preserve">
+    <value>Görüntü boyutu</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Atla</value>
+  </data>
+  <data name="Skip buffer effects" xml:space="preserve">
+    <value>Arabellek efektlerini atla</value>
+  </data>
+  <data name="Skip frames" xml:space="preserve">
+    <value>Kare atlama</value>
+  </data>
+  <data name="Skip frames at normal speed" xml:space="preserve">
+    <value>Normal hızda kare atlama</value>
+  </data>
+  <data name="Skip frames at turbo speed" xml:space="preserve">
+    <value>Turbo hızında kare atlama</value>
+  </data>
+  <data name="Skip frames automatically" xml:space="preserve">
+    <value>Otomatik kare atlama</value>
+  </data>
+  <data name="Skip GameCube start screen" xml:space="preserve">
+    <value>GameCube açılış ekranını atla</value>
+  </data>
+  <data name="Skip logos at the start" xml:space="preserve">
+    <value>Açılıştaki logoları atla</value>
+  </data>
+  <data name="Skip PS2 logo" xml:space="preserve">
+    <value>PS2 logosunu atla</value>
+  </data>
+  <data name="Skip ray tracing" xml:space="preserve">
+    <value>Işın izlemeyi atla</value>
+  </data>
+  <data name="Skip reading back graphics" xml:space="preserve">
+    <value>Grafikleri geri okumayı atla</value>
+  </data>
+  <data name="Skip start animation" xml:space="preserve">
+    <value>Açılış animasyonunu atla</value>
+  </data>
+  <data name="Slow motion speed" xml:space="preserve">
+    <value>Ağır çekim hızı</value>
+  </data>
+  <data name="Smart filter for 2D pictures" xml:space="preserve">
+    <value>2D görüntüler için akıllı filtre</value>
+  </data>
+  <data name="Smooth" xml:space="preserve">
+    <value>Yumuşak</value>
+  </data>
+  <data name="Smooth (linear)" xml:space="preserve">
+    <value>Yumuşak (doğrusal)</value>
+  </data>
+  <data name="Smooth color steps" xml:space="preserve">
+    <value>Renk geçişlerini yumuşat</value>
+  </data>
+  <data name="Smooth horizontally" xml:space="preserve">
+    <value>Yatayda yumuşak</value>
+  </data>
+  <data name="Smooth picture" xml:space="preserve">
+    <value>Görüntüyü yumuşat</value>
+  </data>
+  <data name="Smooth vertically" xml:space="preserve">
+    <value>Dikeyde yumuşak</value>
+  </data>
+  <data name="Smoothing" xml:space="preserve">
+    <value>Yumuşatma</value>
+  </data>
+  <data name="Smooth|filter" xml:space="preserve">
+    <value>Yumuşak</value>
+  </data>
+  <data name="Software audio buffer" xml:space="preserve">
+    <value>Yazılımsal ses arabelleği</value>
+  </data>
+  <data name="Software rendering" xml:space="preserve">
+    <value>Yazılımsal görüntü işleme</value>
+  </data>
+  <data name="Software skinning" xml:space="preserve">
+    <value>Yazılımsal skinning</value>
+  </data>
+  <data name="Software|renderer" xml:space="preserve">
+    <value>Yazılımsal</value>
+  </data>
+  <data name="Some copies need this. Turn it off to protect the files of your games." xml:space="preserve">
+    <value>Bazı kopyalar için gereklidir. Oyunlarınızın dosyalarını korumak için kapatın.</value>
+  </data>
+  <data name="Some games need it for effects. It needs a fast processor." xml:space="preserve">
+    <value>Bazı oyunlarda efektler için gereklidir. Hızlı bir işlemci gerektirir.</value>
+  </data>
+  <data name="Some games run faster without it, others then show errors." xml:space="preserve">
+    <value>Kapatılırsa bazı oyunlar daha hızlı çalışır, bazılarında ise hatalar görünür.</value>
+  </data>
+  <data name="Sound" xml:space="preserve">
+    <value>Ses</value>
+  </data>
+  <data name="Sound bar (5.1)" xml:space="preserve">
+    <value>Soundbar (5.1)</value>
+  </data>
+  <data name="Sound for trophies" xml:space="preserve">
+    <value>Kupa sesi</value>
+  </data>
+  <data name="Spanish" xml:space="preserve">
+    <value>İspanyolca</value>
+  </data>
+  <data name="Spanish (Latin America)" xml:space="preserve">
+    <value>İspanyolca (Latin Amerika)</value>
+  </data>
+  <data name="Speakers" xml:space="preserve">
+    <value>Hoparlörler</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Hız</value>
+  </data>
+  <data name="Speed hacks" xml:space="preserve">
+    <value>Hız hileleri</value>
+  </data>
+  <data name="Speed of videos" xml:space="preserve">
+    <value>Video hızı</value>
+  </data>
+  <data name="SPIR-V shaders (OpenGL)" xml:space="preserve">
+    <value>SPIR-V gölgelendiriciler (OpenGL)</value>
+  </data>
+  <data name="SPU accuracy" xml:space="preserve">
+    <value>SPU doğruluğu</value>
+  </data>
+  <data name="SPU block size" xml:space="preserve">
+    <value>SPU blok boyutu</value>
+  </data>
+  <data name="SPU cache" xml:space="preserve">
+    <value>SPU önbelleği</value>
+  </data>
+  <data name="SPU decoder" xml:space="preserve">
+    <value>SPU kod çözücüsü</value>
+  </data>
+  <data name="SPU threads" xml:space="preserve">
+    <value>SPU iş parçacıkları</value>
+  </data>
+  <data name="Stable versions" xml:space="preserve">
+    <value>Kararlı sürümler</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standart</value>
+  </data>
+  <data name="Start Mega CD from the cartridge" xml:space="preserve">
+    <value>Mega CD’yi kartuştan başlat</value>
+  </data>
+  <data name="Start own server" xml:space="preserve">
+    <value>Yerleşik sunucuyu başlat</value>
+  </data>
+  <data name="Steering wheel" xml:space="preserve">
+    <value>Direksiyon</value>
+  </data>
+  <data name="Stereo" xml:space="preserve">
+    <value>Stereo</value>
+  </data>
+  <data name="Stop at graphics errors" xml:space="preserve">
+    <value>Grafik hatalarında dur</value>
+  </data>
+  <data name="Stretch" xml:space="preserve">
+    <value>Uzat</value>
+  </data>
+  <data name="Stretch picture to the screen" xml:space="preserve">
+    <value>Görüntüyü ekranı dolduracak şekilde uzat</value>
+  </data>
+  <data name="Stretch to the screen" xml:space="preserve">
+    <value>Ekranı dolduracak şekilde uzat</value>
+  </data>
+  <data name="Strict rendering" xml:space="preserve">
+    <value>Katı görüntü işleme modu</value>
+  </data>
+  <data name="Surround sound for headphones" xml:space="preserve">
+    <value>Kulaklık için surround ses</value>
+  </data>
+  <data name="Swedish" xml:space="preserve">
+    <value>İsveççe</value>
+  </data>
+  <data name="Switch to new audio devices" xml:space="preserve">
+    <value>Yeni ses cihazlarına geç</value>
+  </data>
+  <data name="Television" xml:space="preserve">
+    <value>Televizyon</value>
+  </data>
+  <data name="Television (antenna)" xml:space="preserve">
+    <value>Televizyon (anten)</value>
+  </data>
+  <data name="Television (composite)" xml:space="preserve">
+    <value>Televizyon (kompozit)</value>
+  </data>
+  <data name="Tells games which device is connected." xml:space="preserve">
+    <value>Hangi cihazın bağlı olduğunu oyunlara bildirir.</value>
+  </data>
+  <data name="Tessellation" xml:space="preserve">
+    <value>Tesselasyon</value>
+  </data>
+  <data name="Test versions" xml:space="preserve">
+    <value>Test sürümleri</value>
+  </data>
+  <data name="Texture cache" xml:space="preserve">
+    <value>Doku önbelleği</value>
+  </data>
+  <data name="Texture cache without check" xml:space="preserve">
+    <value>Denetimsiz doku önbelleği</value>
+  </data>
+  <data name="Texture filter" xml:space="preserve">
+    <value>Doku filtresi</value>
+  </data>
+  <data name="Texture scaling" xml:space="preserve">
+    <value>Doku ölçeklendirme</value>
+  </data>
+  <data name="TGA, compressed" xml:space="preserve">
+    <value>TGA, sıkıştırılmış</value>
+  </data>
+  <data name="Thai" xml:space="preserve">
+    <value>Tayca</value>
+  </data>
+  <data name="The files for DLSS, FSR and XeSS are installed in the window of SharpEmu." xml:space="preserve">
+    <value>DLSS, FSR ve XeSS dosyaları SharpEmu penceresinden yüklenir.</value>
+  </data>
+  <data name="The files lie in the folder user\logs of SharpEmu." xml:space="preserve">
+    <value>Dosyalar SharpEmu programının user\logs klasöründedir.</value>
+  </data>
+  <data name="The start takes longer, but the game stutters less." xml:space="preserve">
+    <value>Açılış daha uzun sürer ancak oyun daha az takılır.</value>
+  </data>
+  <data name="The title bar is not visible in fullscreen mode." xml:space="preserve">
+    <value>Başlık çubuğu tam ekran modunda görünmez.</value>
+  </data>
+  <data name="Thread scheduler" xml:space="preserve">
+    <value>İş parçacığı zamanlayıcısı</value>
+  </data>
+  <data name="Threshold for time stretching" xml:space="preserve">
+    <value>Zaman esnetme eşiği</value>
+  </data>
+  <data name="Time format" xml:space="preserve">
+    <value>Saat biçimi</value>
+  </data>
+  <data name="Time stretching" xml:space="preserve">
+    <value>Zaman esnetme</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>Üst</value>
+  </data>
+  <data name="Top center" xml:space="preserve">
+    <value>Orta üst</value>
+  </data>
+  <data name="Top left" xml:space="preserve">
+    <value>Sol üst</value>
+  </data>
+  <data name="Top right" xml:space="preserve">
+    <value>Sağ üst</value>
+  </data>
+  <data name="Touchpad area of the Share button" xml:space="preserve">
+    <value>Share düğmesinin dokunmatik yüzey bölgesi</value>
+  </data>
+  <data name="Trial versions" xml:space="preserve">
+    <value>Deneme sürümleri</value>
+  </data>
+  <data name="Try another value when a game stops at a video." xml:space="preserve">
+    <value>Oyun bir videoda takılırsa başka bir değer deneyin.</value>
+  </data>
+  <data name="Turbo speed" xml:space="preserve">
+    <value>Turbo hızı</value>
+  </data>
+  <data name="Turkish" xml:space="preserve">
+    <value>Türkçe</value>
+  </data>
+  <data name="Turn it off if a game shows errors." xml:space="preserve">
+    <value>Bir oyunda hatalar görünüyorsa kapatın.</value>
+  </data>
+  <data name="Turn it off when surfaces look wrong." xml:space="preserve">
+    <value>Yüzeyler yanlış görünüyorsa kapatın.</value>
+  </data>
+  <data name="TV" xml:space="preserve">
+    <value>TV</value>
+  </data>
+  <data name="TV composite" xml:space="preserve">
+    <value>TV (kompozit)</value>
+  </data>
+  <data name="Two processor cores" xml:space="preserve">
+    <value>İki işlemci çekirdeği kullan</value>
+  </data>
+  <data name="Type of special controller" xml:space="preserve">
+    <value>Özel oyun kumandasının türü</value>
+  </data>
+  <data name="Type of texture scaling" xml:space="preserve">
+    <value>Doku ölçeklendirme türü</value>
+  </data>
+  <data name="Type with the PC keyboard" xml:space="preserve">
+    <value>Bilgisayar klavyesiyle yaz</value>
+  </data>
+  <data name="Uber shader (fragment)" xml:space="preserve">
+    <value>Uber gölgelendirici (fragment)</value>
+  </data>
+  <data name="Uber shader (vertex)" xml:space="preserve">
+    <value>Uber gölgelendirici (vertex)</value>
+  </data>
+  <data name="Ukrainian" xml:space="preserve">
+    <value>Ukraynaca</value>
+  </data>
+  <data name="Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Unit for skipping" xml:space="preserve">
+    <value>Atlama birimi</value>
+  </data>
+  <data name="Unlimited" xml:space="preserve">
+    <value>Sınırsız</value>
+  </data>
+  <data name="Up to 1 frame" xml:space="preserve">
+    <value>En fazla 1 kare</value>
+  </data>
+  <data name="Up to 2 frames" xml:space="preserve">
+    <value>En fazla 2 kare</value>
+  </data>
+  <data name="Update compatibility at the start" xml:space="preserve">
+    <value>Uyumluluk verilerini açılışta güncelle</value>
+  </data>
+  <data name="Update format of saved games" xml:space="preserve">
+    <value>Oyun kayıtlarının biçimini güncelle</value>
+  </data>
+  <data name="Updates of shadPS4" xml:space="preserve">
+    <value>shadPS4 güncellemeleri</value>
+  </data>
+  <data name="Upscaler" xml:space="preserve">
+    <value>Çözünürlük yükseltme yöntemi</value>
+  </data>
+  <data name="Upscaling" xml:space="preserve">
+    <value>Çözünürlük yükseltme</value>
+  </data>
+  <data name="Upscaling in the PS5 mode" xml:space="preserve">
+    <value>PS5 modunda çözünürlük yükseltme</value>
+  </data>
+  <data name="USA" xml:space="preserve">
+    <value>ABD</value>
+  </data>
+  <data name="USA, Europe, Japan" xml:space="preserve">
+    <value>ABD, Avrupa, Japonya</value>
+  </data>
+  <data name="USA, Japan, Europe" xml:space="preserve">
+    <value>ABD, Japonya, Avrupa</value>
+  </data>
+  <data name="Use connected controllers" xml:space="preserve">
+    <value>Bağlı oyun kumandalarını kullan</value>
+  </data>
+  <data name="Use for this console" xml:space="preserve">
+    <value>Bu konsol için kullan</value>
+  </data>
+  <data name="Use original ports with UPnP" xml:space="preserve">
+    <value>UPnP ile orijinal portları kullan</value>
+  </data>
+  <data name="Use preset" xml:space="preserve">
+    <value>Ön ayar kullan</value>
+  </data>
+  <data name="Use special controller" xml:space="preserve">
+    <value>Özel oyun kumandası kullan</value>
+  </data>
+  <data name="Use the whole screen" xml:space="preserve">
+    <value>Tüm ekranı kullan</value>
+  </data>
+  <data name="User name" xml:space="preserve">
+    <value>Kullanıcı adı</value>
+  </data>
+  <data name="Very aggressive" xml:space="preserve">
+    <value>Çok agresif</value>
+  </data>
+  <data name="Vibration of the DualSense" xml:space="preserve">
+    <value>DualSense titreşimi</value>
+  </data>
+  <data name="Vietnamese" xml:space="preserve">
+    <value>Vietnamca</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Ses düzeyi</value>
+  </data>
+  <data name="Volume in fast forward" xml:space="preserve">
+    <value>İleri sarma ses düzeyi</value>
+  </data>
+  <data name="Volume of achievements" xml:space="preserve">
+    <value>Başarım ses düzeyi</value>
+  </data>
+  <data name="Volume of the DualSense speaker" xml:space="preserve">
+    <value>DualSense hoparlörünün ses düzeyi</value>
+  </data>
+  <data name="Volume of the music" xml:space="preserve">
+    <value>Müzik ses düzeyi</value>
+  </data>
+  <data name="Volume of the reverb" xml:space="preserve">
+    <value>Yankı ses düzeyi</value>
+  </data>
+  <data name="VSync" xml:space="preserve">
+    <value>VSync</value>
+  </data>
+  <data name="Vulkan (exact transparency)" xml:space="preserve">
+    <value>Vulkan (hassas saydamlık)</value>
+  </data>
+  <data name="Vulkan check for developers" xml:space="preserve">
+    <value>Geliştiriciler için Vulkan denetimi</value>
+  </data>
+  <data name="Wait until the shaders are ready" xml:space="preserve">
+    <value>Gölgelendiriciler hazır olana kadar bekle</value>
+  </data>
+  <data name="Waiting time for the background" xml:space="preserve">
+    <value>Arka plan bekleme süresi</value>
+  </data>
+  <data name="Waiting time for the start screen" xml:space="preserve">
+    <value>Başlangıç ekranı bekleme süresi</value>
+  </data>
+  <data name="WASAPI (exclusive)" xml:space="preserve">
+    <value>WASAPI (özel)</value>
+  </data>
+  <data name="WASAPI (shared)" xml:space="preserve">
+    <value>WASAPI (paylaşılan)</value>
+  </data>
+  <data name="When idle" xml:space="preserve">
+    <value>Boştayken</value>
+  </data>
+  <data name="While a preset is active, it replaces speed hacks, game fixes and processor settings." xml:space="preserve">
+    <value>Ön ayar etkinken hız hilelerinin, oyun düzeltmelerinin ve işlemci ayarlarının yerini alır.</value>
+  </data>
+  <data name="Whole multiples" xml:space="preserve">
+    <value>Tam katlar</value>
+  </data>
+  <data name="Widescreen" xml:space="preserve">
+    <value>Geniş ekran</value>
+  </data>
+  <data name="Widescreen cheats" xml:space="preserve">
+    <value>Geniş ekran hileleri</value>
+  </data>
+  <data name="Widescreen for all games" xml:space="preserve">
+    <value>Tüm oyunlarda geniş ekran</value>
+  </data>
+  <data name="Widescreen patches" xml:space="preserve">
+    <value>Geniş ekran yamaları</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Genişlik</value>
+  </data>
+  <data name="Width of the console picture" xml:space="preserve">
+    <value>Konsol görüntüsünün genişliği</value>
+  </data>
+  <data name="Width of the window" xml:space="preserve">
+    <value>Pencere genişliği</value>
+  </data>
+  <data name="Window" xml:space="preserve">
+    <value>Pencereli</value>
+  </data>
+  <data name="Window mode" xml:space="preserve">
+    <value>Pencere modu</value>
+  </data>
+  <data name="Window size" xml:space="preserve">
+    <value>Pencere boyutu</value>
+  </data>
+  <data name="Windows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="Wireless network" xml:space="preserve">
+    <value>Kablosuz ağ</value>
+  </data>
+  <data name="Without it, the game continues with missing or wrong pictures." xml:space="preserve">
+    <value>Kapalıyken oyun, eksik veya hatalı görüntülerle devam eder.</value>
+  </data>
+  <data name="Write color buffers" xml:space="preserve">
+    <value>Renk arabelleklerini yaz</value>
+  </data>
+  <data name="Write log" xml:space="preserve">
+    <value>Günlük dosyası oluştur</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Evet</value>
+  </data>
+  <data name="YYYY/MM/DD" xml:space="preserve">
+    <value>YYYY/AA/GG</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>Yakınlaştırma</value>
+  </data>
+  <data name="Zoom to fill the screen" xml:space="preserve">
+    <value>Ekranı dolduracak şekilde yakınlaştır</value>
+  </data>
+</root>

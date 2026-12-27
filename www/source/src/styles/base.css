@@ -1,0 +1,599 @@
+@layer reset, base, parts, pages;
+
+/* ---------- Fonts ---------- */
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../assets/fonts/noto-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../assets/fonts/noto-sans-cyrillic-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* Polish and Turkish letters, Arabic and Hebrew. A browser only loads the files that a page needs. */
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../assets/fonts/noto-sans-latin-ext-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../assets/fonts/noto-sans-arabic-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+600-6FF, U+750-77F, U+870-88E, U+890-891, U+898-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC2, U+FBD3-FD8F, U+FD92-FDC7, U+FDCF, U+FDF0-FDFF, U+FE70-FE74, U+FE76-FEFC, U+10EFD-10EFF;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../assets/fonts/noto-sans-hebrew-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+307-308, U+591-5C7, U+5D0-5EA, U+5EF-5F4, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F;
+}
+
+/* Arial with the measures of Noto Sans, so the text does not move when the font arrives. */
+@font-face {
+  font-family: "Noto Sans Fallback";
+  src: local("Arial"), local("Roboto"), local("Helvetica Neue");
+  size-adjust: 107.4%;
+  ascent-override: 99.5%;
+  descent-override: 27.3%;
+  line-gap-override: 0%;
+}
+
+/* ---------- Colors and measures ---------- */
+
+:root {
+  color-scheme: light dark;
+
+  --font: "Noto Sans", "Noto Sans Fallback", "Segoe UI", system-ui, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace;
+
+  --edge: max(clamp(1.25rem, 5vw, 5rem), calc((100vw - 87.5rem) / 2));
+  --header: 4rem;
+  --ease: cubic-bezier(0.215, 0.61, 0.355, 1);
+
+  accent-color: #1759d8;
+
+  /* Reading direction for movements and shadows: 1 to the right, -1 to the left. */
+  --dir: 1;
+}
+
+:root[dir="rtl"] {
+  --dir: -1;
+}
+
+/* Fonts with all characters of these languages are very large, so the pages use those of the device. */
+:lang(ja) {
+  --font: "Noto Sans", "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", "Noto Sans CJK JP", Meiryo, system-ui, sans-serif;
+}
+
+:lang(ko) {
+  --font: "Noto Sans", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", system-ui, sans-serif;
+}
+
+:lang(zh-Hans) {
+  --font: "Noto Sans", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", system-ui, sans-serif;
+}
+
+:lang(zh-Hant) {
+  --font: "Noto Sans", "PingFang TC", "Microsoft JhengHei UI", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", system-ui, sans-serif;
+}
+
+/* Without spaces between words, headings would only break at their end. Italic and wide letters do not exist in these scripts. */
+:lang(ja),
+:lang(zh) {
+  line-break: strict;
+}
+
+/* Connected letters must not move apart. */
+:lang(ar) :is(h1, h2, h3, h4) {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+/* Fields with their own color scheme need their own values, so they are repeated for them. */
+:root,
+.dark,
+.site-header,
+.viewer,
+.toast {
+  --ground: light-dark(#f4f6fc, #090b16);
+  --panel: light-dark(#ffffff, #11152a);
+  --panel-low: light-dark(#e8ecf8, #161b35);
+  --text: light-dark(#12183a, #eef1ff);
+  --text-soft: light-dark(#485175, #b7c0e2);
+  --line: light-dark(#ccd4ea, #2a3259);
+  --line-strong: light-dark(#8b97c2, #7985b8);
+  --link: light-dark(#0b4fc4, #8db8ff);
+  --mark: light-dark(#ffe08a, #5b4300);
+  --button: #1759d8;
+  --button-text: #ffffff;
+  --frame: light-dark(#0b4fc4, #ffffff);
+  --glow: light-dark(rgb(11 79 196 / 0.45), rgb(255 255 255 / 0.65));
+  --good: light-dark(#0f7a45, #6fe0a5);
+  --warn: light-dark(#8a4b00, #ffc46b);
+
+  /* The blue tiles of OrbisPro, with a light behind the picture. */
+  --tile: radial-gradient(circle at 50% 42%, #4a7df0 0%, #0b3aa6 58%, #00298c 100%);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+}
+
+/* ---------- Start values ---------- */
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  ul,
+  ol,
+  dl,
+  dd,
+  figure,
+  pre,
+  fieldset {
+    margin: 0;
+  }
+
+  ul,
+  ol,
+  fieldset {
+    padding: 0;
+  }
+
+  fieldset {
+    border: 0;
+    min-inline-size: 0;
+  }
+
+  legend {
+    padding: 0;
+  }
+
+  img,
+  svg,
+  picture,
+  canvas {
+    display: block;
+    max-inline-size: 100%;
+  }
+
+  img {
+    block-size: auto;
+  }
+
+  button,
+  input {
+    font: inherit;
+    color: inherit;
+    letter-spacing: inherit;
+  }
+
+  button {
+    border: 0;
+    padding: 0;
+    background: none;
+    cursor: pointer;
+  }
+
+  [hidden]:not([hidden="until-found"]) {
+    display: none !important;
+  }
+}
+
+/* ---------- Text ---------- */
+
+@layer base {
+  /* Everything grows on very large displays, for example on a TV. */
+  @media (width >= 120rem) {
+    html {
+      font-size: calc(100% + (100vw - 120rem) * 0.0055);
+    }
+  }
+
+  html {
+    scroll-padding-block-start: calc(var(--header) + 1.5rem);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    min-block-size: 100svh;
+    display: flex;
+    flex-direction: column;
+    background: var(--ground);
+    color: var(--text);
+    font: 400 1.0625rem/1.65 var(--font);
+    -webkit-tap-highlight-color: transparent;
+    overflow-wrap: break-word;
+  }
+
+  main {
+    flex: 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 300;
+    line-height: 1.18;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(2.1rem, 1.35rem + 3.3vw, 3.9rem);
+    font-weight: 250;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  h2 {
+    font-size: clamp(1.65rem, 1.25rem + 1.8vw, 2.75rem);
+  }
+
+  h3 {
+    font-size: clamp(1.2rem, 1.1rem + 0.4vw, 1.4rem);
+    font-weight: 450;
+    letter-spacing: -0.005em;
+    line-height: 1.3;
+  }
+
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+
+  strong {
+    font-weight: 650;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.9em;
+    background: var(--panel-low);
+    padding: 0.12em 0.35em;
+    white-space: nowrap;
+    direction: ltr;
+    unicode-bidi: isolate;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+
+    /* Long folder names may continue in the next line. */
+    &.folder {
+      white-space: normal;
+      overflow-wrap: break-word;
+    }
+  }
+
+  mark {
+    background: var(--mark);
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--frame);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: #1759d8;
+    color: #fff;
+  }
+}
+
+/* ---------- Shared parts ---------- */
+
+@layer parts {
+  .icon {
+    inline-size: 1.4em;
+    block-size: 1.4em;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .icon.filled {
+    fill: currentColor;
+    stroke: none;
+  }
+
+  /* Arrows to the previous and the next entry follow the reading direction. */
+  [dir="rtl"] .icon.arrow,
+  [dir="rtl"] .external::after {
+    scale: -1 1;
+  }
+
+  .hidden-text {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .skip {
+    position: fixed;
+    inset-block: 0.75rem auto;
+    inset-inline: 0.75rem auto;
+    z-index: 100;
+    padding: 0.75rem 1.25rem;
+    background: var(--button);
+    color: var(--button-text);
+    translate: 0 -200%;
+
+    &:focus {
+      translate: 0 0;
+    }
+  }
+
+  /* The selection of OrbisPro: a white frame with a soft light around it. */
+  .selectable {
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: -5px;
+      border: 3px solid var(--frame);
+      box-shadow: 0 0 12px var(--glow), inset 0 0 6px var(--glow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.16s;
+    }
+
+    &:hover::after,
+    &:focus-visible::after,
+    &:has(:focus-visible)::after {
+      opacity: 1;
+    }
+
+    &:focus-visible,
+    & :focus-visible {
+      outline: none;
+    }
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    min-block-size: 3.25rem;
+    padding: 0.6rem 1.6rem;
+    background: var(--button);
+    color: var(--button-text);
+    font-weight: 500;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+
+    &.quiet {
+      background: light-dark(rgb(11 79 196 / 0.09), rgb(255 255 255 / 0.13));
+      color: var(--text);
+    }
+
+    &.small {
+      min-block-size: 2.75rem;
+      padding: 0.45rem 1.1rem;
+      font-size: 1rem;
+    }
+
+    &:active {
+      filter: brightness(0.9);
+    }
+
+    &:disabled {
+      opacity: 0.55;
+      cursor: default;
+    }
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  /* A section looks like a page of OrbisPro: title, line, content, line, hints. */
+  .page-part {
+    padding-block-start: clamp(3.5rem, 8vw, 6.5rem);
+  }
+
+  .part-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 2rem;
+    padding: 0 var(--edge) 1.1rem;
+    border-block-end: 1px solid var(--line-strong);
+  }
+
+  .part-body {
+    padding: clamp(1.75rem, 4vw, 3rem) var(--edge);
+  }
+
+  .part-text {
+    max-inline-size: 42rem;
+    font-size: 1.125rem;
+    color: var(--text-soft);
+  }
+
+  .part-foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.75rem 2.5rem;
+    padding: 1rem var(--edge);
+    border-block-start: 1px solid var(--line-strong);
+  }
+
+  /* Text with the picture of a button, as at the bottom of every OrbisPro page. */
+  .hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-block-size: 2.75rem;
+    color: var(--text);
+    font-size: 1.0625rem;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+    }
+  }
+
+  .glyph {
+    display: inline-grid;
+    place-items: center;
+    inline-size: 1.75rem;
+    block-size: 1.75rem;
+    flex: none;
+    border-radius: 50%;
+    background: #2a2d3a;
+    box-shadow: inset 0 0 0 1.5px #5b6072;
+
+    & svg {
+      inline-size: 0.95rem;
+      block-size: 0.95rem;
+      fill: none;
+      stroke-width: 2.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    &.cross {
+      stroke: #93b7ff;
+    }
+
+    &.circle {
+      stroke: #ff8f86;
+    }
+
+    &.triangle {
+      stroke: #5fe0b4;
+    }
+
+    &.square {
+      stroke: #f3a5dc;
+    }
+  }
+
+  .way span {
+    margin-inline: 0.1em;
+    color: var(--text-soft);
+    font-weight: 400;
+  }
+
+  .external::after {
+    content: "";
+    display: inline-block;
+    inline-size: 0.62em;
+    block-size: 0.62em;
+    margin-inline-start: 0.28em;
+    background: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='1.8'%3E%3Cpath d='M4 1.500H10.500V8M10.500 1.500L1.500 10.500'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+
+  .screen {
+    background: #0b0d18;
+    box-shadow: 0 0 0 1px light-dark(rgb(18 24 58 / 0.14), rgb(255 255 255 / 0.14)), 0 1.5rem 3.5rem -1.5rem rgb(5 8 30 / 0.55);
+
+    & img {
+      inline-size: 100%;
+    }
+  }
+
+  .tile-list {
+    list-style: none;
+  }
+}
+
+/* ---------- Movement ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0.2s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .part-foot,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+}

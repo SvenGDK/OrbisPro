@@ -1,0 +1,58 @@
+---
+import '../../styles/pages.css';
+import Glyph from '../../components/Glyph.astro';
+import PageHead from '../../components/PageHead.astro';
+import Screen from '../../components/Screen.astro';
+import Viewer from '../../components/Viewer.astro';
+import { languagePaths, texts, type Language } from '../../i18n/index.ts';
+import Base from '../../layouts/Base.astro';
+import { linksFor } from '../../lib/links.ts';
+import { breadcrumbs } from '../../lib/schema.ts';
+
+export const getStaticPaths = languagePaths;
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const { features } = texts(language);
+const links = linksFor(Astro.url, language);
+---
+
+<Base language={language} title={features.title} description={features.description} data={[breadcrumbs(language, [{ name: features.title, page: links.page }])]}>
+  <PageHead language={language} links={links} title={features.heading} text={features.intro} name={features.title} />
+  <nav aria-label={features.contents}>
+    <ul class="jump-list">
+      {features.groups.map(({ id, title }) => <li><a href={`#${id}`}>{title}</a></li>)}
+    </ul>
+  </nav>
+
+  {
+    features.groups.map(({ id, shot, title, href, items }) => (
+      <section class="feature-group" id={id} aria-labelledby={`${id}-title`}>
+        <header class="part-head">
+          <h2 id={`${id}-title`}>{title}</h2>
+        </header>
+        <div class="part-body">
+          <Screen language={language} name={shot} text={title} sizes="(min-width: 66rem) 600px, 92vw" />
+          <dl class="feature-list">
+            {items.map((item) => (
+              <div>
+                <dt>{item.title}</dt>
+                <dd>{item.text}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <footer class="part-foot">
+          <a class="hint" href={links.to(href)} aria-label={`${features.more}: ${title}`}>
+            <Glyph name="triangle" />
+            {features.more}
+          </a>
+        </footer>
+      </section>
+    ))
+  }
+  <Viewer language={language} />
+</Base>

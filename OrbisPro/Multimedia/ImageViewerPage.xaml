@@ -1,0 +1,42 @@
+<s:OrbisPage x:Class="OrbisPro.Multimedia.ImageViewerPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             xmlns:l="clr-namespace:OrbisPro.Localization"
+             x:ClassModifier="internal">
+    <Grid Background="Black" ClipToBounds="True">
+        <Grid x:Name="Host" MouseLeftButtonUp="OnClicked">
+            <Rectangle Fill="Black" />
+            <!-- Has the size of the picture after its rotation -->
+            <Grid x:Name="View" HorizontalAlignment="Center" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                <Grid.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform x:Name="Zoom" />
+                        <TranslateTransform x:Name="Offset" />
+                    </TransformGroup>
+                </Grid.RenderTransform>
+                <Image x:Name="Picture" Stretch="Uniform" StretchDirection="DownOnly" RenderOptions.BitmapScalingMode="HighQuality">
+                    <Image.LayoutTransform>
+                        <RotateTransform x:Name="Rotation" />
+                    </Image.LayoutTransform>
+                </Image>
+            </Grid>
+        </Grid>
+        <c:Spinner x:Name="Waiting" Width="90" Height="90" Visibility="Collapsed" />
+        <TextBlock x:Name="Message" Style="{StaticResource HeadingText}" VerticalAlignment="Center" />
+        <Viewbox x:Name="Bars" Stretch="Uniform" IsHitTestVisible="True">
+            <Grid Width="1920" Height="1080" FlowDirection="{Binding Direction, Source={x:Static l:Loc.Instance}}">
+                <Border Height="96" VerticalAlignment="Top" Background="#99000000" Margin="-2000,0">
+                    <Grid Width="1920" HorizontalAlignment="Center">
+                        <TextBlock x:Name="Heading" Style="{StaticResource Text}" FontSize="32" Margin="101,0,360,0" VerticalAlignment="Center" />
+                        <TextBlock x:Name="Position" Style="{StaticResource Text}" FontSize="28" Margin="0,0,101,0" HorizontalAlignment="Right" VerticalAlignment="Center" />
+                    </Grid>
+                </Border>
+                <Border Height="96" VerticalAlignment="Bottom" Background="#99000000" Margin="-2000,0">
+                    <c:HintBar Width="1718" Height="60" HorizontalAlignment="Center" VerticalAlignment="Center" Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}" />
+                </Border>
+            </Grid>
+        </Viewbox>
+    </Grid>
+</s:OrbisPage>

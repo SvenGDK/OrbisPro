@@ -1,0 +1,39 @@
+{
+  "format": "toml",
+  "on": "true",
+  "off": "false",
+  "complete": false,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "general", "key": "skip_boot_anim", "type": "bool", "title": "Skip start animation", "default": "false"},
+        {"section": "sys", "key": "avpack", "type": "choice", "title": "Cable", "text": "Games offer high resolutions and widescreen only with HDTV.", "choices": [{"value": "hdtv", "title": "HDTV"}, {"value": "vga", "title": "VGA"}, {"value": "svideo", "title": "S-Video"}, {"value": "composite", "title": "TV composite"}, {"value": "scart", "title": "SCART (RGB)"}], "default": "hdtv"},
+        {"section": "input", "key": "auto_bind", "type": "bool", "title": "Use connected controllers", "default": "true"},
+        {"section": "net", "key": "enable", "type": "bool", "title": "Network", "default": "false"},
+        {"section": "perf", "key": "hard_fpu", "type": "bool", "title": "Fast calculation", "text": "Turn it off if a game shows errors.", "default": "true"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "display", "key": "renderer", "type": "choice", "title": "Renderer", "choices": [{"value": "OPENGL", "title": "OpenGL"}, {"value": "VULKAN", "title": "Vulkan"}], "default": "OPENGL"},
+        {"section": "display.quality", "key": "surface_scale", "type": "choice", "title": "Resolution", "choices": [{"value": "1", "title": "1x (480p)"}, {"value": "2", "title": "2x (960p)"}, {"value": "3", "title": "3x (1440p)"}, {"value": "4", "title": "4x (1920p)"}, {"value": "5", "title": "5x (2400p)"}, {"value": "6", "title": "6x (2880p)"}, {"value": "7", "title": "7x (3360p)"}, {"value": "8", "title": "8x (3840p)"}, {"value": "9", "title": "9x (4320p)"}, {"value": "10", "title": "10x (4800p)"}], "default": "1"},
+        {"section": "display.ui", "key": "aspect_ratio", "type": "choice", "title": "Aspect ratio", "choices": [{"value": "auto", "title": "Auto"}, {"value": "native", "title": "Original size"}, {"value": "4x3", "title": "4:3"}, {"value": "16x9", "title": "16:9"}], "default": "auto"},
+        {"section": "display.ui", "key": "fit", "type": "choice", "title": "Picture size", "choices": [{"value": "scale", "title": "Keep aspect ratio"}, {"value": "stretch", "title": "Fill screen"}, {"value": "center", "title": "Original size"}], "default": "scale"},
+        {"section": "display", "key": "filtering", "type": "choice", "title": "Smoothing", "choices": [{"value": "linear", "title": "Smooth"}, {"value": "nearest", "title": "Sharp"}], "default": "linear"},
+        {"section": "display.window", "key": "vsync", "type": "bool", "title": "VSync", "default": "true"},
+        {"section": "perf", "key": "cache_shaders", "type": "bool", "title": "Keep shaders", "text": "Avoids short pauses when a game shows something again.", "default": "true"},
+        {"section": "display.ui", "key": "show_notifications", "type": "bool", "title": "Show messages", "default": "true"}
+      ]
+    },
+    {
+      "title": "Audio",
+      "items": [
+        {"section": "audio", "key": "volume_limit", "type": "number", "title": "Volume", "min": 0, "max": 1, "step": 0.05, "decimals": 2, "default": "1"},
+        {"section": "audio", "key": "hrtf", "type": "bool", "title": "Surround sound for headphones", "default": "true"},
+        {"section": "audio", "key": "use_dsp", "type": "bool", "title": "Exact audio calculation", "text": "Some games need it for effects. It needs a fast processor.", "default": "false"}
+      ]
+    }
+  ]
+}

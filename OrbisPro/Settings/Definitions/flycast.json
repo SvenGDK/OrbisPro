@@ -1,0 +1,33 @@
+{
+  "format": "ini",
+  "on": "yes",
+  "off": "no",
+  "complete": false,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "config", "key": "Dreamcast.Region", "type": "choice", "title": "Region", "choices": [{"value": "0", "title": "Japan"}, {"value": "1", "title": "USA"}, {"value": "2", "title": "Europe"}, {"value": "3", "title": "Like the console"}], "default": "1"},
+        {"section": "config", "key": "Dreamcast.Language", "type": "choice", "title": "Console language", "text": "Also selects the language of many games.", "choices": [{"value": "0", "title": "Japanese"}, {"value": "1", "title": "English (US)"}, {"value": "2", "title": "German"}, {"value": "3", "title": "French"}, {"value": "4", "title": "Spanish"}, {"value": "5", "title": "Italian"}], "default": "1"},
+        {"section": "config", "key": "Dreamcast.Cable", "type": "choice", "title": "Cable", "choices": [{"value": "0", "title": "VGA"}, {"value": "2", "title": "RGB"}, {"value": "3", "title": "TV composite"}], "default": "3"},
+        {"section": "config", "key": "Dreamcast.AutoLoadState", "type": "bool", "title": "Continue at the last position", "default": "no"},
+        {"section": "config", "key": "Dreamcast.AutoSaveState", "type": "bool", "title": "Save position when closing", "default": "no"},
+        {"section": "config", "key": "aica.Volume", "type": "number", "title": "Volume", "min": 0, "max": 100, "step": 5, "unit": "%", "default": "100"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "config", "key": "pvr.rend", "type": "choice", "title": "Renderer", "choices": [{"value": "2", "title": "Direct3D 11"}, {"value": "6", "title": "Direct3D 11 (exact transparency)"}, {"value": "1", "title": "Direct3D 9"}, {"value": "0", "title": "OpenGL"}, {"value": "3", "title": "OpenGL (exact transparency)"}, {"value": "4", "title": "Vulkan"}, {"value": "5", "title": "Vulkan (exact transparency)"}], "default": "2"},
+        {"section": "config", "key": "rend.Resolution", "type": "choice", "title": "Resolution", "choices": [{"value": "480", "title": "1x (480p)"}, {"value": "960", "title": "2x (960p)"}, {"value": "1440", "title": "3x (1440p)"}, {"value": "1920", "title": "4x (1920p)"}, {"value": "2400", "title": "5x (2400p)"}, {"value": "2880", "title": "6x (2880p)"}, {"value": "3360", "title": "7x (3360p)"}, {"value": "3840", "title": "8x (3840p)"}, {"value": "4320", "title": "9x (4320p)"}], "default": "480"},
+        {"section": "config", "key": "rend.WideScreen", "type": "bool", "title": "Widescreen", "default": "no"},
+        {"section": "config", "key": "rend.WidescreenGameHacks", "type": "bool", "title": "Widescreen cheats", "default": "no"},
+        {"section": "config", "key": "rend.vsync", "type": "bool", "title": "VSync", "default": "yes"},
+        {"section": "config", "key": "rend.ShowFPS", "type": "bool", "title": "Show frame rate", "default": "no"},
+        {"section": "config", "key": "rend.AnisotropicFiltering", "type": "choice", "title": "Anisotropic filtering", "choices": [{"value": "1", "title": "Off"}, {"value": "2", "title": "2x"}, {"value": "4", "title": "4x"}, {"value": "8", "title": "8x"}, {"value": "16", "title": "16x"}], "default": "1"},
+        {"section": "config", "key": "rend.TextureUpscale2", "type": "choice", "title": "Texture scaling", "choices": [{"value": "1", "title": "Off"}, {"value": "2", "title": "2x"}, {"value": "4", "title": "4x"}, {"value": "6", "title": "6x"}], "default": "1"},
+        {"section": "config", "key": "rend.CustomTextures", "type": "bool", "title": "Load own textures", "default": "no"}
+      ]
+    }
+  ]
+}

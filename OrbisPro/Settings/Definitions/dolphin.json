@@ -1,0 +1,39 @@
+{
+  "format": "ini",
+  "file": "Dolphin.ini",
+  "on": "True",
+  "off": "False",
+  "complete": false,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "Core", "key": "EnableCheats", "type": "bool", "title": "Enable cheats", "default": "False"},
+        {"section": "Core", "key": "AutoDiscChange", "type": "bool", "title": "Change discs automatically", "default": "False"},
+        {"section": "Core", "key": "CPUThread", "type": "bool", "title": "Two processor cores", "text": "Much faster. Only a few games have problems with it.", "default": "True"},
+        {"section": "Core", "key": "SkipIPL", "type": "bool", "title": "Skip GameCube start screen", "default": "True"},
+        {"section": "Core", "key": "OverrideRegionSettings", "type": "bool", "title": "Any language for any region", "default": "False"},
+        {"section": "Core", "key": "FallbackRegion", "type": "choice", "title": "Region for unknown games", "choices": [{"value": "0", "title": "Japan (NTSC-J)"}, {"value": "1", "title": "America (NTSC-U)"}, {"value": "2", "title": "Europe (PAL)"}, {"value": "4", "title": "Korea (NTSC-K)"}], "default": "1"},
+        {"section": "DSP", "key": "Volume", "type": "number", "title": "Volume", "min": 0, "max": 100, "step": 5, "unit": "%", "default": "100"},
+        {"section": "DSP", "key": "Backend", "type": "choice", "title": "Audio output", "choices": [{"value": "Cubeb"}, {"value": "OpenAL"}, {"value": "No Audio Output", "title": "None|audio output"}], "default": "Cubeb"},
+        {"section": "General", "key": "HotkeysRequireFocus", "type": "bool", "title": "Shortcuts only in the foreground", "default": "True"},
+        {"section": "Interface", "key": "PauseOnFocusLost", "type": "bool", "title": "Pause in the background", "default": "False"},
+        {"section": "Display", "key": "DisableScreenSaver", "type": "bool", "title": "Disable screen saver", "default": "True"},
+        {"section": "Interface", "key": "OnScreenDisplayMessages", "type": "bool", "title": "Show messages in the game", "default": "True"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "Core", "key": "GFXBackend", "type": "choice", "title": "Renderer", "choices": [{"value": "D3D", "title": "Direct3D 11"}, {"value": "D3D12", "title": "Direct3D 12"}, {"value": "OGL", "title": "OpenGL"}, {"value": "Vulkan"}, {"value": "Software Renderer", "title": "Software|renderer"}], "default": "D3D"},
+        {"section": "Settings", "key": "InternalResolution", "type": "choice", "title": "Resolution", "choices": [{"value": "0", "title": "Like the window"}, {"value": "1", "title": "1x"}, {"value": "2", "title": "2x"}, {"value": "3", "title": "3x"}, {"value": "4", "title": "4x"}, {"value": "5", "title": "5x"}, {"value": "6", "title": "6x"}, {"value": "7", "title": "7x"}, {"value": "8", "title": "8x"}, {"value": "9", "title": "9x"}, {"value": "10", "title": "10x"}, {"value": "11", "title": "11x"}, {"value": "12", "title": "12x"}], "default": "1", "file": "GFX.ini"},
+        {"section": "Settings", "key": "AspectRatio", "type": "choice", "title": "Aspect ratio", "choices": [{"value": "0", "title": "Auto"}, {"value": "1", "title": "16:9"}, {"value": "2", "title": "4:3"}, {"value": "3", "title": "Stretch"}], "default": "0", "file": "GFX.ini"},
+        {"section": "Settings", "key": "wideScreenHack", "type": "bool", "title": "Widescreen for all games", "default": "False", "file": "GFX.ini"},
+        {"section": "Settings", "key": "MSAA", "type": "choice", "title": "Anti-aliasing", "choices": [{"value": "1", "title": "Off"}, {"value": "2", "title": "2x"}, {"value": "4", "title": "4x"}, {"value": "8", "title": "8x"}], "default": "1", "file": "GFX.ini"},
+        {"section": "Settings", "key": "SSAA", "type": "bool", "title": "Anti-aliasing of the whole picture (SSAA)", "default": "False", "file": "GFX.ini"},
+        {"section": "Hardware", "key": "VSync", "type": "bool", "title": "VSync", "default": "False", "file": "GFX.ini"},
+        {"section": "Settings", "key": "ShowFPS", "type": "bool", "title": "Show frame rate", "default": "False", "file": "GFX.ini"}
+      ]
+    }
+  ]
+}

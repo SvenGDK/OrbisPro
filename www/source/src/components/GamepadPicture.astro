@@ -1,0 +1,48 @@
+---
+/** Drawing of a gamepad. Every button has the attribute "data-pad", so the script can light it up. */
+const face = [
+  { pad: 'triangle', x: 366, y: 92, playstation: 'M366 84l9 15h-18z', letter: ['Y', 'X'] },
+  { pad: 'circle', x: 398, y: 124, playstation: 'M398 115.500a8.500 8.500 0 1 0 .010 0z', letter: ['B', 'A'] },
+  { pad: 'cross', x: 366, y: 156, playstation: 'M359 149l14 14M373 149l-14 14', letter: ['A', 'B'] },
+  { pad: 'square', x: 334, y: 124, playstation: 'M326.500 116.500h15v15h-15z', letter: ['X', 'Y'] },
+];
+---
+
+<svg class="gamepad-picture" viewBox="0 0 500 320" aria-hidden="true">
+  <g class="pad-shoulders">
+    <path data-pad="l2" d="M84 62C86 24 112 10 146 12C164 13 172 22 176 46L150 52Z"></path>
+    <path data-pad="r2" d="M416 62C414 24 388 10 354 12C336 13 328 22 324 46L350 52Z"></path>
+    <path data-pad="l1" d="M62 104C66 66 92 50 130 46C158 42 184 42 196 52L190 74Z"></path>
+    <path data-pad="r1" d="M438 104C434 66 408 50 370 46C342 42 316 42 304 52L310 74Z"></path>
+  </g>
+  <path
+    class="pad-body"
+    d="M140 54C190 46 310 46 360 54C410 60 436 84 450 130C470 196 482 262 466 290C450 314 418 304 392 268C372 240 356 224 330 224H170C144 224 128 240 108 268C82 304 50 314 34 290C18 262 30 196 50 130C64 84 90 60 140 54Z"
+  ></path>
+  <path class="pad-touch" data-pad="touch" d="M200 70H300Q306 70 305 77L300 122Q299 128 293 128H207Q201 128 200 122L195 77Q194 70 200 70Z"></path>
+  <g class="pad-cross">
+    <path data-pad="up" d="M122 88h24v22l-12 12-12-12z"></path>
+    <path data-pad="down" d="M122 160h24v-22l-12-12-12 12z"></path>
+    <path data-pad="left" d="M98 112v24h22l12-12-12-12z"></path>
+    <path data-pad="right" d="M170 112v24h-22l-12-12 12-12z"></path>
+  </g>
+  {
+    face.map(({ pad, x, y, playstation, letter }) => (
+      <g class={`pad-face pad-${pad}`} data-pad={pad}>
+        <circle cx={x} cy={y} r="17" />
+        <path class="for-playstation" d={playstation} />
+        <text class="for-xbox" x={x} y={y + 6}>
+          {letter[0]}
+        </text>
+        <text class="for-nintendo" x={x} y={y + 6}>
+          {letter[1]}
+        </text>
+      </g>
+    ))
+  }
+  <rect class="pad-small" data-pad="share" x="176" y="76" width="9" height="24" rx="4.500"></rect>
+  <rect class="pad-small" data-pad="options" x="315" y="76" width="9" height="24" rx="4.500"></rect>
+  <circle class="pad-small" data-pad="ps" cx="250" cy="158" r="11"></circle>
+  <g class="pad-stick" data-pad="l3" data-stick="left"><circle class="pad-well" cx="196" cy="184" r="32"></circle><circle class="pad-cap" cx="196" cy="184" r="22"></circle></g>
+  <g class="pad-stick" data-pad="r3" data-stick="right"><circle class="pad-well" cx="304" cy="184" r="32"></circle><circle class="pad-cap" cx="304" cy="184" r="22"></circle></g>
+</svg>

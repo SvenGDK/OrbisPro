@@ -1,0 +1,60 @@
+{
+  "format": "toml",
+  "on": "true",
+  "off": "false",
+  "complete": true,
+  "pages": [
+    {
+      "title": "General",
+      "items": [
+        {"section": "General", "key": "isPS4Pro", "type": "bool", "title": "PS4 Pro mode"},
+        {"section": "General", "key": "userName", "type": "text", "title": "User name"},
+        {"section": "Settings", "key": "consoleLanguage", "type": "choice", "title": "Console language", "text": "Also selects the language of many games.", "choices": [{"value": "0", "title": "Japanese"}, {"value": "1", "title": "English (US)"}, {"value": "2", "title": "French"}, {"value": "3", "title": "Spanish"}, {"value": "4", "title": "German"}, {"value": "5", "title": "Italian"}, {"value": "6", "title": "Dutch"}, {"value": "7", "title": "Portuguese"}, {"value": "8", "title": "Russian"}, {"value": "9", "title": "Korean"}, {"value": "10", "title": "Chinese (Traditional)"}, {"value": "11", "title": "Chinese (Simplified)"}, {"value": "12", "title": "Finnish"}, {"value": "13", "title": "Swedish"}, {"value": "14", "title": "Danish"}, {"value": "15", "title": "Norwegian"}, {"value": "16", "title": "Polish"}, {"value": "17", "title": "Portuguese (Brazil)"}, {"value": "18", "title": "English (UK)"}, {"value": "19", "title": "Turkish"}, {"value": "20", "title": "Spanish (Latin America)"}, {"value": "21", "title": "Arabic"}, {"value": "22", "title": "French (Canada)"}, {"value": "23", "title": "Czech"}, {"value": "24", "title": "Hungarian"}, {"value": "25", "title": "Greek"}, {"value": "26", "title": "Romanian"}, {"value": "27", "title": "Thai"}, {"value": "28", "title": "Vietnamese"}, {"value": "29", "title": "Indonesian"}, {"value": "30", "title": "Ukrainian"}]},
+        {"section": "GUI", "key": "emulatorLanguage", "type": "choice", "title": "Language of shadPS4", "choices": [{"value": "ar_SA", "title": "العربية"}, {"value": "da_DK", "title": "Dansk"}, {"value": "de_DE", "title": "Deutsch"}, {"value": "el_GR", "title": "Ελληνικά"}, {"value": "en_US", "title": "English"}, {"value": "es_ES", "title": "Español"}, {"value": "fa_IR", "title": "فارسی"}, {"value": "fi_FI", "title": "Suomi"}, {"value": "fr_FR", "title": "Français"}, {"value": "hu_HU", "title": "Magyar"}, {"value": "id_ID", "title": "Bahasa Indonesia"}, {"value": "it_IT", "title": "Italiano"}, {"value": "ja_JP", "title": "日本語"}, {"value": "ko_KR", "title": "한국어"}, {"value": "lt_LT", "title": "Lietuvių"}, {"value": "nb_NO", "title": "Norsk"}, {"value": "nl_NL", "title": "Nederlands"}, {"value": "pl_PL", "title": "Polski"}, {"value": "pt_BR", "title": "Português (Brasil)"}, {"value": "pt_PT", "title": "Português"}, {"value": "ro_RO", "title": "Română"}, {"value": "ru_RU", "title": "Русский"}, {"value": "sq_AL", "title": "Shqip"}, {"value": "sv_SE", "title": "Svenska"}, {"value": "tr_TR", "title": "Türkçe"}, {"value": "uk_UA", "title": "Українська"}, {"value": "vi_VN", "title": "Tiếng Việt"}, {"value": "zh_CN", "title": "简体中文"}, {"value": "zh_TW", "title": "繁體中文"}]},
+        {"section": "General", "key": "showSplash", "type": "bool", "title": "Show start picture"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "GPU", "key": "Fullscreen", "type": "bool", "title": "Fullscreen"},
+        {"section": "GPU", "key": "FullscreenMode", "type": "choice", "title": "Window mode", "choices": [{"value": "Windowed", "title": "Window"}, {"value": "Fullscreen", "title": "Fullscreen"}, {"value": "Fullscreen (Borderless)", "title": "Fullscreen without border"}]},
+        {"section": "GPU", "key": "screenWidth", "type": "number", "title": "Width", "min": 640, "max": 7680, "step": 80, "unit": "px"},
+        {"section": "GPU", "key": "screenHeight", "type": "number", "title": "Height", "min": 360, "max": 4320, "step": 60, "unit": "px"},
+        {"section": "GPU", "key": "allowHDR", "type": "bool", "title": "HDR"},
+        {"section": "GPU", "key": "vblankDivider", "type": "number", "title": "Frame divider", "text": "Higher values raise the frame rate of games that have no limit of their own, but can speed them up.", "min": 1, "max": 9, "step": 1},
+        {"section": "GPU", "key": "copyGPUBuffers", "type": "bool", "title": "Copy graphics buffers"},
+        {"section": "GPU", "key": "patchShaders", "type": "bool", "title": "Patch shaders"},
+        {"section": "GPU", "key": "dumpShaders", "type": "bool", "title": "Save shaders to files"},
+        {"section": "GPU", "key": "nullGpu", "type": "bool", "title": "No graphics output"}
+      ]
+    },
+    {
+      "title": "Controller",
+      "items": [
+        {"section": "Input", "key": "backButtonBehavior", "type": "choice", "title": "Touchpad area of the Share button", "choices": [{"value": "left", "title": "Left"}, {"value": "center", "title": "Center"}, {"value": "right", "title": "Right"}, {"value": "none", "title": "None|side"}]},
+        {"section": "Input", "key": "isMotionControlsEnabled", "type": "bool", "title": "Motion sensor"},
+        {"section": "Input", "key": "useUnifiedInputConfig", "type": "bool", "title": "Same controls for all games"},
+        {"section": "Input", "key": "useSpecialPad", "type": "bool", "title": "Use special controller"},
+        {"section": "Input", "key": "specialPadClass", "type": "choice", "title": "Type of special controller", "choices": [{"value": "0", "title": "Standard"}, {"value": "1", "title": "Guitar"}, {"value": "2", "title": "Drums"}, {"value": "3", "title": "DJ turntable"}, {"value": "4", "title": "Dance mat"}, {"value": "5", "title": "Navigation controller"}, {"value": "6", "title": "Steering wheel"}, {"value": "7", "title": "Arcade stick"}, {"value": "8", "title": "Flight stick"}, {"value": "9", "title": "Gun"}]},
+        {"section": "Input", "key": "cursorState", "type": "choice", "title": "Hide mouse pointer", "choices": [{"value": "0", "title": "Never"}, {"value": "1", "title": "When idle"}, {"value": "2", "title": "Always"}]}
+      ]
+    },
+    {
+      "title": "Other|settings",
+      "items": [
+        {"section": "General", "key": "isTrophyPopupDisabled", "type": "bool", "title": "Hide trophy messages"},
+        {"section": "General", "key": "trophyNotificationDuration", "type": "number", "title": "Duration of trophy messages", "min": 1, "max": 15, "step": 0.5, "unit": "s", "decimals": 1},
+        {"section": "General", "key": "sideTrophy", "type": "choice", "title": "Position of trophy messages", "choices": [{"value": "left", "title": "Left"}, {"value": "right", "title": "Right"}, {"value": "top", "title": "Top"}, {"value": "bottom", "title": "Bottom"}]},
+        {"section": "General", "key": "playBGM", "type": "bool", "title": "Play music in the game list"},
+        {"section": "General", "key": "BGMvolume", "type": "number", "title": "Volume of the music", "min": 0, "max": 100, "step": 5, "unit": "%"},
+        {"section": "General", "key": "enableDiscordRPC", "type": "bool", "title": "Show game in Discord"},
+        {"section": "General", "key": "updateChannel", "type": "choice", "title": "Updates of shadPS4", "choices": [{"value": "Release", "title": "Stable versions"}, {"value": "Nightly", "title": "Test versions"}]},
+        {"section": "General", "key": "autoUpdate", "type": "bool", "title": "Search for updates at the start"},
+        {"section": "General", "key": "separateUpdateEnabled", "type": "bool", "title": "Keep updates in their own folder"},
+        {"section": "General", "key": "compatibilityEnabled", "type": "bool", "title": "Show compatibility"},
+        {"section": "General", "key": "checkCompatibilityOnStartup", "type": "bool", "title": "Update compatibility at the start"}
+      ]
+    }
+  ]
+}

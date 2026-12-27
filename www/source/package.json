@@ -1,0 +1,32 @@
+{
+  "name": "orbispro-website",
+  "description": "Source of the OrbisPro website",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "homepage": "https://svengdk.github.io/OrbisPro/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SvenGDK/OrbisPro.git",
+    "directory": "www/source"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check",
+    "build": "astro check && astro build && node scripts/publish.ts",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.5.3",
+    "marked": "^18.4.4",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
+    "typescript": "^6.0.3"
+  }
+}

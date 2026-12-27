@@ -1,0 +1,100 @@
+---
+import '../../../styles/pages.css';
+import Icon from '../../../components/Icon.astro';
+import PageHead from '../../../components/PageHead.astro';
+import { guide, topics, type Topic } from '../../../data/guide.ts';
+import { languagePaths, texts, type Language } from '../../../i18n/index.ts';
+import Base from '../../../layouts/Base.astro';
+import { readTopic } from '../../../lib/guide.ts';
+import { absolute, linksFor } from '../../../lib/links.ts';
+import { article, breadcrumbs } from '../../../lib/schema.ts';
+import { repository } from '../../../site.ts';
+
+export const getStaticPaths = () =>
+  languagePaths().flatMap(({ params, props }) => topics.map((topic) => ({ params: { ...params, topic }, props: { ...props, topic } })));
+
+interface Props {
+  language: Language;
+  topic: Topic;
+}
+
+const { language, topic } = Astro.props;
+const { guide: t } = texts(language);
+const { title, description } = t.topics[topic];
+const links = linksFor(Astro.url, language);
+const page = await readTopic(topic, language, links);
+const position = topics.indexOf(topic);
+const neighbors = [
+  { topic: topics[position - 1], label: t.previous, rel: 'prev' },
+  { topic: topics[position + 1], label: t.next, rel: 'next' },
+];
+const data = [article(language, title, description, absolute(links.path)), breadcrumbs(language, [{ name: t.title, page: 'guide/' }, { name: title, page: links.page }])];
+---
+
+<Base language={language} title={title} part={t.heading} description={description} data={data}>
+  <PageHead language={language} links={links} title={title} name={title} way={[{ name: t.title, page: 'guide/' }]} />
+  <div class="guide-layout">
+    <nav class="guide-topics no-print" aria-label={t.contents}>
+      <button class="topic-button" type="button" popovertarget="topic-menu"><Icon name="menu" />{t.contents}</button>
+      <div class="topic-menu" id="topic-menu" popover>
+        {
+          guide.map(({ group, topics }) => (
+            <Fragment>
+              <h2>{t.groups[group]}</h2>
+              <ul>
+                {topics.map((other) => (
+                  <li>
+                    <a href={links.to(`guide/${other}/`)} aria-current={other === topic ? 'page' : undefined}>
+                      {t.topics[other].title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </Fragment>
+          ))
+        }
+      </div>
+    </nav>
+
+    <div>
+      <article class="prose" lang={page.isEnglish ? 'en' : undefined}>
+        {page.isEnglish && <p class="notice" lang={language}><Icon name="info" />{t.english}</p>}
+        <Fragment set:html={page.html} />
+      </article>
+      <footer class="guide-foot no-print">
+        <a class="edit" href={`${repository}/edit/main/${page.file}`} rel="noopener"><Icon name="edit" />{t.edit}</a>
+        <nav class="guide-steps" aria-label={`${t.previous}, ${t.next}`}>
+          {
+            neighbors.map(
+              (neighbor) =>
+                neighbor.topic && (
+                  <a class="selectable" href={links.to(`guide/${neighbor.topic}/`)} rel={neighbor.rel}>
+                    <small>{neighbor.label}</small>
+                    {t.topics[neighbor.topic].title}
+                  </a>
+                ),
+            )
+          }
+        </nav>
+      </footer>
+    </div>
+
+    {
+      page.headings.length > 1 && (
+        <nav class="guide-contents no-print" aria-label={t.onPage}>
+          <h2>{t.onPage}</h2>
+          <ul>
+            {page.headings.map(({ id, text, depth }) => (
+              <li class:list={{ deeper: depth > 2 }}>
+                <a href={`#${id}`}>{text}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+  </div>
+</Base>
+<script>
+  import '../../../scripts/guide.ts';
+</script>

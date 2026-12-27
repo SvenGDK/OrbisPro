@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="LibOrbisPkg/LibOrbisPkg.csproj" />
+  <Project Path="OrbisPro/OrbisPro.csproj" />
+  <Project Path="OrbisProUpdate/OrbisProUpdate.csproj" />
+</Solution>

@@ -1,0 +1,101 @@
+---
+import '../../styles/pages.css';
+import PageHead from '../../components/PageHead.astro';
+import { consoles, type GameConsole } from '../../data/consoles.ts';
+import { fill, languagePaths, texts, type Language } from '../../i18n/index.ts';
+import Base from '../../layouts/Base.astro';
+import { linksFor } from '../../lib/links.ts';
+import { inline } from '../../lib/markdown.ts';
+import { consolePicture } from '../../lib/pictures.ts';
+import { breadcrumbs } from '../../lib/schema.ts';
+
+export const getStaticPaths = languagePaths;
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const { consoles: t } = texts(language);
+const links = linksFor(Astro.url, language);
+const makers = Object.entries(t.makers);
+const discsOf = ({ discs }: GameConsole) => (discs in t.discs ? t.discs[discs as keyof typeof t.discs] : t.notes[discs as keyof typeof t.notes]);
+const emulatorsOf = ({ emulators, emulatorNote }: GameConsole) =>
+  emulators.map(({ name, website }) => ({ name: emulatorNote ? t.notes[emulatorNote] : name, website }));
+const searchText = (entry: GameConsole) => [entry.name, entry.also, ...entry.emulators.map(({ name }) => name), ...entry.files.map((file) => `.${file}`)].join(' ').toLowerCase();
+---
+
+<Base language={language} title={t.title} description={t.description} data={[breadcrumbs(language, [{ name: t.title, page: links.page }])]}>
+  <PageHead language={language} links={links} title={t.heading} text={t.intro} name={t.title} />
+
+  <form class="console-tools" data-needs-script hidden data-count={t.count}>
+    <label class="field">
+      {t.search}
+      <input type="search" name="search" placeholder={t.placeholder} autocomplete="off" autocapitalize="off" spellcheck="false" />
+    </label>
+    <fieldset class="segments">
+      <legend class="hidden-text">{t.maker}</legend>
+      {
+        makers.map(([id, name]) => (
+          <label>
+            <input type="radio" name="maker" value={id} checked={id === 'all'} />
+            <span>{name}</span>
+          </label>
+        ))
+      }
+    </fieldset>
+    <output>{fill(t.count, consoles.length)}</output>
+  </form>
+
+  <ul class="console-list">
+    {
+      consoles.map((entry) => (
+        <li class="console-card" id={entry.id} data-maker={entry.maker} data-search={searchText(entry)}>
+          <div class="console-picture">
+            <img src={consolePicture(entry.id)} width="96" height="96" alt="" loading="lazy" decoding="async" />
+          </div>
+          <div class="console-name">
+            <h2>{entry.name}</h2>
+          </div>
+          <dl>
+            <dt>{t.emulator}</dt>
+            <dd>
+              {
+                emulatorsOf(entry).map(({ name, website }) => [
+                  <a href={website} rel="noopener" class="external" aria-label={fill(t.website, name)}>
+                    {name}
+                  </a>,
+                  ' ',
+                ])
+              }
+            </dd>
+            <dt>{t.files}</dt>
+            <dd>
+              {entry.files.map((file) => [<code>.{file}</code>, ' '])}
+              {entry.folders && t.folders}
+            </dd>
+            <dt>{t.needs}</dt>
+            <dd>{entry.needs ? t.notes[entry.needs] : t.nothing}</dd>
+            <dt>{t.disc}</dt>
+            <dd>{discsOf(entry)}</dd>
+          </dl>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="part-body" data-none hidden>{t.none}</p>
+
+  <div class="part-body hint-list">
+    {
+      t.hints.map(({ title, text }) => (
+        <section>
+          <h3>{title}</h3>
+          <p set:html={inline(text, links)} />
+        </section>
+      ))
+    }
+  </div>
+</Base>
+<script>
+  import '../../scripts/consoles.ts';
+</script>

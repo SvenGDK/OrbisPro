@@ -1,0 +1,1626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddGames.Found" xml:space="preserve">
+    <value>찾은 게임: {0}개</value>
+  </data>
+  <data name="AddGames.Reading" xml:space="preserve">
+    <value>게임 읽는 중: {0}/{1}</value>
+  </data>
+  <data name="AddGames.Result" xml:space="preserve">
+    <value>라이브러리에 추가한 게임: {1}개 중 {0}개</value>
+  </data>
+  <data name="App.FileBrowser" xml:space="preserve">
+    <value>파일 브라우저</value>
+  </data>
+  <data name="App.Gallery" xml:space="preserve">
+    <value>갤러리</value>
+  </data>
+  <data name="App.Library" xml:space="preserve">
+    <value>라이브러리</value>
+  </data>
+  <data name="App.Settings" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="App.Update" xml:space="preserve">
+    <value>OrbisPro 업데이트</value>
+  </data>
+  <data name="App.WebBrowser" xml:space="preserve">
+    <value>웹 브라우저</value>
+  </data>
+  <data name="Bluetooth.ComparePin" xml:space="preserve">
+    <value>장치에 표시된 숫자가 {0}입니까?</value>
+  </data>
+  <data name="Bluetooth.ConnectFailed" xml:space="preserve">
+    <value>장치를 연결하지 못했습니다. 장치를 켜거나 컨트롤러의 PS 버튼 또는 Xbox 버튼을 누르세요.</value>
+  </data>
+  <data name="Bluetooth.Connected" xml:space="preserve">
+    <value>연결됨</value>
+  </data>
+  <data name="Bluetooth.DisconnectFailed" xml:space="preserve">
+    <value>장치의 연결을 끊지 못했습니다.</value>
+  </data>
+  <data name="Bluetooth.EnterPin" xml:space="preserve">
+    <value>{0}의 PIN</value>
+  </data>
+  <data name="Bluetooth.New" xml:space="preserve">
+    <value>새 장치</value>
+  </data>
+  <data name="Bluetooth.NoAdapter" xml:space="preserve">
+    <value>이 PC에는 Bluetooth 어댑터가 없습니다.</value>
+  </data>
+  <data name="Bluetooth.NoDevices" xml:space="preserve">
+    <value>장치를 찾을 수 없습니다. 장치의 페어링 모드를 켜세요.</value>
+  </data>
+  <data name="Bluetooth.Off" xml:space="preserve">
+    <value>Bluetooth가 꺼져 있습니다.</value>
+  </data>
+  <data name="Bluetooth.Pair" xml:space="preserve">
+    <value>페어링</value>
+  </data>
+  <data name="Bluetooth.Paired" xml:space="preserve">
+    <value>페어링됨</value>
+  </data>
+  <data name="Bluetooth.PairingBusy" xml:space="preserve">
+    <value>Windows가 아직 이 장치를 처리하고 있습니다. Bluetooth를 껐다 켠 후 다시 시도하세요.</value>
+  </data>
+  <data name="Bluetooth.PairingFailed" xml:space="preserve">
+    <value>장치를 페어링하지 못했습니다. 장치를 PC 가까이에 두고 다시 시도하세요.</value>
+  </data>
+  <data name="Bluetooth.RadioFailed" xml:space="preserve">
+    <value>Windows에서 OrbisPro가 Bluetooth를 켜거나 끄는 것을 허용하지 않았습니다.</value>
+  </data>
+  <data name="Bluetooth.Remove" xml:space="preserve">
+    <value>장치 제거</value>
+  </data>
+  <data name="Bluetooth.RemoveFailed" xml:space="preserve">
+    <value>장치를 제거하지 못했습니다.</value>
+  </data>
+  <data name="Bluetooth.RemoveText" xml:space="preserve">
+    <value>{0} 장치를 제거하시겠습니까? 다시 사용하려면 페어링을 새로 해야 합니다.</value>
+  </data>
+  <data name="Bluetooth.TypePin" xml:space="preserve">
+    <value>장치에서 이 PIN을 입력하고 확인하세요: {0}</value>
+  </data>
+  <data name="Browser.Address" xml:space="preserve">
+    <value>주소 또는 검색어</value>
+  </data>
+  <data name="Browser.Click" xml:space="preserve">
+    <value>클릭</value>
+  </data>
+  <data name="Browser.Close" xml:space="preserve">
+    <value>브라우저 닫기</value>
+  </data>
+  <data name="Browser.DownloadFailed" xml:space="preserve">
+    <value>다운로드 실패</value>
+  </data>
+  <data name="Browser.DownloadStarted" xml:space="preserve">
+    <value>다운로드 시작됨</value>
+  </data>
+  <data name="Browser.Forward" xml:space="preserve">
+    <value>앞으로</value>
+  </data>
+  <data name="Browser.Reload" xml:space="preserve">
+    <value>새로 고침</value>
+  </data>
+  <data name="Browser.RuntimeMissing" xml:space="preserve">
+    <value>웹 브라우저를 사용하려면 Microsoft의 WebView2 Runtime이 필요합니다. 다음 주소에서 다운로드할 수 있습니다.
+{0}</value>
+  </data>
+  <data name="Browser.SetStartPage" xml:space="preserve">
+    <value>시작 페이지로 사용</value>
+  </data>
+  <data name="Browser.StartPage" xml:space="preserve">
+    <value>시작 페이지</value>
+  </data>
+  <data name="Browser.Type" xml:space="preserve">
+    <value>텍스트 입력</value>
+  </data>
+  <data name="Browser.ZoomIn" xml:space="preserve">
+    <value>확대</value>
+  </data>
+  <data name="Browser.ZoomOut" xml:space="preserve">
+    <value>축소</value>
+  </data>
+  <data name="Button.Circle" xml:space="preserve">
+    <value>○</value>
+  </data>
+  <data name="Button.Cross" xml:space="preserve">
+    <value>×</value>
+  </data>
+  <data name="Button.Down" xml:space="preserve">
+    <value>아래</value>
+  </data>
+  <data name="Button.Left" xml:space="preserve">
+    <value>왼쪽</value>
+  </data>
+  <data name="Button.Right" xml:space="preserve">
+    <value>오른쪽</value>
+  </data>
+  <data name="Button.Square" xml:space="preserve">
+    <value>□</value>
+  </data>
+  <data name="Button.TouchPad" xml:space="preserve">
+    <value>터치패드</value>
+  </data>
+  <data name="Button.Triangle" xml:space="preserve">
+    <value>△</value>
+  </data>
+  <data name="Button.Up" xml:space="preserve">
+    <value>위</value>
+  </data>
+  <data name="Choice.Auto" xml:space="preserve">
+    <value>자동</value>
+  </data>
+  <data name="Choice.AutoScaling" xml:space="preserve">
+    <value>화면 채우기</value>
+  </data>
+  <data name="Choice.BlueBokehDust" xml:space="preserve">
+    <value>푸른 빛망울</value>
+  </data>
+  <data name="Choice.BlueBubbles" xml:space="preserve">
+    <value>푸른 거품</value>
+  </data>
+  <data name="Choice.Boots" xml:space="preserve">
+    <value>시작 화면만 표시됨</value>
+  </data>
+  <data name="Choice.Custom" xml:space="preserve">
+    <value>사용자 지정 배경</value>
+  </data>
+  <data name="Choice.GoldenDust" xml:space="preserve">
+    <value>금빛 가루</value>
+  </data>
+  <data name="Choice.Ingame" xml:space="preserve">
+    <value>시작되지만 끝까지 플레이할 수 없음</value>
+  </data>
+  <data name="Choice.Menus" xml:space="preserve">
+    <value>메뉴까지만 실행됨</value>
+  </data>
+  <data name="Choice.None" xml:space="preserve">
+    <value>없음(검은색)</value>
+  </data>
+  <data name="Choice.Nothing" xml:space="preserve">
+    <value>시작되지 않음</value>
+  </data>
+  <data name="Choice.Off" xml:space="preserve">
+    <value>끔</value>
+  </data>
+  <data name="Choice.OrangeRedGradientWaves" xml:space="preserve">
+    <value>주황·빨강 물결</value>
+  </data>
+  <data name="Choice.PS2Dots" xml:space="preserve">
+    <value>PS2 도트</value>
+  </data>
+  <data name="Choice.Playable" xml:space="preserve">
+    <value>플레이 가능</value>
+  </data>
+  <data name="Choice.Reached" xml:space="preserve">
+    <value>게임 화면까지 실행됨</value>
+  </data>
+  <data name="Copy.Entries" xml:space="preserve">
+    <value>항목 {0}개</value>
+  </data>
+  <data name="Copy.Exists" xml:space="preserve">
+    <value>{0} 항목이 이미 있습니다</value>
+  </data>
+  <data name="Copy.FromTo" xml:space="preserve">
+    <value>원본: {0}
+대상: {1}</value>
+  </data>
+  <data name="Copy.IntoItself" xml:space="preserve">
+    <value>“{0}” 폴더는 자기 자신 안으로 복사할 수 없습니다.</value>
+  </data>
+  <data name="Copy.KeepBoth" xml:space="preserve">
+    <value>둘 다 유지</value>
+  </data>
+  <data name="Copy.Replace" xml:space="preserve">
+    <value>덮어쓰기</value>
+  </data>
+  <data name="Copy.Title" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="Customize.Finish" xml:space="preserve">
+    <value>초기 설정 마치기</value>
+  </data>
+  <data name="Customize.Title" xml:space="preserve">
+    <value>OrbisPro 맞춤 설정</value>
+  </data>
+  <data name="Disc.Copy" xml:space="preserve">
+    <value>디스크 복사</value>
+  </data>
+  <data name="Disc.CopyText" xml:space="preserve">
+    <value>{0} 에뮬레이터는 드라이브에 있는 이 디스크를 읽을 수 없습니다. OrbisPro가 먼저 디스크를 PC에 복사하고 게임을 라이브러리에 추가합니다. 복사가 끝나면 디스크가 더 이상 필요하지 않습니다.
+
+폴더: {1}</value>
+  </data>
+  <data name="Disc.CopyTitle" xml:space="preserve">
+    <value>디스크 복사</value>
+  </data>
+  <data name="Disc.Eject" xml:space="preserve">
+    <value>디스크 꺼내기</value>
+  </data>
+  <data name="Disc.EjectFailed" xml:space="preserve">
+    <value>{0} 드라이브의 디스크가 사용 중이므로 꺼낼 수 없습니다.</value>
+  </data>
+  <data name="Disc.Inserted" xml:space="preserve">
+    <value>{0} 드라이브의 디스크</value>
+  </data>
+  <data name="Disc.NotReadable" xml:space="preserve">
+    <value>{0} 드라이브의 디스크를 읽을 수 없습니다.</value>
+  </data>
+  <data name="Disc.NotSupported" xml:space="preserve">
+    <value>PC 드라이브에서 {0} 정품 디스크를 읽을 수 있는 에뮬레이터가 없습니다.
+
+대신 디스크 이미지를 사용하세요.</value>
+  </data>
+  <data name="Disc.Unknown" xml:space="preserve">
+    <value>지원되는 게임을 찾을 수 없음</value>
+  </data>
+  <data name="Downloads.Empty" xml:space="preserve">
+    <value>다운로드 항목이 없습니다.</value>
+  </data>
+  <data name="Downloads.Remove" xml:space="preserve">
+    <value>취소 및 제거</value>
+  </data>
+  <data name="Downloads.Title" xml:space="preserve">
+    <value>다운로드</value>
+  </data>
+  <data name="Drive.Ready" xml:space="preserve">
+    <value>사용 가능</value>
+  </data>
+  <data name="Drive.Removed" xml:space="preserve">
+    <value>분리됨</value>
+  </data>
+  <data name="Drive.Usb" xml:space="preserve">
+    <value>{0} 드라이브</value>
+  </data>
+  <data name="Drives.Space" xml:space="preserve">
+    <value>{1} 중 {0} 사용 가능</value>
+  </data>
+  <data name="Drives.Text" xml:space="preserve">
+    <value>OrbisPro가 게임을 검색할 드라이브를 선택하세요.</value>
+  </data>
+  <data name="Drives.Title" xml:space="preserve">
+    <value>드라이브</value>
+  </data>
+  <data name="Emulators.GitHubLimit" xml:space="preserve">
+    <value>GitHub는 시간당 요청을 60개까지만 처리합니다. 나중에 다시 시도하세요.</value>
+  </data>
+  <data name="Emulators.InUse" xml:space="preserve">
+    <value>{0} 에뮬레이터가 아직 실행 중입니다. 종료한 후 다시 시도하세요.</value>
+  </data>
+  <data name="Emulators.InstallNewest" xml:space="preserve">
+    <value>최신 버전 설치</value>
+  </data>
+  <data name="Emulators.InstallText" xml:space="preserve">
+    <value>OrbisPro가 공식 배포처에서 최신 버전을 다운로드하여 설치합니다. 에뮬레이터 웹사이트: {0}</value>
+  </data>
+  <data name="Emulators.Installing" xml:space="preserve">
+    <value>에뮬레이터 설치</value>
+  </data>
+  <data name="Emulators.KeepText" xml:space="preserve">
+    <value>설정, 저장 데이터, BIOS 파일은 그대로 유지됩니다.</value>
+  </data>
+  <data name="Emulators.Missing" xml:space="preserve">
+    <value>{0} 에뮬레이터가 설치되어 있지 않습니다.</value>
+  </data>
+  <data name="Emulators.NoBios" xml:space="preserve">
+    <value>BIOS 없음</value>
+  </data>
+  <data name="Emulators.NoDownload" xml:space="preserve">
+    <value>최신 버전을 찾을 수 없습니다. 웹사이트에서 에뮬레이터를 다운로드하세요: {0}</value>
+  </data>
+  <data name="Emulators.NoFirmware" xml:space="preserve">
+    <value>시스템 소프트웨어 없음</value>
+  </data>
+  <data name="Emulators.NoFonts" xml:space="preserve">
+    <value>글꼴 패키지 없음</value>
+  </data>
+  <data name="Emulators.NoUpdates" xml:space="preserve">
+    <value>모든 에뮬레이터가 최신 상태입니다.</value>
+  </data>
+  <data name="Emulators.NoVisualCpp" xml:space="preserve">
+    <value>Visual C++ 없음</value>
+  </data>
+  <data name="Emulators.NoteMednafen" xml:space="preserve">
+    <value>Mednafen이 버전 0.9에서 버전 1로 바뀝니다. Mednafen 설정은 초기화됩니다. PC Engine 디스크는 시작하기 전에 OrbisPro가 PC로 복사합니다.</value>
+  </data>
+  <data name="Emulators.NotePcsx2" xml:space="preserve">
+    <value>PCSX2가 버전 1.6에서 버전 2로 바뀝니다. 메모리 카드는 유지되지만 PCSX2 설정은 초기화되며, 버전 1.6의 상태 저장 파일은 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="Emulators.NoteXenia" xml:space="preserve">
+    <value>최신 버전은 Xenia Canary입니다. 설정과 저장 데이터를 따로 사용합니다. 이전 버전의 데이터는 원래 폴더에 남습니다.</value>
+  </data>
+  <data name="Emulators.Ready" xml:space="preserve">
+    <value>사용 가능</value>
+  </data>
+  <data name="Emulators.ReadyText" xml:space="preserve">
+    <value>{0} 에뮬레이터를 사용할 수 있습니다.
+
+지원되는 파일: {1}</value>
+  </data>
+  <data name="Emulators.ReadyVersion" xml:space="preserve">
+    <value>사용 가능, 버전 {0}</value>
+  </data>
+  <data name="Emulators.Search" xml:space="preserve">
+    <value>업데이트 확인</value>
+  </data>
+  <data name="Emulators.SearchFailed" xml:space="preserve">
+    <value>다음 에뮬레이터의 최신 버전을 찾을 수 없습니다.
+
+{0}</value>
+  </data>
+  <data name="Emulators.Searching" xml:space="preserve">
+    <value>최신 버전 확인 중</value>
+  </data>
+  <data name="Emulators.Setup" xml:space="preserve">
+    <value>초기 설정</value>
+  </data>
+  <data name="Emulators.Unpacking" xml:space="preserve">
+    <value>압축 푸는 중: {0}</value>
+  </data>
+  <data name="Emulators.Update" xml:space="preserve">
+    <value>업데이트</value>
+  </data>
+  <data name="Emulators.UpdateAll" xml:space="preserve">
+    <value>모든 업데이트 설치({0}개)</value>
+  </data>
+  <data name="Emulators.UpdateAvailable" xml:space="preserve">
+    <value>업데이트 있음: {0}</value>
+  </data>
+  <data name="Emulators.UpdateTo" xml:space="preserve">
+    <value>{0} 버전으로 업데이트</value>
+  </data>
+  <data name="Emulators.UpdatesFound" xml:space="preserve">
+    <value>찾은 업데이트: {0}개</value>
+  </data>
+  <data name="Emulators.WrongFile" xml:space="preserve">
+    <value>다운로드한 {0} 파일에 에뮬레이터가 들어 있지 않습니다.</value>
+  </data>
+  <data name="Error.Fatal" xml:space="preserve">
+    <value>오류가 발생하여 OrbisPro를 종료해야 합니다.
+
+{0}
+
+세부 정보: {1}</value>
+  </data>
+  <data name="Error.Text" xml:space="preserve">
+    <value>{0}
+
+OrbisPro는 계속 실행됩니다. 세부 정보는 다음 파일에 있습니다.
+{1}</value>
+  </data>
+  <data name="Error.Title" xml:space="preserve">
+    <value>문제가 발생했습니다</value>
+  </data>
+  <data name="Explorer.AddApp" xml:space="preserve">
+    <value>앱으로 추가</value>
+  </data>
+  <data name="Explorer.AddFolder" xml:space="preserve">
+    <value>이 폴더의 모든 게임 추가</value>
+  </data>
+  <data name="Explorer.AddGame" xml:space="preserve">
+    <value>라이브러리에 추가</value>
+  </data>
+  <data name="Explorer.Added" xml:space="preserve">
+    <value>라이브러리에 추가됨</value>
+  </data>
+  <data name="Explorer.AlreadyAdded" xml:space="preserve">
+    <value>이미 라이브러리에 있음</value>
+  </data>
+  <data name="Explorer.ClearClipboard" xml:space="preserve">
+    <value>복사 목록 지우기</value>
+  </data>
+  <data name="Explorer.Copy" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="Explorer.DeleteText" xml:space="preserve">
+    <value>이 항목을 휴지통으로 이동하시겠습니까?
+
+{0}</value>
+  </data>
+  <data name="Explorer.Empty" xml:space="preserve">
+    <value>이 폴더는 비어 있습니다.</value>
+  </data>
+  <data name="Explorer.Move" xml:space="preserve">
+    <value>이동</value>
+  </data>
+  <data name="Explorer.NewFolder" xml:space="preserve">
+    <value>새 폴더</value>
+  </data>
+  <data name="Explorer.NoAccess" xml:space="preserve">
+    <value>Windows에서 이 폴더에 대한 액세스를 허용하지 않습니다.</value>
+  </data>
+  <data name="Explorer.NoEmulator" xml:space="preserve">
+    <value>이 파일을 열 수 있는 에뮬레이터가 설치되어 있지 않습니다.</value>
+  </data>
+  <data name="Explorer.NotReady" xml:space="preserve">
+    <value>드라이브가 준비되지 않았습니다.</value>
+  </data>
+  <data name="Explorer.OpenFolder" xml:space="preserve">
+    <value>폴더 열기</value>
+  </data>
+  <data name="Explorer.OpenInWindows" xml:space="preserve">
+    <value>Windows에서 열기</value>
+  </data>
+  <data name="Explorer.Paste" xml:space="preserve">
+    <value>붙여넣기</value>
+  </data>
+  <data name="Explorer.PickThis" xml:space="preserve">
+    <value>이 폴더 사용</value>
+  </data>
+  <data name="Explorer.Play" xml:space="preserve">
+    <value>재생</value>
+  </data>
+  <data name="Explorer.ReadyToCopy" xml:space="preserve">
+    <value>대상 폴더를 열고 붙여넣으세요. 선택한 항목: {0}개</value>
+  </data>
+  <data name="Explorer.ReadyToMove" xml:space="preserve">
+    <value>대상 폴더를 열고 붙여넣으면 이동합니다. 선택한 항목: {0}개</value>
+  </data>
+  <data name="Explorer.ShowPicture" xml:space="preserve">
+    <value>사진 보기</value>
+  </data>
+  <data name="Explorer.StartWith" xml:space="preserve">
+    <value>에뮬레이터를 선택하여 시작</value>
+  </data>
+  <data name="Explorer.UnknownType" xml:space="preserve">
+    <value>OrbisPro에서 이 형식의 파일을 열 수 없습니다. 옵션 메뉴를 사용하면 Windows에서 파일을 열 수 있습니다.</value>
+  </data>
+  <data name="Firmware.Download" xml:space="preserve">
+    <value>시스템 소프트웨어 다운로드</value>
+  </data>
+  <data name="Firmware.DownloadFirst" xml:space="preserve">
+    <value>먼저 파일을 다운로드하세요.</value>
+  </data>
+  <data name="Firmware.DownloadFonts" xml:space="preserve">
+    <value>글꼴 패키지 다운로드</value>
+  </data>
+  <data name="Firmware.DownloadText" xml:space="preserve">
+    <value>공식 PlayStation 서버에서 최신 버전을 다운로드합니다.</value>
+  </data>
+  <data name="Firmware.Downloaded" xml:space="preserve">
+    <value>다운로드됨</value>
+  </data>
+  <data name="Firmware.Failed" xml:space="preserve">
+    <value>파일을 설치하지 못했습니다. 다시 다운로드하세요.</value>
+  </data>
+  <data name="Firmware.Fonts" xml:space="preserve">
+    <value>PS Vita 글꼴 패키지</value>
+  </data>
+  <data name="Firmware.Games" xml:space="preserve">
+    <value>게임 선택</value>
+  </data>
+  <data name="Firmware.GamesText" xml:space="preserve">
+    <value>다음 폴더에 게임을 복사하고 라이브러리에 추가하세요: {0}</value>
+  </data>
+  <data name="Firmware.Install" xml:space="preserve">
+    <value>시스템 소프트웨어 설치</value>
+  </data>
+  <data name="Firmware.InstallFonts" xml:space="preserve">
+    <value>글꼴 패키지 설치</value>
+  </data>
+  <data name="Firmware.InstallInfo" xml:space="preserve">
+    <value>다운로드한 파일을 {0}에서 설치합니다.</value>
+  </data>
+  <data name="Firmware.InstallNow" xml:space="preserve">
+    <value>설치</value>
+  </data>
+  <data name="Firmware.InstallText" xml:space="preserve">
+    <value>{0} 창이 열리고 파일이 설치됩니다. 확인 창이 나타나면 마우스나 키보드로 확인하세요. 설치가 끝나면 {0} 창을 닫으세요.</value>
+  </data>
+  <data name="Firmware.Installed" xml:space="preserve">
+    <value>설치됨</value>
+  </data>
+  <data name="Firmware.ListFailed" xml:space="preserve">
+    <value>PlayStation 서버가 응답하지 않습니다.
+
+{0}</value>
+  </data>
+  <data name="Firmware.NotDownloaded" xml:space="preserve">
+    <value>다운로드되지 않음</value>
+  </data>
+  <data name="Firmware.NotInstalled" xml:space="preserve">
+    <value>설치되지 않음</value>
+  </data>
+  <data name="Firmware.OpensInfo" xml:space="preserve">
+    <value>{0} 창이 열리고 파일이 설치됩니다.</value>
+  </data>
+  <data name="Firmware.Requirements" xml:space="preserve">
+    <value>필요 사양</value>
+  </data>
+  <data name="Firmware.RequirementsPs3" xml:space="preserve">
+    <value>프로세서: 6코어 12스레드 이상, AVX2 지원
+그래픽 카드: Vulkan 1.2 지원(예: NVIDIA GTX 900 시리즈, AMD Radeon RX 400 시리즈 이상)
+메모리: 듀얼 채널 8 GB(16 GB 권장)
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.RequirementsText" xml:space="preserve">
+    <value>PC에 필요한 사양을 표시합니다.</value>
+  </data>
+  <data name="Firmware.RequirementsVita" xml:space="preserve">
+    <value>프로세서: 4코어 이상, AVX 지원
+그래픽 카드: Vulkan 1.0 또는 셰이더 인터록을 지원하는 OpenGL 4.4
+메모리: 8 GB
+Microsoft Visual C++ 2015-2022 Redistributable (x64)</value>
+  </data>
+  <data name="Firmware.Title" xml:space="preserve">
+    <value>{0} 초기 설정</value>
+  </data>
+  <data name="Folder.Add" xml:space="preserve">
+    <value>폴더에 추가</value>
+  </data>
+  <data name="Folder.Added" xml:space="preserve">
+    <value>{0} 폴더에 추가됨</value>
+  </data>
+  <data name="Folder.Content" xml:space="preserve">
+    <value>내용</value>
+  </data>
+  <data name="Folder.Count" xml:space="preserve">
+    <value>항목 수</value>
+  </data>
+  <data name="Folder.Delete" xml:space="preserve">
+    <value>폴더 삭제</value>
+  </data>
+  <data name="Folder.DeleteText" xml:space="preserve">
+    <value>“{0}” 폴더를 삭제하시겠습니까? 폴더에 있는 게임과 앱은 홈 화면으로 돌아갑니다.</value>
+  </data>
+  <data name="Folder.Edit" xml:space="preserve">
+    <value>폴더 편집</value>
+  </data>
+  <data name="Folder.Empty" xml:space="preserve">
+    <value>게임이나 앱을 하나 이상 선택하세요.</value>
+  </data>
+  <data name="Folder.EnterName" xml:space="preserve">
+    <value>이름 입력</value>
+  </data>
+  <data name="Folder.Exists" xml:space="preserve">
+    <value>이름이 “{0}”인 폴더가 이미 있습니다.</value>
+  </data>
+  <data name="Folder.Name" xml:space="preserve">
+    <value>이름</value>
+  </data>
+  <data name="Folder.New" xml:space="preserve">
+    <value>새 폴더</value>
+  </data>
+  <data name="Folder.Select" xml:space="preserve">
+    <value>선택</value>
+  </data>
+  <data name="Folder.SelectTitle" xml:space="preserve">
+    <value>게임 및 앱 선택</value>
+  </data>
+  <data name="Folder.Selected" xml:space="preserve">
+    <value>{0}개 선택됨</value>
+  </data>
+  <data name="Format.List" xml:space="preserve">
+    <value>{0}, {1}</value>
+  </data>
+  <data name="Format.Pair" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Gallery.NoPictures" xml:space="preserve">
+    <value>사진 폴더에 사진이 없습니다.</value>
+  </data>
+  <data name="Gallery.NoVideos" xml:space="preserve">
+    <value>동영상 폴더에 동영상이 없습니다.</value>
+  </data>
+  <data name="Gallery.Pictures" xml:space="preserve">
+    <value>사진</value>
+  </data>
+  <data name="Gallery.Videos" xml:space="preserve">
+    <value>동영상</value>
+  </data>
+  <data name="Gamepad.Connected" xml:space="preserve">
+    <value>컨트롤러 {0} 연결됨</value>
+  </data>
+  <data name="Gamepad.Disconnected" xml:space="preserve">
+    <value>컨트롤러 {0} 연결 끊김</value>
+  </data>
+  <data name="Gamepad.DriverMissing" xml:space="preserve">
+    <value>Windows에서 사용하려면 DsHidMini 드라이버가 필요합니다.</value>
+  </data>
+  <data name="Hint.Back" xml:space="preserve">
+    <value>뒤로</value>
+  </data>
+  <data name="Hint.Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="Hint.Check" xml:space="preserve">
+    <value>선택</value>
+  </data>
+  <data name="Hint.CheckAll" xml:space="preserve">
+    <value>모두 선택</value>
+  </data>
+  <data name="Hint.Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="Hint.Confirm" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="Hint.Continue" xml:space="preserve">
+    <value>계속</value>
+  </data>
+  <data name="Hint.Delete" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="Hint.DeleteCharacter" xml:space="preserve">
+    <value>지우기</value>
+  </data>
+  <data name="Hint.Done" xml:space="preserve">
+    <value>완료</value>
+  </data>
+  <data name="Hint.Information" xml:space="preserve">
+    <value>정보</value>
+  </data>
+  <data name="Hint.Ok" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="Hint.Open" xml:space="preserve">
+    <value>열기</value>
+  </data>
+  <data name="Hint.Options" xml:space="preserve">
+    <value>옵션</value>
+  </data>
+  <data name="Hint.Remove" xml:space="preserve">
+    <value>제거</value>
+  </data>
+  <data name="Hint.Select" xml:space="preserve">
+    <value>선택</value>
+  </data>
+  <data name="Hint.Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Hint.ShowPassword" xml:space="preserve">
+    <value>비밀번호 표시</value>
+  </data>
+  <data name="Hint.Skip" xml:space="preserve">
+    <value>건너뛰기</value>
+  </data>
+  <data name="Hint.Space" xml:space="preserve">
+    <value>스페이스</value>
+  </data>
+  <data name="Hint.Start" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="Home.Continue" xml:space="preserve">
+    <value>계속</value>
+  </data>
+  <data name="Home.Empty" xml:space="preserve">
+    <value>홈 화면이 비어 있습니다. OrbisPro 앱을 복원하려면 위쪽 방향키를 누르고 설정을 여세요.</value>
+  </data>
+  <data name="Home.Functions" xml:space="preserve">
+    <value>기능</value>
+  </data>
+  <data name="Home.OpenApps" xml:space="preserve">
+    <value>열린 앱</value>
+  </data>
+  <data name="Home.OpenFolder" xml:space="preserve">
+    <value>폴더 열기</value>
+  </data>
+  <data name="Home.Power" xml:space="preserve">
+    <value>전원</value>
+  </data>
+  <data name="Info.Application" xml:space="preserve">
+    <value>앱</value>
+  </data>
+  <data name="Info.Compatibility" xml:space="preserve">
+    <value>호환성</value>
+  </data>
+  <data name="Info.Counting" xml:space="preserve">
+    <value>계산 중</value>
+  </data>
+  <data name="Info.Emulator" xml:space="preserve">
+    <value>에뮬레이터</value>
+  </data>
+  <data name="Info.Folder" xml:space="preserve">
+    <value>폴더</value>
+  </data>
+  <data name="Info.FolderSize" xml:space="preserve">
+    <value>{0}, 파일 {1}개</value>
+  </data>
+  <data name="Info.Game" xml:space="preserve">
+    <value>게임</value>
+  </data>
+  <data name="Info.Location" xml:space="preserve">
+    <value>위치</value>
+  </data>
+  <data name="Info.Missing" xml:space="preserve">
+    <value>파일이 더 이상 존재하지 않음</value>
+  </data>
+  <data name="Info.Modified" xml:space="preserve">
+    <value>수정한 날짜</value>
+  </data>
+  <data name="Info.Platform" xml:space="preserve">
+    <value>플랫폼</value>
+  </data>
+  <data name="Info.Publisher" xml:space="preserve">
+    <value>퍼블리셔</value>
+  </data>
+  <data name="Info.Size" xml:space="preserve">
+    <value>크기</value>
+  </data>
+  <data name="Info.Status" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="Info.TitleId" xml:space="preserve">
+    <value>타이틀 ID</value>
+  </data>
+  <data name="Info.Type" xml:space="preserve">
+    <value>유형</value>
+  </data>
+  <data name="Info.Version" xml:space="preserve">
+    <value>버전</value>
+  </data>
+  <data name="Item.AddToFolder" xml:space="preserve">
+    <value>폴더에 추가</value>
+  </data>
+  <data name="Item.Close" xml:space="preserve">
+    <value>앱 종료</value>
+  </data>
+  <data name="Item.DeleteFilesText" xml:space="preserve">
+    <value>{0}의 파일을 휴지통으로 이동하시겠습니까?
+
+{1}</value>
+  </data>
+  <data name="Item.Emulator" xml:space="preserve">
+    <value>에뮬레이터 선택</value>
+  </data>
+  <data name="Item.EmulatorAuto" xml:space="preserve">
+    <value>자동({0})</value>
+  </data>
+  <data name="Item.NoUninstaller" xml:space="preserve">
+    <value>Windows에 {0} 제거 프로그램이 없습니다. 파일을 삭제하려면 파일 브라우저를 사용하세요.
+
+{1}</value>
+  </data>
+  <data name="Item.Remove" xml:space="preserve">
+    <value>라이브러리에서 제거</value>
+  </data>
+  <data name="Item.RemoveFromFolder" xml:space="preserve">
+    <value>폴더에서 제거</value>
+  </data>
+  <data name="Item.RemoveText" xml:space="preserve">
+    <value>라이브러리에서 {0} 항목을 제거하시겠습니까? 파일은 PC에 그대로 남습니다.</value>
+  </data>
+  <data name="Item.StillRunning" xml:space="preserve">
+    <value>현재 {0} 실행 중입니다. 먼저 종료하세요.</value>
+  </data>
+  <data name="Item.Uninstall" xml:space="preserve">
+    <value>설치 제거</value>
+  </data>
+  <data name="Item.UninstallText" xml:space="preserve">
+    <value>{0} 제거 프로그램을 시작하시겠습니까?</value>
+  </data>
+  <data name="Library.AddFolder" xml:space="preserve">
+    <value>백업 폴더 추가</value>
+  </data>
+  <data name="Library.AllPlatforms" xml:space="preserve">
+    <value>모든 플랫폼</value>
+  </data>
+  <data name="Library.Backups" xml:space="preserve">
+    <value>백업</value>
+  </data>
+  <data name="Library.Count" xml:space="preserve">
+    <value>항목: {0}개</value>
+  </data>
+  <data name="Library.Empty" xml:space="preserve">
+    <value>라이브러리가 비어 있습니다. 옵션을 열어 이 PC에서 게임을 검색하세요.</value>
+  </data>
+  <data name="Library.Filter" xml:space="preserve">
+    <value>플랫폼별 필터</value>
+  </data>
+  <data name="Library.FindApps" xml:space="preserve">
+    <value>앱 검색</value>
+  </data>
+  <data name="Library.FindGames" xml:space="preserve">
+    <value>게임 검색</value>
+  </data>
+  <data name="Library.Installed" xml:space="preserve">
+    <value>라이브러리</value>
+  </data>
+  <data name="Library.ItemOptions" xml:space="preserve">
+    <value>이 항목의 옵션</value>
+  </data>
+  <data name="Library.NoBackups" xml:space="preserve">
+    <value>게임을 찾을 수 없습니다. 다음 폴더에 게임을 복사하거나 옵션에서 다른 폴더를 추가하세요.
+{0}</value>
+  </data>
+  <data name="Library.RemoveFolder" xml:space="preserve">
+    <value>백업 폴더 제거</value>
+  </data>
+  <data name="Library.SearchAgain" xml:space="preserve">
+    <value>다시 검색</value>
+  </data>
+  <data name="Network.Address" xml:space="preserve">
+    <value>IP 주소</value>
+  </data>
+  <data name="Network.AddressV6" xml:space="preserve">
+    <value>IPv6 주소</value>
+  </data>
+  <data name="Network.Dns" xml:space="preserve">
+    <value>DNS 서버</value>
+  </data>
+  <data name="Network.Failed" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="Network.Gateway" xml:space="preserve">
+    <value>공유기</value>
+  </data>
+  <data name="Network.Internet" xml:space="preserve">
+    <value>인터넷 연결</value>
+  </data>
+  <data name="Network.Mac" xml:space="preserve">
+    <value>MAC 주소</value>
+  </data>
+  <data name="Network.NoAdapter" xml:space="preserve">
+    <value>연결된 네트워크 어댑터가 없습니다.</value>
+  </data>
+  <data name="Network.ResponseTime" xml:space="preserve">
+    <value>응답 시간</value>
+  </data>
+  <data name="Network.Speed" xml:space="preserve">
+    <value>다운로드 속도</value>
+  </data>
+  <data name="Network.Testing" xml:space="preserve">
+    <value>테스트 중</value>
+  </data>
+  <data name="Network.Wifi" xml:space="preserve">
+    <value>Wi-Fi</value>
+  </data>
+  <data name="Network.Works" xml:space="preserve">
+    <value>성공</value>
+  </data>
+  <data name="Notifications.Clear" xml:space="preserve">
+    <value>목록 지우기</value>
+  </data>
+  <data name="Notifications.Empty" xml:space="preserve">
+    <value>알림이 없습니다.</value>
+  </data>
+  <data name="Notifications.Title" xml:space="preserve">
+    <value>알림</value>
+  </data>
+  <data name="Pkg.AddOn" xml:space="preserve">
+    <value>추가 콘텐츠</value>
+  </data>
+  <data name="Pkg.Compatibility" xml:space="preserve">
+    <value>호환성: {0}</value>
+  </data>
+  <data name="Pkg.Damaged" xml:space="preserve">
+    <value>패키지가 손상되었습니다.</value>
+  </data>
+  <data name="Pkg.Details" xml:space="preserve">
+    <value>{0}, {1}, 버전 {2}, {3}</value>
+  </data>
+  <data name="Pkg.Game" xml:space="preserve">
+    <value>게임</value>
+  </data>
+  <data name="Pkg.GameMissing" xml:space="preserve">
+    <value>먼저 게임 본편({0})을 설치하세요. 이 패키지에는 추가 데이터만 들어 있습니다.</value>
+  </data>
+  <data name="Pkg.InUse" xml:space="preserve">
+    <value>{0}의 파일이 사용 중입니다. 게임과 {1} 에뮬레이터를 종료한 후 다시 시도하세요.</value>
+  </data>
+  <data name="Pkg.Install" xml:space="preserve">
+    <value>설치</value>
+  </data>
+  <data name="Pkg.Locked" xml:space="preserve">
+    <value>이 패키지는 {0} 콘솔용으로 암호화되어 있어 PC에 설치할 수 없습니다.</value>
+  </data>
+  <data name="Pkg.NotSupported" xml:space="preserve">
+    <value>PS4 또는 PS5 게임 패키지가 아닙니다. 다른 콘솔의 패키지는 해당 에뮬레이터에서 설치합니다.</value>
+  </data>
+  <data name="Pkg.Part" xml:space="preserve">
+    <value>이 파일은 분할된 패키지의 일부입니다. 먼저 모든 부분을 하나의 파일로 합치세요.</value>
+  </data>
+  <data name="Pkg.Replace" xml:space="preserve">
+    <value>{0} 패키지가 이미 설치되어 있습니다. 덮어쓰시겠습니까?</value>
+  </data>
+  <data name="Pkg.Searching" xml:space="preserve">
+    <value>확인 중</value>
+  </data>
+  <data name="Pkg.Title" xml:space="preserve">
+    <value>PKG 설치</value>
+  </data>
+  <data name="Pkg.Unknown" xml:space="preserve">
+    <value>알 수 없음</value>
+  </data>
+  <data name="Pkg.Update" xml:space="preserve">
+    <value>업데이트</value>
+  </data>
+  <data name="Player.Aspect" xml:space="preserve">
+    <value>화면 비율</value>
+  </data>
+  <data name="Player.AudioTrack" xml:space="preserve">
+    <value>오디오 트랙</value>
+  </data>
+  <data name="Player.Back" xml:space="preserve">
+    <value>-10초</value>
+  </data>
+  <data name="Player.Failed" xml:space="preserve">
+    <value>{0} 파일을 재생할 수 없습니다.</value>
+  </data>
+  <data name="Player.Forward" xml:space="preserve">
+    <value>+10초</value>
+  </data>
+  <data name="Player.NoSubtitles" xml:space="preserve">
+    <value>이 동영상에는 자막이 없습니다.</value>
+  </data>
+  <data name="Player.NotInstalled" xml:space="preserve">
+    <value>미디어 플레이어의 일부 파일이 없습니다. OrbisPro를 다시 설치하세요.</value>
+  </data>
+  <data name="Player.Pause" xml:space="preserve">
+    <value>일시 정지</value>
+  </data>
+  <data name="Player.Play" xml:space="preserve">
+    <value>재생</value>
+  </data>
+  <data name="Player.Speed" xml:space="preserve">
+    <value>재생 속도</value>
+  </data>
+  <data name="Player.Subtitles" xml:space="preserve">
+    <value>자막</value>
+  </data>
+  <data name="Player.Title" xml:space="preserve">
+    <value>미디어 플레이어</value>
+  </data>
+  <data name="Player.Volume" xml:space="preserve">
+    <value>볼륨</value>
+  </data>
+  <data name="Player.VolumeValue" xml:space="preserve">
+    <value>볼륨 {0}</value>
+  </data>
+  <data name="Power.EndText" xml:space="preserve">
+    <value>OrbisPro와 다른 모든 프로그램이 종료됩니다.</value>
+  </data>
+  <data name="Power.Exit" xml:space="preserve">
+    <value>OrbisPro 종료</value>
+  </data>
+  <data name="Power.Restart" xml:space="preserve">
+    <value>PC 다시 시작</value>
+  </data>
+  <data name="Power.ShutDown" xml:space="preserve">
+    <value>PC 종료</value>
+  </data>
+  <data name="Power.Sleep" xml:space="preserve">
+    <value>절전 모드</value>
+  </data>
+  <data name="Power.SleepText" xml:space="preserve">
+    <value>PC를 절전 모드로 전환하시겠습니까?</value>
+  </data>
+  <data name="Scan.AppsFound" xml:space="preserve">
+    <value>찾은 앱: {0}개. 추가할 앱을 선택하세요.</value>
+  </data>
+  <data name="Scan.AppsRunning" xml:space="preserve">
+    <value>설치된 앱 검색 중</value>
+  </data>
+  <data name="Scan.AppsTitle" xml:space="preserve">
+    <value>앱</value>
+  </data>
+  <data name="Scan.Folder" xml:space="preserve">
+    <value>검색 중: {0}</value>
+  </data>
+  <data name="Scan.GamesFound" xml:space="preserve">
+    <value>찾은 게임: {0}개. 선택한 게임이 라이브러리에 추가됩니다.</value>
+  </data>
+  <data name="Scan.GamesRunning" xml:space="preserve">
+    <value>설치된 게임 검색 중</value>
+  </data>
+  <data name="Scan.GamesTitle" xml:space="preserve">
+    <value>게임</value>
+  </data>
+  <data name="Scan.NoApps" xml:space="preserve">
+    <value>새로 찾은 앱이 없습니다.</value>
+  </data>
+  <data name="Scan.NoGames" xml:space="preserve">
+    <value>새로 찾은 게임이 없습니다.</value>
+  </data>
+  <data name="Settings.AppsRestored" xml:space="preserve">
+    <value>복원한 앱: {0}개</value>
+  </data>
+  <data name="Settings.Audio" xml:space="preserve">
+    <value>오디오</value>
+  </data>
+  <data name="Settings.AudioLanguage" xml:space="preserve">
+    <value>오디오 트랙 언어</value>
+  </data>
+  <data name="Settings.Background" xml:space="preserve">
+    <value>배경</value>
+  </data>
+  <data name="Settings.BackgroundAnimation" xml:space="preserve">
+    <value>움직이는 배경</value>
+  </data>
+  <data name="Settings.BackgroundMusic" xml:space="preserve">
+    <value>배경 음악</value>
+  </data>
+  <data name="Settings.BackgroundPage" xml:space="preserve">
+    <value>배경</value>
+  </data>
+  <data name="Settings.Bluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="Settings.ButtonLayout" xml:space="preserve">
+    <value>버튼 아이콘</value>
+  </data>
+  <data name="Settings.ButtonLayoutText" xml:space="preserve">
+    <value>자동을 선택하면 사용 중인 컨트롤러의 버튼이 표시됩니다.</value>
+  </data>
+  <data name="Settings.Change" xml:space="preserve">
+    <value>변경</value>
+  </data>
+  <data name="Settings.CustomBackground" xml:space="preserve">
+    <value>사용자 지정 배경</value>
+  </data>
+  <data name="Settings.CustomBackgroundText" xml:space="preserve">
+    <value>동영상 또는 사진을 선택하세요.</value>
+  </data>
+  <data name="Settings.Display" xml:space="preserve">
+    <value>디스플레이</value>
+  </data>
+  <data name="Settings.DownloadFolder" xml:space="preserve">
+    <value>다운로드 폴더</value>
+  </data>
+  <data name="Settings.DownloadFolderText" xml:space="preserve">
+    <value>시스템 소프트웨어 파일과 웹 브라우저로 받은 파일이 저장되는 폴더입니다.</value>
+  </data>
+  <data name="Settings.EmulatorRunning" xml:space="preserve">
+    <value>{0} 에뮬레이터가 실행 중입니다. 설정을 변경하려면 먼저 종료하세요.</value>
+  </data>
+  <data name="Settings.EmulatorTitle" xml:space="preserve">
+    <value>{0} 에뮬레이터({1})</value>
+  </data>
+  <data name="Settings.Emulators" xml:space="preserve">
+    <value>에뮬레이터</value>
+  </data>
+  <data name="Settings.FileDamaged" xml:space="preserve">
+    <value>{0} 설정 파일이 손상되었습니다. 새 설정으로 시작할까요? 이전 파일은 {1} 이름으로 남습니다.</value>
+  </data>
+  <data name="Settings.GameBackgrounds" xml:space="preserve">
+    <value>게임 배경</value>
+  </data>
+  <data name="Settings.GameBackgroundsText" xml:space="preserve">
+    <value>선택한 게임의 배경을 홈 화면에 표시합니다.</value>
+  </data>
+  <data name="Settings.GamepadTester" xml:space="preserve">
+    <value>컨트롤러 테스트</value>
+  </data>
+  <data name="Settings.GamepadTesterText" xml:space="preserve">
+    <value>모든 버튼, 스틱, 트리거의 상태를 표시합니다.</value>
+  </data>
+  <data name="Settings.Gamepads" xml:space="preserve">
+    <value>컨트롤러 설정</value>
+  </data>
+  <data name="Settings.HardwareDecoding" xml:space="preserve">
+    <value>그래픽 카드로 동영상 디코딩</value>
+  </data>
+  <data name="Settings.HardwareDecodingText" xml:space="preserve">
+    <value>동영상 화면이 깨지면 끄세요.</value>
+  </data>
+  <data name="Settings.Internet" xml:space="preserve">
+    <value>네트워크 연결</value>
+  </data>
+  <data name="Settings.InternetFailed" xml:space="preserve">
+    <value>Windows에서 네트워크 어댑터를 켜거나 끄지 못했습니다.</value>
+  </data>
+  <data name="Settings.InternetOff" xml:space="preserve">
+    <value>모든 네트워크 어댑터를 끄시겠습니까? 다운로드와 온라인 게임이 중단됩니다.</value>
+  </data>
+  <data name="Settings.InternetText" xml:space="preserve">
+    <value>PC의 네트워크 어댑터를 켜거나 끕니다.</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>언어</value>
+  </data>
+  <data name="Settings.LanguageAuto" xml:space="preserve">
+    <value>자동(Windows)</value>
+  </data>
+  <data name="Settings.Mute" xml:space="preserve">
+    <value>음소거</value>
+  </data>
+  <data name="Settings.NavigationSounds" xml:space="preserve">
+    <value>메뉴 효과음</value>
+  </data>
+  <data name="Settings.NavigationSoundsText" xml:space="preserve">
+    <value>메뉴를 조작할 때 나는 소리입니다.</value>
+  </data>
+  <data name="Settings.Network" xml:space="preserve">
+    <value>네트워크</value>
+  </data>
+  <data name="Settings.NetworkStatus" xml:space="preserve">
+    <value>연결 상태</value>
+  </data>
+  <data name="Settings.NetworkTest" xml:space="preserve">
+    <value>인터넷 연결 테스트</value>
+  </data>
+  <data name="Settings.NoFile" xml:space="preserve">
+    <value>아직 설정 없음</value>
+  </data>
+  <data name="Settings.NoFileText" xml:space="preserve">
+    <value>{0} 에뮬레이터를 한 번 여세요. 그러면 에뮬레이터가 설정을 만듭니다.</value>
+  </data>
+  <data name="Settings.NotInstalled" xml:space="preserve">
+    <value>설치되지 않음</value>
+  </data>
+  <data name="Settings.NotSaved" xml:space="preserve">
+    <value>설정을 저장하지 못했습니다.
+
+{0}</value>
+  </data>
+  <data name="Settings.NotificationTime" xml:space="preserve">
+    <value>알림 표시 시간</value>
+  </data>
+  <data name="Settings.NotificationTimeText" xml:space="preserve">
+    <value>알림이 사라질 때까지의 시간입니다.</value>
+  </data>
+  <data name="Settings.Notifications" xml:space="preserve">
+    <value>알림</value>
+  </data>
+  <data name="Settings.NotificationsOff" xml:space="preserve">
+    <value>알림 끄기</value>
+  </data>
+  <data name="Settings.NumberRange" xml:space="preserve">
+    <value>{0}부터 {1}까지의 숫자를 입력하세요.</value>
+  </data>
+  <data name="Settings.OpenEmulator" xml:space="preserve">
+    <value>{0} 열기</value>
+  </data>
+  <data name="Settings.OpenEmulatorText" xml:space="preserve">
+    <value>에뮬레이터 창을 엽니다. 예를 들어 컨트롤러를 설정할 때 사용합니다.</value>
+  </data>
+  <data name="Settings.PlayNext" xml:space="preserve">
+    <value>다음 동영상 자동 재생</value>
+  </data>
+  <data name="Settings.PlayNextText" xml:space="preserve">
+    <value>폴더에 있는 다음 동영상을 이어서 재생합니다.</value>
+  </data>
+  <data name="Settings.PollingInterval" xml:space="preserve">
+    <value>컨트롤러 {0} 폴링 간격</value>
+  </data>
+  <data name="Settings.PollingIntervalText" xml:space="preserve">
+    <value>입력을 읽는 간격입니다. 값이 낮을수록 반응이 빠릅니다.</value>
+  </data>
+  <data name="Settings.PreferredEmulators" xml:space="preserve">
+    <value>우선 사용할 에뮬레이터</value>
+  </data>
+  <data name="Settings.PreferredEmulatorsText" xml:space="preserve">
+    <value>게임을 실행할 수 있는 에뮬레이터가 여러 개일 때 사용할 에뮬레이터를 정합니다.</value>
+  </data>
+  <data name="Settings.PreferredNone" xml:space="preserve">
+    <value>콘솔마다 에뮬레이터가 하나씩만 설치되어 있습니다.</value>
+  </data>
+  <data name="Settings.Resolution" xml:space="preserve">
+    <value>OrbisPro 해상도</value>
+  </data>
+  <data name="Settings.ResolutionText" xml:space="preserve">
+    <value>고정 해상도를 선택하면 OrbisPro가 화면 가운데에 창으로 표시됩니다.</value>
+  </data>
+  <data name="Settings.RestoreApps" xml:space="preserve">
+    <value>OrbisPro 앱 복원</value>
+  </data>
+  <data name="Settings.RestoreAppsText" xml:space="preserve">
+    <value>웹 브라우저 등 홈 화면에서 제거한 앱을 다시 표시합니다.</value>
+  </data>
+  <data name="Settings.RetroConsoles" xml:space="preserve">
+    <value>레트로</value>
+  </data>
+  <data name="Settings.SetupEmulators" xml:space="preserve">
+    <value>에뮬레이터 초기 설정</value>
+  </data>
+  <data name="Settings.SetupEmulatorsText" xml:space="preserve">
+    <value>에뮬레이터와 업데이트를 설치하고, 어떤 BIOS 파일과 시스템 소프트웨어가 없는지 표시합니다.</value>
+  </data>
+  <data name="Settings.SubtitleLanguage" xml:space="preserve">
+    <value>자막 언어</value>
+  </data>
+  <data name="Settings.System" xml:space="preserve">
+    <value>시스템</value>
+  </data>
+  <data name="Settings.Toggle" xml:space="preserve">
+    <value>켜기/끄기</value>
+  </data>
+  <data name="Settings.Update" xml:space="preserve">
+    <value>업데이트 확인</value>
+  </data>
+  <data name="Settings.User" xml:space="preserve">
+    <value>사용자</value>
+  </data>
+  <data name="Settings.Username" xml:space="preserve">
+    <value>사용자 이름</value>
+  </data>
+  <data name="Settings.UsernameText" xml:space="preserve">
+    <value>홈 화면에 표시되는 이름입니다.</value>
+  </data>
+  <data name="Settings.Version" xml:space="preserve">
+    <value>설치된 버전: {0}</value>
+  </data>
+  <data name="Settings.Video" xml:space="preserve">
+    <value>동영상</value>
+  </data>
+  <data name="Settings.Volume" xml:space="preserve">
+    <value>시스템 볼륨</value>
+  </data>
+  <data name="Settings.VolumeText" xml:space="preserve">
+    <value>왼쪽/오른쪽 방향키로 Windows 볼륨을 조절하세요.</value>
+  </data>
+  <data name="Settings.Wifi" xml:space="preserve">
+    <value>Wi-Fi</value>
+  </data>
+  <data name="Setup.Begin" xml:space="preserve">
+    <value>OrbisPro 초기 설정 순서:</value>
+  </data>
+  <data name="Setup.Controls" xml:space="preserve">
+    <value>키보드: 방향키, Enter(선택), Esc(뒤로), F2(옵션)
+컨트롤러: 방향키, ×버튼/A(선택), ○버튼/B(뒤로)
+마우스: 왼쪽 버튼(선택), 오른쪽 버튼(뒤로)</value>
+  </data>
+  <data name="Setup.Language" xml:space="preserve">
+    <value>어떤 언어를 사용하시겠습니까?</value>
+  </data>
+  <data name="Setup.StepApps" xml:space="preserve">
+    <value>설치된 앱 추가</value>
+  </data>
+  <data name="Setup.StepCustomize" xml:space="preserve">
+    <value>OrbisPro 맞춤 설정</value>
+  </data>
+  <data name="Setup.StepGames" xml:space="preserve">
+    <value>설치된 게임 추가</value>
+  </data>
+  <data name="Setup.StepUpdate" xml:space="preserve">
+    <value>업데이트 확인</value>
+  </data>
+  <data name="Setup.Welcome" xml:space="preserve">
+    <value>OrbisPro에 오신 것을 환영합니다</value>
+  </data>
+  <data name="Start.BiosMissing" xml:space="preserve">
+    <value>{0} 에뮬레이터에 BIOS 파일이 필요합니다(예: {1}). 다음 폴더에 복사하세요.
+
+{2}</value>
+  </data>
+  <data name="Start.ChoosePlatform" xml:space="preserve">
+    <value>어떤 콘솔용 게임입니까?</value>
+  </data>
+  <data name="Start.CloseText" xml:space="preserve">
+    <value>아직 {0} 실행 중입니다. 종료하고 {1}을(를) 시작하시겠습니까? 저장하지 않은 진행 상황은 사라집니다.</value>
+  </data>
+  <data name="Start.CloseTitle" xml:space="preserve">
+    <value>{0} 종료</value>
+  </data>
+  <data name="Start.ClosedQuickly" xml:space="preserve">
+    <value>시작 직후 종료됨</value>
+  </data>
+  <data name="Start.EmulatorMissing" xml:space="preserve">
+    <value>{0} 에뮬레이터가 설치되어 있지 않습니다. 다음 폴더에 에뮬레이터를 복사하세요.
+
+{1}
+
+다운로드: {2}</value>
+  </data>
+  <data name="Start.EmulatorStopped" xml:space="preserve">
+    <value>오류가 발생하여 {0} 에뮬레이터가 종료되었습니다.</value>
+  </data>
+  <data name="Start.EmulatorStoppedOther" xml:space="preserve">
+    <value>오류가 발생하여 {0} 에뮬레이터가 종료되었습니다. 게임 옵션에서 다른 에뮬레이터를 선택할 수 있습니다.</value>
+  </data>
+  <data name="Start.Failed" xml:space="preserve">
+    <value>Windows에서 프로그램을 시작하지 못했습니다.
+
+{0}</value>
+  </data>
+  <data name="Start.FileMissing" xml:space="preserve">
+    <value>파일이 더 이상 존재하지 않습니다.
+
+{0}
+
+라이브러리에서 항목을 제거하려면 옵션을 여세요.</value>
+  </data>
+  <data name="Start.FilesMissing" xml:space="preserve">
+    <value>{0} 에뮬레이터에 필요한 파일이 없습니다: {1}
+
+다음 폴더에 복사하세요.
+{2}</value>
+  </data>
+  <data name="Start.FirmwareMissing" xml:space="preserve">
+    <value>{1} 에뮬레이터에 {0} 시스템 소프트웨어가 필요합니다. 설정에서 설치하세요: 에뮬레이터 &gt; 에뮬레이터 초기 설정 &gt; {1}</value>
+  </data>
+  <data name="Start.FolderLocked" xml:space="preserve">
+    <value>OrbisPro 폴더에 파일을 쓸 수 없습니다.
+{0}
+
+{1}</value>
+  </data>
+  <data name="Start.Installing" xml:space="preserve">
+    <value>게임을 설치하고 있습니다. 처음 한 번만 필요하며 몇 분 정도 걸릴 수 있습니다.</value>
+  </data>
+  <data name="Start.MegaCdBiosMissing" xml:space="preserve">
+    <value>{0} 에뮬레이터에 Mega CD BIOS가 필요합니다. 에뮬레이터 설정에서 {0} 창을 열고 Options &gt; Set Config &gt; Sega CD에서 BIOS 파일을 선택하세요.</value>
+  </data>
+  <data name="Start.MemoryLow" xml:space="preserve">
+    <value>{0}에는 여유 메모리 {1}가 필요하지만 {2}만 남아 있습니다. 다른 프로그램을 닫거나 Windows 페이징 파일을 늘리세요.</value>
+  </data>
+  <data name="Start.Ps3DiscKeyMissing" xml:space="preserve">
+    <value>PS3 디스크는 암호화되어 있어 RPCS3에 이 디스크의 키가 필요합니다. 디스크의 .dkey 또는 .key 파일을 다음 폴더에 복사하세요.
+
+{0}</value>
+  </data>
+  <data name="Start.Ps3KeyMissing" xml:space="preserve">
+    <value>이 PS3 디스크 복사본은 암호화되어 있어 RPCS3에 키가 필요합니다. “{0}.dkey” 파일을 이미지 파일이 있는 폴더나 다음 폴더에 복사하세요.
+
+{1}</value>
+  </data>
+  <data name="Start.RenameFile" xml:space="preserve">
+    <value>에뮬레이터가 파일 이름 “{0}”의 일부 문자를 인식하지 못합니다. 파일 이름을 바꾸세요.</value>
+  </data>
+  <data name="Start.SaturnVersion" xml:space="preserve">
+    <value>Saturn 게임에는 Mednafen 1.21 이상이 필요합니다. 다음 폴더에 있는 이전 버전을 새 버전으로 바꾸세요.
+
+{0}
+
+다운로드: {1}</value>
+  </data>
+  <data name="Start.UnknownPlatform" xml:space="preserve">
+    <value>{0}용 에뮬레이터가 없습니다.</value>
+  </data>
+  <data name="Start.VisualCppMissing" xml:space="preserve">
+    <value>{0} 에뮬레이터에 Microsoft의 Visual C++ 런타임이 필요합니다. 다음 파일을 다운로드하여 설치하세요.
+
+{1}</value>
+  </data>
+  <data name="Switcher.CloseText" xml:space="preserve">
+    <value>{0} 앱을 종료하시겠습니까? 저장하지 않은 데이터는 사라집니다.</value>
+  </data>
+  <data name="Switcher.Empty" xml:space="preserve">
+    <value>열려 있는 다른 프로그램이 없습니다.</value>
+  </data>
+  <data name="Switcher.Protected" xml:space="preserve">
+    <value>Windows에서 보호함</value>
+  </data>
+  <data name="Switcher.Switch" xml:space="preserve">
+    <value>전환</value>
+  </data>
+  <data name="Switcher.Title" xml:space="preserve">
+    <value>열린 앱</value>
+  </data>
+  <data name="Task.CancelText" xml:space="preserve">
+    <value>“{0}” 작업을 취소하시겠습니까?</value>
+  </data>
+  <data name="Task.Cancelled" xml:space="preserve">
+    <value>취소됨</value>
+  </data>
+  <data name="Task.Completed" xml:space="preserve">
+    <value>완료</value>
+  </data>
+  <data name="Task.Continue" xml:space="preserve">
+    <value>계속</value>
+  </data>
+  <data name="Task.DriveFull" xml:space="preserve">
+    <value>{0} 드라이브의 공간이 부족합니다({1} 필요, {2} 남음).</value>
+  </data>
+  <data name="Task.EndAll" xml:space="preserve">
+    <value>취소 후 종료</value>
+  </data>
+  <data name="Task.EndAllText" xml:space="preserve">
+    <value>복사, 다운로드 또는 설치가 아직 진행 중입니다. 취소하시겠습니까?</value>
+  </data>
+  <data name="Task.Failed" xml:space="preserve">
+    <value>실패: {0}</value>
+  </data>
+  <data name="Task.Hide" xml:space="preserve">
+    <value>백그라운드에서 계속</value>
+  </data>
+  <data name="Task.NoAnswer" xml:space="preserve">
+    <value>서버가 응답하지 않습니다.</value>
+  </data>
+  <data name="Task.NoConnection" xml:space="preserve">
+    <value>서버와의 연결이 끊어졌습니다. 인터넷 연결을 확인하세요.</value>
+  </data>
+  <data name="Task.Preparing" xml:space="preserve">
+    <value>준비 중</value>
+  </data>
+  <data name="Task.Progress" xml:space="preserve">
+    <value>{0} / {1}</value>
+  </data>
+  <data name="Task.Reconnecting" xml:space="preserve">
+    <value>연결 끊김, 다시 시도 중</value>
+  </data>
+  <data name="Task.Remaining" xml:space="preserve">
+    <value>{0} 남음</value>
+  </data>
+  <data name="Task.ServerError" xml:space="preserve">
+    <value>서버에서 오류가 발생했습니다(오류 {0}).</value>
+  </data>
+  <data name="Task.WrongSize" xml:space="preserve">
+    <value>파일이 완전하지 않습니다({1}바이트 중 {0}바이트).</value>
+  </data>
+  <data name="Tester.Battery" xml:space="preserve">
+    <value>배터리 {0}</value>
+  </data>
+  <data name="Tester.Charging" xml:space="preserve">
+    <value>배터리 {0}, 충전 중</value>
+  </data>
+  <data name="Tester.Close" xml:space="preserve">
+    <value>이 페이지를 닫으려면 ○버튼과 □버튼(B와 X)을 1초 동안 길게 누르세요.</value>
+  </data>
+  <data name="Tester.NoGamepad" xml:space="preserve">
+    <value>USB 케이블 또는 Bluetooth로 컨트롤러를 연결하세요.</value>
+  </data>
+  <data name="Unit.B" xml:space="preserve">
+    <value>{0} B</value>
+  </data>
+  <data name="Unit.GB" xml:space="preserve">
+    <value>{0} GB</value>
+  </data>
+  <data name="Unit.Hz" xml:space="preserve">
+    <value>{0} Hz</value>
+  </data>
+  <data name="Unit.KB" xml:space="preserve">
+    <value>{0} KB</value>
+  </data>
+  <data name="Unit.MB" xml:space="preserve">
+    <value>{0} MB</value>
+  </data>
+  <data name="Unit.MHz" xml:space="preserve">
+    <value>{0} MHz</value>
+  </data>
+  <data name="Unit.Mbit" xml:space="preserve">
+    <value>{0} Mbps</value>
+  </data>
+  <data name="Unit.PerSecond" xml:space="preserve">
+    <value>{0}/초</value>
+  </data>
+  <data name="Unit.Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="Unit.TB" xml:space="preserve">
+    <value>{0} TB</value>
+  </data>
+  <data name="Unit.ms" xml:space="preserve">
+    <value>{0} ms</value>
+  </data>
+  <data name="Unit.px" xml:space="preserve">
+    <value>{0} px</value>
+  </data>
+  <data name="Unit.s" xml:space="preserve">
+    <value>{0}초</value>
+  </data>
+  <data name="Update.Available" xml:space="preserve">
+    <value>OrbisPro {0} 버전을 사용할 수 있습니다</value>
+  </data>
+  <data name="Update.CheckAgain" xml:space="preserve">
+    <value>다시 확인</value>
+  </data>
+  <data name="Update.Checking" xml:space="preserve">
+    <value>업데이트 확인 중</value>
+  </data>
+  <data name="Update.Damaged" xml:space="preserve">
+    <value>다운로드한 파일이 손상되었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="Update.Downloading" xml:space="preserve">
+    <value>OrbisPro {0} 버전을 설치하고 있습니다. 설치가 끝나면 OrbisPro가 다시 시작됩니다.</value>
+  </data>
+  <data name="Update.Failed" xml:space="preserve">
+    <value>업데이트를 설치하지 못했습니다.
+
+{0}</value>
+  </data>
+  <data name="Update.InUse" xml:space="preserve">
+    <value>지난 업데이트의 파일이 아직 사용 중입니다. OrbisPro를 다시 시작한 후 다시 시도하세요.</value>
+  </data>
+  <data name="Update.Incomplete" xml:space="preserve">
+    <value>다른 프로그램이 일부 파일을 사용하고 있어 이전 버전을 완전히 복원하지 못했습니다. OrbisPro를 종료하고 OrbisPro 폴더에 있는 OrbisProUpdate.exe를 실행하세요.</value>
+  </data>
+  <data name="Update.Install" xml:space="preserve">
+    <value>업데이트 설치</value>
+  </data>
+  <data name="Update.NotReady" xml:space="preserve">
+    <value>새 버전을 배포하고 있습니다. 몇 분 후에 다시 시도하세요.</value>
+  </data>
+  <data name="Update.NotStarted" xml:space="preserve">
+    <value>OrbisPro를 업데이트했지만 다시 시작하지 못했습니다. 직접 실행하세요.</value>
+  </data>
+  <data name="Update.Offline" xml:space="preserve">
+    <value>업데이트 서버에 연결할 수 없습니다. 인터넷 연결을 확인하세요.</value>
+  </data>
+  <data name="Update.Runtime" xml:space="preserve">
+    <value>Microsoft의 .NET Desktop Runtime {0} 버전을 설치하고 있습니다. 설치가 끝나면 OrbisPro가 다시 시작됩니다.</value>
+  </data>
+  <data name="Update.RuntimeFailed" xml:space="preserve">
+    <value>.NET Desktop Runtime을 설치하지 못했습니다(오류 {0}).</value>
+  </data>
+  <data name="Update.UpToDate" xml:space="preserve">
+    <value>OrbisPro가 최신 상태입니다(버전 {0}).</value>
+  </data>
+  <data name="Update.UpdaterRunning" xml:space="preserve">
+    <value>OrbisProUpdate.exe가 실행 중입니다. 완료될 때까지 기다리세요.</value>
+  </data>
+  <data name="Viewer.Failed" xml:space="preserve">
+    <value>Windows에서 이 사진을 표시할 수 없습니다.</value>
+  </data>
+  <data name="Viewer.HideBars" xml:space="preserve">
+    <value>표시줄 숨기기</value>
+  </data>
+  <data name="Viewer.Rotate" xml:space="preserve">
+    <value>회전</value>
+  </data>
+  <data name="Viewer.ZoomIn" xml:space="preserve">
+    <value>확대</value>
+  </data>
+  <data name="Viewer.ZoomOut" xml:space="preserve">
+    <value>축소</value>
+  </data>
+  <data name="Wifi.Blocked" xml:space="preserve">
+    <value>Windows는 위치를 사용할 수 있는 프로그램에만 Wi-Fi 네트워크를 표시합니다. Windows 설정에서 “위치 서비스”와 “데스크톱 앱이 위치에 액세스하도록 허용”을 켠 후 다시 검색하세요.</value>
+  </data>
+  <data name="Wifi.Connect" xml:space="preserve">
+    <value>연결</value>
+  </data>
+  <data name="Wifi.Connected" xml:space="preserve">
+    <value>연결됨</value>
+  </data>
+  <data name="Wifi.Disconnect" xml:space="preserve">
+    <value>연결 끊기</value>
+  </data>
+  <data name="Wifi.DisconnectText" xml:space="preserve">
+    <value>{0} 네트워크 연결을 끊으시겠습니까?</value>
+  </data>
+  <data name="Wifi.Failed" xml:space="preserve">
+    <value>연결하지 못했습니다.</value>
+  </data>
+  <data name="Wifi.Forget" xml:space="preserve">
+    <value>네트워크 삭제</value>
+  </data>
+  <data name="Wifi.ForgetText" xml:space="preserve">
+    <value>{0}의 저장된 비밀번호를 삭제하시겠습니까?</value>
+  </data>
+  <data name="Wifi.NoAdapter" xml:space="preserve">
+    <value>이 PC에는 Wi-Fi 어댑터가 없습니다.</value>
+  </data>
+  <data name="Wifi.NoNetworks" xml:space="preserve">
+    <value>네트워크를 찾을 수 없습니다.</value>
+  </data>
+  <data name="Wifi.NotSupported" xml:space="preserve">
+    <value>이 네트워크에 연결하려면 비밀번호 외에 다른 정보도 필요합니다. Windows 설정에서 한 번 연결하세요.</value>
+  </data>
+  <data name="Wifi.Off" xml:space="preserve">
+    <value>Wi-Fi가 꺼져 있습니다.</value>
+  </data>
+  <data name="Wifi.Open" xml:space="preserve">
+    <value>개방형 네트워크</value>
+  </data>
+  <data name="Wifi.OpenLocation" xml:space="preserve">
+    <value>Windows 설정 열기</value>
+  </data>
+  <data name="Wifi.Password" xml:space="preserve">
+    <value>{0}의 비밀번호</value>
+  </data>
+  <data name="Wifi.RadioFailed" xml:space="preserve">
+    <value>Wi-Fi를 켜거나 끄지 못했습니다. PC의 Wi-Fi 스위치나 비행기 모드를 확인하세요.</value>
+  </data>
+  <data name="Wifi.Saved" xml:space="preserve">
+    <value>저장됨</value>
+  </data>
+  <data name="Wifi.Search" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="Wifi.Secured" xml:space="preserve">
+    <value>보안됨</value>
+  </data>
+  <data name="Wifi.TurnOff" xml:space="preserve">
+    <value>끄기</value>
+  </data>
+  <data name="Wifi.TurnOn" xml:space="preserve">
+    <value>켜기</value>
+  </data>
+  <data name="Wifi.WrongPassword" xml:space="preserve">
+    <value>연결하지 못했습니다. 비밀번호를 확인하세요.</value>
+  </data>
+</root>

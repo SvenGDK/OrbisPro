@@ -1,0 +1,30 @@
+---
+import type { Links } from '../lib/links.ts';
+import { texts, type Language } from '../i18n/index.ts';
+
+/** Title of a page and the way to it. */
+interface Props {
+  language: Language;
+  links: Links;
+  title: string;
+  text?: string;
+  /** Name of the page in the way, when it is shorter than the title. */
+  name: string;
+  /** Pages between the home page and this page. */
+  way?: readonly { readonly name: string; readonly page: string }[];
+}
+
+const { language, links, title, text, name, way = [] } = Astro.props;
+---
+
+<header class="page-head">
+  <nav class="breadcrumb" aria-label={texts(language).site.breadcrumb}>
+    <ol>
+      <li><a href={links.to('')}>OrbisPro</a></li>
+      {way.map((step) => <li><a href={links.to(step.page)}>{step.name}</a></li>)}
+      <li aria-current="page">{name}</li>
+    </ol>
+  </nav>
+  <h1>{title}</h1>
+  {text && <p>{text}</p>}
+</header>

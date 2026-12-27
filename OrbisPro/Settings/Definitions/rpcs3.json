@@ -1,0 +1,81 @@
+{
+  "format": "yaml",
+  "on": "true",
+  "off": "false",
+  "complete": false,
+  "pages": [
+    {
+      "title": "Console",
+      "items": [
+        {"section": "System", "key": "Language", "type": "choice", "title": "Console language", "text": "Also selects the language of many games.", "choices": [{"value": "Japanese", "title": "Japanese"}, {"value": "English (US)", "title": "English (US)"}, {"value": "French", "title": "French"}, {"value": "Spanish", "title": "Spanish"}, {"value": "German", "title": "German"}, {"value": "Italian", "title": "Italian"}, {"value": "Dutch", "title": "Dutch"}, {"value": "Portuguese (Portugal)", "title": "Portuguese"}, {"value": "Russian", "title": "Russian"}, {"value": "Korean", "title": "Korean"}, {"value": "Chinese (Traditional)", "title": "Chinese (Traditional)"}, {"value": "Chinese (Simplified)", "title": "Chinese (Simplified)"}, {"value": "Finnish", "title": "Finnish"}, {"value": "Swedish", "title": "Swedish"}, {"value": "Danish", "title": "Danish"}, {"value": "Norwegian", "title": "Norwegian"}, {"value": "Polish", "title": "Polish"}, {"value": "English (UK)", "title": "English (UK)"}, {"value": "Portuguese (Brazil)", "title": "Portuguese (Brazil)"}, {"value": "Turkish", "title": "Turkish"}], "default": "English (US)"},
+        {"section": "System", "key": "License Area", "type": "choice", "title": "Region of the console", "choices": [{"value": "SCEA", "title": "America (SCEA)"}, {"value": "SCEE", "title": "Europe (SCEE)"}, {"value": "SCEJ", "title": "Japan (SCEJ)"}, {"value": "SCEK", "title": "Korea (SCEK)"}, {"value": "SCEH", "title": "Asia (SCEH)"}, {"value": "SCH", "title": "China (SCH)"}, {"value": "Other", "title": "Other|region"}], "default": "SCEA"},
+        {"section": "System", "key": "Enter button assignment", "type": "choice", "title": "Confirm button", "choices": [{"value": "Enter with cross", "title": "Cross"}, {"value": "Enter with circle", "title": "Circle"}], "default": "Enter with cross"},
+        {"section": "System", "key": "Date Format", "type": "choice", "title": "Date format", "choices": [{"value": "yyyymmdd", "title": "YYYY/MM/DD"}, {"value": "ddmmyyyy", "title": "DD/MM/YYYY"}, {"value": "mmddyyyy", "title": "MM/DD/YYYY"}], "default": "ddmmyyyy"},
+        {"section": "System", "key": "Time Format", "type": "choice", "title": "Time format", "choices": [{"value": "clock12", "title": "12 hours"}, {"value": "clock24", "title": "24 hours"}], "default": "clock24"}
+      ]
+    },
+    {
+      "title": "Graphics",
+      "items": [
+        {"section": "Video", "key": "Renderer", "type": "choice", "title": "Renderer", "choices": [{"value": "Vulkan"}, {"value": "OpenGL"}, {"value": "Null", "title": "None|renderer"}], "default": "Vulkan"},
+        {"section": "Video", "key": "Resolution", "type": "choice", "title": "Resolution of the console", "text": "Most games only support 1280x720. Use the resolution scale for a sharper picture.", "choices": [{"value": "1280x720"}, {"value": "1920x1080"}, {"value": "1920x1080i"}, {"value": "1600x1080"}, {"value": "1440x1080"}, {"value": "1280x1080"}, {"value": "960x1080"}, {"value": "720x480"}, {"value": "720x480i"}, {"value": "720x576"}, {"value": "720x576i"}], "default": "1280x720"},
+        {"section": "Video", "key": "Resolution Scale", "type": "number", "title": "Resolution scale", "min": 25, "max": 800, "step": 25, "unit": "%", "default": "100"},
+        {"section": "Video", "key": "Aspect ratio", "type": "choice", "title": "Aspect ratio", "choices": [{"value": "16:9"}, {"value": "4:3"}], "default": "16:9"},
+        {"section": "Video", "key": "Frame limit", "type": "choice", "title": "Frame limit", "choices": [{"value": "Auto", "title": "Auto"}, {"value": "Off", "title": "Off"}, {"value": "30"}, {"value": "50"}, {"value": "60"}, {"value": "120"}, {"value": "Display", "title": "Like the display"}, {"value": "PS3 Native"}, {"value": "Infinite", "title": "Unlimited"}], "default": "Auto"},
+        {"section": "Video", "key": "VSync Mode", "type": "choice", "title": "VSync", "choices": [{"value": "Disabled", "title": "Off"}, {"value": "Adaptive", "title": "Adaptive"}, {"value": "Full", "title": "On"}], "default": "Disabled"},
+        {"section": "Video", "key": "MSAA", "type": "choice", "title": "Anti-aliasing (MSAA)", "choices": [{"value": "Auto", "title": "Auto"}, {"value": "Disabled", "title": "Off"}], "default": "Auto"},
+        {"section": "Video", "key": "Anisotropic Filter Override", "type": "choice", "title": "Anisotropic filtering", "choices": [{"value": "0", "title": "Auto"}, {"value": "2", "title": "2x"}, {"value": "4", "title": "4x"}, {"value": "8", "title": "8x"}, {"value": "16", "title": "16x"}], "default": "0"},
+        {"section": "Video", "key": "Shader Mode", "type": "choice", "title": "Shader mode", "choices": [{"value": "Legacy Recompiler (single-threaded)", "title": "Recompiler, one thread"}, {"value": "Async Recompiler (multi-threaded)", "title": "Recompiler in the background"}, {"value": "Async Recompiler with Shader Interpreter", "title": "Recompiler and interpreter"}, {"value": "Shader Interpreter only", "title": "Interpreter only"}], "default": "Async Recompiler with Shader Interpreter"},
+        {"section": "Video", "key": "Shader Precision", "type": "choice", "title": "Shader precision", "choices": [{"value": "Auto", "title": "Auto"}, {"value": "Ultra", "title": "Ultra"}, {"value": "High", "title": "High|precision"}, {"value": "Low", "title": "Low|precision"}], "default": "High"},
+        {"section": "Video", "key": "Output Scaling Mode", "type": "choice", "title": "Scaling of the picture", "choices": [{"value": "Nearest", "title": "Sharp"}, {"value": "Bilinear", "title": "Smooth"}, {"value": "FidelityFX Super Resolution", "title": "FidelityFX Super Resolution"}], "default": "Bilinear"},
+        {"section": "Video", "key": "Write Color Buffers", "type": "bool", "title": "Write color buffers", "text": "Fixes missing effects in some games.", "default": "false"},
+        {"section": "Video", "key": "Strict Rendering Mode", "type": "bool", "title": "Strict rendering", "default": "false"},
+        {"section": "Video", "key": "Stretch To Display Area", "type": "bool", "title": "Stretch to the screen", "default": "false"},
+        {"section": "Video", "key": "Multithreaded RSX", "type": "bool", "title": "Multithreaded graphics", "default": "false"},
+        {"section": "Video/Vulkan", "key": "Exclusive Fullscreen Mode", "type": "choice", "title": "Exclusive fullscreen", "choices": [{"value": "Automatic", "title": "Auto"}, {"value": "Enable", "title": "On"}, {"value": "Disable", "title": "Off"}], "default": "Automatic"},
+        {"section": "Video/Performance Overlay", "key": "Enabled", "type": "bool", "title": "Performance overlay", "default": "false"},
+        {"section": "Video/Performance Overlay", "key": "Detail level", "type": "choice", "title": "Details of the overlay", "choices": [{"value": "None", "title": "None|details"}, {"value": "Minimal", "title": "Minimal|details"}, {"value": "Low", "title": "Low|details"}, {"value": "Medium", "title": "Medium|details"}, {"value": "High", "title": "High|details"}], "default": "Medium"},
+        {"section": "Video/Performance Overlay", "key": "Position", "type": "choice", "title": "Position of the overlay", "choices": [{"value": "Top Left", "title": "Top left"}, {"value": "Top Right", "title": "Top right"}, {"value": "Bottom Left", "title": "Bottom left"}, {"value": "Bottom Right", "title": "Bottom right"}], "default": "Top Left"}
+      ]
+    },
+    {
+      "title": "Audio",
+      "items": [
+        {"section": "Audio", "key": "Renderer", "type": "choice", "title": "Audio output", "choices": [{"value": "Cubeb"}, {"value": "XAudio2"}, {"value": "Null", "title": "None|audio output"}], "default": "Cubeb"},
+        {"section": "Audio", "key": "Master Volume", "type": "number", "title": "Volume", "min": 0, "max": 200, "step": 5, "unit": "%", "default": "100"},
+        {"section": "Audio", "key": "Audio Format", "type": "choice", "title": "Audio format", "choices": [{"value": "Stereo", "title": "Stereo"}, {"value": "Surround 5.1"}, {"value": "Surround 7.1"}, {"value": "Automatic", "title": "Auto"}, {"value": "Manual", "title": "Manual"}], "default": "Stereo"},
+        {"section": "Audio", "key": "Audio Provider", "type": "choice", "title": "Audio provider", "choices": [{"value": "CellAudio"}, {"value": "RSXAudio"}, {"value": "None", "title": "None|audio source"}], "default": "CellAudio"},
+        {"section": "Audio", "key": "Convert to 16 bit", "type": "bool", "title": "Convert to 16 bit", "default": "false"},
+        {"section": "Audio", "key": "Enable Buffering", "type": "bool", "title": "Buffering", "default": "true"},
+        {"section": "Audio", "key": "Desired Audio Buffer Duration", "type": "number", "title": "Buffer duration", "min": 4, "max": 250, "step": 2, "unit": "ms", "default": "34"},
+        {"section": "Audio", "key": "Enable Time Stretching", "type": "bool", "title": "Time stretching", "text": "Reduces crackling when a game runs too slowly.", "default": "false"},
+        {"section": "Audio", "key": "Time Stretching Threshold", "type": "number", "title": "Threshold for time stretching", "min": 0, "max": 100, "step": 5, "unit": "%", "default": "75"}
+      ]
+    },
+    {
+      "title": "Processor",
+      "items": [
+        {"section": "Core", "key": "PPU Decoder", "type": "choice", "title": "PPU decoder", "choices": [{"value": "Recompiler (LLVM)"}, {"value": "Interpreter (static)"}], "default": "Recompiler (LLVM)"},
+        {"section": "Core", "key": "SPU Decoder", "type": "choice", "title": "SPU decoder", "choices": [{"value": "Recompiler (LLVM)"}, {"value": "Recompiler (ASMJIT)"}, {"value": "Interpreter (dynamic)"}, {"value": "Interpreter (static)"}], "default": "Recompiler (LLVM)"},
+        {"section": "Core", "key": "Preferred SPU Threads", "type": "choice", "title": "SPU threads", "choices": [{"value": "0", "title": "Auto"}, {"value": "1"}, {"value": "2"}, {"value": "3"}, {"value": "4"}, {"value": "5"}, {"value": "6"}], "default": "0"},
+        {"section": "Core", "key": "SPU Block Size", "type": "choice", "title": "SPU block size", "choices": [{"value": "Safe", "title": "Safe|size"}, {"value": "Mega"}, {"value": "Giga"}], "default": "Safe"},
+        {"section": "Core", "key": "SPU loop detection", "type": "bool", "title": "Detect SPU loops", "default": "false"},
+        {"section": "Core", "key": "SPU Cache", "type": "bool", "title": "SPU cache", "default": "true"},
+        {"section": "Core", "key": "SPU XFloat Accuracy", "type": "choice", "title": "SPU accuracy", "choices": [{"value": "Accurate", "title": "Accurate"}, {"value": "Approximate", "title": "Approximate"}, {"value": "Relaxed", "title": "Relaxed"}, {"value": "Inaccurate", "title": "Inaccurate"}], "default": "Approximate"},
+        {"section": "Core", "key": "RSX FIFO Fetch Accuracy", "type": "choice", "title": "RSX accuracy", "choices": [{"value": "Fast", "title": "Fast|accuracy"}, {"value": "Atomic", "title": "Atomic"}, {"value": "Ordered & Atomic"}, {"value": "PS3"}], "default": "Atomic"},
+        {"section": "Core", "key": "Thread Scheduler Mode", "type": "choice", "title": "Thread scheduler", "choices": [{"value": "Operating System", "title": "Windows"}, {"value": "RPCS3 Scheduler"}, {"value": "RPCS3 Alternative Scheduler"}], "default": "Operating System"},
+        {"section": "Core", "key": "Clocks scale", "type": "number", "title": "Clock speed", "min": 10, "max": 3000, "step": 10, "unit": "%", "default": "100"}
+      ]
+    },
+    {
+      "title": "Other|settings",
+      "items": [
+        {"section": "Miscellaneous", "key": "Start games in fullscreen mode", "type": "bool", "title": "Fullscreen", "default": "false"},
+        {"section": "Miscellaneous", "key": "Exit RPCS3 when process finishes", "type": "bool", "title": "Close with the game", "default": "false"},
+        {"section": "Miscellaneous", "key": "Show trophy popups", "type": "bool", "title": "Show trophies", "default": "true"},
+        {"section": "Miscellaneous", "key": "Pause emulation on RPCS3 focus loss", "type": "bool", "title": "Pause in the background", "default": "false"},
+        {"section": "Miscellaneous", "key": "Prevent display sleep while running games", "type": "bool", "title": "Keep the display on", "default": "true"}
+      ]
+    }
+  ]
+}

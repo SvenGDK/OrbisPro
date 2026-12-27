@@ -1,0 +1,25 @@
+---
+import '../../styles/pages.css';
+import PageHead from '../../components/PageHead.astro';
+import { languagePaths, texts, type Language } from '../../i18n/index.ts';
+import Base from '../../layouts/Base.astro';
+import { readText } from '../../lib/content.ts';
+import { linksFor } from '../../lib/links.ts';
+import { breadcrumbs } from '../../lib/schema.ts';
+
+export const getStaticPaths = languagePaths;
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const t = texts(language).privacy;
+const links = linksFor(Astro.url, language);
+const text = await readText('privacy', language, links);
+---
+
+<Base language={language} title={t.title} description={t.description} data={[breadcrumbs(language, [{ name: t.title, page: links.page }])]}>
+  <PageHead language={language} links={links} title={t.heading} text={t.intro} name={t.title} />
+  <div class="plain-page"><article class="prose" set:html={text.html} /></div>
+</Base>

@@ -1,0 +1,53 @@
+---
+import '../../styles/pages.css';
+import Icon from '../../components/Icon.astro';
+import PageHead from '../../components/PageHead.astro';
+import { history } from '../../data/history.ts';
+import { languagePaths, texts, type Language } from '../../i18n/index.ts';
+import Base from '../../layouts/Base.astro';
+import { readChanges } from '../../lib/content.ts';
+import { linksFor } from '../../lib/links.ts';
+import { breadcrumbs } from '../../lib/schema.ts';
+import { version } from '../../site.ts';
+
+export const getStaticPaths = languagePaths;
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const { changelog: t, guide } = texts(language);
+const links = linksFor(Astro.url, language);
+const changes = await readChanges(language, links);
+const month = new Intl.DateTimeFormat(language, { month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+
+<Base language={language} title={t.title} description={t.description} data={[breadcrumbs(language, [{ name: t.title, page: links.page }])]}>
+  <PageHead language={language} links={links} title={t.heading} text={t.intro} name={t.title} />
+  <div class="plain-page">
+    <article class="prose" lang={changes.isEnglish ? 'en' : undefined}>
+      <h2 id="current" lang={language}>{t.current}: {version}</h2>
+      {changes.isEnglish && <p class="notice" lang={language}><Icon name="info" />{guide.english}</p>}
+      <Fragment set:html={changes.html.replaceAll('<h2 id="', '<h3 id="').replaceAll('</h2>', '</h3>')} />
+      <p lang={language}><a class="external" href={changes.source} rel="noopener">{t.full}</a></p>
+    </article>
+    <section class="prose">
+      <h2 id="older">{t.older}</h2>
+      <ol class="version-list" reversed>
+        {
+          history.map((entry) => (
+            <li>
+              <div>
+                <strong>OrbisPro {entry.version}</strong>
+                <br />
+                <time datetime={entry.date.slice(0, 7)}>{month.format(new Date(entry.date))}</time>
+              </div>
+              <p>{t.versions[entry.version]}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+  </div>
+</Base>

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Source: https://github.com/OpenOrbis/LibOrbisPkg, commit c1caa3b (LGPL-3.0, see LICENSE.txt) -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>LibOrbisPkg</RootNamespace>
+    <AssemblyName>LibOrbisPkg</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DefineConstants>$(DefineConstants);CORE</DefineConstants>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Authors>maxton, OpenOrbis</Authors>
+    <Description>Library for reading and writing PS4 PKG files.</Description>
+    <PackageLicenseExpression>LGPL-3.0-only</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/OpenOrbis/LibOrbisPkg</RepositoryUrl>
+    <!-- Third-party source, kept unchanged -->
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <NoWarn>$(NoWarn);CS0168;CS0219;CS0414;CS0649;CS0169;SYSLIB0021;SYSLIB0022;SYSLIB0023;SYSLIB0041;SYSLIB0048;SYSLIB0060;SYSLIB0064;CS8981;CA1416</NoWarn>
+  </PropertyGroup>
+
+  <!-- Log files show the names of the source files without the folder on the PC that compiled them. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <PathMap>$(MSBuildProjectDirectory)=LibOrbisPkg</PathMap>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="LICENSE.txt" CopyToOutputDirectory="PreserveNewest" Link="Licenses\LibOrbisPkg-LICENSE.txt" />
+  </ItemGroup>
+
+</Project>

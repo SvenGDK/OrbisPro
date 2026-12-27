@@ -1,0 +1,18 @@
+---
+import type { Links } from '../lib/links.ts';
+import { inline } from '../lib/markdown.ts';
+
+interface Props {
+  id: string;
+  question: string;
+  answer: string;
+  links: Links;
+}
+
+const { id, question, answer, links } = Astro.props;
+---
+
+<details class="question" id={id}>
+  <summary>{question}</summary>
+  <p set:html={inline(answer, links)} />
+</details>

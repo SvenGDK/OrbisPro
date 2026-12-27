@@ -1,0 +1,32 @@
+<s:OrbisPage x:Class="OrbisPro.SystemSetup.CustomizePage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:s="clr-namespace:OrbisPro.Shell"
+             xmlns:c="clr-namespace:OrbisPro.Controls"
+             xmlns:l="clr-namespace:OrbisPro.Localization"
+             x:ClassModifier="internal">
+    <c:PageFrame Title="{l:Text Customize.Title}" Hints="{Binding Hints, RelativeSource={RelativeSource AncestorType=s:OrbisPage}}">
+        <Grid Width="1400" Margin="0,60,0,30">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="520" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="120" />
+                <RowDefinition Height="120" />
+                <RowDefinition Height="120" />
+                <RowDefinition Height="120" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <TextBlock Style="{StaticResource Text}" Text="{l:Text Settings.Username}" VerticalAlignment="Center" />
+            <c:OrbisButton x:Name="NameButton" Grid.Column="1" HorizontalContentAlignment="Left" VerticalAlignment="Center" />
+            <TextBlock Grid.Row="1" Style="{StaticResource Text}" Text="{l:Text Settings.Background}" VerticalAlignment="Center" />
+            <c:OrbisButton x:Name="BackgroundButton" Grid.Row="1" Grid.Column="1" HorizontalContentAlignment="Left" VerticalAlignment="Center" />
+            <TextBlock Grid.Row="2" Style="{StaticResource Text}" Text="{l:Text Settings.NavigationSounds}" VerticalAlignment="Center" />
+            <c:OrbisButton x:Name="SoundsButton" Grid.Row="2" Grid.Column="1" HorizontalContentAlignment="Left" VerticalAlignment="Center" />
+            <TextBlock Grid.Row="3" Style="{StaticResource Text}" Text="{l:Text Settings.ButtonLayout}" VerticalAlignment="Center" />
+            <c:OrbisButton x:Name="LayoutButton" Grid.Row="3" Grid.Column="1" HorizontalContentAlignment="Left" VerticalAlignment="Center" />
+            <c:OrbisButton x:Name="FinishButton" Grid.Row="4" Grid.ColumnSpan="2" Content="{l:Text Customize.Finish}" Width="560" VerticalAlignment="Center" />
+        </Grid>
+    </c:PageFrame>
+</s:OrbisPage>
