@@ -51,7 +51,7 @@ OrbisPro does not replace or change any part of Windows.
 ## Installation
 
 1. Install the .NET Desktop Runtime 11.
-2. Download `OrbisPro.v*.zip` of the [latest release](https://github.com/SvenGDK/OrbisPro/releases/latest), and extract it.
+2. Download `OrbisPro.v*.zip` or `OrbisPro.v*.exe` (self-extracting 7z) of the [latest release](https://github.com/SvenGDK/OrbisPro/releases/latest), and extract it.
 3. Open `OrbisPro.exe` in the extracted folder and follow the setup.
 
 Do you use version 0.4.1 or older? Open **OrbisPro Update** on its Home screen. Everything else works by itself, see [how to update](docs/installation.md#update-from-version-041-or-older).
